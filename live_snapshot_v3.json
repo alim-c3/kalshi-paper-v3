@@ -1,22 +1,22 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 22, 2026 3:31:20 PM ET",
-  "updated_at_iso": "2026-12-22T15:31:20-05:00",
-  "updated_at_utc": "2026-12-22T20:31:20+00:00",
-  "updatedAt": "2026-12-22T15:31:20-05:00",
-  "updatedAtLabel": "Dec 22, 2026 3:31 PM ET",
+  "updated_at_et": "Dec 22, 2026 3:45:00 PM ET",
+  "updated_at_iso": "2026-12-22T15:45:00-05:00",
+  "updated_at_utc": "2026-12-22T20:45:00+00:00",
+  "updatedAt": "2026-12-22T15:45:00-05:00",
+  "updatedAtLabel": "Dec 22, 2026 3:45 PM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 3000.0,
-    "equity": 3159.28,
-    "mtm_pnl": 159.28,
-    "mtm_roi_pct": 5.31,
-    "cash": 2932.25,
-    "open_cost": 257.74,
+    "equity": 3151.53,
+    "mtm_pnl": 151.53,
+    "mtm_roi_pct": 5.05,
+    "cash": 2920.74,
+    "open_cost": 269.09,
     "realized": 178.48,
-    "open_count": 23,
+    "open_count": 24,
     "resting_count": 1,
     "settled": 15,
     "wins": 13,
@@ -25,10 +25,10 @@
     "bots_running": 3,
     "bots_total": 3,
     "startingCapital": 3000.0,
-    "mtmPnl": 159.28,
-    "mtmRoiPct": 5.31,
-    "openCost": 257.74,
-    "openCount": 23,
+    "mtmPnl": 151.53,
+    "mtmRoiPct": 5.05,
+    "openCost": 269.09,
+    "openCount": 24,
     "pendingCount": 1
   },
   "accounts": [
@@ -53,9 +53,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 22 03:31:10 PM ET",
-      "cycle_duration_s": 5.64,
-      "run_gap_s": 707.8,
+      "last_cycle_et": "Dec 22 03:44:43 PM ET",
+      "cycle_duration_s": 3.34,
+      "run_gap_s": 809.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [],
@@ -178,37 +178,41 @@
         {
           "t": "Dec 22 3:31 PM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 22 3:44 PM ET",
+          "v": 1000.0
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 22 03:31:10 PM ET"
+      "lastCycle": "Dec 22 03:44:43 PM ET"
     },
     {
       "key": "v3_weather",
       "name": "Weather V3 (24 US °F + 5 EU °C · 1-3%)",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1159.08,
-      "mtm_pnl": 159.08,
-      "mtm_roi_pct": 15.91,
+      "equity": 1151.33,
+      "mtm_pnl": 151.33,
+      "mtm_roi_pct": 15.13,
       "peak_equity": 1183.56,
-      "drawdown_pct": 2.07,
-      "cash": 1029.33,
-      "open_cost": 160.66,
-      "positions_cost": 149.15,
-      "positions_mark_value": 129.75,
+      "drawdown_pct": 2.72,
+      "cash": 1017.82,
+      "open_cost": 172.01,
+      "positions_cost": 160.66,
+      "positions_mark_value": 133.51,
       "realized": 178.48,
       "wins": 13,
       "losses": 2,
       "win_rate_pct": 86.67,
       "settled": 15,
-      "open_count": 14,
+      "open_count": 15,
       "resting_count": 1,
-      "last_cycle_et": "Dec 22 03:31:20 PM ET",
-      "cycle_duration_s": 15.73,
-      "run_gap_s": 702.8,
+      "last_cycle_et": "Dec 22 03:45:00 PM ET",
+      "cycle_duration_s": 20.6,
+      "run_gap_s": 799.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [
@@ -229,6 +233,24 @@
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 12:09 PM ET"
+        },
+        {
+          "trade_id": "WV3-0050",
+          "ticker": "KXHIGHLAX-26DEC22-T61",
+          "title": "Will the maximum temperature be <61° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhighlax/kxhighlax-26dec22",
+          "side": "YES",
+          "contracts": 81,
+          "entry_price": 0.14,
+          "tier_pct": 0.01,
+          "cost": 11.51,
+          "mark_bid": 0.13,
+          "peak_bid": 0.14,
+          "mark_value": 10.53,
+          "unrealized": -0.98,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 3:45 PM ET"
         },
         {
           "trade_id": "WV3-0033",
@@ -276,10 +298,10 @@
           "entry_price": 0.44,
           "tier_pct": 0.01,
           "cost": 11.11,
-          "mark_bid": 0.32,
+          "mark_bid": 0.24,
           "peak_bid": 0.47,
-          "mark_value": 8.0,
-          "unrealized": -3.11,
+          "mark_value": 6.0,
+          "unrealized": -5.11,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 2:24 PM ET"
@@ -294,10 +316,10 @@
           "entry_price": 0.16,
           "tier_pct": 0.01,
           "cost": 10.88,
-          "mark_bid": 0.33,
+          "mark_bid": 0.34,
           "peak_bid": 0.52,
-          "mark_value": 22.11,
-          "unrealized": 11.23,
+          "mark_value": 22.78,
+          "unrealized": 11.9,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 1:59 PM ET"
@@ -330,10 +352,10 @@
           "entry_price": 0.1,
           "tier_pct": 0.01,
           "cost": 11.78,
-          "mark_bid": 0.09,
+          "mark_bid": 0.08,
           "peak_bid": 0.1,
-          "mark_value": 10.44,
-          "unrealized": -1.34,
+          "mark_value": 9.28,
+          "unrealized": -2.5,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 3:31 PM ET"
@@ -348,10 +370,10 @@
           "entry_price": 0.21,
           "tier_pct": 0.01,
           "cost": 9.79,
-          "mark_bid": 0.15,
+          "mark_bid": 0.08,
           "peak_bid": 0.54,
-          "mark_value": 6.9,
-          "unrealized": -2.89,
+          "mark_value": 3.68,
+          "unrealized": -6.11,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 12:07 PM ET"
@@ -366,10 +388,10 @@
           "entry_price": 0.36,
           "tier_pct": 0.01,
           "cost": 5.46,
-          "mark_bid": 0.39,
-          "peak_bid": 0.46,
-          "mark_value": 5.85,
-          "unrealized": 0.39,
+          "mark_bid": 0.53,
+          "peak_bid": 0.53,
+          "mark_value": 7.95,
+          "unrealized": 2.49,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 2:57 PM ET"
@@ -384,10 +406,10 @@
           "entry_price": 0.15,
           "tier_pct": 0.01,
           "cost": 11.72,
-          "mark_bid": 0.12,
+          "mark_bid": 0.11,
           "peak_bid": 0.15,
-          "mark_value": 9.24,
-          "unrealized": -2.48,
+          "mark_value": 8.47,
+          "unrealized": -3.25,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 3:31 PM ET"
@@ -420,10 +442,10 @@
           "entry_price": 0.4,
           "tier_pct": 0.01,
           "cost": 9.7,
-          "mark_bid": 0.12,
+          "mark_bid": 0.09,
           "peak_bid": 0.4,
-          "mark_value": 2.88,
-          "unrealized": -6.82,
+          "mark_value": 2.16,
+          "unrealized": -7.54,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 12:32 PM ET"
@@ -438,10 +460,10 @@
           "entry_price": 0.3,
           "tier_pct": 0.01,
           "cost": 10.93,
-          "mark_bid": 0.12,
+          "mark_bid": 0.06,
           "peak_bid": 0.3,
-          "mark_value": 4.32,
-          "unrealized": -6.61,
+          "mark_value": 2.16,
+          "unrealized": -8.77,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 1:43 PM ET"
@@ -456,10 +478,10 @@
           "entry_price": 0.3,
           "tier_pct": 0.03,
           "cost": 14.88,
-          "mark_bid": 0.5,
-          "peak_bid": 0.5,
-          "mark_value": 24.5,
-          "unrealized": 9.62,
+          "mark_bid": 0.51,
+          "peak_bid": 0.51,
+          "mark_value": 24.99,
+          "unrealized": 10.11,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 12:24 PM ET"
@@ -468,33 +490,33 @@
       "resting_orders": [
         {
           "kind": "entry",
-          "order_id": "ORD-WV3-0049",
-          "ticker": "KXHIGHLAX-26DEC22-T61",
-          "title": "Will the maximum temperature be <61° on Dec 22, 2026?",
-          "url": "https://kalshi.com/markets/kxhighlax/kxhighlax-26dec22",
-          "side": "YES",
-          "contracts": 81,
-          "limit_price": 0.14,
+          "order_id": "ORD-WV3-0051",
+          "ticker": "KXHIGHAUS-26DEC22-B74.5",
+          "title": "Will the maximum temperature be 74-75° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhighaus/kxhighaus-26dec22",
+          "side": "NO",
+          "contracts": 34,
+          "limit_price": 0.33,
           "tier_pct": 0.01,
-          "cost_est": 11.51,
+          "cost_est": 11.35,
           "queue_ahead": 0,
-          "placed_et": "Dec 22 3:31 PM ET"
+          "placed_et": "Dec 22 3:45 PM ET"
         }
       ],
       "pending_orders": [
         {
           "kind": "entry",
-          "order_id": "ORD-WV3-0049",
-          "ticker": "KXHIGHLAX-26DEC22-T61",
-          "title": "Will the maximum temperature be <61° on Dec 22, 2026?",
-          "url": "https://kalshi.com/markets/kxhighlax/kxhighlax-26dec22",
-          "side": "YES",
-          "contracts": 81,
-          "limit_price": 0.14,
+          "order_id": "ORD-WV3-0051",
+          "ticker": "KXHIGHAUS-26DEC22-B74.5",
+          "title": "Will the maximum temperature be 74-75° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhighaus/kxhighaus-26dec22",
+          "side": "NO",
+          "contracts": 34,
+          "limit_price": 0.33,
           "tier_pct": 0.01,
-          "cost_est": 11.51,
+          "cost_est": 11.35,
           "queue_ahead": 0,
-          "placed_et": "Dec 22 3:31 PM ET"
+          "placed_et": "Dec 22 3:45 PM ET"
         }
       ],
       "recent_settled": [
@@ -1080,12 +1102,16 @@
         {
           "t": "Dec 22 3:31 PM ET",
           "v": 1159.08
+        },
+        {
+          "t": "Dec 22 3:45 PM ET",
+          "v": 1151.33
         }
       ],
-      "openCost": 160.66,
-      "openCount": 14,
+      "openCost": 172.01,
+      "openCount": 15,
       "pendingCount": 1,
-      "lastCycle": "Dec 22 03:31:20 PM ET"
+      "lastCycle": "Dec 22 03:45:00 PM ET"
     },
     {
       "key": "v3_favorites",
@@ -1108,9 +1134,9 @@
       "settled": 0,
       "open_count": 9,
       "resting_count": 0,
-      "last_cycle_et": "Dec 22 03:31:09 PM ET",
-      "cycle_duration_s": 4.39,
-      "run_gap_s": 714.8,
+      "last_cycle_et": "Dec 22 03:44:42 PM ET",
+      "cycle_duration_s": 2.93,
+      "run_gap_s": 810.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [
@@ -1146,8 +1172,8 @@
           "peak_bid": 0.8,
           "mark_value": 9.6,
           "unrealized": 0.09,
-          "clv_kalshi_c": null,
-          "clv_books_c": null,
+          "clv_kalshi_c": 1.5,
+          "clv_books_c": 2.65,
           "opened_et": "Dec 22 12:07 PM ET"
         },
         {
@@ -1218,8 +1244,8 @@
           "peak_bid": 0.69,
           "mark_value": 9.52,
           "unrealized": -0.05,
-          "clv_kalshi_c": null,
-          "clv_books_c": null,
+          "clv_kalshi_c": 0.5,
+          "clv_books_c": 0.14,
           "opened_et": "Dec 22 12:39 PM ET"
         },
         {
@@ -1400,12 +1426,16 @@
         {
           "t": "Dec 22 3:31 PM ET",
           "v": 1000.2
+        },
+        {
+          "t": "Dec 22 3:44 PM ET",
+          "v": 1000.2
         }
       ],
       "openCost": 97.08,
       "openCount": 9,
       "pendingCount": 0,
-      "lastCycle": "Dec 22 03:31:09 PM ET"
+      "lastCycle": "Dec 22 03:44:42 PM ET"
     }
   ]
 }
