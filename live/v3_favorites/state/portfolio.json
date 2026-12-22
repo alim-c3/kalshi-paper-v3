@@ -1,6 +1,6 @@
 {
   "cash": 896.371,
-  "checksum": "9e1b3afc7fa3edad",
+  "checksum": "5699bb657e4bd394",
   "closed": [
     {
       "book_count": 6,
@@ -91,15 +91,15 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22stonbrwn"
     }
   ],
-  "cycle_duration_s": 5.21,
-  "cycles": 34,
+  "cycle_duration_s": 6.5,
+  "cycles": 35,
   "day": "2026-12-22",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 22 05:27:24 PM ET",
-  "last_cycle_finished_utc": "2026-12-22T22:27:24+00:00",
-  "last_cycle_started_et": "Dec 22 05:27:19 PM ET",
-  "last_cycle_started_utc": "2026-12-22T22:27:19+00:00",
-  "last_cycle_utc": "2026-12-22T22:27:24+00:00",
+  "last_cycle_finished_et": "Dec 22 05:56:07 PM ET",
+  "last_cycle_finished_utc": "2026-12-22T22:56:07+00:00",
+  "last_cycle_started_et": "Dec 22 05:56:01 PM ET",
+  "last_cycle_started_utc": "2026-12-22T22:56:01+00:00",
+  "last_cycle_utc": "2026-12-22T22:56:07+00:00",
   "open_orders": {},
   "peak_equity": 1000.1961,
   "positions": {
@@ -193,6 +193,13 @@
     "KXNCAAMBGAME-26DEC22NORFDREX-DREX": {
       "book_count": 6,
       "book_disagreement": 0.0215,
+      "clv_books_c": 1.64,
+      "clv_books_fair": 0.7464,
+      "clv_kalshi_c": 1.5,
+      "clv_kalshi_mid": 0.745,
+      "clv_locked": true,
+      "clv_mins_to_start": 4.0,
+      "clv_ts_utc": "2026-12-22T22:56:01+00:00",
       "contracts": 13,
       "cost": 9.5349,
       "entry_edge": 0.0125,
@@ -231,10 +238,10 @@
       "fill_trigger": "ask_crossed",
       "game_start_utc": "2026-12-23T01:30:00.000Z",
       "group_key": "26DEC22OKLASMU",
-      "mark_ask": 0.6,
-      "mark_bid": 0.59,
-      "mark_value": 9.44,
-      "min_bid": 0.59,
+      "mark_ask": 0.59,
+      "mark_bid": 0.58,
+      "mark_value": 9.28,
+      "min_bid": 0.58,
       "opened_utc": "2026-12-22T22:27:22+00:00",
       "peak_bid": 0.6,
       "price": 0.6,
@@ -245,6 +252,7 @@
       "tier_pct": 0.01,
       "title": "SMU wins",
       "trade_id": "FV3-0021",
+      "unrealized_pnl": -0.3872,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22oklasmu"
     },
     "KXNCAAMBGAME-26DEC22UCSBFRES-UCSB": {
@@ -273,6 +281,7 @@
       "tier_pct": 0.01,
       "title": "UC Santa Barbara wins",
       "trade_id": "FV3-0022",
+      "unrealized_pnl": -0.055,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ucsbfres"
     },
     "KXNCAAMBGAME-26DEC22UCSDSJSU-SJSU": {
@@ -336,6 +345,13 @@
     "KXNCAAMBGAME-26DEC22WYOLMU-WYO": {
       "book_count": 6,
       "book_disagreement": 0.0421,
+      "clv_books_c": -0.38,
+      "clv_books_fair": 0.6962,
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.695,
+      "clv_locked": true,
+      "clv_mins_to_start": 3.9,
+      "clv_ts_utc": "2026-12-22T22:56:05+00:00",
       "contracts": 14,
       "cost": 9.8515,
       "entry_edge": 0.0127,
@@ -363,7 +379,7 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22wyolmu"
     }
   },
-  "run_gap_s": 1687.5,
+  "run_gap_s": 1717.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-22T17:06:55+00:00",
   "state_version": 3,
