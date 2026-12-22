@@ -1,0 +1,706 @@
+{
+  "schema": "kalshi-paper-live-snapshot/2",
+  "version": "v3",
+  "updated_at_et": "Dec 22, 2026 12:51:54 PM ET",
+  "updated_at_iso": "2026-12-22T12:51:54-05:00",
+  "updated_at_utc": "2026-12-22T17:51:54+00:00",
+  "updatedAt": "2026-12-22T12:51:54-05:00",
+  "updatedAtLabel": "Dec 22, 2026 12:51 PM ET",
+  "runUntil": "Dec 29, 2026 at 9:00 AM ET",
+  "paper_only": true,
+  "totals": {
+    "starting_capital": 3000.0,
+    "equity": 3015.65,
+    "mtm_pnl": 15.65,
+    "mtm_roi_pct": 0.52,
+    "cash": 2783.79,
+    "open_cost": 221.0,
+    "realized": 4.79,
+    "open_count": 18,
+    "resting_count": 0,
+    "settled": 2,
+    "wins": 2,
+    "losses": 0,
+    "win_rate_pct": 100.0,
+    "bots_running": 3,
+    "bots_total": 3,
+    "startingCapital": 3000.0,
+    "mtmPnl": 15.65,
+    "mtmRoiPct": 0.52,
+    "openCost": 221.0,
+    "openCount": 18,
+    "pendingCount": 0
+  },
+  "accounts": [
+    {
+      "key": "v3_revised",
+      "name": "Revised V3 (Spreads 55-64c · 1-3%)",
+      "status": "running",
+      "start_bankroll": 1000.0,
+      "equity": 1000.0,
+      "mtm_pnl": 0.0,
+      "mtm_roi_pct": 0.0,
+      "peak_equity": 1000.0,
+      "drawdown_pct": 0.0,
+      "cash": 1000.0,
+      "open_cost": 0.0,
+      "positions_cost": 0.0,
+      "positions_mark_value": 0.0,
+      "realized": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate_pct": null,
+      "settled": 0,
+      "open_count": 0,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 22 12:50:58 PM ET",
+      "cycle_duration_s": 1.11,
+      "run_gap_s": 90.2,
+      "last_cycle_status": "ok",
+      "started_et": "Dec 22 12:06 PM ET",
+      "open_positions": [],
+      "resting_orders": [],
+      "pending_orders": [],
+      "recent_settled": [],
+      "equity_curve": [
+        {
+          "t": "Dec 22 12:07 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:07 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:09 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:21 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:22 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:32 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:39 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:41 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:43 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:44 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:46 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:47 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:49 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:50 PM ET",
+          "v": 1000.0
+        }
+      ],
+      "openCost": 0.0,
+      "openCount": 0,
+      "pendingCount": 0,
+      "lastCycle": "Dec 22 12:50:58 PM ET"
+    },
+    {
+      "key": "v3_weather",
+      "name": "Weather V3 (24 US °F + 5 EU °C · 1-3%)",
+      "status": "running",
+      "start_bankroll": 1000.0,
+      "equity": 1015.72,
+      "mtm_pnl": 15.72,
+      "mtm_roi_pct": 1.57,
+      "peak_equity": 1017.42,
+      "drawdown_pct": 0.17,
+      "cash": 861.35,
+      "open_cost": 143.44,
+      "positions_cost": 143.44,
+      "positions_mark_value": 154.37,
+      "realized": 4.79,
+      "wins": 2,
+      "losses": 0,
+      "win_rate_pct": 100.0,
+      "settled": 2,
+      "open_count": 11,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 22 12:51:51 PM ET",
+      "cycle_duration_s": 6.2,
+      "run_gap_s": 90.2,
+      "last_cycle_status": "ok",
+      "started_et": "Dec 22 12:06 PM ET",
+      "open_positions": [
+        {
+          "trade_id": "WV3-0015",
+          "ticker": "KXHIGHAUS-26DEC22-B72.5",
+          "title": "Will the maximum temperature be 72-73° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhighaus/kxhighaus-26dec22",
+          "side": "YES",
+          "contracts": 70,
+          "entry_price": 0.28,
+          "tier_pct": 0.02,
+          "cost": 19.85,
+          "mark_bid": 0.27,
+          "peak_bid": 0.28,
+          "mark_value": 18.9,
+          "unrealized": -0.95,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:07 PM ET"
+        },
+        {
+          "trade_id": "WV3-0011",
+          "ticker": "KXHIGHCHI-26DEC22-B57.5",
+          "title": "Will the maximum temperature be 57-58° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhighchi/kxhighchi-26dec22",
+          "side": "NO",
+          "contracts": 22,
+          "entry_price": 0.44,
+          "tier_pct": 0.01,
+          "cost": 9.77,
+          "mark_bid": 0.35,
+          "peak_bid": 0.44,
+          "mark_value": 7.7,
+          "unrealized": -2.07,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:07 PM ET"
+        },
+        {
+          "trade_id": "WV3-0017",
+          "ticker": "KXHIGHDEN-26DEC22-B32.5",
+          "title": "Will the maximum temperature be 32-33° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhighden/kxhighden-26dec22",
+          "side": "YES",
+          "contracts": 81,
+          "entry_price": 0.12,
+          "tier_pct": 0.01,
+          "cost": 9.87,
+          "mark_bid": 0.17,
+          "peak_bid": 0.17,
+          "mark_value": 13.77,
+          "unrealized": 3.9,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:09 PM ET"
+        },
+        {
+          "trade_id": "WV3-0009",
+          "ticker": "KXHIGHLAX-26DEC22-T61",
+          "title": "Will the maximum temperature be <61° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhighlax/kxhighlax-26dec22",
+          "side": "YES",
+          "contracts": 26,
+          "entry_price": 0.37,
+          "tier_pct": 0.01,
+          "cost": 9.73,
+          "mark_bid": 0.36,
+          "peak_bid": 0.37,
+          "mark_value": 9.36,
+          "unrealized": -0.37,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:07 PM ET"
+        },
+        {
+          "trade_id": "WV3-0023",
+          "ticker": "KXHIGHNY-26DEC22-B45.5",
+          "title": "Will the maximum temperature be 45-46° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhighny/kxhighny-26dec22",
+          "side": "YES",
+          "contracts": 31,
+          "entry_price": 0.32,
+          "tier_pct": 0.02,
+          "cost": 10.04,
+          "mark_bid": 0.39,
+          "peak_bid": 0.46,
+          "mark_value": 12.09,
+          "unrealized": 2.05,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:41 PM ET"
+        },
+        {
+          "trade_id": "WV3-0013",
+          "ticker": "KXHIGHTATL-26DEC22-B61.5",
+          "title": "Will the maximum temperature be 61-62° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhightatl/kxhightatl-26dec22",
+          "side": "YES",
+          "contracts": 75,
+          "entry_price": 0.26,
+          "tier_pct": 0.02,
+          "cost": 19.75,
+          "mark_bid": 0.21,
+          "peak_bid": 0.26,
+          "mark_value": 15.75,
+          "unrealized": -4.0,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:07 PM ET"
+        },
+        {
+          "trade_id": "WV3-0014",
+          "ticker": "KXHIGHTBOS-26DEC22-B45.5",
+          "title": "Will the maximum temperature be 45-46° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhightbos/kxhightbos-26dec22",
+          "side": "YES",
+          "contracts": 109,
+          "entry_price": 0.09,
+          "tier_pct": 0.01,
+          "cost": 9.97,
+          "mark_bid": 0.08,
+          "peak_bid": 0.11,
+          "mark_value": 8.72,
+          "unrealized": -1.25,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:07 PM ET"
+        },
+        {
+          "trade_id": "WV3-0010",
+          "ticker": "KXHIGHTNOLA-26DEC22-B72.5",
+          "title": "Will the maximum temperature be 72-73° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhightnola/kxhightnola-26dec22",
+          "side": "NO",
+          "contracts": 12,
+          "entry_price": 0.43,
+          "tier_pct": 0.01,
+          "cost": 5.21,
+          "mark_bid": 0.81,
+          "peak_bid": 0.81,
+          "mark_value": 9.72,
+          "unrealized": 4.51,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:07 PM ET"
+        },
+        {
+          "trade_id": "WV3-0012",
+          "ticker": "KXHIGHTOKC-26DEC22-B64.5",
+          "title": "Will the maximum temperature be 64-65° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhightokc/kxhightokc-26dec22",
+          "side": "YES",
+          "contracts": 46,
+          "entry_price": 0.21,
+          "tier_pct": 0.01,
+          "cost": 9.79,
+          "mark_bid": 0.41,
+          "peak_bid": 0.47,
+          "mark_value": 18.86,
+          "unrealized": 9.07,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:07 PM ET"
+        },
+        {
+          "trade_id": "WV3-0021",
+          "ticker": "KXHIGHTSEA-26DEC22-B37.5",
+          "title": "Will the maximum temperature be 37-38° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhightsea/kxhightsea-26dec22",
+          "side": "NO",
+          "contracts": 24,
+          "entry_price": 0.4,
+          "tier_pct": 0.01,
+          "cost": 9.7,
+          "mark_bid": 0.38,
+          "peak_bid": 0.4,
+          "mark_value": 9.12,
+          "unrealized": -0.58,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:32 PM ET"
+        },
+        {
+          "trade_id": "WV3-0019",
+          "ticker": "KXHIGHTSFO-26DEC22-B53.5",
+          "title": "Will the maximum temperature be 53-54° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhightsfo/kxhightsfo-26dec22",
+          "side": "YES",
+          "contracts": 98,
+          "entry_price": 0.3,
+          "tier_pct": 0.03,
+          "cost": 29.76,
+          "mark_bid": 0.31,
+          "peak_bid": 0.31,
+          "mark_value": 30.38,
+          "unrealized": 0.62,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:24 PM ET"
+        }
+      ],
+      "resting_orders": [],
+      "pending_orders": [],
+      "recent_settled": [
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 31,
+          "cost_or_payout": 13.4129,
+          "eastern": "2026-12-22T12:43:40-05:00",
+          "entry_cost": 10.0381,
+          "entry_price": 0.32,
+          "exit_reason": "partial_tp_10c",
+          "fee": 0.5371,
+          "group_key": "KXHIGHNY|2026-12-22",
+          "min_bid": 0.31,
+          "partial_exit": true,
+          "peak_bid": 0.45,
+          "pnl": 3.3748,
+          "price": 0.45,
+          "side": "yes",
+          "snapshot_file": "proof/exits/20261222T174340Z_WV3-0023_partial_tp_10c.json",
+          "snapshot_sha256": "1c8ded06e1b9dfc469bbd8712313d94cbda6c0a05e9c441ebad334ecf4cc0c1e",
+          "ticker": "KXHIGHNY-26DEC22-B45.5",
+          "tier_pct": 0.02,
+          "title": "Will the maximum temperature be 45-46° on Dec 22, 2026?",
+          "trade_id": "WV3-0023",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxhighny/kxhighny-26dec22",
+          "utc": "2026-12-22T17:43:40+00:00"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 11,
+          "cost_or_payout": 6.1924,
+          "eastern": "2026-12-22T12:21:31-05:00",
+          "entry_cost": 4.7772,
+          "entry_price": 0.43,
+          "exit_reason": "partial_tp_10c",
+          "fee": 0.1876,
+          "group_key": "KXHIGHTNOLA|2026-12-22",
+          "min_bid": 0.42,
+          "partial_exit": true,
+          "peak_bid": 0.58,
+          "pnl": 1.4152,
+          "price": 0.58,
+          "side": "no",
+          "snapshot_file": "proof/exits/20261222T172131Z_WV3-0010_partial_tp_10c.json",
+          "snapshot_sha256": "f94b35f2c8f60befb179e119ebf62cb695d4c8cd8f733a50cb5855524d7a2d0d",
+          "ticker": "KXHIGHTNOLA-26DEC22-B72.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 72-73° on Dec 22, 2026?",
+          "trade_id": "WV3-0010",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxhightnola/kxhightnola-26dec22",
+          "utc": "2026-12-22T17:21:31+00:00"
+        }
+      ],
+      "equity_curve": [
+        {
+          "t": "Dec 22 12:06 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:07 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:07 PM ET",
+          "v": 995.2
+        },
+        {
+          "t": "Dec 22 12:09 PM ET",
+          "v": 994.72
+        },
+        {
+          "t": "Dec 22 12:21 PM ET",
+          "v": 997.77
+        },
+        {
+          "t": "Dec 22 12:24 PM ET",
+          "v": 991.08
+        },
+        {
+          "t": "Dec 22 12:32 PM ET",
+          "v": 1002.72
+        },
+        {
+          "t": "Dec 22 12:40 PM ET",
+          "v": 1009.94
+        },
+        {
+          "t": "Dec 22 12:41 PM ET",
+          "v": 1009.53
+        },
+        {
+          "t": "Dec 22 12:43 PM ET",
+          "v": 1016.84
+        },
+        {
+          "t": "Dec 22 12:45 PM ET",
+          "v": 1014.8
+        },
+        {
+          "t": "Dec 22 12:46 PM ET",
+          "v": 1015.71
+        },
+        {
+          "t": "Dec 22 12:48 PM ET",
+          "v": 1017.42
+        },
+        {
+          "t": "Dec 22 12:50 PM ET",
+          "v": 1015.48
+        },
+        {
+          "t": "Dec 22 12:51 PM ET",
+          "v": 1015.72
+        }
+      ],
+      "openCost": 143.44,
+      "openCount": 11,
+      "pendingCount": 0,
+      "lastCycle": "Dec 22 12:51:51 PM ET"
+    },
+    {
+      "key": "v3_favorites",
+      "name": "Favorites V3 (NBA/NCAAB/NFL 60-82c · 1-3%)",
+      "status": "running",
+      "start_bankroll": 1000.0,
+      "equity": 999.93,
+      "mtm_pnl": -0.07,
+      "mtm_roi_pct": -0.01,
+      "peak_equity": 1000.03,
+      "drawdown_pct": 0.01,
+      "cash": 922.44,
+      "open_cost": 77.56,
+      "positions_cost": 77.56,
+      "positions_mark_value": 77.49,
+      "realized": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate_pct": null,
+      "settled": 0,
+      "open_count": 7,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 22 12:50:46 PM ET",
+      "cycle_duration_s": 0.1,
+      "run_gap_s": 90.0,
+      "last_cycle_status": "ok",
+      "started_et": "Dec 22 12:06 PM ET",
+      "open_positions": [
+        {
+          "trade_id": "FV3-0006",
+          "ticker": "KXNCAAMBGAME-26DEC22CSBUSD-USD",
+          "title": "San Diego wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22csbusd",
+          "side": "YES",
+          "contracts": 12,
+          "entry_price": 0.79,
+          "tier_pct": 0.01,
+          "cost": 9.51,
+          "mark_bid": 0.79,
+          "peak_bid": 0.79,
+          "mark_value": 9.48,
+          "unrealized": -0.03,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:07 PM ET"
+        },
+        {
+          "trade_id": "FV3-0005",
+          "ticker": "KXNCAAMBGAME-26DEC22LONGGT-GT",
+          "title": "Georgia Tech wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22longgt",
+          "side": "YES",
+          "contracts": 24,
+          "entry_price": 0.81,
+          "tier_pct": 0.02,
+          "cost": 19.5,
+          "mark_bid": 0.81,
+          "peak_bid": 0.81,
+          "mark_value": 19.44,
+          "unrealized": -0.06,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:07 PM ET"
+        },
+        {
+          "trade_id": "FV3-0008",
+          "ticker": "KXNCAAMBGAME-26DEC22NDSUCSN-CSN",
+          "title": "Cal State Northridge wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ndsucsn",
+          "side": "YES",
+          "contracts": 14,
+          "entry_price": 0.68,
+          "tier_pct": 0.01,
+          "cost": 9.57,
+          "mark_bid": 0.69,
+          "peak_bid": 0.69,
+          "mark_value": 9.66,
+          "unrealized": 0.09,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:21 PM ET"
+        },
+        {
+          "trade_id": "FV3-0014",
+          "ticker": "KXNCAAMBGAME-26DEC22STONBRWN-STON",
+          "title": "Stony Brook wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22stonbrwn",
+          "side": "YES",
+          "contracts": 14,
+          "entry_price": 0.68,
+          "tier_pct": 0.01,
+          "cost": 9.57,
+          "mark_bid": 0.68,
+          "peak_bid": 0.68,
+          "mark_value": 9.52,
+          "unrealized": -0.05,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:39 PM ET"
+        },
+        {
+          "trade_id": "FV3-0004",
+          "ticker": "KXNCAAMBGAME-26DEC22UCSDSJSU-SJSU",
+          "title": "San Jose St. wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ucsdsjsu",
+          "side": "YES",
+          "contracts": 13,
+          "entry_price": 0.75,
+          "tier_pct": 0.01,
+          "cost": 9.79,
+          "mark_bid": 0.75,
+          "peak_bid": 0.75,
+          "mark_value": 9.75,
+          "unrealized": -0.04,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:07 PM ET"
+        },
+        {
+          "trade_id": "FV3-0010",
+          "ticker": "KXNCAAMBGAME-26DEC22USTSTAN-STAN",
+          "title": "Stanford wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22uststan",
+          "side": "YES",
+          "contracts": 12,
+          "entry_price": 0.81,
+          "tier_pct": 0.01,
+          "cost": 9.75,
+          "mark_bid": 0.82,
+          "peak_bid": 0.82,
+          "mark_value": 9.84,
+          "unrealized": 0.09,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:22 PM ET"
+        },
+        {
+          "trade_id": "FV3-0013",
+          "ticker": "KXNCAAMBGAME-26DEC22WYOLMU-WYO",
+          "title": "Wyoming wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22wyolmu",
+          "side": "YES",
+          "contracts": 14,
+          "entry_price": 0.7,
+          "tier_pct": 0.01,
+          "cost": 9.85,
+          "mark_bid": 0.7,
+          "peak_bid": 0.7,
+          "mark_value": 9.8,
+          "unrealized": -0.05,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 12:39 PM ET"
+        }
+      ],
+      "resting_orders": [],
+      "pending_orders": [],
+      "recent_settled": [],
+      "equity_curve": [
+        {
+          "t": "Dec 22 12:06 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 22 12:07 PM ET",
+          "v": 999.86
+        },
+        {
+          "t": "Dec 22 12:07 PM ET",
+          "v": 999.86
+        },
+        {
+          "t": "Dec 22 12:09 PM ET",
+          "v": 999.86
+        },
+        {
+          "t": "Dec 22 12:21 PM ET",
+          "v": 999.8
+        },
+        {
+          "t": "Dec 22 12:22 PM ET",
+          "v": 999.77
+        },
+        {
+          "t": "Dec 22 12:32 PM ET",
+          "v": 1000.03
+        },
+        {
+          "t": "Dec 22 12:39 PM ET",
+          "v": 999.93
+        },
+        {
+          "t": "Dec 22 12:41 PM ET",
+          "v": 999.93
+        },
+        {
+          "t": "Dec 22 12:43 PM ET",
+          "v": 999.93
+        },
+        {
+          "t": "Dec 22 12:44 PM ET",
+          "v": 999.93
+        },
+        {
+          "t": "Dec 22 12:46 PM ET",
+          "v": 999.93
+        },
+        {
+          "t": "Dec 22 12:47 PM ET",
+          "v": 999.93
+        },
+        {
+          "t": "Dec 22 12:49 PM ET",
+          "v": 999.93
+        },
+        {
+          "t": "Dec 22 12:50 PM ET",
+          "v": 999.93
+        }
+      ],
+      "openCost": 77.56,
+      "openCount": 7,
+      "pendingCount": 0,
+      "lastCycle": "Dec 22 12:50:46 PM ET"
+    }
+  ]
+}
