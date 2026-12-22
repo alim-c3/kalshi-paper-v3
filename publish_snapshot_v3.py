@@ -1,0 +1,269 @@
+#!/usr/bin/env python3
+"""Read-only live snapshot publisher for Logan's 3 V3 Kalshi paper portfolios.
+
+Reads ONLY live/v3_{revised,weather,favorites}/state/portfolio.json, ledger/cycles.jsonl,
+and ledger/trades.jsonl. Writes /workspace/kalshi-paper/live_snapshot_v3.json atomically.
+Supports pushing to the public GitHub Gist via GIST_TOKEN env var (GitHub Actions) or gh CLI.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import subprocess
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import requests
+
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT / "live_snapshot_v3.json"
+ET = ZoneInfo("America/New_York")
+DEFAULT_GIST_ID = "ff3e5f7bcbb392cc39b25a2c74dac305"
+RUN_UNTIL = "Dec 29, 2026 at 9:00 AM ET"
+BOTS = [
+    ("v3_revised", "Revised V3 (Spreads 55-64c · 1-3%)"),
+    ("v3_weather", "Weather V3 (24 US °F + 5 EU °C · 1-3%)"),
+    ("v3_favorites", "Favorites V3 (NBA/NCAAB/NFL 60-82c · 1-3%)"),
+]
+EXIT_TYPES = {"SETTLE", "SELL"}
+
+
+def r2(x):
+    try:
+        return round(float(x), 2)
+    except (TypeError, ValueError):
+        return None
+
+
+def parse_ts(s):
+    if not s:
+        return None
+    try:
+        d = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except Exception:
+        return None
+
+
+def et_short(s):
+    d = parse_ts(s)
+    return d.astimezone(ET).strftime("%b %d %I:%M %p ET").replace(" 0", " ") if d else ""
+
+
+def read_jsonl(path: Path) -> list[dict]:
+    rows = []
+    if not path.exists():
+        return rows
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            rows.append(json.loads(line))
+        except json.JSONDecodeError:
+            pass
+    return rows
+
+
+def bot_running(home: Path) -> str:
+    pidf = home / "state" / "supervisor.pid"
+    if (home / "STOP").exists():
+        return "stopped"
+    try:
+        pid = int(pidf.read_text().strip())
+        os.kill(pid, 0)
+        return "running"
+    except Exception:
+        # In stateless GitHub Actions cron mode, consider healthy if last cycle < 15m ago
+        pf = home / "state" / "portfolio.json"
+        if pf.exists():
+            st = json.loads(pf.read_text(encoding="utf-8"))
+            last = parse_ts(st.get("last_cycle_finished_utc"))
+            if last and (datetime.now(timezone.utc) - last).total_seconds() < 900:
+                return "cron_active"
+        return "stopped"
+
+
+def build_bot(key: str, name: str) -> dict:
+    home = ROOT / "live" / key
+    st = json.loads((home / "state" / "portfolio.json").read_text(encoding="utf-8"))
+    cycles = read_jsonl(home / "ledger" / "cycles.jsonl")
+    okc = [c for c in cycles if "equity_mtm" in c]
+    last = okc[-1] if okc else {}
+    trades = read_jsonl(home / "ledger" / "trades.jsonl")
+    exits = [t for t in trades if t.get("type") in EXIT_TYPES]
+
+    pos_rows = []
+    pos_cost = 0.0
+    mark_sum = 0.0
+    for tk, p in (st.get("positions") or {}).items():
+        cost = float(p.get("cost") or 0.0)
+        mv = float(p.get("mark_value") if p.get("mark_value") is not None else cost)
+        pos_cost += cost
+        mark_sum += mv
+        pos_rows.append({
+            "trade_id": p.get("trade_id"), "ticker": tk, "title": p.get("title"),
+            "url": p.get("url"), "side": (p.get("side") or "").upper(),
+            "contracts": p.get("contracts"), "entry_price": p.get("price"),
+            "tier_pct": p.get("tier_pct"), "cost": r2(cost), "mark_bid": p.get("mark_bid"),
+            "peak_bid": p.get("peak_bid"), "mark_value": r2(mv),
+            "unrealized": r2(mv - cost), "clv_kalshi_c": p.get("clv_kalshi_c"),
+            "clv_books_c": p.get("clv_books_c"), "opened_et": et_short(p.get("opened_utc")),
+        })
+
+    resting = []
+    ord_cost = 0.0
+    for oid, o in (st.get("open_orders") or {}).items():
+        ce = float(o.get("cost_est") or 0.0)
+        ord_cost += ce
+        resting.append({
+            "kind": "entry", "order_id": oid, "ticker": o.get("ticker"),
+            "title": o.get("title"), "url": o.get("url"),
+            "side": (o.get("side") or "").upper(), "contracts": o.get("contracts"),
+            "limit_price": o.get("limit_price"), "tier_pct": o.get("tier_pct"),
+            "cost_est": r2(ce), "queue_ahead": o.get("queue_ahead"),
+            "placed_et": et_short(o.get("placed_utc")),
+        })
+
+    realized = sum(float(t.get("pnl") or 0.0) for t in exits)
+    wins = sum(1 for t in exits if float(t.get("pnl") or 0.0) > 0)
+    losses = sum(1 for t in exits if float(t.get("pnl") or 0.0) < 0)
+    cash = float(st.get("cash") or 0.0)
+    equity = cash + mark_sum
+    start = float(st.get("start_bankroll") or 1000.0)
+    step = max(1, len(okc) // 80)
+    curve = okc[::step]
+    if okc and curve[-1] is not okc[-1]:
+        curve.append(okc[-1])
+
+    return {
+        "key": key, "name": name, "status": bot_running(home),
+        "start_bankroll": start, "equity": r2(equity), "mtm_pnl": r2(equity - start),
+        "mtm_roi_pct": r2((equity - start) / start * 100.0) if start else None,
+        "peak_equity": r2(st.get("peak_equity")), "drawdown_pct": last.get("drawdown_pct", 0.0),
+        "cash": r2(cash), "open_cost": r2(pos_cost + ord_cost),
+        "positions_cost": r2(pos_cost), "positions_mark_value": r2(mark_sum),
+        "realized": r2(realized), "wins": wins, "losses": losses,
+        "win_rate_pct": r2(wins / (wins + losses) * 100.0) if (wins + losses) else None,
+        "settled": len(exits), "open_count": len(pos_rows), "resting_count": len(resting),
+        "last_cycle_et": st.get("last_cycle_finished_et") or et_short(st.get("last_cycle_utc")),
+        "cycle_duration_s": st.get("cycle_duration_s"), "run_gap_s": st.get("run_gap_s"),
+        "last_cycle_status": last.get("status"), "started_et": et_short(st.get("started_utc")),
+        "open_positions": pos_rows, "resting_orders": resting, "pending_orders": resting,
+        "recent_settled": list(reversed(exits)),
+        "equity_curve": [{"t": et_short(c.get("utc")), "v": r2(c["equity_mtm"])} for c in curve],
+        "openCost": r2(pos_cost + ord_cost), "openCount": len(pos_rows),
+        "pendingCount": len(resting), "lastCycle": st.get("last_cycle_finished_et"),
+    }
+
+
+def build_snapshot() -> dict:
+    now = datetime.now(timezone.utc)
+    now_et = now.astimezone(ET)
+    accounts, errors = [], []
+    for key, name in BOTS:
+        try:
+            accounts.append(build_bot(key, name))
+        except Exception as e:
+            errors.append(f"{key}: {type(e).__name__}: {e}")
+            accounts.append({"key": key, "name": name, "status": "read_error", "error": str(e)})
+    good = [a for a in accounts if a.get("status") != "read_error"]
+    start = sum(a["start_bankroll"] for a in good)
+    equity = sum(a["equity"] for a in good)
+    wins = sum(a["wins"] for a in good)
+    losses = sum(a["losses"] for a in good)
+    totals = {
+        "starting_capital": r2(start), "equity": r2(equity), "mtm_pnl": r2(equity - start),
+        "mtm_roi_pct": r2((equity - start) / start * 100.0) if start else None,
+        "cash": r2(sum(a["cash"] for a in good)), "open_cost": r2(sum(a["open_cost"] for a in good)),
+        "realized": r2(sum(a["realized"] for a in good)),
+        "open_count": sum(a["open_count"] for a in good),
+        "resting_count": sum(a["resting_count"] for a in good),
+        "settled": sum(a["settled"] for a in good), "wins": wins, "losses": losses,
+        "win_rate_pct": r2(wins / (wins + losses) * 100.0) if (wins + losses) else None,
+        "bots_running": sum(1 for a in good if a["status"] in ("running", "cron_active")),
+        "bots_total": len(BOTS),
+    }
+    totals.update({
+        "startingCapital": totals["starting_capital"], "mtmPnl": totals["mtm_pnl"],
+        "mtmRoiPct": totals["mtm_roi_pct"], "openCost": totals["open_cost"],
+        "openCount": totals["open_count"], "pendingCount": totals["resting_count"],
+    })
+    snap = {
+        "schema": "kalshi-paper-live-snapshot/2",
+        "version": "v3",
+        "updated_at_et": now_et.strftime("%b %d, %Y %I:%M:%S %p ET").replace(" 0", " "),
+        "updated_at_iso": now_et.isoformat(timespec="seconds"),
+        "updated_at_utc": now.isoformat(timespec="seconds"),
+        "updatedAt": now_et.isoformat(timespec="seconds"),
+        "updatedAtLabel": now_et.strftime("%b %d, %Y %I:%M %p ET").replace(" 0", " "),
+        "runUntil": RUN_UNTIL,
+        "paper_only": True,
+        "totals": totals,
+        "accounts": accounts,
+    }
+    if errors:
+        snap["errors"] = errors
+    return snap
+
+
+def push_gist(gist_id: str, content: str) -> tuple[bool, str]:
+    token = os.environ.get("GIST_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if token:
+        try:
+            r = requests.patch(
+                f"https://api.github.com/gists/{gist_id}",
+                headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
+                json={"files": {"live_snapshot.json": {"content": content}}},
+                timeout=(5, 15),
+            )
+            if r.status_code < 300:
+                return True, f"PATCH HTTP {r.status_code}"
+            return False, f"PATCH HTTP {r.status_code}: {r.text[:200]}"
+        except Exception as exc:
+            return False, f"requests error: {exc}"
+    try:
+        p = subprocess.run(
+            ["gh", "api", "-X", "PATCH", f"/gists/{gist_id}", "--input", "-"],
+            input=json.dumps({"files": {"live_snapshot.json": {"content": content}}}),
+            capture_output=True, text=True, timeout=30,
+        )
+        if p.returncode == 0:
+            return True, "patched via gh api"
+        return False, (p.stderr or p.stdout).strip()[:200]
+    except Exception as exc:
+        return False, str(exc)
+
+
+def sync_once(gist_id: str | None = None) -> bool:
+    snap = build_snapshot()
+    content = json.dumps(snap, indent=2, ensure_ascii=False)
+    tmp = OUT.with_name(f"{OUT.name}.tmp.{os.getpid()}")
+    with open(tmp, "w", encoding="utf-8") as fh:
+        fh.write(content)
+        fh.flush()
+        os.fsync(fh.fileno())
+    os.replace(tmp, OUT)
+    t = snap["totals"]
+    print(f"[v3-snap] eq=${t['equity']} ({t['mtm_pnl']:+.2f}) open={t['open_count']} ord={t['resting_count']} settled={t['settled']}", flush=True)
+    if gist_id:
+        ok, msg = push_gist(gist_id, content)
+        print(f"[v3-snap] gist {gist_id}: {'OK' if ok else 'FAILED'} ({msg})", flush=True)
+        return ok
+    return True
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--once", action="store_true")
+    ap.add_argument("--gist-id", default=None)
+    args = ap.parse_args()
+    return 0 if sync_once(args.gist_id) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

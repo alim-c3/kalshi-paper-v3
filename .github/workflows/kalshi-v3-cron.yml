@@ -1,0 +1,78 @@
+name: Kalshi V3 Paper Portfolios (5m Cron)
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: kalshi-v3-paper
+  cancel-in-progress: false
+
+jobs:
+  run-v3-cycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Restore V3 state from v3-state branch
+        run: |
+          if git ls-remote --exit-code --heads origin v3-state >/dev/null 2>&1; then
+            git fetch --depth 1 origin v3-state:refs/remotes/origin/v3-state
+            git archive origin/v3-state | tar -x
+          fi
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install --quiet requests pyyaml
+
+      - name: Run V3 stateless --once cycle & publish Gist
+        env:
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+        run: |
+          python -m paper.v3_runner --once \
+            --until 2026-12-29T09:00:00-05:00 \
+            --gist-id ff3e5f7bcbb392cc39b25a2c74dac305
+
+      - name: Verify SHA-256 trade proofs
+        run: python verify.py v3_revised v3_weather v3_favorites
+
+      - name: Persist atomic state to v3-state branch
+        run: |
+          rm -rf /tmp/v3_state_stage /tmp/v3_wt
+          mkdir -p /tmp/v3_state_stage/live
+          for d in v3_revised v3_weather v3_favorites; do
+            if [ -d "live/$d" ]; then
+              cp -a "live/$d" /tmp/v3_state_stage/live/
+              rm -f "/tmp/v3_state_stage/live/$d/STOP" "/tmp/v3_state_stage/live/$d/state/supervisor.pid"
+              rm -rf "/tmp/v3_state_stage/live/$d/logs"
+            fi
+          done
+          [ -f live_snapshot_v3.json ] && cp -a live_snapshot_v3.json /tmp/v3_state_stage/
+
+          if git show-ref --verify --quiet refs/remotes/origin/v3-state; then
+            git worktree add -B v3-state /tmp/v3_wt origin/v3-state
+          else
+            git worktree add --orphan -b v3-state /tmp/v3_wt
+          fi
+
+          rm -rf /tmp/v3_wt/live /tmp/v3_wt/live_snapshot_v3.json
+          cp -a /tmp/v3_state_stage/* /tmp/v3_wt/
+          cd /tmp/v3_wt
+          git config user.name "kalshi-v3-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "v3 state $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push origin v3-state
+          fi

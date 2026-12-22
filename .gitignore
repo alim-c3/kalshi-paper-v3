@@ -1,0 +1,22 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*.tmp.*
+*.log
+*.pid
+*.bak-*
+
+# Secrets & env
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime / local archives (keep untouched on disk, never commit to main)
+logs/
+reports/
+backtest/
+state/
+live_snapshot.json
+live_snapshot_v3.json
+live/

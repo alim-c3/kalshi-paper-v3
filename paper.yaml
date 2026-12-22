@@ -1,0 +1,43 @@
+# Paper-trading config. Reuses the desk's fee math (expect), checks (doubt) and sizing (reserve).
+# Nothing here can place an order: the paper engine only reads public Kalshi data.
+base_url: https://external-api.kalshi.com/trade-api/v2
+start_bankroll: 1000
+interval_seconds: 300
+calibration: state/calibration_live.json     # written by backtest/backtest.py (path relative to /workspace/kalshi-paper)
+strategy: calibrated          # calibrated | favourite
+favourite:                    # used only when strategy: favourite
+  lo: 0.80
+  hi: 0.95
+  stake_frac: 0.02
+
+expect:
+  order_style: taker
+  fee_rounding: centicent
+  taker_rate: 0.07
+  reference_contracts: 10
+
+doubt:
+  min_edge: 0.01               # expected profit per contract after the taker fee
+  min_edge_pct: 0.01
+  min_top_size: 10
+  max_spread: 0.05
+  min_minutes_to_close: 120
+  max_data_age_seconds: 60
+  min_price: 0.05
+  max_price: 0.95
+  max_estimator_disagreement: 0.15
+  veto_unknown_fee_model: true
+
+reserve:
+  kelly_fraction: 0.25           # quarter Kelly
+  max_kelly_bankroll_fraction: 0.05   # never more than 5% of equity on one trade
+
+risk:
+  max_dollars_per_trade: 50
+  max_open_exposure: 600
+  daily_loss_stop: 100           # no new trades for the rest of the (Eastern) day once equity is down $100
+  max_trades_per_day: 20
+  max_book_walk_ticks: 1         # fills may walk at most 1 cent past the best ask
+
+paths:
+  kill_switch: STOP
