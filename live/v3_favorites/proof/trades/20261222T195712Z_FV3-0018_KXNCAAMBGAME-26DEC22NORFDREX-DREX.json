@@ -1,0 +1,91 @@
+{
+  "contracts": 13,
+  "cost": 9.5349,
+  "extra": {
+    "order": {
+      "book_count": 6,
+      "book_disagreement": 0.0215,
+      "contracts": 13,
+      "cost_est": 9.5348,
+      "entry_edge": 0.0125,
+      "estimate": 0.7459,
+      "game_start_utc": "2026-12-22T23:00:00.000Z",
+      "group_key": "26DEC22NORFDREX",
+      "last_volume": 279.08,
+      "limit_price": 0.73,
+      "order_id": "ORD-FV3-0016",
+      "placed_utc": "2026-12-22T19:24:25+00:00",
+      "queue_ahead": 0.0,
+      "side": "yes",
+      "ticker": "KXNCAAMBGAME-26DEC22NORFDREX-DREX",
+      "tier_pct": 0.01,
+      "title": "Drexel wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22norfdrex"
+    }
+  },
+  "fee": 0.0449,
+  "fetched_utc": "2026-12-22T19:57:12+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-24T23:00:00Z",
+    "created_time": "2026-12-18T23:22:01.477758Z",
+    "custom_strike": {
+      "basketball_team": "f7e9f513-4b33-4725-9c93-e9607293a840"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNCAAMBGAME-26DEC22NORFDREX",
+    "exchange_index": 3,
+    "expected_expiration_time": "2026-12-23T02:00:00Z",
+    "expiration_value": "",
+    "last_price_dollars": "0.7400",
+    "latest_expiration_time": "2026-12-24T23:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.2700",
+    "no_bid_dollars": "0.2600",
+    "no_sub_title": "Drexel",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-23T02:00:00Z",
+    "open_interest_fp": "279.08",
+    "open_time": "2026-12-18T23:23:00Z",
+    "previous_price_dollars": "0.7800",
+    "previous_yes_ask_dollars": "0.8100",
+    "previous_yes_bid_dollars": "0.7800",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Drexel wins the Norfolk St. vs Drexel men's college basketball game originally scheduled for Dec 22, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, both markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "status": "active",
+    "strike_type": "structured",
+    "ticker": "KXNCAAMBGAME-26DEC22NORFDREX-DREX",
+    "title": "Drexel wins",
+    "updated_time": "2026-12-18T23:23:00.805662Z",
+    "volume_24h_fp": "277.08",
+    "volume_fp": "279.08",
+    "yes_ask_dollars": "0.7400",
+    "yes_ask_size_fp": "380.99",
+    "yes_bid_dollars": "0.7300",
+    "yes_bid_size_fp": "5550.00",
+    "yes_sub_title": "Drexel"
+  },
+  "meta": {
+    "book_count": 6,
+    "book_disagreement": 0.0215,
+    "entry_edge": 0.0125,
+    "estimate": 0.7459,
+    "fill_trigger": "queue_cleared",
+    "game_start_utc": "2026-12-22T23:00:00.000Z",
+    "group_key": "26DEC22NORFDREX",
+    "tier_pct": 0.01
+  },
+  "price": 0.73,
+  "side": "yes"
+}
