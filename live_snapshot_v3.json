@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 22, 2026 4:59:22 PM ET",
-  "updated_at_iso": "2026-12-22T16:59:22-05:00",
-  "updated_at_utc": "2026-12-22T21:59:22+00:00",
-  "updatedAt": "2026-12-22T16:59:22-05:00",
-  "updatedAtLabel": "Dec 22, 2026 4:59 PM ET",
+  "updated_at_et": "Dec 22, 2026 5:27:29 PM ET",
+  "updated_at_iso": "2026-12-22T17:27:29-05:00",
+  "updated_at_utc": "2026-12-22T22:27:29+00:00",
+  "updatedAt": "2026-12-22T17:27:29-05:00",
+  "updatedAtLabel": "Dec 22, 2026 5:27 PM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 3000.0,
-    "equity": 3100.74,
-    "mtm_pnl": 100.74,
-    "mtm_roi_pct": 3.36,
-    "cash": 3008.39,
+    "equity": 3088.74,
+    "mtm_pnl": 88.74,
+    "mtm_roi_pct": 2.96,
+    "cash": 2978.47,
     "open_cost": 238.43,
     "realized": 216.91,
-    "open_count": 19,
-    "resting_count": 3,
+    "open_count": 22,
+    "resting_count": 0,
     "settled": 20,
     "wins": 17,
     "losses": 3,
@@ -25,11 +25,11 @@
     "bots_running": 3,
     "bots_total": 3,
     "startingCapital": 3000.0,
-    "mtmPnl": 100.74,
-    "mtmRoiPct": 3.36,
+    "mtmPnl": 88.74,
+    "mtmRoiPct": 2.96,
     "openCost": 238.43,
-    "openCount": 19,
-    "pendingCount": 3
+    "openCount": 22,
+    "pendingCount": 0
   },
   "accounts": [
     {
@@ -53,9 +53,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 22 04:59:16 PM ET",
-      "cycle_duration_s": 7.94,
-      "run_gap_s": 3202.7,
+      "last_cycle_et": "Dec 22 05:27:29 PM ET",
+      "cycle_duration_s": 9.47,
+      "run_gap_s": 1683.5,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [],
@@ -190,40 +190,62 @@
         {
           "t": "Dec 22 4:59 PM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 22 5:27 PM ET",
+          "v": 1000.0
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 22 04:59:16 PM ET"
+      "lastCycle": "Dec 22 05:27:29 PM ET"
     },
     {
       "key": "v3_weather",
       "name": "Weather V3 (24 US °F + 5 EU °C · 1-3%)",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1107.4,
-      "mtm_pnl": 107.4,
-      "mtm_roi_pct": 10.74,
+      "equity": 1095.68,
+      "mtm_pnl": 95.68,
+      "mtm_roi_pct": 9.57,
       "peak_equity": 1188.99,
-      "drawdown_pct": 6.86,
-      "cash": 1093.06,
+      "drawdown_pct": 7.85,
+      "cash": 1082.1,
       "open_cost": 141.47,
-      "positions_cost": 130.52,
-      "positions_mark_value": 14.34,
+      "positions_cost": 141.47,
+      "positions_mark_value": 13.58,
       "realized": 223.58,
       "wins": 16,
       "losses": 2,
       "win_rate_pct": 88.89,
       "settled": 18,
-      "open_count": 12,
-      "resting_count": 1,
-      "last_cycle_et": "Dec 22 04:59:22 PM ET",
-      "cycle_duration_s": 14.29,
-      "run_gap_s": 3188.7,
+      "open_count": 13,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 22 05:27:28 PM ET",
+      "cycle_duration_s": 8.91,
+      "run_gap_s": 1677.5,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [
+        {
+          "trade_id": "WV3-0053",
+          "ticker": "KXHIGHAUS-26DEC22-B72.5",
+          "title": "Will the maximum temperature be 72-73° on Dec 22, 2026?",
+          "url": "https://kalshi.com/markets/kxhighaus/kxhighaus-26dec22",
+          "side": "YES",
+          "contracts": 54,
+          "entry_price": 0.2,
+          "tier_pct": 0.01,
+          "cost": 10.95,
+          "mark_bid": 0.0,
+          "peak_bid": 0.2,
+          "mark_value": 0.0,
+          "unrealized": -10.95,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 5:27 PM ET"
+        },
         {
           "trade_id": "WV3-0017",
           "ticker": "KXHIGHDEN-26DEC22-B32.5",
@@ -306,11 +328,11 @@
           "entry_price": 0.44,
           "tier_pct": 0.01,
           "cost": 11.11,
-          "mark_bid": 0.02,
+          "mark_bid": 0.0,
           "peak_bid": 0.47,
-          "mark_value": 0.5,
-          "unrealized": -10.61,
-          "clv_kalshi_c": null,
+          "mark_value": 0.0,
+          "unrealized": -11.11,
+          "clv_kalshi_c": -43.0,
           "clv_books_c": null,
           "opened_et": "Dec 22 2:24 PM ET"
         },
@@ -360,10 +382,10 @@
           "entry_price": 0.1,
           "tier_pct": 0.01,
           "cost": 11.78,
-          "mark_bid": 0.0,
+          "mark_bid": 0.08,
           "peak_bid": 0.1,
-          "mark_value": 0.0,
-          "unrealized": -11.78,
+          "mark_value": 9.28,
+          "unrealized": -2.5,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 3:31 PM ET"
@@ -396,11 +418,11 @@
           "entry_price": 0.08,
           "tier_pct": 0.01,
           "cost": 11.14,
-          "mark_bid": 0.07,
+          "mark_bid": 0.01,
           "peak_bid": 0.08,
-          "mark_value": 9.59,
-          "unrealized": -1.55,
-          "clv_kalshi_c": null,
+          "mark_value": 1.37,
+          "unrealized": -9.77,
+          "clv_kalshi_c": -1.0,
           "clv_books_c": null,
           "opened_et": "Dec 22 1:53 PM ET"
         },
@@ -414,10 +436,10 @@
           "entry_price": 0.4,
           "tier_pct": 0.01,
           "cost": 9.7,
-          "mark_bid": 0.07,
+          "mark_bid": 0.03,
           "peak_bid": 0.4,
-          "mark_value": 1.68,
-          "unrealized": -8.02,
+          "mark_value": 0.72,
+          "unrealized": -8.98,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 12:32 PM ET"
@@ -432,47 +454,17 @@
           "entry_price": 0.3,
           "tier_pct": 0.01,
           "cost": 10.93,
-          "mark_bid": 0.05,
+          "mark_bid": 0.04,
           "peak_bid": 0.3,
-          "mark_value": 1.8,
-          "unrealized": -9.13,
+          "mark_value": 1.44,
+          "unrealized": -9.49,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 1:43 PM ET"
         }
       ],
-      "resting_orders": [
-        {
-          "kind": "entry",
-          "order_id": "ORD-WV3-0052",
-          "ticker": "KXHIGHAUS-26DEC22-B72.5",
-          "title": "Will the maximum temperature be 72-73° on Dec 22, 2026?",
-          "url": "https://kalshi.com/markets/kxhighaus/kxhighaus-26dec22",
-          "side": "YES",
-          "contracts": 54,
-          "limit_price": 0.2,
-          "tier_pct": 0.01,
-          "cost_est": 10.95,
-          "queue_ahead": 0,
-          "placed_et": "Dec 22 4:59 PM ET"
-        }
-      ],
-      "pending_orders": [
-        {
-          "kind": "entry",
-          "order_id": "ORD-WV3-0052",
-          "ticker": "KXHIGHAUS-26DEC22-B72.5",
-          "title": "Will the maximum temperature be 72-73° on Dec 22, 2026?",
-          "url": "https://kalshi.com/markets/kxhighaus/kxhighaus-26dec22",
-          "side": "YES",
-          "contracts": 54,
-          "limit_price": 0.2,
-          "tier_pct": 0.01,
-          "cost_est": 10.95,
-          "queue_ahead": 0,
-          "placed_et": "Dec 22 4:59 PM ET"
-        }
-      ],
+      "resting_orders": [],
+      "pending_orders": [],
       "recent_settled": [
         {
           "clv_books_c": null,
@@ -1161,37 +1153,41 @@
         {
           "t": "Dec 22 4:59 PM ET",
           "v": 1107.4
+        },
+        {
+          "t": "Dec 22 5:27 PM ET",
+          "v": 1095.68
         }
       ],
       "openCost": 141.47,
-      "openCount": 12,
-      "pendingCount": 1,
-      "lastCycle": "Dec 22 04:59:22 PM ET"
+      "openCount": 13,
+      "pendingCount": 0,
+      "lastCycle": "Dec 22 05:27:28 PM ET"
     },
     {
       "key": "v3_favorites",
       "name": "Favorites V3 (NBA/NCAAB/NFL 60-82c · 1-3%)",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 993.34,
-      "mtm_pnl": -6.66,
-      "mtm_roi_pct": -0.67,
+      "equity": 993.06,
+      "mtm_pnl": -6.94,
+      "mtm_roi_pct": -0.69,
       "peak_equity": 1000.2,
-      "drawdown_pct": 0.69,
-      "cash": 915.33,
+      "drawdown_pct": 0.71,
+      "cash": 896.37,
       "open_cost": 96.96,
-      "positions_cost": 78.0,
-      "positions_mark_value": 78.01,
+      "positions_cost": 96.96,
+      "positions_mark_value": 96.69,
       "realized": -6.67,
       "wins": 1,
       "losses": 1,
       "win_rate_pct": 50.0,
       "settled": 2,
-      "open_count": 7,
-      "resting_count": 2,
-      "last_cycle_et": "Dec 22 04:59:12 PM ET",
-      "cycle_duration_s": 3.52,
-      "run_gap_s": 3204.7,
+      "open_count": 9,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 22 05:27:24 PM ET",
+      "cycle_duration_s": 5.21,
+      "run_gap_s": 1687.5,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [
@@ -1268,6 +1264,42 @@
           "opened_et": "Dec 22 2:57 PM ET"
         },
         {
+          "trade_id": "FV3-0021",
+          "ticker": "KXNCAAMBGAME-26DEC22OKLASMU-SMU",
+          "title": "SMU wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22oklasmu",
+          "side": "YES",
+          "contracts": 16,
+          "entry_price": 0.6,
+          "tier_pct": 0.01,
+          "cost": 9.67,
+          "mark_bid": 0.59,
+          "peak_bid": 0.6,
+          "mark_value": 9.44,
+          "unrealized": -0.23,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 5:27 PM ET"
+        },
+        {
+          "trade_id": "FV3-0022",
+          "ticker": "KXNCAAMBGAME-26DEC22UCSBFRES-UCSB",
+          "title": "UC Santa Barbara wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ucsbfres",
+          "side": "YES",
+          "contracts": 14,
+          "entry_price": 0.66,
+          "tier_pct": 0.01,
+          "cost": 9.29,
+          "mark_bid": 0.66,
+          "peak_bid": 0.66,
+          "mark_value": 9.24,
+          "unrealized": -0.05,
+          "clv_kalshi_c": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 22 5:27 PM ET"
+        },
+        {
           "trade_id": "FV3-0004",
           "ticker": "KXNCAAMBGAME-26DEC22UCSDSJSU-SJSU",
           "title": "San Jose St. wins",
@@ -1322,66 +1354,8 @@
           "opened_et": "Dec 22 12:39 PM ET"
         }
       ],
-      "resting_orders": [
-        {
-          "kind": "entry",
-          "order_id": "ORD-FV3-0019",
-          "ticker": "KXNCAAMBGAME-26DEC22OKLASMU-SMU",
-          "title": "SMU wins",
-          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22oklasmu",
-          "side": "YES",
-          "contracts": 16,
-          "limit_price": 0.6,
-          "tier_pct": 0.01,
-          "cost_est": 9.67,
-          "queue_ahead": 0,
-          "placed_et": "Dec 22 4:59 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "ORD-FV3-0020",
-          "ticker": "KXNCAAMBGAME-26DEC22UCSBFRES-UCSB",
-          "title": "UC Santa Barbara wins",
-          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ucsbfres",
-          "side": "YES",
-          "contracts": 14,
-          "limit_price": 0.66,
-          "tier_pct": 0.01,
-          "cost_est": 9.29,
-          "queue_ahead": 0,
-          "placed_et": "Dec 22 4:59 PM ET"
-        }
-      ],
-      "pending_orders": [
-        {
-          "kind": "entry",
-          "order_id": "ORD-FV3-0019",
-          "ticker": "KXNCAAMBGAME-26DEC22OKLASMU-SMU",
-          "title": "SMU wins",
-          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22oklasmu",
-          "side": "YES",
-          "contracts": 16,
-          "limit_price": 0.6,
-          "tier_pct": 0.01,
-          "cost_est": 9.67,
-          "queue_ahead": 0,
-          "placed_et": "Dec 22 4:59 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "ORD-FV3-0020",
-          "ticker": "KXNCAAMBGAME-26DEC22UCSBFRES-UCSB",
-          "title": "UC Santa Barbara wins",
-          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ucsbfres",
-          "side": "YES",
-          "contracts": 14,
-          "limit_price": 0.66,
-          "tier_pct": 0.01,
-          "cost_est": 9.29,
-          "queue_ahead": 0,
-          "placed_et": "Dec 22 4:59 PM ET"
-        }
-      ],
+      "resting_orders": [],
+      "pending_orders": [],
       "recent_settled": [
         {
           "clv_books_c": 0.14,
@@ -1578,12 +1552,16 @@
         {
           "t": "Dec 22 4:59 PM ET",
           "v": 993.34
+        },
+        {
+          "t": "Dec 22 5:27 PM ET",
+          "v": 993.06
         }
       ],
       "openCost": 96.96,
-      "openCount": 7,
-      "pendingCount": 2,
-      "lastCycle": "Dec 22 04:59:12 PM ET"
+      "openCount": 9,
+      "pendingCount": 0,
+      "lastCycle": "Dec 22 05:27:24 PM ET"
     }
   ]
 }
