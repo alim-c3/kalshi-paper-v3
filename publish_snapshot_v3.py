@@ -95,7 +95,17 @@ def build_bot(key: str, name: str) -> dict:
     okc = [c for c in cycles if "equity_mtm" in c]
     last = okc[-1] if okc else {}
     trades = read_jsonl(home / "ledger" / "trades.jsonl")
-    exits = [t for t in trades if t.get("type") in EXIT_TYPES]
+    entry_by_id = {t.get("trade_id"): t for t in trades if t.get("type") == "BUY" and t.get("trade_id")}
+    exits = []
+    for t in trades:
+        if t.get("type") in EXIT_TYPES:
+            row = dict(t)
+            buy = entry_by_id.get(t.get("trade_id"))
+            if buy:
+                row["entry_utc"] = buy.get("utc")
+                row["entry_eastern"] = buy.get("eastern")
+                row["entry_et"] = et_short(buy.get("utc") or buy.get("eastern"))
+            exits.append(row)
 
     pos_rows = []
     pos_cost = 0.0
