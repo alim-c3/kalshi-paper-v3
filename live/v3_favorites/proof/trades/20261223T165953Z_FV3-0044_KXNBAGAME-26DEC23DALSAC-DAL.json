@@ -1,0 +1,91 @@
+{
+  "contracts": 13,
+  "cost": 9.2769,
+  "extra": {
+    "order": {
+      "book_count": 5,
+      "book_disagreement": 0.0261,
+      "contracts": 13,
+      "cost_est": 9.2769,
+      "entry_edge": 0.0058,
+      "estimate": 0.7194,
+      "game_start_utc": "2026-12-24T03:00:00.000Z",
+      "group_key": "26DEC23DALSAC",
+      "last_volume": 18022.78,
+      "limit_price": 0.71,
+      "order_id": "ORD-FV3-0042",
+      "placed_utc": "2026-12-23T16:07:35+00:00",
+      "queue_ahead": 0.0,
+      "side": "yes",
+      "ticker": "KXNBAGAME-26DEC23DALSAC-DAL",
+      "tier_pct": 0.01,
+      "title": "Dallas wins",
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23dalsac"
+    }
+  },
+  "fee": 0.0469,
+  "fetched_utc": "2026-12-23T16:59:53+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-26T03:00:00Z",
+    "created_time": "2026-12-20T00:01:37.778891Z",
+    "custom_strike": {
+      "basketball_team": "36547ae6-f0fa-4d06-a6e5-5bfa64a217ed"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNBAGAME-26DEC23DALSAC",
+    "exchange_index": 3,
+    "expected_expiration_time": "2026-12-24T06:00:00Z",
+    "expiration_value": "",
+    "last_price_dollars": "0.7300",
+    "latest_expiration_time": "2026-12-26T03:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.2900",
+    "no_bid_dollars": "0.2700",
+    "no_sub_title": "Dallas",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-24T06:00:00Z",
+    "open_interest_fp": "14849.01",
+    "open_time": "2026-12-20T00:06:01.761272Z",
+    "previous_price_dollars": "0.7100",
+    "previous_yes_ask_dollars": "0.7100",
+    "previous_yes_bid_dollars": "0.6800",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Dallas wins the Dallas vs Sacramento Pro Basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the Dallas vs Sacramento game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "status": "active",
+    "strike_type": "structured",
+    "ticker": "KXNBAGAME-26DEC23DALSAC-DAL",
+    "title": "Dallas wins",
+    "updated_time": "2026-12-20T00:06:01.802285Z",
+    "volume_24h_fp": "15042.21",
+    "volume_fp": "18022.78",
+    "yes_ask_dollars": "0.7300",
+    "yes_ask_size_fp": "49009.64",
+    "yes_bid_dollars": "0.7100",
+    "yes_bid_size_fp": "13094.62",
+    "yes_sub_title": "Dallas"
+  },
+  "meta": {
+    "book_count": 5,
+    "book_disagreement": 0.0261,
+    "entry_edge": 0.0058,
+    "estimate": 0.7194,
+    "fill_trigger": "queue_cleared",
+    "game_start_utc": "2026-12-24T03:00:00.000Z",
+    "group_key": "26DEC23DALSAC",
+    "tier_pct": 0.01
+  },
+  "price": 0.71,
+  "side": "yes"
+}
