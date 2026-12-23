@@ -1,0 +1,90 @@
+{
+  "contracts": 68,
+  "cost": 10.3518,
+  "extra": {
+    "order": {
+      "contracts": 68,
+      "cost_est": 10.3523,
+      "entry_edge": 0.0903,
+      "estimate": 0.2425,
+      "group_key": "KXHIGHTLV|2026-12-23",
+      "last_volume": 1366.24,
+      "limit_price": 0.15,
+      "order_id": "ORD-WV3-0074",
+      "placed_utc": "2026-12-23T17:01:03+00:00",
+      "queue_ahead": 0,
+      "side": "yes",
+      "ticker": "KXHIGHTLV-26DEC23-B48.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 48-49\u00b0 on Dec 23, 2026?",
+      "unit": "F",
+      "url": "https://kalshi.com/markets/kxhightlv/kxhightlv-26dec23"
+    }
+  },
+  "fee": 0.1518,
+  "fetched_utc": "2026-12-23T17:10:04+00:00",
+  "market": {
+    "can_close_early": true,
+    "cap_strike": 49,
+    "close_time": "2026-12-24T07:59:00Z",
+    "created_time": "2026-12-22T10:30:41.331282Z",
+    "custom_strike": {
+      "City": "Las Vegas",
+      "structured_city_id": "6d5845e1-4c30-4423-91dc-3918ad42938a"
+    },
+    "early_close_condition": "The Last Trading Time will be 11:59 PM local time on December 23, 2026 regardless of any data releases or events occurring. Expiration will occur on the sooner of the first 7:00 or 8:00\nAM ET following the release of the data for December 23, 2026, or one week after December 23, 2026.",
+    "event_ticker": "KXHIGHTLV-26DEC23",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-24T20:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 48,
+    "last_price_dollars": "0.1400",
+    "latest_expiration_time": "2026-12-30T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.8800",
+    "no_bid_dollars": "0.8600",
+    "no_sub_title": "48\u00b0 to 49\u00b0",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-24T15:00:00Z",
+    "open_interest_fp": "1158.21",
+    "open_time": "2026-12-22T15:00:00Z",
+    "previous_price_dollars": "0.1900",
+    "previous_yes_ask_dollars": "0.1400",
+    "previous_yes_bid_dollars": "0.0900",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If the maximum temperature recorded at Las Vegas (CLILAS) for Dec 23, 2026, is between 48-49\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 300,
+    "status": "active",
+    "strike_type": "between",
+    "ticker": "KXHIGHTLV-26DEC23-B48.5",
+    "title": "Will the maximum temperature be 48-49\u00b0 on Dec 23, 2026?",
+    "updated_time": "2026-12-22T15:00:01.421377Z",
+    "volume_24h_fp": "1248.82",
+    "volume_fp": "1366.24",
+    "yes_ask_dollars": "0.1400",
+    "yes_ask_size_fp": "9.00",
+    "yes_bid_dollars": "0.1200",
+    "yes_bid_size_fp": "34.90",
+    "yes_sub_title": "48\u00b0 to 49\u00b0"
+  },
+  "meta": {
+    "entry_edge": 0.0903,
+    "estimate": 0.2425,
+    "fill_trigger": "ask_crossed",
+    "group_key": "KXHIGHTLV|2026-12-23",
+    "tier_pct": 0.01,
+    "unit": "F"
+  },
+  "price": 0.15,
+  "side": "yes"
+}
