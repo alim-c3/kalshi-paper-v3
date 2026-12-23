@@ -4,12 +4,17 @@ Rules (Dec 22-29, 2026):
   - Universe: Sports point spreads on Kalshi. Prefer US college (ncaamb/ncaawb/ncaaf);
     keep global soccer spreads clearing the band; throttle US pro (nba/nfl/nhl -> stricter edge & 1% cap).
   - Entry: Ask 55-64c ONLY (drop 65-80c), 2-6h before scheduled end, 1 position per game,
-    fee-adjusted edge >= 2c, daily limit 15 new positions.
+    PASSIVE MAKER limit (bid+1c if spread>=2c else bid, capped at 64c), maker fee 0.0175.
+    Fee-adjusted net edge at the limit >= 1c (college/soccer), >= 2c + >= 4 books (throttled US pro);
+    interpolated alternate lines need +0.5c extra. Daily limit 15 new positions.
   - Variable sizing (1-3% of equity, hard 3% per game cap, 30% open exposure, 10% DD throttle -> 1%):
       * 3%: highest-conviction liquid 55-59c YES US college spread with >=3 books & >=3c net edge
       * 2%: base tier (college or liquid global soccer clearing 55-64c & >=2c net edge)
       * 1%: thin books, low-edge (2-3c), unmatched calibration-only spread, or throttled US pro
-  - Exits: +12c TP (cap 92c), trailing stop -10c from peak once +8c, salvage <= 18c.
+  - Fair value: sharp-book consensus only (exact main-line match, else Normal-margin alternate-line
+    interpolation within +/-5.5 pts of the consensus main spread). No calibration fallback.
+  - Exits: hard cap 92c; trailing stop armed once peak_bid >= entry + 12c, exit if bid <= peak - 8c;
+    salvage <= 18c.
   - True CLV: logged in pre-start window (0-20 min before tip/kickoff): clv_kalshi_c + clv_books_c.
 """
 from __future__ import annotations
@@ -26,11 +31,11 @@ sys.path.insert(0, str(CODE))
 sys.path.insert(0, "/workspace/kalshi-desk")
 
 from kalshi_desk.agents.expect import kalshi_fee  # noqa: E402
-from paper.engine import ET, f, iso, now_utc, ts  # noqa: E402
+from paper.engine import ET, f, iso, market_url, now_utc, ts  # noqa: E402
 from paper.families import family, game_key  # noqa: E402
 from paper.sportsbooks import SERIES_MAP, SportsbookConsensus  # noqa: E402
 from paper.strategy import Calibration  # noqa: E402
-from paper.v3_common import V3Desk, run_cli  # noqa: E402
+from paper.v3_common import V3Desk, maker_limit, queue_ahead_at_limit, run_cli  # noqa: E402
 
 log = logging.getLogger("paper.v3_revised")
 
@@ -107,6 +112,11 @@ class V3RevisedDesk(V3Desk):
                 sb_eval = self.sb.evaluate_market(m)
             except Exception:  # noqa: BLE001
                 sb_eval = None
+            if not sb_eval:
+                try:
+                    sb_eval = self.sb.evaluate_spread_alt(m)
+                except Exception:  # noqa: BLE001
+                    sb_eval = None
             if sb_eval and entry > 0:
                 fair_yes = float(sb_eval["fair_yes"])
                 fair_side = fair_yes if p["side"] == "yes" else (1.0 - fair_yes)
@@ -118,11 +128,12 @@ class V3RevisedDesk(V3Desk):
                 p["clv_locked"] = True
 
     def manage_exits(self) -> dict:
+        """Hard cap 92c; trailing stop armed at entry+12c, exit on 8c pullback from peak; salvage <= 18c.
+        No flat +12c take-profit, so winning spreads can run toward $1.00."""
         out = {"tp_exits": 0, "trail_exits": 0, "salvage_exits": 0}
-        tp_delta = float(self.sc.get("tp_delta", 0.12))
         tp_cap = float(self.sc.get("tp_cap", 0.92))
-        trail_arm = float(self.sc.get("trail_arm_delta", 0.08))
-        trail_drop = float(self.sc.get("trail_drop", 0.10))
+        trail_arm = float(self.sc.get("trail_arm_delta_v2", 0.12))  # new key: old yaml trail_arm_delta=0.08 is superseded
+        trail_drop = float(self.sc.get("trail_drop_v2", 0.08))  # new key: old yaml trail_drop=0.10 is superseded
         salvage_bid = float(self.sc.get("salvage_bid", 0.18))
         min_salvage_bid = float(self.sc.get("min_salvage_bid", 0.02))
 
@@ -146,10 +157,9 @@ class V3RevisedDesk(V3Desk):
             entry = f(p.get("price"))
             peak = max(f(p.get("peak_bid"), bid), bid)
             p["peak_bid"] = round(peak, 4)
-            tp_target = min(round(entry + tp_delta, 2), tp_cap)
 
-            if bid >= tp_target - 1e-9:
-                self.sell_position(tk, p, m, bid, "tp_12c", is_taker=True)
+            if bid >= tp_cap - 1e-9:
+                self.sell_position(tk, p, m, bid, "tp_cap_92c", is_taker=True)
                 out["tp_exits"] += 1
             elif peak >= entry + trail_arm - 1e-9 and bid <= peak - trail_drop + 1e-9 and bid >= min_salvage_bid:
                 self.sell_position(tk, p, m, bid, "trailing_stop", is_taker=True)
@@ -158,6 +168,118 @@ class V3RevisedDesk(V3Desk):
                 self.sell_position(tk, p, m, bid, "salvage_18c", is_taker=True)
                 out["salvage_exits"] += 1
         return out
+
+    def _fair_for(self, m: dict, series: str) -> tuple[dict | None, str | None]:
+        """Sharp-book fair value: exact main-line consensus, else alternate-line interpolation."""
+        if series not in SERIES_MAP:
+            return None, None
+        try:
+            sb = self.sb.evaluate_market(m)
+        except Exception:  # noqa: BLE001
+            sb = None
+        if sb:
+            return sb, "sportsbook"
+        try:
+            sb = self.sb.evaluate_spread_alt(m)
+        except Exception:  # noqa: BLE001
+            sb = None
+        if sb:
+            return sb, "sportsbook_alt"
+        return None, None
+
+    def _required_edge(self, bucket: str, edge_source: str | None) -> float:
+        if bucket == "us_pro":
+            req = float(self.sc.get("us_pro_min_edge", 0.02))
+        else:
+            req = float(self.sc.get("min_edge_maker", 0.01))
+        if edge_source == "sportsbook_alt":
+            req += float(self.sc.get("alt_line_edge_buffer", 0.005))
+        return req
+
+    def process_orders(self) -> tuple[int, int]:
+        """Queue-aware FIFO maker fills; cancel before tipoff or if maker edge turns negative."""
+        fills = cancels = 0
+        cancel_before = float(self.sc.get("cancel_before_start_minutes", 5.0))
+        maker_rate = float(self.sc.get("maker_rate", 0.0175))
+        now = now_utc()
+        if not self.state["open_orders"]:
+            return 0, 0
+
+        def _cancel(oid: str, o: dict, reason: str) -> None:
+            del self.state["open_orders"][oid]
+            self._append("orders.jsonl", {"event": "CANCEL", "utc": iso(now), "order_id": oid,
+                                         "ticker": o["ticker"], "reason": reason})
+
+        fetched = self.api.get_markets_many([o["ticker"] for o in self.state["open_orders"].values()])
+        for oid, o in list(self.state["open_orders"].items()):
+            tk = o["ticker"]
+            item = fetched.get(tk)
+            if not item:
+                continue
+            mk = item["market"]
+            if mk.get("status") not in ("active", "open"):
+                _cancel(oid, o, "market_not_open")
+                cancels += 1
+                continue
+            start = ts(o.get("game_start_utc"))
+            if start and (start - now).total_seconds() / 60.0 < cancel_before:
+                _cancel(oid, o, "cancel_before_start")
+                cancels += 1
+                continue
+            side = o["side"]
+            L = float(o["limit_price"])
+            fee_mult = f(mk.get("fee_multiplier"), 1.0)
+            sb_eval, src = self._fair_for(mk, tk.split("-")[0].upper())
+            if sb_eval:
+                fair_yes = float(sb_eval["fair_yes"])
+                fair_side = fair_yes if side == "yes" else (1.0 - fair_yes)
+                fee_per = kalshi_fee(L, 10, maker_rate, fee_mult, "centicent") / 10.0
+                cur_edge = round(fair_side - (L + fee_per), 4)
+                o["current_edge"] = cur_edge
+                if cur_edge < 0.0 or sb_eval.get("disagreement_veto"):
+                    _cancel(oid, o, "edge_negative" if cur_edge < 0.0 else "book_disagreement")
+                    cancels += 1
+                    continue
+
+            bid, ask = self.side_bid_ask(mk, side)
+            vol_now = f(mk.get("volume_fp") or mk.get("volume"))
+            vol_delta = max(0.0, vol_now - f(o.get("last_volume"), vol_now))
+            o["last_volume"] = vol_now
+            crossed = (ask > 0 and ask <= L + 1e-9)
+            if not crossed and vol_delta > 0 and bid <= L + 1e-9:
+                o["queue_ahead"] = round(max(0.0, f(o.get("queue_ahead")) - vol_delta * 0.5), 2)
+            if crossed or f(o.get("queue_ahead")) <= 0.0:
+                n = int(o["contracts"])
+                fee = round(kalshi_fee(L, n, maker_rate, fee_mult, "centicent"), 4)
+                del self.state["open_orders"][oid]
+                self._append("orders.jsonl", {"event": "FILL", "utc": iso(now), "order_id": oid, "ticker": tk,
+                                             "side": side, "limit_price": L, "contracts": n})
+                self.record_buy(
+                    m=mk,
+                    side=side,
+                    price=L,
+                    contracts=n,
+                    fee=fee,
+                    meta={
+                        "group_key": o["group_key"],
+                        "bucket": o.get("bucket"),
+                        "tier_pct": o["tier_pct"],
+                        "estimate": o["estimate"],
+                        "entry_edge": o["entry_edge"],
+                        "edge_source": o.get("edge_source"),
+                        "book_count": o.get("book_count"),
+                        "book_disagreement": o.get("book_disagreement"),
+                        "hrs_to_end": o.get("hrs_to_end"),
+                        "game_start_utc": o.get("game_start_utc"),
+                        "maker": True,
+                        "fill_trigger": "ask_crossed" if crossed else "queue_cleared",
+                    },
+                    extra_proof={"order": o},
+                )
+                self.state.setdefault("traded_games", []).append(o["group_key"])
+                self.state["traded_games"] = self.state["traded_games"][-200:]
+                fills += 1
+        return fills, cancels
 
     def _discover_spread_markets(self) -> list[dict]:
         """Fast discovery of open sports spread markets in the 2-6h window."""
@@ -196,7 +318,8 @@ class V3RevisedDesk(V3Desk):
         return list(seen.values())
 
     def scan(self) -> dict:
-        c = {"scanned": 0, "in_band": 0, "matched_sb": 0, "trades": 0, "vetoed": 0}
+        c = {"scanned": 0, "in_band": 0, "matched_sb": 0, "matched_exact": 0, "matched_alt": 0,
+             "placed": 0, "vetoed": 0}
         if self.no_new_trades:
             return c
 
@@ -204,17 +327,15 @@ class V3RevisedDesk(V3Desk):
         hi = float(self.sc.get("hi", 0.64))
         win_lo = float(self.sc.get("min_hours", 2.0))
         win_hi = float(self.sc.get("max_hours", 6.0))
-        min_edge = float(self.sc.get("min_edge", 0.02))
         max_spread = float(self.sc.get("max_spread", 0.05))
         min_oi = float(self.sc.get("min_open_interest", 100.0))
         max_daily = int(self.risk.get("max_trades_per_day", 15))
-        taker_rate = float(self.cfg.get("expect", {}).get("taker_rate", 0.07))
+        maker_rate = float(self.sc.get("maker_rate", 0.0175))
 
         now = now_utc()
         markets = self._discover_spread_markets()
         c["scanned"] = len(markets)
 
-        # Build prioritized candidates: college first, then global soccer, then throttled US pro
         candidates = []
         for m in markets:
             tk = m.get("ticker", "")
@@ -235,7 +356,6 @@ class V3RevisedDesk(V3Desk):
             if max(oi, vol) < min_oi:
                 continue
 
-            # Check YES and NO sides for 55-64c ask
             for side in ("yes", "no"):
                 bid, ask = self.side_bid_ask(m, side)
                 if not (lo <= ask <= hi):
@@ -250,56 +370,39 @@ class V3RevisedDesk(V3Desk):
         c["in_band"] = len(candidates)
 
         for prio, _, m, series, gk, side, bid, ask, hrs, oi, bucket in candidates:
-            if int(self.state.get("trades_today", 0)) >= max_daily:
+            if int(self.state.get("trades_today", 0)) + len(self.state["open_orders"]) >= max_daily:
                 break
             if self._game_used(gk):
                 continue
             if self.open_exposure() >= self.max_open_exposure_dollars() - 5.0:
                 break
+            tk = m["ticker"]
 
+            sb_eval, edge_source = self._fair_for(m, series)
+            if not sb_eval:
+                # No sharp-book fair value (unmatched game / line too far from main / soccer): skip.
+                c["vetoed"] += 1
+                continue
+            c["matched_sb"] += 1
+            c["matched_exact" if edge_source == "sportsbook" else "matched_alt"] += 1
+            if sb_eval.get("disagreement_veto"):
+                c["vetoed"] += 1
+                continue
+            fair_yes = float(sb_eval["fair_yes"])
+            fair_side = fair_yes if side == "yes" else (1.0 - fair_yes)
+            books = int(sb_eval.get("book_count", 0))
+            disagree = float(sb_eval.get("book_disagreement", 1.0))
+
+            # Passive maker limit: bid+1c when spread >= 2c else bid; never above 64c or the ask.
+            L = min(maker_limit(bid, ask), hi)
+            if L >= ask - 1e-9:
+                L = round(bid, 2)
             fee_mult = f(m.get("fee_multiplier"), 1.0)
-            fee_per = kalshi_fee(ask, 10, taker_rate, fee_mult, "centicent") / 10.0
+            fee_per = kalshi_fee(L, 10, maker_rate, fee_mult, "centicent") / 10.0
+            edge = round(fair_side - (L + fee_per), 4)
 
-            sb_eval = None
-            if series in SERIES_MAP:
-                try:
-                    sb_eval = self.sb.evaluate_market(m)
-                except Exception:  # noqa: BLE001
-                    sb_eval = None
-
-            if sb_eval:
-                c["matched_sb"] += 1
-                if sb_eval.get("disagreement_veto"):
-                    c["vetoed"] += 1
-                    continue
-                fair_yes = float(sb_eval["fair_yes"])
-                fair_side = fair_yes if side == "yes" else (1.0 - fair_yes)
-                edge = round(fair_side - (ask + fee_per), 4)
-                edge_source = "sportsbook"
-                books = int(sb_eval.get("book_count", 0))
-                disagree = float(sb_eval.get("book_disagreement", 1.0))
-            else:
-                # US pro is throttled: NEVER enter US pro without strong multi-book confirmation
-                if bucket == "us_pro":
-                    c["vetoed"] += 1
-                    continue
-                # College / global soccer without Action Network spread feed: use empirical calibration + strict liquidity
-                if (ask - bid) > 0.03 + 1e-9 or oi < 250.0:
-                    c["vetoed"] += 1
-                    continue
-                cal_p, _ = self.cal.estimate(ask)
-                if cal_p is None:
-                    c['vetoed'] += 1
-                    continue
-                fair_side = round(float(cal_p), 4)
-                edge = round(fair_side - (ask + fee_per), 4)
-                edge_source = "calibration_spread"
-                books = 0
-                disagree = None
-
-            # US pro throttle: stricter >= 3c edge and >= 4 books
-            req_edge = 0.03 if bucket == "us_pro" else min_edge
-            if bucket == "us_pro" and (books < 4 or (disagree is not None and disagree > 0.04)):
+            req_edge = self._required_edge(bucket, edge_source)
+            if bucket == "us_pro" and (books < 4 or disagree > 0.04):
                 c["vetoed"] += 1
                 continue
             if edge < req_edge - 1e-9:
@@ -311,17 +414,16 @@ class V3RevisedDesk(V3Desk):
             if (
                 bucket == "college"
                 and side == "yes"
-                and 0.55 <= ask <= 0.59 + 1e-9
+                and 0.55 <= L <= 0.59 + 1e-9
                 and edge_source == "sportsbook"
                 and books >= 3
-                and (disagree is not None and disagree <= 0.05)
+                and disagree <= 0.05
                 and edge >= 0.03
                 and oi >= 500.0
                 and spread <= 0.03 + 1e-9
             ):
                 tier = 0.03
             elif bucket == "us_pro" or edge_source != "sportsbook" or edge < 0.03 or oi < 250.0 or spread > 0.03 + 1e-9:
-                # Base 2% allowed for high-liquidity college/soccer with solid edge, else 1%
                 if bucket in ("college", "soccer_or_global") and edge >= 0.025 and oi >= 500.0 and spread <= 0.02 + 1e-9:
                     tier = 0.02
                 else:
@@ -330,48 +432,44 @@ class V3RevisedDesk(V3Desk):
                 tier = 0.02
 
             allowed, eff_tier = self.allowed_dollars_for_trade(tier, gk)
-            n = int(math.floor(allowed / (ask + fee_per)))
-            if n < 1:
-                continue
-            fee_tot = round(kalshi_fee(ask, n, taker_rate, fee_mult, "centicent"), 4)
-            while n > 0 and (ask * n + fee_tot) > allowed + 1e-6:
-                n -= 1
-                fee_tot = round(kalshi_fee(ask, n, taker_rate, fee_mult, "centicent"), 4)
+            n = int(math.floor(allowed / (L + fee_per)))
             if n < 1:
                 continue
 
+            q_ahead = 25.0
+            try:
+                ob = self.api.get(f"/markets/{tk}/orderbook", {"depth": 10})[0].get("orderbook") or {}
+                lvl_key = "yes_dollars" if side == "yes" else "no_dollars"
+                q_ahead = queue_ahead_at_limit(ob.get(lvl_key) or ob.get(side) or [], L)
+            except Exception:  # noqa: BLE001
+                pass
+
             start_dt = self._estimate_game_start(m, sb_eval)
-            self.record_buy(
-                m=m,
-                side=side,
-                price=ask,
-                contracts=n,
-                fee=fee_tot,
-                meta={
-                    "group_key": gk,
-                    "bucket": bucket,
-                    "tier_pct": eff_tier,
-                    "estimate": fair_side,
-                    "entry_edge": edge,
-                    "edge_source": edge_source,
-                    "book_count": books,
-                    "book_disagreement": disagree,
-                    "hrs_to_end": round(hrs, 2),
-                    "game_start_utc": iso(start_dt) if start_dt else None,
-                },
-                extra_proof={"sb_eval": sb_eval},
-            )
-            self.state.setdefault("traded_games", []).append(gk)
-            self.state["traded_games"] = self.state["traded_games"][-200:]
-            c["trades"] += 1
+            oid = f"ORD-{self._next_id()}"
+            order = {
+                "order_id": oid, "ticker": tk, "title": m.get("title", ""), "url": market_url(m),
+                "side": side, "contracts": n, "limit_price": L,
+                "cost_est": round((L + fee_per) * n, 4), "queue_ahead": q_ahead,
+                "last_volume": f(m.get("volume_fp") or m.get("volume")),
+                "placed_utc": iso(now), "group_key": gk, "bucket": bucket, "tier_pct": eff_tier,
+                "estimate": round(fair_side, 4), "entry_edge": edge, "edge_source": edge_source,
+                "book_count": books, "book_disagreement": disagree, "hrs_to_end": round(hrs, 2),
+                "game_start_utc": iso(start_dt) if start_dt else None,
+            }
+            self.state["open_orders"][oid] = order
+            self._append("orders.jsonl", {"event": "PLACE", "utc": iso(now), **order})
+            c["placed"] += 1
+            log.info("[v3_revised] PLACE %s %s L=%.2f n=%d tier=%.0f%% fair=%.3f edge=%+.3f (%s, books=%d)",
+                     tk, side.upper(), L, n, eff_tier * 100, fair_side, edge, edge_source, books)
 
         return c
 
     def _cycle_impl(self) -> dict:
         settled = self.settle_and_mark()
         exits = self.manage_exits()
+        fills, cancels = self.process_orders()
         scan = self.scan()
-        return {"settled": len(settled), **exits, **scan}
+        return {"settled": len(settled), "fills": fills, "cancels": cancels, **exits, **scan}
 
 
 if __name__ == "__main__":

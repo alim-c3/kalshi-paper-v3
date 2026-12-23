@@ -10,6 +10,7 @@ fair probability plus the inter-book disagreement range.
 from __future__ import annotations
 
 import logging
+import math
 import re
 import statistics
 import time
@@ -42,6 +43,7 @@ SERIES_MAP: dict[str, tuple[str, str]] = {
     "KXNFLSPREAD": ("nfl", "spread"),
     "KXNCAAMBGAME": ("ncaab", "moneyline"),
     "KXNCAAMBSPREAD": ("ncaab", "spread"),
+    "KXNCAAWBSPREAD": ("ncaaw", "spread"),
     "KXNCAAFGAME": ("ncaaf", "moneyline"),
     "KXNCAAFSPREAD": ("ncaaf", "spread"),
     "KXEPLGAME": ("soccer", "moneyline3"),
@@ -359,3 +361,138 @@ class SportsbookConsensus:
             "disagreement_veto": spread_rng > self.max_disagreement,
             "books": per_book,
         }
+
+
+# Margin-of-victory std dev (points) for Normal alternate-spread interpolation.
+ALT_SPREAD_SIGMA: dict[str, float] = {
+    "ncaab": 11.0,
+    "ncaaw": 11.5,
+    "nba": 12.0,
+    "nfl": 13.5,
+    "ncaaf": 14.5,
+}
+ALT_SPREAD_MAX_DIST = 5.5
+
+
+def _norm_cdf(x: float) -> float:
+    return 0.5 * (1.0 + math.erf(x / math.sqrt(2.0)))
+
+
+def _norm_ppf(p: float) -> float:
+    """Inverse standard-normal CDF (Acklam approximation, |err| < 1.2e-8)."""
+    p = min(max(p, 1e-9), 1.0 - 1e-9)
+    a = [-3.969683028665376e+01, 2.209460984245205e+02, -2.759285104469687e+02,
+         1.383577518672690e+02, -3.066479806614716e+01, 2.506628277459239e+00]
+    b = [-5.447609879822406e+01, 1.615858368580409e+02, -1.556989798598866e+02,
+         6.680131188771972e+01, -1.328068155288572e+01]
+    c = [-7.784894002430293e-03, -3.223964580411365e-01, -2.400758277161838e+00,
+         -2.549732539343734e+00, 4.374664141464968e+00, 2.938163982698783e+00]
+    d = [7.784695709041462e-03, 3.224671290700398e-01, 2.445134137142996e+00,
+         3.754408661907416e+00]
+    pl = 0.02425
+    if p < pl:
+        q = math.sqrt(-2.0 * math.log(p))
+        return (((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) / ((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1.0)
+    if p > 1.0 - pl:
+        q = math.sqrt(-2.0 * math.log(1.0 - p))
+        return -(((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) / ((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1.0)
+    q = p - 0.5
+    r = q * q
+    return (((((a[0]*r+a[1])*r+a[2])*r+a[3])*r+a[4])*r+a[5])*q / (((((b[0]*r+b[1])*r+b[2])*r+b[3])*r+b[4])*r+1.0)
+
+
+def alt_spread_fair_yes(book_line: float, book_fair_yes: float, kalshi_line: float, sigma: float) -> float:
+    """Fair P(YES) for Kalshi spread `kalshi_line` from a book's main line.
+
+    Sign convention (same as _parse_kalshi_spread / Action Network): the line is the YES
+    team's spread, negative when the YES team must WIN by more than |line|.
+    YES covers line L  <=>  margin_yes > -L.  With margin_yes ~ Normal(mu_m, sigma):
+      p_book = P(margin > -book_line)  =>  mu_m = -book_line + sigma * Phi^-1(p_book)
+      P(margin > -L) = Phi((mu_m + L) / sigma)
+    So a team whose main line is -7.5 is >50% to cover -5.5 and <50% to cover -9.5.
+    """
+    mu_m = -float(book_line) + sigma * _norm_ppf(float(book_fair_yes))
+    return _norm_cdf((mu_m + float(kalshi_line)) / sigma)
+
+
+def _alt_spread_eval(self, market: dict) -> dict | None:
+    """Alternate-line spread pricing via Normal margin model (basketball/football only).
+
+    Used when no exact main-line match exists. Requires >= min_books major books quoting a
+    main spread for the matched game, and |kalshi_line - consensus_main_line| <= 5.5.
+    """
+    series = (market.get("ticker") or "").split("-")[0].upper()
+    if series not in SERIES_MAP:
+        return None
+    league, kind = SERIES_MAP[series]
+    sigma = ALT_SPREAD_SIGMA.get(league)
+    if kind != "spread" or sigma is None:
+        return None
+    target = self._parse_kalshi_spread(market)
+    if target is None:
+        return None
+    g, yes_team, _ = self._match_game(league, market)
+    if g is None or yes_team is None:
+        return None
+    per_book: dict[str, dict] = {}
+    for bid_s, mkt in (g.get("markets") or {}).items():
+        bid = int(bid_s)
+        if bid not in MAJOR_BOOKS:
+            continue
+        sps = (mkt.get("event") or {}).get("spread") or []
+        if len(sps) != 2:
+            continue
+        odds_vals = [x.get("odds") for x in sps]
+        if any(o is None for o in odds_vals):
+            continue
+        ye = next((x for x in sps if x.get("team_id") == yes_team["id"]), None)
+        if not ye or ye.get("value") is None:
+            continue
+        dv = devig_probs([american_to_prob(o) for o in odds_vals], method=self.devig_method)
+        if not dv:
+            continue
+        p_yes = next((p for x, p in zip(sps, dv) if x.get("team_id") == yes_team["id"]), None)
+        if p_yes is None:
+            continue
+        bl = float(ye["value"])
+        per_book[MAJOR_BOOKS[bid]] = {
+            "spread": bl,
+            "main_fair_yes": round(p_yes, 4),
+            "fair_yes": round(alt_spread_fair_yes(bl, p_yes, target, sigma), 4),
+            "raw_odds": ye.get("odds"),
+        }
+    if len(per_book) < self.min_books:
+        return None
+    # Drop books whose "main" line is an alternate (e.g. +13.5 at -600) far from the consensus line.
+    med_line = statistics.median(v["spread"] for v in per_book.values())
+    per_book = {k: v for k, v in per_book.items() if abs(v["spread"] - med_line) <= 3.0}
+    if len(per_book) < self.min_books:
+        return None
+    main_line = statistics.median(v["spread"] for v in per_book.values())
+    if abs(target - main_line) > ALT_SPREAD_MAX_DIST + 1e-9:
+        return None
+    vals = [v["fair_yes"] for v in per_book.values()]
+    med = round(statistics.median(vals), 4)
+    rng = round(max(vals) - min(vals), 4)
+    return {
+        "source": "actionnetwork_public_v2_alt_normal",
+        "league": league,
+        "kind": kind,
+        "an_game_id": g.get("id"),
+        "start_time": g.get("start_time"),
+        "yes_team": yes_team.get("full_name"),
+        "target_spread": target,
+        "consensus_main_spread": main_line,
+        "sigma": sigma,
+        "alt_line": True,
+        "fair_yes": med,
+        "fair_no": round(1.0 - med, 4),
+        "devig_method": self.devig_method,
+        "book_count": len(per_book),
+        "book_disagreement": rng,
+        "disagreement_veto": rng > self.max_disagreement,
+        "books": per_book,
+    }
+
+
+SportsbookConsensus.evaluate_spread_alt = _alt_spread_eval

@@ -7,15 +7,15 @@ Rules (Dec 22-29, 2026):
   - Entry: Preferred 8-30c (hard max 45c), local station window 9:00 AM - 4:30 PM local,
     same-day, model edge 6-18c (18c sanity cap), passive maker with FIFO queue sim.
   - Variable sizing (1-3% of equity) + strict city-day correlation cap:
-      * Max 1 full-size position per city-day; 2nd bracket in same city-day allowed ONLY at 1% (max 2 total).
-      * Strict 3% hard cap per city-day across open positions + resting orders.
+      * Strict max 1 position (open, resting, or already traded/closed) per city-day; 2% max exposure per city-day.
       * 30% max open exposure, 10% DD throttle -> 1%.
   - Exits (Austin T69 convexity rule):
-      * Cheap longshots (<25c entry): HOLD! No take_profit_fair! Only lock-in at >=90c
-        or dead-ticket salvage if METAR obs_max mathematically invalidates bracket (fair <= 1c).
-      * Higher-priced entries (>=25c): 50% partial TP at +10c (n>=4), trailing stop -10c from peak
-        once +10c, near-certainty TP at >=92c, salvage <=18c when model fair <= 15c.
-  - True CLV: logged at 4:00 PM local station time (or post-lock when obs_max locks bracket).
+      * Cheap longshots (<25c entry): HOLD for convexity. Lock-in at >=90c; trailing stop once
+        peak_bid >= 50c, exit if bid <= peak - 12c; METAR-dead bracket salvage (bid > 1c).
+      * Mid-priced entries (>=25c): trailing stop -10c from peak once +10c, hard cap >=92c,
+        salvage stop at bid <= 12c (bid >= 2c), immediate METAR-invalidation salvage.
+  - True CLV: logged at 2:00 PM local station time (if entered after 14:00 local, at the next
+    cycle >= 30 min after entry); any early exit without CLV records (exit mid - entry).
 """
 from __future__ import annotations
 
@@ -201,8 +201,11 @@ class V3WeatherDesk(V3Desk):
         return (round(p_yes, 4) if side == "yes" else round(1.0 - p_yes, 4)), sig
 
     def _maybe_log_clv(self, tk: str, p: dict, m: dict) -> None:
-        """Record weather CLV at 4:00 PM local station time (or once obs_max locks the bracket)."""
-        if p.get("clv_locked"):
+        """Record weather CLV at 2:00 PM local station time.
+
+        If the position was entered at/after 14:00 local, log on the first cycle >= 30 min after entry.
+        """
+        if p.get("clv_locked") or p.get("clv_kalshi_c") is not None:
             return
         series = tk.split("-")[0].upper()
         meta = V3_CITIES.get(series)
@@ -212,25 +215,51 @@ class V3WeatherDesk(V3Desk):
         if not day:
             return
         z = ZoneInfo(meta["tz"])
-        loc_now = now_utc().astimezone(z)
+        now = now_utc()
+        loc_now = now.astimezone(z)
         loc_hr = loc_now.hour + loc_now.minute / 60.0
-        fair, _ = self._model_fair_side(m, p["side"])
-        locked_by_obs = (fair is not None and (fair <= 0.01 or fair >= 0.99))
-        if (loc_now.date() == day and loc_hr >= 16.0) or loc_now.date() > day or locked_by_obs:
+        opened = ts(p.get("opened_utc"))
+        late_entry = False
+        if opened:
+            lo = opened.astimezone(z)
+            late_entry = lo.date() > day or (lo.date() == day and (lo.hour + lo.minute / 60.0) >= 14.0)
+        if late_entry:
+            due = (now - opened).total_seconds() >= 30 * 60.0
+            ref = "post_entry_30m"
+        else:
+            due = (loc_now.date() == day and loc_hr >= 14.0) or loc_now.date() > day
+            ref = "local_1400"
+        if due:
             mid = self.side_mid(m, p["side"])
             entry = f(p.get("price"))
             if mid is not None and entry > 0:
                 p["clv_kalshi_c"] = round((mid - entry) * 100.0, 2)
                 p["clv_kalshi_mid"] = mid
-                p["clv_ts_utc"] = iso(now_utc())
-                p["clv_ref"] = "obs_lock" if locked_by_obs else "local_1600"
+                p["clv_ts_utc"] = iso(now)
+                p["clv_ref"] = ref
                 p["clv_locked"] = True
 
+    def sell_position(self, tk, p, m, sell_price, exit_reason, is_taker=True, contracts_to_sell=None):
+        """Early exits before the CLV lock still record an honest CLV proxy: exit mid (or bid) - entry."""
+        if p.get("clv_kalshi_c") is None:
+            entry = f(p.get("price"))
+            ref_px = self.side_mid(m, p["side"])
+            if ref_px is None:
+                ref_px = sell_price
+            if entry > 0 and ref_px is not None:
+                p["clv_kalshi_c"] = round((ref_px - entry) * 100.0, 2)
+                p["clv_kalshi_mid"] = ref_px
+                p["clv_ts_utc"] = iso(now_utc())
+                p["clv_ref"] = "early_exit_mid"
+        return super().sell_position(tk, p, m, sell_price, exit_reason, is_taker=is_taker,
+                                     contracts_to_sell=contracts_to_sell)
+
     def manage_exits(self) -> dict:
-        """Austin T69 convexity-preserving exits:
-        - Cheap longshots (<25c entry): HOLD! Only exit at >=90c lock-in or dead-ticket salvage (fair <= 1c).
-        - Higher-priced (>=25c entry): 50% partial TP at +10c, trailing -10c from peak once +10c,
-          near-certainty TP >=92c, salvage <=18c when fair <= 15c.
+        """Minimize $0 settlements without killing cheap convexity.
+        - Cheap longshots (<25c entry): lock-in >= 90c; trailing stop once peak >= 50c (trail -12c);
+          METAR-dead bracket salvage while bid > 1c.
+        - Mid-priced (>= 25c entry): hard cap >= 92c; trailing -10c from peak once +10c;
+          salvage stop at bid <= 12c (bid >= 2c); METAR-invalidation salvage.
         """
         out = {"tp_exits": 0, "partial_tp_exits": 0, "trail_exits": 0, "salvage_exits": 0}
         tickers = list(self.state["positions"].keys())
@@ -254,32 +283,39 @@ class V3WeatherDesk(V3Desk):
             peak = max(f(p.get("peak_bid"), bid), bid)
             p["peak_bid"] = round(peak, 4)
             fair, _ = self._model_fair_side(m, p["side"])
+            metar_dead = fair is not None and fair <= 0.01
 
-            # Cheap longshots (<25c): preserve convexity!
             if entry < 0.25:
                 if bid >= 0.90 - 1e-9:
                     self.sell_position(tk, p, m, bid, "longshot_lockin_90c", is_taker=True)
                     out["tp_exits"] += 1
-                elif fair is not None and fair <= 0.01 and bid >= 0.02:
+                elif peak >= 0.50 - 1e-9 and bid <= peak - 0.12 + 1e-9 and bid > 0.01:
+                    self.sell_position(tk, p, m, bid, "longshot_trailing_stop_12c", is_taker=True)
+                    out["trail_exits"] += 1
+                elif metar_dead and bid > 0.01:
                     self.sell_position(tk, p, m, bid, "dead_bracket_salvage", is_taker=True)
                     out["salvage_exits"] += 1
                 continue
 
-            # Higher-priced entries (>=25c)
             if bid >= 0.92 - 1e-9:
                 self.sell_position(tk, p, m, bid, "tp_92c", is_taker=True)
                 out["tp_exits"] += 1
-            elif (not p.get("partial_tp_done")) and int(p["contracts"]) >= 4 and bid >= entry + 0.10 - 1e-9:
-                half = max(1, int(p["contracts"]) // 2)
-                self.sell_position(tk, p, m, bid, "partial_tp_10c", is_taker=True, contracts_to_sell=half)
-                out["partial_tp_exits"] += 1
             elif peak >= entry + 0.10 - 1e-9 and bid <= peak - 0.10 + 1e-9 and bid >= 0.02:
                 self.sell_position(tk, p, m, bid, "trailing_stop_10c", is_taker=True)
                 out["trail_exits"] += 1
-            elif 0.02 <= bid <= 0.18 + 1e-9 and fair is not None and fair <= 0.15:
-                self.sell_position(tk, p, m, bid, "salvage_18c", is_taker=True)
+            elif metar_dead and bid >= 0.02:
+                self.sell_position(tk, p, m, bid, "metar_invalidated_salvage", is_taker=True)
+                out["salvage_exits"] += 1
+            elif 0.02 <= bid <= 0.12 + 1e-9:
+                self.sell_position(tk, p, m, bid, "salvage_12c", is_taker=True)
                 out["salvage_exits"] += 1
         return out
+
+    def _city_day_traded(self, city_day: str) -> bool:
+        """True if this city-day already has an open position, resting order, or any closed trade."""
+        if self.group_count(city_day) >= 1:
+            return True
+        return any(c.get("group_key") == city_day for c in (self.state.get("closed") or []))
 
     def process_orders(self) -> tuple[int, int]:
         fills = cancels = 0
@@ -439,21 +475,20 @@ class V3WeatherDesk(V3Desk):
             tk = m["ticker"]
             if tk in self.state["positions"] or any(o["ticker"] == tk for o in self.state["open_orders"].values()):
                 continue
-            existing_n = self.group_count(city_day)
-            if existing_n >= 2:
+            # Strict 1 position per city-day (incl. already-traded/closed brackets)
+            if self._city_day_traded(city_day):
                 continue
 
             spread = round(ask - bid, 4)
             n_src = int(sig["dist"].get("n_sources", 0))
-            # Strict city-day sizing rule: max 1 full-size position; 2nd ONLY at 1%; 3% hard city-day cap!
-            if existing_n == 1:
-                tier = 0.01
-            elif 0.15 <= L <= 0.30 + 1e-9 and edge >= 0.10 and oi >= 500.0 and spread <= 0.04 + 1e-9 and n_src >= 3:
+            # City-day sizing: single position, capped at 2% of equity
+            if 0.15 <= L <= 0.30 + 1e-9 and edge >= 0.10 and oi >= 500.0 and spread <= 0.04 + 1e-9 and n_src >= 3:
                 tier = 0.03
             elif 0.15 <= L <= 0.35 + 1e-9 and oi >= 250.0 and spread <= 0.05 + 1e-9:
                 tier = 0.02
             else:
                 tier = 0.01
+            tier = min(tier, 0.02)
 
             allowed, eff_tier = self.allowed_dollars_for_trade(tier, city_day)
             if allowed < float(self.w.get("min_order_dollars", 4.0)):
