@@ -1,20 +1,22 @@
 #!/bin/bash
 # Kalshi paper run control.
-# V3 active paper accounts (Dec 22-29, 2026): v3_revised, v3_weather, v3_favorites.
+# V4 active paper accounts: computer_one, computer_two.
+# V3 paper accounts: v3_revised, v3_weather, v3_favorites, v3_underdog_weather.
 # Archived Dec 16-22 accounts (untouched on disk): consensus, refined, blend, weather, ingame, fade, fav65.
-#   ./run.sh start v3_revised v3_weather v3_favorites
-#   ./run.sh status          (shows V3 + archived accounts)
-#   ./run.sh once v3_revised
+#   ./run.sh start computer_one computer_two
+#   ./run.sh status
+#   ./run.sh once computer_one
 # Paper only: reads public Kalshi data, never places orders, needs no account or keys.
 cd "$(dirname "$0")"
 PY=/workspace/kalshi-desk/.venv/bin/python
 UNTIL_TS=2026-12-22T09:00:00-05:00
 UNTIL_V3=2026-12-29T09:00:00-05:00
+UNTIL_V4=2026-12-31T23:59:00-05:00
 CODE=$(pwd)
 if [ "$1" = "status" ] && [ -z "$2" ]; then
-  ACCTS="v3_revised v3_weather v3_favorites v3_underdog_weather consensus refined blend weather ingame fade fav65"
+  ACCTS="computer_one computer_two v3_revised v3_weather v3_favorites v3_underdog_weather consensus refined blend weather ingame fade fav65"
 elif [ -z "$2" ]; then
-  ACCTS="v3_revised v3_weather v3_favorites"
+  ACCTS="computer_one computer_two"
 else
   ACCTS="${@:2}"
 fi
@@ -24,6 +26,8 @@ for A in $ACCTS; do
   MOD=paper.engine
   U=$UNTIL_TS
   case "$A" in
+    computer_one) MOD=paper.v4_computer_one; U=$UNTIL_V4 ;;
+    computer_two) MOD=paper.v4_computer_two; U=$UNTIL_V4 ;;
     v3_revised)   MOD=paper.v3_revised;   U=$UNTIL_V3 ;;
     v3_weather)   MOD=paper.v3_weather;   U=$UNTIL_V3 ;;
     v3_favorites) MOD=paper.v3_favorites; U=$UNTIL_V3 ;;
@@ -48,6 +52,6 @@ for A in $ACCTS; do
       tail -n 1 $H/ledger/cycles.jsonl 2>/dev/null ;;
     once)
       (cd $CODE && PAPER_HOME=$H $PY -m $MOD --once --until $U) ;;
-    *) echo "usage: $0 start|stop|status|once [v3_revised|v3_weather|v3_favorites|...]"; exit 1 ;;
+    *) echo "usage: $0 start|stop|status|once [computer_one|computer_two|v3_revised|...]"; exit 1 ;;
   esac
 done
