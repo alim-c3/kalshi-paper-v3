@@ -51,6 +51,173 @@ V3_BIAS = dict(wm.STATION_BIAS)
 V3_BIAS.setdefault("KXHIGHCEGLL", 0.0)
 
 
+# ============================================================ WQ-30 physics helpers (shared with v3_underdog_weather)
+def _round_settle(x: float, unit: str) -> float:
+    """Round an observed temperature the way the settlement report does (integer degF, 0.1 degC)."""
+    if unit == "F":
+        return float(math.floor(float(x) + 0.5))
+    return round(float(x), 1)
+
+
+def deg_margin(unit: str, f_value: float) -> float:
+    """Convert a degF margin to the market unit (0.55 degC per degF, rounded to 0.1)."""
+    return float(f_value) if unit == "F" else round(float(f_value) * 5.0 / 9.0, 1)
+
+
+def bracket_floor_needed(m: dict, unit: str = "F"):
+    """Lowest settled value at which YES can win on a `between`/`greater` bracket (None for `less`)."""
+    st = m.get("strike_type")
+    try:
+        if st == "between" and m.get("floor_strike") is not None:
+            return float(m["floor_strike"])
+        if st == "greater" and m.get("floor_strike") is not None:
+            return float(m["floor_strike"]) + (1.0 if unit == "F" else 0.1)
+    except (TypeError, ValueError):
+        return None
+    return None
+
+
+def bracket_top_value(m: dict, unit: str = "F"):
+    """Highest settled value at which YES can win on a `between`/`less` bracket (None for `greater`)."""
+    st = m.get("strike_type")
+    try:
+        if st == "between" and m.get("cap_strike") is not None:
+            return float(m["cap_strike"])
+        if st == "less" and m.get("cap_strike") is not None:
+            return float(m["cap_strike"]) - (1.0 if unit == "F" else 0.1)
+    except (TypeError, ValueError):
+        return None
+    return None
+
+
+def _yes_mid(m: dict):
+    yb = f(m.get("yes_bid_dollars"))
+    ya = f(m.get("yes_ask_dollars"))
+    if yb > 0 and ya > 0:
+        return 0.5 * (yb + ya)
+    if ya > 0:
+        return ya
+    if yb > 0:
+        return yb
+    return None
+
+
+def kalshi_implied_temp(markets: list[dict], unit: str = "F"):
+    """Kalshi live market-implied expected daily high for one event: bracket representative temps
+    weighted by normalized YES mid prices.
+      between : (floor_strike + cap_strike) / 2
+      less    : cap_strike - 1.5 (F) / cap_strike - 0.85 (C)
+      greater : floor_strike + 1.5 (F) / floor_strike + 0.85 (C)
+    Returns None if fewer than 2 brackets carry a usable price."""
+    tail = 1.5 if unit == "F" else 0.85
+    num = den = 0.0
+    n = 0
+    for m in markets or []:
+        if m.get("status") not in (None, "active", "open"):
+            continue
+        st = m.get("strike_type")
+        try:
+            if st == "between" and m.get("floor_strike") is not None and m.get("cap_strike") is not None:
+                rep = (float(m["floor_strike"]) + float(m["cap_strike"])) / 2.0
+            elif st == "less" and m.get("cap_strike") is not None:
+                rep = float(m["cap_strike"]) - tail
+            elif st == "greater" and m.get("floor_strike") is not None:
+                rep = float(m["floor_strike"]) + tail
+            else:
+                continue
+        except (TypeError, ValueError):
+            continue
+        mid = _yes_mid(m)
+        if mid is None or mid <= 0:
+            continue
+        num += mid * rep
+        den += mid
+        n += 1
+    if n < 2 or den <= 0:
+        return None
+    return round(num / den, 2)
+
+
+def upper_tail_peak_guard(m: dict, side: str, sig: dict) -> tuple[bool, str]:
+    """Block a YES entry on a bracket the observed high has not yet reached once the day's heating is
+    essentially done:
+      * local_hour >= t_peak_local - 1.0, or
+      * local_hour >= t_peak_local - 2.0 AND current temp already >= 1 degF (0.6 degC) below obs_max.
+    Returns (blocked, reason)."""
+    if side != "yes" or not sig or sig.get("lead_days") != 0 or sig.get("local_hour") is None:
+        return False, ""
+    unit = sig.get("unit", "F")
+    floor = bracket_floor_needed(m, unit)
+    if floor is None:
+        return False, ""
+    obs_max = (sig.get("obs") or {}).get("obs_max")
+    if obs_max is not None and _round_settle(obs_max, unit) >= floor - 1e-9:
+        return False, ""  # already reached: not an upper-tail bet
+    lh = float(sig["local_hour"])
+    tp = float(sig["t_peak_local"]) if sig.get("t_peak_local") is not None else 14.0
+    if lh >= tp - 1.0 - 1e-9:
+        return True, f"past_peak_window(local={lh:.2f}>=t_peak-1={tp - 1.0:.2f})"
+    cur = sig.get("current_temp")
+    if lh >= tp - 2.0 - 1e-9 and cur is not None and obs_max is not None:
+        if float(obs_max) - float(cur) >= deg_margin(unit, 1.0) - 1e-9:
+            return True, f"rolled_over(local={lh:.2f}>=t_peak-2={tp - 2.0:.2f},cur={cur},obs_max={obs_max})"
+    return False, ""
+
+
+def is_outcome_locked_in(pos: dict, market: dict, sig: dict | None, live_bid: float | None = None) -> tuple[bool, str]:
+    """True when the held side is physically (near-)certain to settle at $1, so profit-taking would
+    only give up cents and pay an exit fee.
+
+    NO locked when:
+      - between/less and rounded same-day obs_max >= bracket_top + 2 degF (1.1 degC); or
+      - between/greater and past t_peak (+0.5h) and obs_max <= bracket_floor_needed - 2 degF and
+        (current temp <= obs_max - 0.5 degF or live NO bid >= 0.88).
+    YES locked when:
+      - greater and rounded obs_max >= lowest winning value + 1 degF (i.e. floor_strike + 2 degF); or
+      - between/less and past t_peak (+0.5h) and rounded obs_max inside the bracket and
+        live YES bid >= 0.85 and temps flat/falling (current temp <= obs_max).
+    """
+    if not sig or sig.get("lead_days") != 0:
+        return False, ""
+    unit = sig.get("unit", "F")
+    obs_max = (sig.get("obs") or {}).get("obs_max")
+    if obs_max is None:
+        return False, ""
+    r_obs = _round_settle(obs_max, unit)
+    cur = sig.get("current_temp")
+    lh = sig.get("local_hour")
+    tp = float(sig["t_peak_local"]) if sig.get("t_peak_local") is not None else 14.0
+    post_peak = lh is not None and float(lh) >= tp + 0.5 - 1e-9
+    two = deg_margin(unit, 2.0)
+    half = deg_margin(unit, 0.5)
+    st = market.get("strike_type")
+    side = pos.get("side")
+    top = bracket_top_value(market, unit)
+    floor = bracket_floor_needed(market, unit)
+    bid = float(live_bid) if live_bid is not None else 0.0
+
+    if side == "no":
+        if st in ("between", "less") and top is not None and r_obs >= top + two - 1e-9:
+            return True, f"no_metar_passed_top(obs={r_obs},top={top})"
+        if st in ("between", "greater") and floor is not None and post_peak:
+            if float(obs_max) <= floor - two + 1e-9:
+                falling = cur is not None and float(cur) <= float(obs_max) - half + 1e-9
+                if falling or bid >= 0.88 - 1e-9:
+                    return True, f"no_below_floor_post_peak(obs_max={obs_max},floor={floor},cur={cur},bid={bid})"
+        return False, ""
+
+    if side == "yes":
+        if st == "greater" and floor is not None and r_obs >= floor + deg_margin(unit, 1.0) - 1e-9:
+            return True, f"yes_greater_cleared(obs={r_obs},lowest_win={floor})"
+        if st in ("between", "less") and post_peak:
+            inside = (top is None or r_obs <= top + 1e-9) and (floor is None or r_obs >= floor - 1e-9)
+            flat = cur is not None and float(cur) <= float(obs_max) + 1e-9
+            if inside and flat and bid >= 0.85 - 1e-9:
+                return True, f"yes_inside_post_peak(obs={r_obs},cur={cur},bid={bid})"
+        return False, ""
+    return False, ""
+
+
 def event_date(event_ticker: str) -> date | None:
     try:
         d = event_ticker.split("-")[1]
@@ -183,9 +350,23 @@ class V3WeatherDesk(V3Desk):
                 lower_bound=lower_bound,
                 local_hour=loc_hr,
             )
+            try:
+                peak = wm.forecast_peak_hour(det_data.get(s), ens_data.get(s), day)
+            except Exception as exc:  # noqa: BLE001
+                log.warning("peak-hour calc failed for %s: %s", s, exc)
+                peak = {"t_peak_local": 14.0, "t_peak_source": "fallback_14", "n_families": 0}
+            try:
+                cur = wm.latest_temp(metar_data.get(meta["station"]), tz, day, unit=unit)
+            except Exception:  # noqa: BLE001
+                cur = {"current_temp": None, "current_temp_local": None}
             self.signals[(s, day)] = {
                 "dist": dist, "obs": obs, "unit": unit, "tz": tz,
                 "local_hour": loc_hr, "lead_days": lead_days,
+                "t_peak_local": peak.get("t_peak_local", 14.0),
+                "t_peak_source": peak.get("t_peak_source"),
+                "t_peak_families": peak.get("family_peaks"),
+                "current_temp": cur.get("current_temp"),
+                "current_temp_local": cur.get("current_temp_local"),
             }
         self._save_obs_max()
 
@@ -254,6 +435,31 @@ class V3WeatherDesk(V3Desk):
         return super().sell_position(tk, p, m, sell_price, exit_reason, is_taker=is_taker,
                                      contracts_to_sell=contracts_to_sell)
 
+    def _sig_for(self, tk: str, p_or_m: dict) -> dict | None:
+        series = tk.split("-")[0].upper()
+        day = event_date(p_or_m.get("event_ticker") or tk)
+        return self.signals.get((series, day)) if day else None
+
+    def _tp_locked_skip(self, tk: str, p: dict, m: dict, bid: float, tp_reason: str) -> bool:
+        """WQ-30: skip take-profit (hold to $1 settlement) when the outcome is physically locked in."""
+        sig = self._sig_for(tk, m)
+        locked, why = is_outcome_locked_in(p, m, sig, bid)
+        if not locked:
+            return False
+        p["tp_skipped_locked_in"] = int(p.get("tp_skipped_locked_in") or 0) + 1
+        if not p.get("tp_skipped_locked_in_logged"):
+            p["tp_skipped_locked_in_logged"] = True
+            self._append("orders.jsonl", {
+                "event": "TP_SKIPPED_LOCKED_IN", "utc": iso(now_utc()), "ticker": tk,
+                "trade_id": p.get("trade_id"), "side": p.get("side"), "bid": bid,
+                "tp_reason": tp_reason, "locked_reason": why,
+                "t_peak_local": (sig or {}).get("t_peak_local"), "local_hour": (sig or {}).get("local_hour"),
+                "obs_max": ((sig or {}).get("obs") or {}).get("obs_max"),
+                "current_temp": (sig or {}).get("current_temp"),
+            })
+        log.info("[%s] TP_SKIPPED_LOCKED_IN %s %s bid=%.2f (%s)", self.name, tk, p.get("side"), bid, why)
+        return True
+
     def manage_exits(self) -> dict:
         """Minimize $0 settlements without killing cheap convexity.
         - Cheap longshots (<25c entry): lock-in >= 90c; trailing stop once peak >= 50c (trail -12c);
@@ -261,7 +467,8 @@ class V3WeatherDesk(V3Desk):
         - Mid-priced (>= 25c entry): hard cap >= 92c; trailing -10c from peak once +10c;
           salvage stop at bid <= 12c (bid >= 2c); METAR-invalidation salvage.
         """
-        out = {"tp_exits": 0, "partial_tp_exits": 0, "trail_exits": 0, "salvage_exits": 0}
+        out = {"tp_exits": 0, "partial_tp_exits": 0, "trail_exits": 0, "salvage_exits": 0,
+               "tp_skipped_locked_in": 0}
         tickers = list(self.state["positions"].keys())
         if not tickers:
             return out
@@ -287,6 +494,9 @@ class V3WeatherDesk(V3Desk):
 
             if entry < 0.25:
                 if bid >= 0.90 - 1e-9:
+                    if self._tp_locked_skip(tk, p, m, bid, "longshot_lockin_90c"):
+                        out["tp_skipped_locked_in"] += 1
+                        continue
                     self.sell_position(tk, p, m, bid, "longshot_lockin_90c", is_taker=True)
                     out["tp_exits"] += 1
                 elif peak >= 0.50 - 1e-9 and bid <= peak - 0.12 + 1e-9 and bid > 0.01:
@@ -298,6 +508,9 @@ class V3WeatherDesk(V3Desk):
                 continue
 
             if bid >= 0.92 - 1e-9:
+                if self._tp_locked_skip(tk, p, m, bid, "tp_92c"):
+                    out["tp_skipped_locked_in"] += 1
+                    continue
                 self.sell_position(tk, p, m, bid, "tp_92c", is_taker=True)
                 out["tp_exits"] += 1
             elif peak >= entry + 0.10 - 1e-9 and bid <= peak - 0.10 + 1e-9 and bid >= 0.02:
@@ -395,7 +608,7 @@ class V3WeatherDesk(V3Desk):
         return fills, cancels
 
     def scan(self, by_series: dict[str, list[dict]]) -> dict:
-        c = {"scanned": 0, "in_window": 0, "placed": 0, "vetoed": 0}
+        c = {"scanned": 0, "in_window": 0, "placed": 0, "vetoed": 0, "skip_peak_upper_tail": 0}
         if self.no_new_trades:
             return c
         min_p = float(self.w.get("min_price", 0.08))
@@ -461,6 +674,11 @@ class V3WeatherDesk(V3Desk):
                     fair = p_yes if side == "yes" else (1.0 - p_yes)
                     edge = round(fair - (L + fee_per), 4)
                     if not (min_edge <= edge <= max_edge):
+                        continue
+                    blocked, why = upper_tail_peak_guard(m, side, sig)
+                    if blocked:
+                        c["skip_peak_upper_tail"] += 1
+                        log.info("[v3_weather] SKIP peak upper-tail YES %s L=%.2f %s", tk, L, why)
                         continue
                     if ym is not None:
                         adv, _ = self._adverse_momentum(tk, side, ym)

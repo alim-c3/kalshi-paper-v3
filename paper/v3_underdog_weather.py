@@ -8,7 +8,11 @@ Rules
   Entry : maker limit L (= bid+1c if spread>=2c else bid, never crossing the ask).
           5c <= L <= 15c; 15c < L <= 20c only if disagreement (model fair - market ask) >= 8c.
           (1-4c lottery entries skipped.) Net model edge (fair - L - maker fee) must be >= 0.
-          |model fair - side ask| must be <= 20c (sanity cap on model-vs-market disagreement).
+          |model fair - side mid| and |model fair - L| must be <= 12c (WQ-30; was 20c vs ask).
+          Upper-tail YES (bracket floor above obs_max) blocked within 1h of / after predicted peak hour
+          t_peak_local, or within 2h if current temp already >= 1 degF below obs_max; and blocked if the
+          bracket floor is > 1.5 degF (0.85 degC) above Kalshi's market-implied high.
+          2.5x half-sale skipped (hold to settlement) when is_outcome_locked_in is True.
           YES on a `between`/`less` bracket is blocked once the station's same-day METAR
           high-so-far (rounded to nearest integer) is above the bracket top.
           Same-day markets, local 9:00 AM - 4:30 PM, >= 60 min to close, OI/vol >= 100,
@@ -47,7 +51,10 @@ from kalshi_desk.agents.expect import kalshi_fee  # noqa: E402
 from paper import weather_model as wm  # noqa: E402
 from paper.engine import f, iso, market_url, now_utc, ts  # noqa: E402
 from paper.v3_common import maker_limit, queue_ahead_from_orderbook, run_cli, summarize_orderbook  # noqa: E402
-from paper.v3_weather import V3_CITIES, V3WeatherDesk, event_date  # noqa: E402
+from paper.v3_weather import (  # noqa: E402
+    V3_CITIES, V3WeatherDesk, bracket_floor_needed, deg_margin, event_date, is_outcome_locked_in,
+    kalshi_implied_temp, upper_tail_peak_guard,
+)
 
 log = logging.getLogger("paper.v3_underdog_weather")
 
@@ -268,7 +275,8 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
 
     # ------------------------------------------------------------ exits
     def manage_exits(self) -> dict:
-        out = {"partial_exits": 0, "trail_exits": 0, "rollover_cuts": 0, "salvage_exits": 0}
+        out = {"partial_exits": 0, "trail_exits": 0, "rollover_cuts": 0, "salvage_exits": 0,
+               "tp_skipped_locked_in": 0}
         tickers = list(self.state["positions"].keys())
         if not tickers:
             return out
@@ -293,6 +301,10 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
 
             # 1. partial at 2.5x entry
             if not p.get("partial_done") and not p.get("partial_armed") and bid >= mult * entry - 1e-9:
+                if self._tp_locked_skip(tk, p, m, bid, "partial_exit_2_5x"):
+                    # outcome physically locked in: hold everything to $1.00 settlement
+                    out["tp_skipped_locked_in"] += 1
+                    continue
                 half = n // 2
                 if half >= 1:
                     self.sell_position(tk, p, m, bid, "partial_exit_2_5x", is_taker=True, contracts_to_sell=half)
@@ -315,7 +327,8 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
     # ------------------------------------------------------------ entries
     def scan(self, by_series: dict[str, list[dict]]) -> dict:
         c = {"scanned": 0, "in_window": 0, "price_eligible": 0, "placed": 0, "vetoed": 0, "cap_blocked": 0,
-             "skip_metar_passed": 0, "skip_disagreement": 0, "skip_neg_edge": 0, "dead_tail_logged": 0}
+             "skip_metar_passed": 0, "skip_disagreement": 0, "skip_neg_edge": 0, "dead_tail_logged": 0,
+             "skip_peak_upper_tail": 0, "skip_kalshi_unreachable": 0}
         c["dead_tail_logged"] = self._dead_tail_watch(by_series)  # log-only, never trades
         if self.no_new_trades:
             return c
@@ -324,7 +337,8 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
         ext_max = float(u.get("extended_max_entry_price", 0.20))
         ext_dis = float(u.get("extended_min_disagreement", 0.08))
         min_p = max(0.05, float(u.get("min_entry_price", 0.05)))  # skip 1-4c lottery noise
-        max_dis_abs = float(u.get("max_abs_disagreement", 0.20))
+        # WQ-30: tightened 20c -> 12c, measured against side mid and maker limit (not the wide ask)
+        max_dis_abs = float(u.get("max_abs_disagreement_mid", 0.12))
         min_net_edge = float(u.get("min_net_edge", 0.0))
         base_tier = float(u.get("base_tier", 0.005))
         strong_tier = float(u.get("strong_tier", 0.010))
@@ -343,6 +357,18 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
         held = set(self.state["positions"].keys())
         held |= {o["ticker"] for o in self.state["open_orders"].values()}
         held |= {x.get("ticker") for x in (self.state.get("closed") or [])}
+
+        # Kalshi live market-implied expected high per event (all open brackets of that city-day)
+        implied_by_event: dict[str, float | None] = {}
+        for series, markets in by_series.items():
+            if series not in V3_CITIES:
+                continue
+            ev_groups: dict[str, list[dict]] = {}
+            for mm in markets:
+                ev_groups.setdefault(mm.get("event_ticker") or "", []).append(mm)
+            for ev, grp in ev_groups.items():
+                implied_by_event[ev] = kalshi_implied_temp(grp, V3_CITIES[series]["unit"])
+        max_reach_f = float(u.get("max_above_kalshi_implied_f", 1.5))
 
         candidates = []
         for series, markets in by_series.items():
@@ -386,8 +412,9 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
                     if L < min_p - 1e-9 or L > ext_max + 1e-9:
                         continue
                     fair = p_yes if side == "yes" else (1.0 - p_yes)
-                    disagreement = round(fair - ask, 4)
-                    if L > base_max + 1e-9 and disagreement < ext_dis - 1e-9:
+                    mid = round(0.5 * (bid + ask), 4) if bid > 0 else ask
+                    disagreement = round(fair - mid, 4)  # measured vs side mid (WQ-30)
+                    if L > base_max + 1e-9 and round(fair - ask, 4) < ext_dis - 1e-9:
                         continue
                     c["price_eligible"] += 1
                     fee_mult = f(m.get("fee_multiplier"), 1.0)
@@ -401,9 +428,24 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
                             if r_hsf > top + 1e-9:
                                 c["skip_metar_passed"] += 1
                                 continue
-                    if abs(fair - ask) > max_dis_abs + 1e-9:
+                    # WQ-30: 12c disagreement cap vs side mid AND vs our maker limit (closes the wide-ask loophole)
+                    if abs(fair - mid) > max_dis_abs + 1e-9 or abs(fair - L) > max_dis_abs + 1e-9:
                         c["skip_disagreement"] += 1
                         continue
+                    if side == "yes":
+                        blocked, why = upper_tail_peak_guard(m, side, sig)
+                        if blocked:
+                            c["skip_peak_upper_tail"] += 1
+                            log.info("[v3_underdog_weather] SKIP peak upper-tail YES %s L=%.2f %s", tk, L, why)
+                            continue
+                        floor = bracket_floor_needed(m, sig["unit"])
+                        obs_max = (sig.get("obs") or {}).get("obs_max")
+                        kit = implied_by_event.get(m.get("event_ticker") or "")
+                        if floor is not None and kit is not None and (obs_max is None or obs_max < floor - 1e-9):
+                            if floor - float(kit) > deg_margin(sig["unit"], max_reach_f) + 1e-9:
+                                c["skip_kalshi_unreachable"] += 1
+                                log.info("[v3_underdog_weather] SKIP unreachable upper-tail YES %s floor=%s kalshi_implied=%s", tk, floor, kit)
+                                continue
                     if edge < min_net_edge - 1e-9:
                         c["skip_neg_edge"] += 1
                         continue

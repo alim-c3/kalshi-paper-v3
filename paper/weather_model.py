@@ -516,3 +516,84 @@ def bucket_prob(dist: dict, m: dict, unit: str = "F"):
         return None
     lo, hi = b
     return dist["prob_between"](lo, hi)
+
+
+# ---------------------------------------------------------------- Peak-temperature timing (WQ-30)
+def _series_peak_hour(times: list, vals: list, day: date) -> float | None:
+    """Local hour (float) of the FIRST hourly value attaining the day's maximum for one series."""
+    pts = []
+    for i, t in enumerate(times or []):
+        if not isinstance(t, str) or t[:10] != day.isoformat() or i >= len(vals) or vals[i] is None:
+            continue
+        try:
+            hr = int(t[11:13]) + int(t[14:16]) / 60.0
+            pts.append((hr, float(vals[i])))
+        except (TypeError, ValueError):
+            continue
+    if len(pts) < 18:
+        return None
+    mx = max(v for _, v in pts)
+    return min(hr for hr, v in pts if v >= mx - 1e-9)
+
+
+def forecast_peak_hour(det: dict | None, ens: dict | None, day: date) -> dict:
+    """Predicted daily max-temp hour (t_peak_local) from the hourly temperature_2m series that are
+    ALREADY downloaded by fetch_deterministic_batch / fetch_ensemble_batch (zero extra API calls).
+
+    Per model family (each deterministic model; each ensemble system aggregated by the median of its
+    members) take the hour of the day's maximum, then take the median across families so no single
+    ensemble system dominates by member count. Falls back to 14.0 local when no hourly data exists.
+    """
+    import statistics
+    fam: dict[str, list[float]] = {}
+    h = (det or {}).get("hourly") or {}
+    times = h.get("time") or []
+    for k, vals in h.items():
+        if k == "time" or not k.startswith("temperature_2m") or not isinstance(vals, list):
+            continue
+        pk = _series_peak_hour(times, vals, day)
+        if pk is not None:
+            fam.setdefault("det:" + k, []).append(pk)
+    h = (ens or {}).get("hourly") or {}
+    times = h.get("time") or []
+    for k, vals in h.items():
+        if k == "time" or not k.startswith("temperature_2m") or not isinstance(vals, list):
+            continue
+        pk = _series_peak_hour(times, vals, day)
+        if pk is None:
+            continue
+        model = None
+        for mk, short in ENS_MODEL_KEYS.items():
+            if k.endswith(mk):
+                model = short
+        fam.setdefault("ens:" + (model or k), []).append(pk)
+    fam_peaks = {k: statistics.median(v) for k, v in fam.items()}
+    if not fam_peaks:
+        return {"t_peak_local": 14.0, "t_peak_source": "fallback_14", "n_families": 0, "family_peaks": {}}
+    return {
+        "t_peak_local": round(float(statistics.median(fam_peaks.values())), 2),
+        "t_peak_source": "open_meteo_hourly_family_median",
+        "n_families": len(fam_peaks),
+        "family_peaks": {k: round(float(v), 2) for k, v in sorted(fam_peaks.items())},
+    }
+
+
+def latest_temp(obs: list[dict], tz: str, day: date, unit: str = "F") -> dict:
+    """Latest METAR/SPECI temperature on the station's local calendar day (distinct from obs_max)."""
+    z = ZoneInfo(tz)
+    best = None
+    for ob in obs or []:
+        t = ob.get("obsTime")
+        if not t:
+            continue
+        lt = datetime.fromtimestamp(t, z)
+        if lt.date() != day:
+            continue
+        c = precise_temp_c(ob)
+        if c is None:
+            continue
+        if best is None or t > best[0]:
+            best = (t, c2f(c) if unit == "F" else c, lt)
+    if best is None:
+        return {"current_temp": None, "current_temp_local": None}
+    return {"current_temp": round(best[1], 2), "current_temp_local": best[2].strftime("%H:%M")}
