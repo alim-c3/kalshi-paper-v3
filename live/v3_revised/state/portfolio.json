@@ -1,6 +1,6 @@
 {
   "cash": 1001.2275,
-  "checksum": "fb4f3c532cc4d80b",
+  "checksum": "d672bbc0df4f3bdb",
   "closed": [
     {
       "book_count": 5,
@@ -159,16 +159,40 @@
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec22wmuusc"
     }
   ],
-  "cycle_duration_s": 11.91,
-  "cycles": 76,
+  "cycle_duration_s": 9.8,
+  "cycles": 77,
   "day": "2026-12-23",
   "day_start_equity": 1000.2235,
-  "last_cycle_finished_et": "Dec 23 02:28:52 PM ET",
-  "last_cycle_finished_utc": "2026-12-23T19:28:52+00:00",
-  "last_cycle_started_et": "Dec 23 02:28:40 PM ET",
-  "last_cycle_started_utc": "2026-12-23T19:28:40+00:00",
-  "last_cycle_utc": "2026-12-23T19:28:52+00:00",
-  "open_orders": {},
+  "last_cycle_finished_et": "Dec 23 02:38:56 PM ET",
+  "last_cycle_finished_utc": "2026-12-23T19:38:56+00:00",
+  "last_cycle_started_et": "Dec 23 02:38:46 PM ET",
+  "last_cycle_started_utc": "2026-12-23T19:38:46+00:00",
+  "last_cycle_utc": "2026-12-23T19:38:56+00:00",
+  "open_orders": {
+    "ORD-RV3-0013": {
+      "book_count": 6,
+      "book_disagreement": 0.0123,
+      "bucket": "college",
+      "contracts": 18,
+      "cost_est": 9.7983,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.022,
+      "estimate": 0.5663,
+      "game_start_utc": "2026-12-23T22:30:00+00:00",
+      "group_key": "26DEC23UTSAAFA",
+      "hrs_to_end": 5.85,
+      "last_volume": 35827.15,
+      "limit_price": 0.54,
+      "order_id": "ORD-RV3-0013",
+      "placed_utc": "2026-12-23T19:38:46+00:00",
+      "queue_ahead": 0,
+      "side": "yes",
+      "ticker": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA8",
+      "tier_pct": 0.01,
+      "title": "Air Force wins by over 7.5 points",
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23utsaafa"
+    }
+  },
   "peak_equity": 1011.2135,
   "positions": {
     "KXNCAAMBSPREAD-26DEC23UNMBSU-BSU2": {
@@ -205,12 +229,12 @@
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23unmbsu"
     }
   },
-  "run_gap_s": 1689.8,
+  "run_gap_s": 594.2,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-22T17:06:55+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 12,
+  "trade_seq": 13,
   "traded_games": [
     "26DEC22WMUUSC",
     "26DEC22PACSAC",

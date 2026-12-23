@@ -1,6 +1,6 @@
 {
-  "cash": 884.9584,
-  "checksum": "1bddf86c915a84a2",
+  "cash": 875.1657,
+  "checksum": "3fc0c150ac5f0b07",
   "closed": [
     {
       "book_count": 6,
@@ -499,39 +499,46 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23ohiormu"
     }
   ],
-  "cycle_duration_s": 5.15,
-  "cycles": 77,
+  "cycle_duration_s": 2.66,
+  "cycles": 78,
   "day": "2026-12-23",
   "day_start_equity": 992.1685,
-  "last_cycle_finished_et": "Dec 23 02:28:45 PM ET",
-  "last_cycle_finished_utc": "2026-12-23T19:28:45+00:00",
-  "last_cycle_started_et": "Dec 23 02:28:40 PM ET",
-  "last_cycle_started_utc": "2026-12-23T19:28:40+00:00",
-  "last_cycle_utc": "2026-12-23T19:28:45+00:00",
-  "open_orders": {
-    "ORD-FV3-0047": {
+  "last_cycle_finished_et": "Dec 23 02:38:48 PM ET",
+  "last_cycle_finished_utc": "2026-12-23T19:38:48+00:00",
+  "last_cycle_started_et": "Dec 23 02:38:46 PM ET",
+  "last_cycle_started_utc": "2026-12-23T19:38:46+00:00",
+  "last_cycle_utc": "2026-12-23T19:38:48+00:00",
+  "open_orders": {},
+  "peak_equity": 1000.1961,
+  "positions": {
+    "KXNBAGAME-26DEC23CHIMIA-MIA": {
       "book_count": 5,
       "book_disagreement": 0.0133,
       "contracts": 13,
-      "cost_est": 9.7928,
+      "cost": 9.7927,
       "entry_edge": 0.0082,
       "estimate": 0.7615,
+      "event_ticker": "KXNBAGAME-26DEC23CHIMIA",
+      "fee": 0.0427,
+      "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-24T00:30:00.000Z",
       "group_key": "26DEC23CHIMIA",
-      "last_volume": 27035.29,
-      "limit_price": 0.75,
-      "order_id": "ORD-FV3-0047",
-      "placed_utc": "2026-12-23T19:28:41+00:00",
-      "queue_ahead": 0,
+      "mark_ask": 0.76,
+      "mark_bid": 0.75,
+      "mark_value": 9.75,
+      "min_bid": 0.75,
+      "opened_utc": "2026-12-23T19:38:47+00:00",
+      "peak_bid": 0.75,
+      "price": 0.75,
       "side": "yes",
+      "snapshot_file": "proof/trades/20261223T193847Z_FV3-0048_KXNBAGAME-26DEC23CHIMIA-MIA.json",
+      "snapshot_sha256": "2896c75d2bfdfe8a56fce18a786d34b4d00253ce493949115be68d9b7c72a462",
       "ticker": "KXNBAGAME-26DEC23CHIMIA-MIA",
       "tier_pct": 0.01,
       "title": "Miami wins",
+      "trade_id": "FV3-0048",
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23chimia"
-    }
-  },
-  "peak_equity": 1000.1961,
-  "positions": {
+    },
     "KXNBAGAME-26DEC23CLEWAS-CLE": {
       "book_count": 5,
       "book_disagreement": 0.0115,
@@ -602,7 +609,7 @@
       "fill_trigger": "ask_crossed",
       "game_start_utc": "2026-12-24T03:00:00.000Z",
       "group_key": "26DEC23DENLAL",
-      "mark_ask": 0.61,
+      "mark_ask": 0.6,
       "mark_bid": 0.59,
       "mark_value": 8.85,
       "min_bid": 0.59,
@@ -718,7 +725,7 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-24T00:30:00.000Z",
       "group_key": "26DEC23PORBOS",
-      "mark_ask": 0.8,
+      "mark_ask": 0.81,
       "mark_bid": 0.79,
       "mark_value": 9.48,
       "min_bid": 0.78,
@@ -852,12 +859,12 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23sjuhall"
     }
   },
-  "run_gap_s": 1695.8,
+  "run_gap_s": 601.2,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-22T17:06:55+00:00",
   "state_version": 3,
   "strategy": "v3_favorites",
-  "trade_seq": 47,
+  "trade_seq": 48,
   "traded_games": [
     "26DEC22UCSDSJSU",
     "26DEC22LONGGT",
@@ -881,7 +888,8 @@
     "26DEC23DENLAL",
     "26DEC23GSWLAC",
     "26DEC23DALSAC",
-    "26DEC23MARQBUT"
+    "26DEC23MARQBUT",
+    "26DEC23CHIMIA"
   ],
-  "trades_today": 12
+  "trades_today": 13
 }
