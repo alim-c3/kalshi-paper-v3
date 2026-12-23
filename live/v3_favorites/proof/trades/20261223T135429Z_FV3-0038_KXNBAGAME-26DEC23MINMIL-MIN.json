@@ -1,0 +1,91 @@
+{
+  "contracts": 12,
+  "cost": 9.5149,
+  "extra": {
+    "order": {
+      "book_count": 5,
+      "book_disagreement": 0.0121,
+      "contracts": 12,
+      "cost_est": 9.5149,
+      "entry_edge": 0.0137,
+      "estimate": 0.8066,
+      "game_start_utc": "2026-12-24T01:00:00.000Z",
+      "group_key": "26DEC23MINMIL",
+      "last_volume": 21382.38,
+      "limit_price": 0.79,
+      "order_id": "ORD-FV3-0037",
+      "placed_utc": "2026-12-23T13:40:37+00:00",
+      "queue_ahead": 0.0,
+      "side": "yes",
+      "ticker": "KXNBAGAME-26DEC23MINMIL-MIN",
+      "tier_pct": 0.01,
+      "title": "Minnesota wins",
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23minmil"
+    }
+  },
+  "fee": 0.0349,
+  "fetched_utc": "2026-12-23T13:54:29+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-26T01:00:00Z",
+    "created_time": "2026-12-20T01:02:41.975296Z",
+    "custom_strike": {
+      "basketball_team": "29e3c04e-fadb-4006-be20-cbb8c159ce0e"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNBAGAME-26DEC23MINMIL",
+    "exchange_index": 3,
+    "expected_expiration_time": "2026-12-24T04:00:00Z",
+    "expiration_value": "",
+    "last_price_dollars": "0.8000",
+    "latest_expiration_time": "2026-12-26T01:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.2100",
+    "no_bid_dollars": "0.2000",
+    "no_sub_title": "Minnesota",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-24T04:00:00Z",
+    "open_interest_fp": "18811.37",
+    "open_time": "2026-12-20T01:06:56.302759Z",
+    "previous_price_dollars": "0.8000",
+    "previous_yes_ask_dollars": "0.8000",
+    "previous_yes_bid_dollars": "0.7800",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Minnesota wins the Minnesota vs Milwaukee Pro Basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the Minnesota vs Milwaukee game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "status": "active",
+    "strike_type": "structured",
+    "ticker": "KXNBAGAME-26DEC23MINMIL-MIN",
+    "title": "Minnesota wins",
+    "updated_time": "2026-12-20T01:06:56.804215Z",
+    "volume_24h_fp": "13924.17",
+    "volume_fp": "21382.38",
+    "yes_ask_dollars": "0.8000",
+    "yes_ask_size_fp": "55.31",
+    "yes_bid_dollars": "0.7900",
+    "yes_bid_size_fp": "2410.22",
+    "yes_sub_title": "Minnesota"
+  },
+  "meta": {
+    "book_count": 5,
+    "book_disagreement": 0.0121,
+    "entry_edge": 0.0137,
+    "estimate": 0.8066,
+    "fill_trigger": "queue_cleared",
+    "game_start_utc": "2026-12-24T01:00:00.000Z",
+    "group_key": "26DEC23MINMIL",
+    "tier_pct": 0.01
+  },
+  "price": 0.79,
+  "side": "yes"
+}
