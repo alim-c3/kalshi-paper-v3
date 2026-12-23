@@ -82,6 +82,98 @@ def queue_ahead_at_limit(levels: list, limit_price: float) -> float:
     return round(sum(f(lv[1]) for lv in (levels or []) if f(lv[0]) >= limit_price - 5e-4), 2)
 
 
+def _ob_levels(ob, side: str) -> list[tuple[float, float]]:
+    """Return [(price_c, qty)] resting bids on `side`, best (highest) bid first. Never raises."""
+    out: list[tuple[float, float]] = []
+    try:
+        book = ob
+        if isinstance(book, dict):
+            for k in ("orderbook_fp", "orderbook"):
+                if isinstance(book.get(k), dict):
+                    book = book[k]
+                    break
+        if not isinstance(book, dict):
+            return out
+        lv = book.get(f"{side}_dollars")
+        dollar_fmt = lv is not None
+        if lv is None:
+            lv = book.get(side)
+        if not isinstance(lv, (list, tuple)):
+            return out
+        for row in lv:
+            try:
+                if isinstance(row, dict):
+                    p_raw = row.get("price", row.get("price_dollars"))
+                    q_raw = row.get("quantity", row.get("count", row.get("size")))
+                else:
+                    p_raw, q_raw = row[0], row[1]
+                p = float(p_raw)
+                q = float(q_raw)
+                if dollar_fmt or p < 1.0 - 1e-9 or (abs(p - 1.0) < 1e-9 and isinstance(p_raw, (float,)) ) or (abs(p - 1.0) < 1e-9 and isinstance(p_raw, str) and "." in p_raw):
+                    p *= 100.0
+                if q <= 0:
+                    continue
+                out.append((round(p, 2), round(q, 2)))
+            except Exception:  # noqa: BLE001
+                continue
+        out.sort(key=lambda x: -x[0])
+    except Exception:  # noqa: BLE001
+        return []
+    return out
+
+
+def summarize_orderbook(ob: dict, side: str, limit_price: float) -> dict:
+    """Log-only top-3 order-book depth / imbalance summary (never affects trading decisions).
+
+    `ob` may be the full /markets/{tk}/orderbook response ({"orderbook_fp": {...}} or
+    {"orderbook": {...}}) or the inner book. Levels may be dollar strings (yes_dollars/no_dollars)
+    or cent ints (yes/no). Our side's resting bids = exit/support depth; opposite side's resting
+    bids = asks on our side. Never raises.
+    """
+    empty = {
+        "side": side, "limit_c": None, "book_seen": False,
+        "side_top3_qty": 0.0, "side_within2c_qty": 0.0,
+        "opp_top3_qty": 0.0, "opp_within2c_qty": 0.0,
+        "imbalance_top3": None, "side_top_levels": [], "opp_top_levels": [],
+        "limit_queue_qty": 0.0,
+    }
+    try:
+        s = str(side or "yes").lower()
+        if s not in ("yes", "no"):
+            s = "yes"
+        opp = "no" if s == "yes" else "yes"
+        mine = _ob_levels(ob, s)
+        theirs = _ob_levels(ob, opp)
+        try:
+            lim_c = round(float(limit_price) * 100.0, 2) if limit_price is not None else None
+        except Exception:  # noqa: BLE001
+            lim_c = None
+
+        def top3(levels):
+            return round(sum(q for _, q in levels[:3]), 2)
+
+        def within2(levels):
+            if not levels:
+                return 0.0
+            top = levels[0][0]
+            return round(sum(q for p, q in levels if p >= top - 2.0 - 1e-6), 2)
+
+        a, b = top3(mine), top3(theirs)
+        imb = round((a - b) / (a + b), 3) if (a + b) > 0 else None
+        lq = round(sum(q for p, q in mine if lim_c is not None and p >= lim_c - 0.05), 2)
+        return {
+            "side": s, "limit_c": lim_c, "book_seen": bool(mine or theirs),
+            "side_top3_qty": a, "side_within2c_qty": within2(mine),
+            "opp_top3_qty": b, "opp_within2c_qty": within2(theirs),
+            "imbalance_top3": imb,
+            "side_top_levels": [[p, q] for p, q in mine[:3]],
+            "opp_top_levels": [[p, q] for p, q in theirs[:3]],
+            "limit_queue_qty": lq,
+        }
+    except Exception:  # noqa: BLE001
+        return empty
+
+
 class FastApi:
     """Thread-safe Kalshi public REST client with hard timeouts and minimal retries."""
 
@@ -534,6 +626,8 @@ class V3Desk:
             "tier_pct": meta.get("tier_pct"), "group_key": meta.get("group_key"),
             "snapshot_file": fn, "snapshot_sha256": sha,
         }
+        if isinstance(meta, dict) and meta.get("book_depth") is not None:
+            rec["book_depth"] = meta.get("book_depth")  # log-only order-book depth at order placement
         self._append("trades.jsonl", rec)
         self._csv(rec)
         log.info("[%s] BUY %s %s %s n=%d @ %.2f cost=$%.2f tier=%.0f%% edge=%+.3f",

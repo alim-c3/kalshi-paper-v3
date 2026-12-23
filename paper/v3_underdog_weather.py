@@ -42,7 +42,7 @@ sys.path.insert(0, str(CODE))
 from kalshi_desk.agents.expect import kalshi_fee  # noqa: E402
 from paper import weather_model as wm  # noqa: E402
 from paper.engine import f, iso, market_url, now_utc, ts  # noqa: E402
-from paper.v3_common import maker_limit, queue_ahead_at_limit, run_cli  # noqa: E402
+from paper.v3_common import maker_limit, queue_ahead_at_limit, run_cli, summarize_orderbook  # noqa: E402
 from paper.v3_weather import V3_CITIES, V3WeatherDesk, event_date  # noqa: E402
 
 log = logging.getLogger("paper.v3_underdog_weather")
@@ -373,14 +373,20 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
                 c["cap_blocked"] += 1
                 continue
 
+            ob_resp = {}  # log-only book capture
             q_ahead = 20.0
             try:
-                ob = self.api.get(f"/markets/{tk}/orderbook", {"depth": 10})[0].get("orderbook") or {}
+                ob_resp = self.api.get(f"/markets/{tk}/orderbook", {"depth": 10})[0]
+                ob = ob_resp.get("orderbook") or {}  # unchanged queue extraction
                 lvl_key = "yes_dollars" if side == "yes" else "no_dollars"
                 q_ahead = queue_ahead_at_limit(ob.get(lvl_key) or ob.get(side) or [], L)
             except Exception:  # noqa: BLE001
                 pass
 
+            try:  # log-only: top-3 book depth / imbalance from the same orderbook response
+                book_depth = summarize_orderbook(ob_resp, side, L)
+            except Exception:  # noqa: BLE001
+                book_depth = None
             oid = f"ORD-{self._next_id()}"
             order = {
                 "order_id": oid, "ticker": tk, "title": m.get("title", ""), "url": market_url(m),
@@ -390,6 +396,7 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
                 "placed_utc": iso(now), "group_key": city_day, "tier_pct": tier,
                 "estimate": round(fair, 4), "entry_edge": edge, "unit": sig["unit"],
                 "model_disagreement_c": round(disagreement * 100.0, 2), "ask_at_place": ask,
+                "book_depth": book_depth,
             }
             self.state["open_orders"][oid] = order
             self._append("orders.jsonl", {"event": "PLACE", "utc": iso(now), **order})

@@ -35,7 +35,7 @@ sys.path.insert(0, "/workspace/kalshi-desk")
 from kalshi_desk.agents.expect import kalshi_fee  # noqa: E402
 from paper import weather_model as wm  # noqa: E402
 from paper.engine import ET, f, iso, market_url, now_utc, ts  # noqa: E402
-from paper.v3_common import V3Desk, atomic_write_text, maker_limit, queue_ahead_at_limit, run_cli  # noqa: E402
+from paper.v3_common import V3Desk, atomic_write_text, maker_limit, queue_ahead_at_limit, run_cli, summarize_orderbook  # noqa: E402
 
 log = logging.getLogger("paper.v3_weather")
 
@@ -387,6 +387,7 @@ class V3WeatherDesk(V3Desk):
                         "entry_edge": o["entry_edge"],
                         "unit": o.get("unit"),
                         "fill_trigger": "ask_crossed" if crossed else "queue_cleared",
+                        "book_depth": o.get("book_depth"),
                     },
                     extra_proof={"order": o},
                 )
@@ -497,14 +498,20 @@ class V3WeatherDesk(V3Desk):
             if n < 1:
                 continue
 
+            ob_resp = {}  # log-only book capture
             q_ahead = 20.0
             try:
-                ob = self.api.get(f"/markets/{tk}/orderbook", {"depth": 10})[0].get("orderbook") or {}
+                ob_resp = self.api.get(f"/markets/{tk}/orderbook", {"depth": 10})[0]
+                ob = ob_resp.get("orderbook") or {}  # unchanged queue extraction
                 lvl_key = "yes_dollars" if side == "yes" else "no_dollars"
                 q_ahead = queue_ahead_at_limit(ob.get(lvl_key) or ob.get(side) or [], L)
             except Exception:  # noqa: BLE001
                 pass
 
+            try:  # log-only: top-3 book depth / imbalance from the same orderbook response
+                book_depth = summarize_orderbook(ob_resp, side, L)
+            except Exception:  # noqa: BLE001
+                book_depth = None
             oid = f"ORD-{self._next_id()}"
             order = {
                 "order_id": oid, "ticker": tk, "title": m.get("title", ""), "url": market_url(m),
@@ -513,6 +520,7 @@ class V3WeatherDesk(V3Desk):
                 "last_volume": f(m.get("volume_fp") or m.get("volume")),
                 "placed_utc": iso(now), "group_key": city_day, "tier_pct": eff_tier,
                 "estimate": round(fair, 4), "entry_edge": edge, "unit": sig["unit"],
+                "book_depth": book_depth,
             }
             self.state["open_orders"][oid] = order
             self._append("orders.jsonl", {"event": "PLACE", "utc": iso(now), **order})

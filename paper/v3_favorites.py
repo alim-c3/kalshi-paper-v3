@@ -30,7 +30,7 @@ from kalshi_desk.agents.expect import kalshi_fee  # noqa: E402
 from paper.engine import f, iso, market_url, now_utc, ts  # noqa: E402
 from paper.families import game_key  # noqa: E402
 from paper.sportsbooks import SportsbookConsensus  # noqa: E402
-from paper.v3_common import V3Desk, maker_limit, queue_ahead_at_limit, run_cli  # noqa: E402
+from paper.v3_common import V3Desk, maker_limit, queue_ahead_at_limit, run_cli, summarize_orderbook  # noqa: E402
 
 log = logging.getLogger("paper.v3_favorites")
 
@@ -199,6 +199,7 @@ class V3FavoritesDesk(V3Desk):
                         "book_disagreement": o.get("book_disagreement"),
                         "game_start_utc": o.get("game_start_utc"),
                         "fill_trigger": "ask_crossed" if crossed else "queue_cleared",
+                        "book_depth": o.get("book_depth"),
                     },
                     extra_proof={"order": o},
                 )
@@ -287,13 +288,19 @@ class V3FavoritesDesk(V3Desk):
                     continue
 
                 # Pull orderbook for realistic FIFO queue ahead
+                ob_resp = {}  # log-only book capture
                 q_ahead = 25.0
                 try:
-                    ob = self.api.get(f"/markets/{tk}/orderbook", {"depth": 10})[0].get("orderbook") or {}
+                    ob_resp = self.api.get(f"/markets/{tk}/orderbook", {"depth": 10})[0]
+                    ob = ob_resp.get("orderbook") or {}  # unchanged queue extraction
                     q_ahead = queue_ahead_at_limit(ob.get("yes_dollars") or ob.get("yes") or [], L)
                 except Exception:  # noqa: BLE001
                     pass
 
+                try:  # log-only: top-3 book depth / imbalance from the same orderbook response
+                    book_depth = summarize_orderbook(ob_resp, "yes", L)
+                except Exception:  # noqa: BLE001
+                    book_depth = None
                 oid = f"ORD-{self._next_id()}"
                 order = {
                     "order_id": oid, "ticker": tk, "title": m.get("title", ""), "url": market_url(m),
@@ -303,6 +310,7 @@ class V3FavoritesDesk(V3Desk):
                     "placed_utc": iso(now), "group_key": gk, "tier_pct": eff_tier,
                     "estimate": fair, "entry_edge": edge, "book_count": books,
                     "book_disagreement": disagree, "game_start_utc": sb_eval.get("start_time"),
+                    "book_depth": book_depth,
                 }
                 self.state["open_orders"][oid] = order
                 self._append("orders.jsonl", {"event": "PLACE", "utc": iso(now), **order})
