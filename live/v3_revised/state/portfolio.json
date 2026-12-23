@@ -1,16 +1,16 @@
 {
-  "cash": 970.042,
-  "checksum": "6506c1a767a90588",
+  "cash": 960.3748,
+  "checksum": "c50060595c3ce5dd",
   "closed": [],
-  "cycle_duration_s": 8.98,
-  "cycles": 6,
+  "cycle_duration_s": 5.08,
+  "cycles": 7,
   "day": "2026-12-23",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 23 05:48:41 PM ET",
-  "last_cycle_finished_utc": "2026-12-23T22:48:41+00:00",
-  "last_cycle_started_et": "Dec 23 05:48:32 PM ET",
-  "last_cycle_started_utc": "2026-12-23T22:48:32+00:00",
-  "last_cycle_utc": "2026-12-23T22:48:41+00:00",
+  "last_cycle_finished_et": "Dec 23 05:52:35 PM ET",
+  "last_cycle_finished_utc": "2026-12-23T22:52:35+00:00",
+  "last_cycle_started_et": "Dec 23 05:52:30 PM ET",
+  "last_cycle_started_utc": "2026-12-23T22:52:30+00:00",
+  "last_cycle_utc": "2026-12-23T22:52:35+00:00",
   "open_orders": {
     "ORD-RV3-0001": {
       "book_count": 6,
@@ -64,11 +64,11 @@
       "game_start_utc": "2026-12-24T00:30:00+00:00",
       "group_key": "26DEC23STANORST",
       "hrs_to_end": 5.21,
-      "last_volume": 4974.13,
+      "last_volume": 6194.26,
       "limit_price": 0.55,
       "order_id": "ORD-RV3-0001",
       "placed_utc": "2026-12-23T22:17:40+00:00",
-      "queue_ahead": 10489.63,
+      "queue_ahead": 9879.56,
       "side": "no",
       "ticker": "KXNCAAFSPREAD-26DEC23STANORST-STAN2",
       "tier_pct": 0.01,
@@ -200,69 +200,6 @@
       "tier_pct": 0.01,
       "title": "New Orleans wins by over 1.5 points",
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23okcnop"
-    },
-    "ORD-RV3-0005": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.031,
-        "limit_c": 60.0,
-        "limit_queue_qty": 6082.0,
-        "opp_top3_qty": 12640.58,
-        "opp_top_levels": [
-          [
-            39.0,
-            2836.0
-          ],
-          [
-            38.0,
-            2135.0
-          ],
-          [
-            37.0,
-            7669.58
-          ]
-        ],
-        "opp_within2c_qty": 12640.58,
-        "side": "no",
-        "side_top3_qty": 11880.35,
-        "side_top_levels": [
-          [
-            60.0,
-            6082.0
-          ],
-          [
-            59.0,
-            3799.35
-          ],
-          [
-            58.0,
-            1999.0
-          ]
-        ],
-        "side_within2c_qty": 11880.35
-      },
-      "book_disagreement": 0.0182,
-      "bucket": "us_pro",
-      "contracts": 16,
-      "cost_est": 9.6672,
-      "current_edge": 0.0488,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0488,
-      "estimate": 0.653,
-      "game_start_utc": "2026-12-24T00:00:00+00:00",
-      "group_key": "26DEC23DETATL",
-      "hrs_to_end": 4.71,
-      "last_volume": 612.38,
-      "limit_price": 0.6,
-      "order_id": "ORD-RV3-0005",
-      "placed_utc": "2026-12-23T22:17:40+00:00",
-      "queue_ahead": 6082.0,
-      "side": "no",
-      "ticker": "KXNBASPREAD-26DEC23DETATL-DET3",
-      "tier_pct": 0.01,
-      "title": "Detroit wins by over 2.5 points",
-      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23detatl"
     }
   },
   "peak_equity": 1000.0,
@@ -339,6 +276,77 @@
       "unrealized_pnl": -0.226,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23chaorl"
     },
+    "KXNBASPREAD-26DEC23DETATL-DET3": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.031,
+        "limit_c": 60.0,
+        "limit_queue_qty": 6082.0,
+        "opp_top3_qty": 12640.58,
+        "opp_top_levels": [
+          [
+            39.0,
+            2836.0
+          ],
+          [
+            38.0,
+            2135.0
+          ],
+          [
+            37.0,
+            7669.58
+          ]
+        ],
+        "opp_within2c_qty": 12640.58,
+        "side": "no",
+        "side_top3_qty": 11880.35,
+        "side_top_levels": [
+          [
+            60.0,
+            6082.0
+          ],
+          [
+            59.0,
+            3799.35
+          ],
+          [
+            58.0,
+            1999.0
+          ]
+        ],
+        "side_within2c_qty": 11880.35
+      },
+      "book_disagreement": 0.0182,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost": 9.6672,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0488,
+      "estimate": 0.653,
+      "event_ticker": "KXNBASPREAD-26DEC23DETATL",
+      "fee": 0.0672,
+      "fill_trigger": "ask_crossed",
+      "game_start_utc": "2026-12-24T00:00:00+00:00",
+      "group_key": "26DEC23DETATL",
+      "hrs_to_end": 4.71,
+      "maker": true,
+      "mark_ask": 0.6,
+      "mark_bid": 0.59,
+      "mark_value": 9.44,
+      "min_bid": 0.59,
+      "opened_utc": "2026-12-23T22:52:33+00:00",
+      "peak_bid": 0.6,
+      "price": 0.6,
+      "side": "no",
+      "snapshot_file": "proof/trades/20261223T225233Z_RV3-0009_KXNBASPREAD-26DEC23DETATL-DET3.json",
+      "snapshot_sha256": "94a4a51036c4c7bbfa883e08d0f8d917e2245d5607258b6c22e372488edf030d",
+      "ticker": "KXNBASPREAD-26DEC23DETATL-DET3",
+      "tier_pct": 0.01,
+      "title": "Detroit wins by over 2.5 points",
+      "trade_id": "RV3-0009",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23detatl"
+    },
     "KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2": {
       "book_count": 6,
       "book_depth": {
@@ -382,6 +390,13 @@
       },
       "book_disagreement": 0.0098,
       "bucket": "college",
+      "clv_books_c": 4.08,
+      "clv_books_fair": 0.6608,
+      "clv_kalshi_c": 0.5,
+      "clv_kalshi_mid": 0.625,
+      "clv_locked": true,
+      "clv_mins_to_start": 7.5,
+      "clv_ts_utc": "2026-12-23T22:52:30+00:00",
       "contracts": 32,
       "cost": 19.972,
       "edge_source": "sportsbook_alt",
@@ -408,18 +423,20 @@
       "tier_pct": 0.02,
       "title": "Santa Clara wins by over 1.5 points",
       "trade_id": "RV3-0008",
+      "unrealized_pnl": -0.132,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23orstscu"
     }
   },
-  "run_gap_s": 1106.9,
+  "run_gap_s": 229.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 8,
+  "trade_seq": 9,
   "traded_games": [
     "26DEC23CHAORL",
-    "26DEC23ORSTSCU"
+    "26DEC23ORSTSCU",
+    "26DEC23DETATL"
   ],
-  "trades_today": 2
+  "trades_today": 3
 }
