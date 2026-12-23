@@ -1,6 +1,6 @@
 {
   "cash": 920.441,
-  "checksum": "aac5d1effa83b505",
+  "checksum": "a0863934081b912a",
   "closed": [
     {
       "book_count": 6,
@@ -462,16 +462,37 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ndsucsn"
     }
   ],
-  "cycle_duration_s": 4.54,
-  "cycles": 60,
+  "cycle_duration_s": 5.69,
+  "cycles": 61,
   "day": "2026-12-23",
   "day_start_equity": 992.1685,
-  "last_cycle_finished_et": "Dec 23 08:27:17 AM ET",
-  "last_cycle_finished_utc": "2026-12-23T13:27:17+00:00",
-  "last_cycle_started_et": "Dec 23 08:27:13 AM ET",
-  "last_cycle_started_utc": "2026-12-23T13:27:13+00:00",
-  "last_cycle_utc": "2026-12-23T13:27:17+00:00",
-  "open_orders": {},
+  "last_cycle_finished_et": "Dec 23 08:40:42 AM ET",
+  "last_cycle_finished_utc": "2026-12-23T13:40:42+00:00",
+  "last_cycle_started_et": "Dec 23 08:40:36 AM ET",
+  "last_cycle_started_utc": "2026-12-23T13:40:36+00:00",
+  "last_cycle_utc": "2026-12-23T13:40:42+00:00",
+  "open_orders": {
+    "ORD-FV3-0037": {
+      "book_count": 5,
+      "book_disagreement": 0.0121,
+      "contracts": 12,
+      "cost_est": 9.5149,
+      "entry_edge": 0.0137,
+      "estimate": 0.8066,
+      "game_start_utc": "2026-12-24T01:00:00.000Z",
+      "group_key": "26DEC23MINMIL",
+      "last_volume": 21333.09,
+      "limit_price": 0.79,
+      "order_id": "ORD-FV3-0037",
+      "placed_utc": "2026-12-23T13:40:37+00:00",
+      "queue_ahead": 0,
+      "side": "yes",
+      "ticker": "KXNBAGAME-26DEC23MINMIL-MIN",
+      "tier_pct": 0.01,
+      "title": "Minnesota wins",
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23minmil"
+    }
+  },
   "peak_equity": 1000.1961,
   "positions": {
     "KXNBAGAME-26DEC23CLEWAS-CLE": {
@@ -486,7 +507,7 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-24T00:00:00.000Z",
       "group_key": "26DEC23CLEWAS",
-      "mark_ask": 0.73,
+      "mark_ask": 0.74,
       "mark_bid": 0.72,
       "mark_value": 9.36,
       "min_bid": 0.72,
@@ -678,12 +699,12 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23sjuhall"
     }
   },
-  "run_gap_s": 216.3,
+  "run_gap_s": 799.8,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-22T17:06:55+00:00",
   "state_version": 3,
   "strategy": "v3_favorites",
-  "trade_seq": 36,
+  "trade_seq": 37,
   "traded_games": [
     "26DEC22UCSDSJSU",
     "26DEC22LONGGT",

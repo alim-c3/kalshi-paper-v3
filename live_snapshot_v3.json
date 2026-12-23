@@ -1,11 +1,11 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 23, 2026 8:28:03 AM ET",
-  "updated_at_iso": "2026-12-23T08:28:03-05:00",
-  "updated_at_utc": "2026-12-23T13:28:03+00:00",
-  "updatedAt": "2026-12-23T08:28:03-05:00",
-  "updatedAtLabel": "Dec 23, 2026 8:28 AM ET",
+  "updated_at_et": "Dec 23, 2026 8:41:11 AM ET",
+  "updated_at_iso": "2026-12-23T08:41:11-05:00",
+  "updated_at_utc": "2026-12-23T13:41:11+00:00",
+  "updatedAt": "2026-12-23T08:41:11-05:00",
+  "updatedAtLabel": "Dec 23, 2026 8:41 AM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
@@ -14,10 +14,10 @@
     "mtm_pnl": 93.15,
     "mtm_roi_pct": 2.33,
     "cash": 4016.33,
-    "open_cost": 122.07,
+    "open_cost": 131.58,
     "realized": 138.4,
     "open_count": 11,
-    "resting_count": 0,
+    "resting_count": 1,
     "settled": 42,
     "wins": 27,
     "losses": 15,
@@ -27,9 +27,9 @@
     "startingCapital": 4000.0,
     "mtmPnl": 93.15,
     "mtmRoiPct": 2.33,
-    "openCost": 122.07,
+    "openCost": 131.58,
     "openCount": 11,
-    "pendingCount": 0
+    "pendingCount": 1
   },
   "accounts": [
     {
@@ -53,9 +53,9 @@
       "settled": 4,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 23 08:27:16 AM ET",
-      "cycle_duration_s": 2.96,
-      "run_gap_s": 210.3,
+      "last_cycle_et": "Dec 23 08:40:45 AM ET",
+      "cycle_duration_s": 8.89,
+      "run_gap_s": 800.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [],
@@ -424,12 +424,16 @@
         {
           "t": "Dec 23 8:27 AM ET",
           "v": 1011.21
+        },
+        {
+          "t": "Dec 23 8:40 AM ET",
+          "v": 1011.21
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 23 08:27:16 AM ET"
+      "lastCycle": "Dec 23 08:40:45 AM ET"
     },
     {
       "key": "v3_weather",
@@ -452,9 +456,9 @@
       "settled": 27,
       "open_count": 4,
       "resting_count": 0,
-      "last_cycle_et": "Dec 23 08:28:03 AM ET",
-      "cycle_duration_s": 50.11,
-      "run_gap_s": 199.3,
+      "last_cycle_et": "Dec 23 08:41:11 AM ET",
+      "cycle_duration_s": 34.32,
+      "run_gap_s": 753.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [
@@ -1629,12 +1633,16 @@
         {
           "t": "Dec 23 8:28 AM ET",
           "v": 1084.68
+        },
+        {
+          "t": "Dec 23 8:41 AM ET",
+          "v": 1084.68
         }
       ],
       "openCost": 44.88,
       "openCount": 4,
       "pendingCount": 0,
-      "lastCycle": "Dec 23 08:28:03 AM ET"
+      "lastCycle": "Dec 23 08:41:11 AM ET"
     },
     {
       "key": "v3_favorites",
@@ -1647,7 +1655,7 @@
       "peak_equity": 1000.2,
       "drawdown_pct": 0.29,
       "cash": 920.44,
-      "open_cost": 77.19,
+      "open_cost": 86.7,
       "positions_cost": 77.19,
       "positions_mark_value": 76.82,
       "realized": -2.37,
@@ -1656,10 +1664,10 @@
       "win_rate_pct": 72.73,
       "settled": 11,
       "open_count": 7,
-      "resting_count": 0,
-      "last_cycle_et": "Dec 23 08:27:17 AM ET",
-      "cycle_duration_s": 4.54,
-      "run_gap_s": 216.3,
+      "resting_count": 1,
+      "last_cycle_et": "Dec 23 08:40:42 AM ET",
+      "cycle_duration_s": 5.69,
+      "run_gap_s": 799.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [
@@ -1825,8 +1833,38 @@
           "opened_et": "Dec 23 8:20 AM ET"
         }
       ],
-      "resting_orders": [],
-      "pending_orders": [],
+      "resting_orders": [
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0037",
+          "ticker": "KXNBAGAME-26DEC23MINMIL-MIN",
+          "title": "Minnesota wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23minmil",
+          "side": "YES",
+          "contracts": 12,
+          "limit_price": 0.79,
+          "tier_pct": 0.01,
+          "cost_est": 9.51,
+          "queue_ahead": 0,
+          "placed_et": "Dec 23 8:40 AM ET"
+        }
+      ],
+      "pending_orders": [
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0037",
+          "ticker": "KXNBAGAME-26DEC23MINMIL-MIN",
+          "title": "Minnesota wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23minmil",
+          "side": "YES",
+          "contracts": 12,
+          "limit_price": 0.79,
+          "tier_pct": 0.01,
+          "cost_est": 9.51,
+          "queue_ahead": 0,
+          "placed_et": "Dec 23 8:40 AM ET"
+        }
+      ],
       "recent_settled": [
         {
           "clv_books_c": null,
@@ -2411,12 +2449,16 @@
         {
           "t": "Dec 23 8:27 AM ET",
           "v": 997.26
+        },
+        {
+          "t": "Dec 23 8:40 AM ET",
+          "v": 997.26
         }
       ],
-      "openCost": 77.19,
+      "openCost": 86.7,
       "openCount": 7,
-      "pendingCount": 0,
-      "lastCycle": "Dec 23 08:27:17 AM ET"
+      "pendingCount": 1,
+      "lastCycle": "Dec 23 08:40:42 AM ET"
     },
     {
       "key": "v3_underdog_weather",
@@ -2439,9 +2481,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 23 08:27:39 AM ET",
-      "cycle_duration_s": 26.35,
-      "run_gap_s": 208.4,
+      "last_cycle_et": "Dec 23 08:41:08 AM ET",
+      "cycle_duration_s": 32.21,
+      "run_gap_s": 777.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:53 AM ET",
       "open_positions": [],
@@ -2469,12 +2511,16 @@
         {
           "t": "Dec 23 8:27 AM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 23 8:41 AM ET",
+          "v": 1000.0
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 23 08:27:39 AM ET"
+      "lastCycle": "Dec 23 08:41:08 AM ET"
     }
   ]
 }
