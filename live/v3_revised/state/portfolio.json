@@ -1,16 +1,16 @@
 {
-  "cash": 990.014,
-  "checksum": "70c8f589dba67c1b",
+  "cash": 970.042,
+  "checksum": "6506c1a767a90588",
   "closed": [],
-  "cycle_duration_s": 9.76,
-  "cycles": 5,
+  "cycle_duration_s": 8.98,
+  "cycles": 6,
   "day": "2026-12-23",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 23 05:30:06 PM ET",
-  "last_cycle_finished_utc": "2026-12-23T22:30:06+00:00",
-  "last_cycle_started_et": "Dec 23 05:29:56 PM ET",
-  "last_cycle_started_utc": "2026-12-23T22:29:56+00:00",
-  "last_cycle_utc": "2026-12-23T22:30:06+00:00",
+  "last_cycle_finished_et": "Dec 23 05:48:41 PM ET",
+  "last_cycle_finished_utc": "2026-12-23T22:48:41+00:00",
+  "last_cycle_started_et": "Dec 23 05:48:32 PM ET",
+  "last_cycle_started_utc": "2026-12-23T22:48:32+00:00",
+  "last_cycle_utc": "2026-12-23T22:48:41+00:00",
   "open_orders": {
     "ORD-RV3-0001": {
       "book_count": 6,
@@ -64,11 +64,11 @@
       "game_start_utc": "2026-12-24T00:30:00+00:00",
       "group_key": "26DEC23STANORST",
       "hrs_to_end": 5.21,
-      "last_volume": 2495.8,
+      "last_volume": 4974.13,
       "limit_price": 0.55,
       "order_id": "ORD-RV3-0001",
       "placed_utc": "2026-12-23T22:17:40+00:00",
-      "queue_ahead": 11728.8,
+      "queue_ahead": 10489.63,
       "side": "no",
       "ticker": "KXNCAAFSPREAD-26DEC23STANORST-STAN2",
       "tier_pct": 0.01,
@@ -137,69 +137,6 @@
       "tier_pct": 0.01,
       "title": "Arizona St. wins by over 17.5 points",
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23idhoasu"
-    },
-    "ORD-RV3-0003": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.511,
-        "limit_c": 62.0,
-        "limit_queue_qty": 11.05,
-        "opp_top3_qty": 13848.94,
-        "opp_top_levels": [
-          [
-            37.0,
-            8431.42
-          ],
-          [
-            36.0,
-            1864.02
-          ],
-          [
-            35.0,
-            3553.5
-          ]
-        ],
-        "opp_within2c_qty": 13848.94,
-        "side": "no",
-        "side_top3_qty": 4480.31,
-        "side_top_levels": [
-          [
-            62.0,
-            11.05
-          ],
-          [
-            61.0,
-            2370.01
-          ],
-          [
-            60.0,
-            2099.25
-          ]
-        ],
-        "side_within2c_qty": 4480.31
-      },
-      "book_disagreement": 0.0098,
-      "bucket": "college",
-      "contracts": 32,
-      "cost_est": 19.9722,
-      "current_edge": 0.0276,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0276,
-      "estimate": 0.6517,
-      "game_start_utc": "2026-12-23T23:00:00+00:00",
-      "group_key": "26DEC23ORSTSCU",
-      "hrs_to_end": 3.71,
-      "last_volume": 626.86,
-      "limit_price": 0.62,
-      "order_id": "ORD-RV3-0003",
-      "placed_utc": "2026-12-23T22:17:40+00:00",
-      "queue_ahead": 11.05,
-      "side": "no",
-      "ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2",
-      "tier_pct": 0.02,
-      "title": "Santa Clara wins by over 1.5 points",
-      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23orstscu"
     },
     "ORD-RV3-0004": {
       "book_count": 5,
@@ -401,16 +338,88 @@
       "trade_id": "RV3-0007",
       "unrealized_pnl": -0.226,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23chaorl"
+    },
+    "KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.511,
+        "limit_c": 62.0,
+        "limit_queue_qty": 11.05,
+        "opp_top3_qty": 13848.94,
+        "opp_top_levels": [
+          [
+            37.0,
+            8431.42
+          ],
+          [
+            36.0,
+            1864.02
+          ],
+          [
+            35.0,
+            3553.5
+          ]
+        ],
+        "opp_within2c_qty": 13848.94,
+        "side": "no",
+        "side_top3_qty": 4480.31,
+        "side_top_levels": [
+          [
+            62.0,
+            11.05
+          ],
+          [
+            61.0,
+            2370.01
+          ],
+          [
+            60.0,
+            2099.25
+          ]
+        ],
+        "side_within2c_qty": 4480.31
+      },
+      "book_disagreement": 0.0098,
+      "bucket": "college",
+      "contracts": 32,
+      "cost": 19.972,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0276,
+      "estimate": 0.6517,
+      "event_ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU",
+      "fee": 0.132,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-23T23:00:00+00:00",
+      "group_key": "26DEC23ORSTSCU",
+      "hrs_to_end": 3.71,
+      "maker": true,
+      "mark_ask": 0.63,
+      "mark_bid": 0.62,
+      "mark_value": 19.84,
+      "min_bid": 0.62,
+      "opened_utc": "2026-12-23T22:48:35+00:00",
+      "peak_bid": 0.62,
+      "price": 0.62,
+      "side": "no",
+      "snapshot_file": "proof/trades/20261223T224835Z_RV3-0008_KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2.json",
+      "snapshot_sha256": "a0c8f22c61f23113ec5f4a7757b285fc7e3bc042f8d3eedbae0805e688b10e55",
+      "ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2",
+      "tier_pct": 0.02,
+      "title": "Santa Clara wins by over 1.5 points",
+      "trade_id": "RV3-0008",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23orstscu"
     }
   },
-  "run_gap_s": 27.4,
+  "run_gap_s": 1106.9,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 7,
+  "trade_seq": 8,
   "traded_games": [
-    "26DEC23CHAORL"
+    "26DEC23CHAORL",
+    "26DEC23ORSTSCU"
   ],
-  "trades_today": 1
+  "trades_today": 2
 }
