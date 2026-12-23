@@ -1,35 +1,35 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 22, 2026 8:38:10 PM ET",
-  "updated_at_iso": "2026-12-22T20:38:10-05:00",
-  "updated_at_utc": "2026-12-23T01:38:10+00:00",
-  "updatedAt": "2026-12-22T20:38:10-05:00",
-  "updatedAtLabel": "Dec 22, 2026 8:38 PM ET",
+  "updated_at_et": "Dec 22, 2026 8:43:05 PM ET",
+  "updated_at_iso": "2026-12-22T20:43:05-05:00",
+  "updated_at_utc": "2026-12-23T01:43:05+00:00",
+  "updatedAt": "2026-12-22T20:43:05-05:00",
+  "updatedAtLabel": "Dec 22, 2026 8:43 PM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 3000.0,
-    "equity": 3053.98,
-    "mtm_pnl": 53.98,
-    "mtm_roi_pct": 1.8,
-    "cash": 2975.18,
-    "open_cost": 239.08,
-    "realized": 204.33,
-    "open_count": 21,
-    "resting_count": 1,
-    "settled": 24,
-    "wins": 19,
+    "equity": 3057.26,
+    "mtm_pnl": 57.26,
+    "mtm_roi_pct": 1.91,
+    "cash": 2986.54,
+    "open_cost": 219.39,
+    "realized": 205.94,
+    "open_count": 20,
+    "resting_count": 0,
+    "settled": 25,
+    "wins": 20,
     "losses": 5,
-    "win_rate_pct": 79.17,
+    "win_rate_pct": 80.0,
     "bots_running": 3,
     "bots_total": 3,
     "startingCapital": 3000.0,
-    "mtmPnl": 53.98,
-    "mtmRoiPct": 1.8,
-    "openCost": 239.08,
-    "openCount": 21,
-    "pendingCount": 1
+    "mtmPnl": 57.26,
+    "mtmRoiPct": 1.91,
+    "openCost": 219.39,
+    "openCount": 20,
+    "pendingCount": 0
   },
   "accounts": [
     {
@@ -43,7 +43,7 @@
       "peak_equity": 1000.0,
       "drawdown_pct": 0.01,
       "cash": 970.81,
-      "open_cost": 39.13,
+      "open_cost": 29.19,
       "positions_cost": 29.19,
       "positions_mark_value": 29.14,
       "realized": 0.0,
@@ -52,10 +52,10 @@
       "win_rate_pct": null,
       "settled": 0,
       "open_count": 3,
-      "resting_count": 1,
-      "last_cycle_et": "Dec 22 08:38:07 PM ET",
-      "cycle_duration_s": 5.22,
-      "run_gap_s": 674.9,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 22 08:43:05 PM ET",
+      "cycle_duration_s": 11.37,
+      "run_gap_s": 287.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [
@@ -114,38 +114,8 @@
           "opened_et": "Dec 22 8:38 PM ET"
         }
       ],
-      "resting_orders": [
-        {
-          "kind": "entry",
-          "order_id": "ORD-RV3-0008",
-          "ticker": "KXNCAAFSPREAD-26DEC22ASUWASH-WASH14",
-          "title": "Washington wins by over 13.5 points",
-          "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec22asuwash",
-          "side": "NO",
-          "contracts": 17,
-          "limit_price": 0.58,
-          "tier_pct": 0.01,
-          "cost_est": 9.93,
-          "queue_ahead": 0,
-          "placed_et": "Dec 22 8:38 PM ET"
-        }
-      ],
-      "pending_orders": [
-        {
-          "kind": "entry",
-          "order_id": "ORD-RV3-0008",
-          "ticker": "KXNCAAFSPREAD-26DEC22ASUWASH-WASH14",
-          "title": "Washington wins by over 13.5 points",
-          "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec22asuwash",
-          "side": "NO",
-          "contracts": 17,
-          "limit_price": 0.58,
-          "tier_pct": 0.01,
-          "cost_est": 9.93,
-          "queue_ahead": 0,
-          "placed_et": "Dec 22 8:38 PM ET"
-        }
-      ],
+      "resting_orders": [],
+      "pending_orders": [],
       "recent_settled": [],
       "equity_curve": [
         {
@@ -335,12 +305,16 @@
         {
           "t": "Dec 22 8:38 PM ET",
           "v": 999.95
+        },
+        {
+          "t": "Dec 22 8:43 PM ET",
+          "v": 999.95
         }
       ],
-      "openCost": 39.13,
+      "openCost": 29.19,
       "openCount": 3,
-      "pendingCount": 1,
-      "lastCycle": "Dec 22 08:38:07 PM ET"
+      "pendingCount": 0,
+      "lastCycle": "Dec 22 08:43:05 PM ET"
     },
     {
       "key": "v3_weather",
@@ -363,9 +337,9 @@
       "settled": 18,
       "open_count": 13,
       "resting_count": 0,
-      "last_cycle_et": "Dec 22 08:38:10 PM ET",
-      "cycle_duration_s": 8.99,
-      "run_gap_s": 676.9,
+      "last_cycle_et": "Dec 22 08:43:03 PM ET",
+      "cycle_duration_s": 8.7,
+      "run_gap_s": 284.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [
@@ -1354,37 +1328,41 @@
         {
           "t": "Dec 22 8:38 PM ET",
           "v": 1082.1
+        },
+        {
+          "t": "Dec 22 8:43 PM ET",
+          "v": 1082.1
         }
       ],
       "openCost": 141.47,
       "openCount": 13,
       "pendingCount": 0,
-      "lastCycle": "Dec 22 08:38:10 PM ET"
+      "lastCycle": "Dec 22 08:43:03 PM ET"
     },
     {
       "key": "v3_favorites",
       "name": "Favorites V3 (NBA/NCAAB/NFL 60-82c · 1-3%)",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 971.93,
-      "mtm_pnl": -28.07,
-      "mtm_roi_pct": -2.81,
+      "equity": 975.21,
+      "mtm_pnl": -24.79,
+      "mtm_roi_pct": -2.48,
       "peak_equity": 1000.2,
-      "drawdown_pct": 2.83,
-      "cash": 922.27,
-      "open_cost": 58.48,
-      "positions_cost": 58.48,
-      "positions_mark_value": 49.66,
-      "realized": -19.25,
-      "wins": 3,
+      "drawdown_pct": 2.5,
+      "cash": 933.63,
+      "open_cost": 48.73,
+      "positions_cost": 48.73,
+      "positions_mark_value": 41.58,
+      "realized": -17.64,
+      "wins": 4,
       "losses": 3,
-      "win_rate_pct": 50.0,
-      "settled": 6,
-      "open_count": 5,
+      "win_rate_pct": 57.14,
+      "settled": 7,
+      "open_count": 4,
       "resting_count": 0,
-      "last_cycle_et": "Dec 22 08:38:05 PM ET",
-      "cycle_duration_s": 3.61,
-      "run_gap_s": 678.9,
+      "last_cycle_et": "Dec 22 08:42:59 PM ET",
+      "cycle_duration_s": 4.54,
+      "run_gap_s": 289.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [
@@ -1416,10 +1394,10 @@
           "entry_price": 0.81,
           "tier_pct": 0.02,
           "cost": 19.5,
-          "mark_bid": 0.43,
+          "mark_bid": 0.57,
           "peak_bid": 0.84,
-          "mark_value": 10.32,
-          "unrealized": -9.18,
+          "mark_value": 13.68,
+          "unrealized": -5.82,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 12:07 PM ET"
@@ -1452,36 +1430,49 @@
           "entry_price": 0.6,
           "tier_pct": 0.01,
           "cost": 9.67,
-          "mark_bid": 0.58,
+          "mark_bid": 0.51,
           "peak_bid": 0.6,
-          "mark_value": 9.28,
-          "unrealized": -0.39,
+          "mark_value": 8.16,
+          "unrealized": -1.51,
           "clv_kalshi_c": -0.5,
           "clv_books_c": 0.33,
           "opened_et": "Dec 22 5:27 PM ET"
-        },
-        {
-          "trade_id": "FV3-0010",
-          "ticker": "KXNCAAMBGAME-26DEC22USTSTAN-STAN",
-          "title": "Stanford wins",
-          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22uststan",
-          "side": "YES",
-          "contracts": 12,
-          "entry_price": 0.81,
-          "tier_pct": 0.01,
-          "cost": 9.75,
-          "mark_bid": 0.86,
-          "peak_bid": 0.86,
-          "mark_value": 10.32,
-          "unrealized": 0.57,
-          "clv_kalshi_c": 0.5,
-          "clv_books_c": 0.65,
-          "opened_et": "Dec 22 12:22 PM ET"
         }
       ],
       "resting_orders": [],
       "pending_orders": [],
       "recent_settled": [
+        {
+          "clv_books_c": 0.65,
+          "clv_kalshi_c": 0.5,
+          "clv_ts_utc": "2026-12-23T00:47:18+00:00",
+          "contracts": 12,
+          "cost_or_payout": 11.3601,
+          "eastern": "2026-12-22T20:42:54-05:00",
+          "entry_cost": 9.7524,
+          "entry_price": 0.81,
+          "exit_reason": "tp_12c",
+          "fee": 0.0399,
+          "group_key": "26DEC22USTSTAN",
+          "min_bid": 0.76,
+          "partial_exit": false,
+          "peak_bid": 0.95,
+          "pnl": 1.6077,
+          "price": 0.95,
+          "side": "yes",
+          "snapshot_file": "proof/exits/20261223T014254Z_FV3-0010_tp_12c.json",
+          "snapshot_sha256": "30c04834f3dda65f4a76d0bfb9fa4fa0933a52850cf1c256075470e1730c32bd",
+          "ticker": "KXNCAAMBGAME-26DEC22USTSTAN-STAN",
+          "tier_pct": 0.01,
+          "title": "Stanford wins",
+          "trade_id": "FV3-0010",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22uststan",
+          "utc": "2026-12-23T01:42:54+00:00",
+          "entry_utc": "2026-12-22T17:22:51+00:00",
+          "entry_eastern": "2026-12-22T12:22:51-05:00",
+          "entry_et": "Dec 22 12:22 PM ET"
+        },
         {
           "clv_books_c": -0.38,
           "clv_kalshi_c": -0.5,
@@ -1861,12 +1852,16 @@
         {
           "t": "Dec 22 8:38 PM ET",
           "v": 971.93
+        },
+        {
+          "t": "Dec 22 8:42 PM ET",
+          "v": 975.21
         }
       ],
-      "openCost": 58.48,
-      "openCount": 5,
+      "openCost": 48.73,
+      "openCount": 4,
       "pendingCount": 0,
-      "lastCycle": "Dec 22 08:38:05 PM ET"
+      "lastCycle": "Dec 22 08:42:59 PM ET"
     }
   ]
 }
