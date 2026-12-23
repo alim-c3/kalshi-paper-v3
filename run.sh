@@ -12,7 +12,7 @@ UNTIL_TS=2026-12-22T09:00:00-05:00
 UNTIL_V3=2026-12-29T09:00:00-05:00
 CODE=$(pwd)
 if [ "$1" = "status" ] && [ -z "$2" ]; then
-  ACCTS="v3_revised v3_weather v3_favorites consensus refined blend weather ingame fade fav65"
+  ACCTS="v3_revised v3_weather v3_favorites v3_underdog_weather consensus refined blend weather ingame fade fav65"
 elif [ -z "$2" ]; then
   ACCTS="v3_revised v3_weather v3_favorites"
 else
@@ -27,6 +27,7 @@ for A in $ACCTS; do
     v3_revised)   MOD=paper.v3_revised;   U=$UNTIL_V3 ;;
     v3_weather)   MOD=paper.v3_weather;   U=$UNTIL_V3 ;;
     v3_favorites) MOD=paper.v3_favorites; U=$UNTIL_V3 ;;
+    v3_underdog_weather) MOD=paper.v3_underdog_weather; U=$UNTIL_V3 ;;
     weather)      MOD=paper.weather_engine ;;
     ingame)       MOD=paper.ingame_engine ;;
     fade)         MOD=paper.fade_engine ;;

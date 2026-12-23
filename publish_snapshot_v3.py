@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only live snapshot publisher for Logan's 3 V3 Kalshi paper portfolios.
+"""Read-only live snapshot publisher for Logan's V3 Kalshi paper portfolios.
 
 Reads ONLY live/v3_{revised,weather,favorites}/state/portfolio.json, ledger/cycles.jsonl,
 and ledger/trades.jsonl. Writes /workspace/kalshi-paper/live_snapshot_v3.json atomically.
@@ -28,6 +28,7 @@ BOTS = [
     ("v3_revised", "Revised V3 (Spreads 55-64c · 1-3%)"),
     ("v3_weather", "Weather V3 (24 US °F + 5 EU °C · 1-3%)"),
     ("v3_favorites", "Favorites V3 (NBA/NCAAB/NFL 60-82c · 1-3%)"),
+    ("v3_underdog_weather", "Underdog Weather (brackets <=15c, <=20c if disagreement >=8c · 0.5-1%)"),
 ]
 EXIT_TYPES = {"SETTLE", "SELL"}
 
@@ -96,6 +97,7 @@ def build_bot(key: str, name: str) -> dict:
     last = okc[-1] if okc else {}
     trades = read_jsonl(home / "ledger" / "trades.jsonl")
     entry_by_id = {t.get("trade_id"): t for t in trades if t.get("type") == "BUY" and t.get("trade_id")}
+    journal = st.get("ud_journal") or {}
     exits = []
     for t in trades:
         if t.get("type") in EXIT_TYPES:
@@ -105,6 +107,15 @@ def build_bot(key: str, name: str) -> dict:
                 row["entry_utc"] = buy.get("utc")
                 row["entry_eastern"] = buy.get("eastern")
                 row["entry_et"] = et_short(buy.get("utc") or buy.get("eastern"))
+            je = journal.get(t.get("trade_id"))
+            if je:
+                row["entry_price"] = je.get("entry_price", row.get("entry_price"))
+                row["peak_bid"] = je.get("peak_bid", row.get("peak_bid"))
+                row["partial_exit_price"] = je.get("partial_exit_price")
+                row["partial_exit_contracts"] = je.get("partial_exit_contracts")
+                row["hold_to_settlement_pnl"] = je.get("hold_to_settlement_pnl")
+                row["hold_settle_per_contract"] = je.get("hold_settle_per_contract")
+                row["orig_contracts"] = je.get("orig_contracts")
             exits.append(row)
 
     pos_rows = []
@@ -122,6 +133,11 @@ def build_bot(key: str, name: str) -> dict:
             "tier_pct": p.get("tier_pct"), "cost": r2(cost), "mark_bid": p.get("mark_bid"),
             "peak_bid": p.get("peak_bid"), "mark_value": r2(mv),
             "unrealized": r2(mv - cost), "clv_kalshi_c": p.get("clv_kalshi_c"),
+            "entry_price_logged": p.get("entry_price", p.get("price")),
+            "partial_exit_price": p.get("partial_exit_price"),
+            "partial_exit_contracts": p.get("partial_exit_contracts"),
+            "hold_to_settlement_pnl": p.get("hold_to_settlement_pnl"),
+            "orig_contracts": p.get("orig_contracts"),
             "clv_books_c": p.get("clv_books_c"), "opened_et": et_short(p.get("opened_utc")),
         })
 
@@ -165,6 +181,13 @@ def build_bot(key: str, name: str) -> dict:
         "last_cycle_status": last.get("status"), "started_et": et_short(st.get("started_utc")),
         "open_positions": pos_rows, "resting_orders": resting, "pending_orders": resting,
         "recent_settled": list(reversed(exits)),
+        "underdog_journal": [
+            {k: e.get(k) for k in ("trade_id", "ticker", "side", "entry_price", "peak_bid",
+                                   "partial_exit_price", "partial_exit_contracts", "orig_contracts",
+                                   "orig_cost", "hold_to_settlement_pnl", "hold_settle_per_contract",
+                                   "model_disagreement_c", "opened_utc", "done")}
+            for e in journal.values()
+        ] if journal else [],
         "equity_curve": [{"t": et_short(c.get("utc")), "v": r2(c["equity_mtm"])} for c in curve],
         "openCost": r2(pos_cost + ord_cost), "openCount": len(pos_rows),
         "pendingCount": len(resting), "lastCycle": st.get("last_cycle_finished_et"),

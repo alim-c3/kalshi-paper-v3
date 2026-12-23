@@ -45,13 +45,13 @@ jobs:
             --gist-id ff3e5f7bcbb392cc39b25a2c74dac305
 
       - name: Verify SHA-256 trade proofs
-        run: python verify.py v3_revised v3_weather v3_favorites
+        run: python verify.py v3_revised v3_weather v3_favorites v3_underdog_weather
 
       - name: Persist atomic state to v3-state branch
         run: |
           rm -rf /tmp/v3_state_stage /tmp/v3_wt
           mkdir -p /tmp/v3_state_stage/live
-          for d in v3_revised v3_weather v3_favorites; do
+          for d in v3_revised v3_weather v3_favorites v3_underdog_weather; do
             if [ -d "live/$d" ]; then
               cp -a "live/$d" /tmp/v3_state_stage/live/
               rm -f "/tmp/v3_state_stage/live/$d/STOP" "/tmp/v3_state_stage/live/$d/state/supervisor.pid"

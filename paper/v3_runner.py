@@ -1,6 +1,6 @@
-"""Stateless combined --once runner for all 3 V3 paper portfolios (GitHub Actions + local).
+"""Stateless combined --once runner for all 4 V3 paper portfolios (GitHub Actions + local).
 
-Runs v3_revised, v3_weather, and v3_favorites concurrently with hard timeouts,
+Runs v3_revised, v3_weather, v3_favorites, and v3_underdog_weather concurrently with hard timeouts,
 writes atomic state + SHA-256 proofs, and builds live_snapshot_v3.json.
 """
 from __future__ import annotations
@@ -21,6 +21,7 @@ from paper.v3_common import DEFAULT_UNTIL_V3  # noqa: E402
 from paper.v3_favorites import V3FavoritesDesk  # noqa: E402
 from paper.v3_revised import V3RevisedDesk  # noqa: E402
 from paper.v3_weather import V3WeatherDesk  # noqa: E402
+from paper.v3_underdog_weather import V3UnderdogWeatherDesk  # noqa: E402
 import publish_snapshot_v3  # noqa: E402
 
 log = logging.getLogger("paper.v3_runner")
@@ -29,6 +30,7 @@ PORTFOLIOS = [
     ("v3_revised", V3RevisedDesk),
     ("v3_weather", V3WeatherDesk),
     ("v3_favorites", V3FavoritesDesk),
+    ("v3_underdog_weather", V3UnderdogWeatherDesk),
 ]
 
 
@@ -53,7 +55,7 @@ def main() -> int:
     until = datetime.fromisoformat(args.until)
 
     t0 = time.time()
-    with ThreadPoolExecutor(max_workers=3) as ex:
+    with ThreadPoolExecutor(max_workers=4) as ex:
         futs = [ex.submit(run_one, name, cls, until) for name, cls in PORTFOLIOS]
         results = [f.result() for f in futs]
 

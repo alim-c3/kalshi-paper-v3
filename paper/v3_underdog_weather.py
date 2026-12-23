@@ -1,0 +1,403 @@
+"""V3 Portfolio 4: v3_underdog_weather ("Underdog Weather") - cheap weather-bracket longshots.
+
+Fresh $1,000 paper portfolio (started Dec 23, 2026), independent ledger, no carry-over.
+Paper only: public Kalshi market data + free Open-Meteo / NWS / METAR feeds (same universe and
+model as v3_weather: 24 US degF + 5 EU degC daily-high series).
+
+Rules
+  Entry : maker limit L (= bid+1c if spread>=2c else bid, never crossing the ask).
+          L <= 15c; 15c < L <= 20c only if disagreement (model fair - market ask) >= 8c.
+          Same-day markets, local 9:00 AM - 4:30 PM, >= 60 min to close, OI/vol >= 100,
+          spread <= 10c, >= 2 forecast sources, v3_weather adverse-momentum veto (bid-side
+          price fell >= 6c from its 30-min peak). No minimum model edge (Logan specified none).
+  Size  : 0.5% of equity baseline; 1.0% when net model edge (fair - L - maker fee) >= 6c.
+  Caps  : max 2 brackets per city-day (open + resting + already closed brackets, distinct tickers);
+          total exposure (positions at cost + resting orders) <= 15% of equity;
+          overall open exposure <= 30% of equity. One position per ticker.
+  Exits (taker, at the live bid, taker fee 0.07*P*(1-P)):
+    peak_bid = highest live side bid observed since the fill (first observation = bid at fill).
+    rolled_over = bid <= peak_bid - 2c.   (a 1c one-tick wiggle does not count)
+    1. Partial: bid >= 2.5 x entry and not yet done -> sell floor(n/2) contracts
+       (n = 1: nothing sold, position flagged partial_armed and treated as the remainder).
+    2. Salvage: rolled_over AND bid < entry AND bid >= 8c -> sell all remaining.
+    3. Remainder (= after partial, or armed single contract):
+         trail: bid <= peak_bid - 15c -> sell all remaining;
+         rollover cut: < 2h to close AND bid < peak_bid -> sell all remaining.
+  Logs per position: entry price, peak bid, partial-exit price, hold-to-settlement P&L
+    (counterfactual: all original contracts held to settlement, net of entry fee), CLV as v3_weather.
+"""
+from __future__ import annotations
+
+import json
+import logging
+import math
+import sys
+from datetime import date
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+CODE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(CODE))
+
+from kalshi_desk.agents.expect import kalshi_fee  # noqa: E402
+from paper import weather_model as wm  # noqa: E402
+from paper.engine import f, iso, market_url, now_utc, ts  # noqa: E402
+from paper.v3_common import maker_limit, queue_ahead_at_limit, run_cli  # noqa: E402
+from paper.v3_weather import V3_CITIES, V3WeatherDesk, event_date  # noqa: E402
+
+log = logging.getLogger("paper.v3_underdog_weather")
+
+DEFAULT_SERIES = [
+    "KXHIGHNY", "KXHIGHCHI", "KXHIGHMIA", "KXHIGHAUS", "KXHIGHDEN", "KXHIGHLAX", "KXHIGHPHIL",
+    "KXHIGHTATL", "KXHIGHTBOS", "KXHIGHTDAL", "KXHIGHTDC", "KXHIGHTEWR", "KXHIGHTHOU", "KXHIGHTLV",
+    "KXHIGHTMIN", "KXHIGHTNOLA", "KXHIGHTOKC", "KXHIGHTPHX", "KXHIGHTSAN", "KXHIGHTSATX",
+    "KXHIGHTSDF", "KXHIGHTSEA", "KXHIGHTSFO", "KXHIGHTTTN",
+    "KXHIGHCEBBR", "KXHIGHCLSGG", "KXHIGHCEDDB", "KXHIGHCEHAM", "KXHIGHCEGLL",
+]
+
+LOG_FIELDS = (
+    "entry_price", "peak_bid", "partial_exit_price", "partial_exit_contracts", "hold_to_settlement_pnl",
+    "hold_settle_per_contract", "orig_contracts", "orig_cost", "model_disagreement_c",
+)
+
+
+class V3UnderdogWeatherDesk(V3WeatherDesk):
+    name = "v3_underdog_weather"
+    prefix = "UW3"
+
+    def __init__(self, home_dir: Path | None = None):
+        super().__init__(home_dir=home_dir)
+        self.u = self.cfg.get("underdog") or {}
+        # v3_weather reads its execution params from self.w; reuse them but take the series list
+        # from this portfolio's own config (fallback: the same 29-series universe).
+        self.series_list = [s for s in (self.u.get("series") or self.w.get("series") or DEFAULT_SERIES) if s in V3_CITIES]
+        self.state.setdefault("ud_journal", {})
+
+    # ------------------------------------------------------------ helpers
+    def _journal(self) -> dict:
+        return self.state.setdefault("ud_journal", {})
+
+    def _city_day_brackets(self, city_day: str) -> int:
+        tks = set()
+        for tk, p in self.state["positions"].items():
+            if p.get("group_key") == city_day:
+                tks.add(tk)
+        for o in self.state["open_orders"].values():
+            if o.get("group_key") == city_day:
+                tks.add(o["ticker"])
+        for c in self.state.get("closed") or []:
+            if c.get("group_key") == city_day:
+                tks.add(c.get("ticker"))
+        return len(tks)
+
+    def _sync_journal_from_positions(self) -> None:
+        j = self._journal()
+        for tk, p in self.state["positions"].items():
+            e = j.get(p.get("trade_id"))
+            if e is not None and p.get("peak_bid") is not None:
+                e["peak_bid"] = round(max(f(e.get("peak_bid")), f(p.get("peak_bid"))), 4)
+
+    def record_buy(self, m, side, price, contracts, fee, meta, extra_proof=None):
+        rec = super().record_buy(m, side, price, contracts, fee, meta, extra_proof)
+        p = self.state["positions"].get(m["ticker"])
+        if p is not None:
+            bid, _ = self.side_bid_ask(m, side)
+            p["peak_bid"] = round(bid if bid > 0 else price, 4)
+            p["entry_price"] = price
+            p["orig_contracts"] = int(contracts)
+            p["orig_cost"] = p["cost"]
+            p["partial_done"] = False
+            p["partial_armed"] = False
+            p["partial_exit_price"] = None
+            p["partial_exit_contracts"] = 0
+            p["hold_to_settlement_pnl"] = None
+            self._journal()[p["trade_id"]] = {
+                "trade_id": p["trade_id"], "ticker": m["ticker"], "side": side,
+                "entry_price": price, "orig_contracts": int(contracts), "orig_cost": p["cost"],
+                "peak_bid": p["peak_bid"], "partial_exit_price": None, "partial_exit_contracts": 0,
+                "hold_to_settlement_pnl": None, "hold_settle_per_contract": None,
+                "opened_utc": p["opened_utc"], "model_disagreement_c": meta.get("model_disagreement_c"),
+                "done": False,
+            }
+        return rec
+
+    def sell_position(self, tk, p, m, sell_price, exit_reason, is_taker=True, contracts_to_sell=None):
+        tid = p.get("trade_id")
+        peak = p.get("peak_bid")
+        rec = super().sell_position(tk, p, m, sell_price, exit_reason, is_taker=is_taker,
+                                    contracts_to_sell=contracts_to_sell)
+        e = self._journal().get(tid)
+        is_partial = bool(rec.get("partial_exit"))
+        if is_partial:
+            rem = self.state["positions"].get(tk)
+            if rem is not None:
+                rem["partial_done"] = True
+                rem["partial_exit_price"] = sell_price
+                rem["partial_exit_contracts"] = int(rec.get("contracts") or 0)
+        if e is not None:
+            if peak is not None:
+                e["peak_bid"] = round(max(f(e.get("peak_bid")), f(peak)), 4)
+            if is_partial or exit_reason.startswith("partial_exit"):
+                e["partial_exit_price"] = sell_price
+                e["partial_exit_contracts"] = int(e.get("partial_exit_contracts") or 0) + int(rec.get("contracts") or 0)
+        # stamp the closed row(s) for this trade id with the measurement fields
+        for c in self.state.get("closed") or []:
+            if c.get("trade_id") == tid and e is not None:
+                c["entry_price"] = e["entry_price"]
+                c["peak_bid"] = e["peak_bid"]
+                c["partial_exit_price"] = e.get("partial_exit_price")
+                c["partial_exit_contracts"] = e.get("partial_exit_contracts")
+                c["orig_contracts"] = e["orig_contracts"]
+                c["orig_cost"] = e["orig_cost"]
+                c["hold_to_settlement_pnl"] = e.get("hold_to_settlement_pnl")
+        return rec
+
+    # ------------------------------------------------------------ settlement counterfactual
+    def _apply_resolution(self, tid: str, per: float) -> None:
+        e = self._journal().get(tid)
+        if e is None or e.get("done"):
+            return
+        pnl = round(per * int(e["orig_contracts"]) - f(e["orig_cost"]), 4)
+        e["hold_settle_per_contract"] = per
+        e["hold_to_settlement_pnl"] = pnl
+        e["resolved_utc"] = iso(now_utc())
+        e["done"] = True
+        for c in self.state.get("closed") or []:
+            if c.get("trade_id") == tid:
+                c["hold_to_settlement_pnl"] = pnl
+                c["hold_settle_per_contract"] = per
+                c["peak_bid"] = e.get("peak_bid")
+                c["partial_exit_price"] = e.get("partial_exit_price")
+        for p in self.state["positions"].values():
+            if p.get("trade_id") == tid:
+                p["hold_to_settlement_pnl"] = pnl
+
+    def settle_and_mark(self):
+        out = super().settle_and_mark()
+        # positions whose remainder settled: the base recorded result; fill the counterfactual
+        for c in self.state.get("closed") or []:
+            if c.get("early_exit") is False and c.get("trade_id") in self._journal():
+                e = self._journal()[c["trade_id"]]
+                if not e.get("done"):
+                    self._apply_resolution(c["trade_id"], f(c.get("price")))
+        self._resolve_exited_early()
+        self._sync_journal_from_positions()
+        return out
+
+    def _resolve_exited_early(self) -> None:
+        """Fully exited positions vanish before settlement; poll their markets until settled."""
+        j = self._journal()
+        open_tids = {p.get("trade_id") for p in self.state["positions"].values()}
+        pend = {tid: e for tid, e in j.items() if not e.get("done") and tid not in open_tids}
+        if not pend:
+            return
+        fetched = self.api.get_markets_many(sorted({e["ticker"] for e in pend.values()}))
+        for tid, e in pend.items():
+            item = fetched.get(e["ticker"])
+            if not item:
+                continue
+            m = item["market"]
+            if m.get("status") in ("settled", "finalized") and m.get("settlement_value_dollars") is not None:
+                yes_val = f(m["settlement_value_dollars"])
+                per = yes_val if e["side"] == "yes" else 1.0 - yes_val
+                self._apply_resolution(tid, per)
+
+    # ------------------------------------------------------------ exits
+    def manage_exits(self) -> dict:
+        out = {"partial_exits": 0, "trail_exits": 0, "rollover_cuts": 0, "salvage_exits": 0}
+        tickers = list(self.state["positions"].keys())
+        if not tickers:
+            return out
+        fetched = self.api.get_markets_many(tickers)
+        now = now_utc()
+        roll = float(self.u.get("rollover_drop", 0.02))
+        mult = float(self.u.get("partial_multiple", 2.5))
+        trail = float(self.u.get("trail_drop", 0.15))
+        salvage_min = float(self.u.get("salvage_min_bid", 0.08))
+        late_h = float(self.u.get("late_cut_hours", 2.0))
+        for tk in tickers:
+            p = self.state["positions"].get(tk)
+            item = fetched.get(tk)
+            if not p or not item:
+                continue
+            m = item["market"]
+            if m.get("status") not in ("active", "open"):
+                continue
+            bid, _ = self.side_bid_ask(m, p["side"])
+            if bid <= 0:
+                continue
+            entry = f(p.get("price"))
+            peak = max(f(p.get("peak_bid"), bid), bid)
+            p["peak_bid"] = round(peak, 4)
+            n = int(p["contracts"])
+            rolled = bid <= peak - roll + 1e-9
+
+            # 1. partial at 2.5x entry
+            if not p.get("partial_done") and not p.get("partial_armed") and bid >= mult * entry - 1e-9:
+                half = n // 2
+                if half >= 1:
+                    self.sell_position(tk, p, m, bid, "partial_exit_2_5x", is_taker=True, contracts_to_sell=half)
+                    out["partial_exits"] += 1
+                    p = self.state["positions"].get(tk)
+                    if not p:
+                        continue
+                    n = int(p["contracts"])
+                else:
+                    p["partial_armed"] = True
+                    p["partial_skip_reason"] = "single_contract_floor_half_zero"
+                    self._append("orders.jsonl", {"event": "PARTIAL_SKIPPED", "utc": iso(now), "ticker": tk,
+                                                  "trade_id": p.get("trade_id"), "contracts": n,
+                                                  "reason": "single_contract_floor_half_zero", "bid": bid})
+
+            # 2. salvage a rolled-over loser while a live bid >= 8c exists
+            if rolled and bid < entry - 1e-9 and bid >= salvage_min - 1e-9:
+                self.sell_position(tk, p, m, bid, "salvage_rollover_bid_ge_8c", is_taker=True)
+                out["salvage_exits"] += 1
+                continue
+
+            # 3. remainder management
+            if p.get("partial_done") or p.get("partial_armed"):
+                if bid <= peak - trail + 1e-9:
+                    self.sell_position(tk, p, m, bid, "trail_15c_from_peak", is_taker=True)
+                    out["trail_exits"] += 1
+                    continue
+                close_dt = ts(m.get("close_time") or m.get("expected_expiration_time"))
+                if close_dt and (close_dt - now).total_seconds() < late_h * 3600 and bid < peak - 1e-9:
+                    self.sell_position(tk, p, m, bid, "rollover_cut_lt_2h", is_taker=True)
+                    out["rollover_cuts"] += 1
+                    continue
+        self._sync_journal_from_positions()
+        return out
+
+    # ------------------------------------------------------------ entries
+    def scan(self, by_series: dict[str, list[dict]]) -> dict:
+        c = {"scanned": 0, "in_window": 0, "price_eligible": 0, "placed": 0, "vetoed": 0, "cap_blocked": 0}
+        if self.no_new_trades:
+            return c
+        u = self.u
+        base_max = float(u.get("max_entry_price", 0.15))
+        ext_max = float(u.get("extended_max_entry_price", 0.20))
+        ext_dis = float(u.get("extended_min_disagreement", 0.08))
+        min_p = float(u.get("min_entry_price", 0.01))
+        base_tier = float(u.get("base_tier", 0.005))
+        strong_tier = float(u.get("strong_tier", 0.010))
+        strong_edge = float(u.get("strong_edge", 0.06))
+        max_brackets = int(u.get("max_brackets_per_city_day", 2))
+        total_cap_frac = float(u.get("max_total_exposure_frac", 0.15))
+        start_hr = float(self.w.get("entry_start_hour_local", 9.0))
+        end_hr = float(self.w.get("entry_end_hour_local", 16.5))
+        max_spread = float(self.w.get("max_spread", 0.10))
+        min_oi = float(self.w.get("min_open_interest", 100.0))
+        min_sources = int(self.w.get("min_forecast_sources", 2))
+        maker_rate = float(self.w.get("maker_rate", 0.0175))
+        min_mins_close = float(self.w.get("min_minutes_to_close", 60.0))
+        now = now_utc()
+
+        held = set(self.state["positions"].keys())
+        held |= {o["ticker"] for o in self.state["open_orders"].values()}
+        held |= {x.get("ticker") for x in (self.state.get("closed") or [])}
+
+        candidates = []
+        for series, markets in by_series.items():
+            if series not in V3_CITIES:
+                continue
+            for m in markets:
+                c["scanned"] += 1
+                tk = m["ticker"]
+                if tk in held:
+                    continue
+                day = event_date(m.get("event_ticker") or tk)
+                if not day or (series, day) not in self.signals:
+                    continue
+                sig = self.signals[(series, day)]
+                if sig["lead_days"] != 0 or sig["local_hour"] is None:
+                    continue
+                if not (start_hr <= sig["local_hour"] <= end_hr):
+                    continue
+                c["in_window"] += 1
+                dist = sig["dist"]
+                if not dist.get("ok") or int(dist.get("n_sources", 0)) < min_sources:
+                    continue
+                close_dt = ts(m.get("close_time") or m.get("expected_expiration_time"))
+                if close_dt and (close_dt - now).total_seconds() / 60.0 < min_mins_close:
+                    continue
+                oi = f(m.get("open_interest_fp") or m.get("open_interest"))
+                vol = f(m.get("volume_fp") or m.get("volume"))
+                if max(oi, vol) < min_oi:
+                    continue
+                ym = self.side_mid(m, "yes")
+                if ym is not None:
+                    self._record_mid(tk, ym)
+                p_yes = wm.bucket_prob(dist, m, unit=sig["unit"])
+                if p_yes is None:
+                    continue
+                for side in ("yes", "no"):
+                    bid, ask = self.side_bid_ask(m, side)
+                    if bid <= 0 or ask <= 0 or (ask - bid) > max_spread + 1e-9:
+                        continue
+                    L = maker_limit(bid, ask)
+                    if L < min_p - 1e-9 or L > ext_max + 1e-9:
+                        continue
+                    fair = p_yes if side == "yes" else (1.0 - p_yes)
+                    disagreement = round(fair - ask, 4)
+                    if L > base_max + 1e-9 and disagreement < ext_dis - 1e-9:
+                        continue
+                    c["price_eligible"] += 1
+                    fee_mult = f(m.get("fee_multiplier"), 1.0)
+                    fee_per = kalshi_fee(L, 10, maker_rate, fee_mult, "centicent") / 10.0
+                    edge = round(fair - (L + fee_per), 4)
+                    if ym is not None:
+                        adv, _ = self._adverse_momentum(tk, side, ym)
+                        if adv:
+                            c["vetoed"] += 1
+                            continue
+                    city_day = f"{series}|{day.isoformat()}"
+                    candidates.append((-edge, tk, m, city_day, side, L, bid, ask, fee_per, fair, edge,
+                                       disagreement, sig))
+
+        candidates.sort(key=lambda x: (x[0], x[1]))
+        for _, tk, m, city_day, side, L, bid, ask, fee_per, fair, edge, disagreement, sig in candidates:
+            if tk in self.state["positions"] or any(o["ticker"] == tk for o in self.state["open_orders"].values()):
+                continue
+            if self._city_day_brackets(city_day) >= max_brackets:
+                c["cap_blocked"] += 1
+                continue
+            eq = self.equity()
+            tier = strong_tier if edge >= strong_edge - 1e-9 else base_tier
+            rem_total = max(0.0, eq * total_cap_frac - self.open_exposure())
+            rem_open = max(0.0, self.max_open_exposure_dollars() - self.open_exposure())
+            rem_cash = max(0.0, f(self.state["cash"]))
+            allowed = round(min(eq * tier, rem_total, rem_open, rem_cash), 4)
+            n = int(math.floor(allowed / (L + fee_per)))
+            if n < 1:
+                c["cap_blocked"] += 1
+                continue
+
+            q_ahead = 20.0
+            try:
+                ob = self.api.get(f"/markets/{tk}/orderbook", {"depth": 10})[0].get("orderbook") or {}
+                lvl_key = "yes_dollars" if side == "yes" else "no_dollars"
+                q_ahead = queue_ahead_at_limit(ob.get(lvl_key) or ob.get(side) or [], L)
+            except Exception:  # noqa: BLE001
+                pass
+
+            oid = f"ORD-{self._next_id()}"
+            order = {
+                "order_id": oid, "ticker": tk, "title": m.get("title", ""), "url": market_url(m),
+                "side": side, "contracts": n, "limit_price": L,
+                "cost_est": round((L + fee_per) * n, 4), "queue_ahead": q_ahead,
+                "last_volume": f(m.get("volume_fp") or m.get("volume")),
+                "placed_utc": iso(now), "group_key": city_day, "tier_pct": tier,
+                "estimate": round(fair, 4), "entry_edge": edge, "unit": sig["unit"],
+                "model_disagreement_c": round(disagreement * 100.0, 2), "ask_at_place": ask,
+            }
+            self.state["open_orders"][oid] = order
+            self._append("orders.jsonl", {"event": "PLACE", "utc": iso(now), **order})
+            c["placed"] += 1
+            log.info("[v3_underdog_weather] PLACE %s %s L=%.2f n=%d tier=%.1f%% fair=%.3f edge=%+.3f dis=%+.3f (%s)",
+                     tk, side.upper(), L, n, tier * 100, fair, edge, disagreement, city_day)
+        return c
+
+
+if __name__ == "__main__":
+    sys.exit(run_cli(V3UnderdogWeatherDesk))
