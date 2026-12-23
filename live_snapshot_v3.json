@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 23, 2026 5:52:53 PM ET",
-  "updated_at_iso": "2026-12-23T17:52:53-05:00",
-  "updated_at_utc": "2026-12-23T22:52:53+00:00",
-  "updatedAt": "2026-12-23T17:52:53-05:00",
-  "updatedAtLabel": "Dec 23, 2026 5:52 PM ET",
+  "updated_at_et": "Dec 23, 2026 6:00:31 PM ET",
+  "updated_at_iso": "2026-12-23T18:00:31-05:00",
+  "updated_at_utc": "2026-12-23T23:00:31+00:00",
+  "updatedAt": "2026-12-23T18:00:31-05:00",
+  "updatedAtLabel": "Dec 23, 2026 6:00 PM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 4000.0,
-    "equity": 3996.61,
-    "mtm_pnl": -3.39,
-    "mtm_roi_pct": -0.08,
-    "cash": 3930.99,
+    "equity": 3996.57,
+    "mtm_pnl": -3.43,
+    "mtm_roi_pct": -0.09,
+    "cash": 3921.2,
     "open_cost": 157.47,
     "realized": 0.0,
-    "open_count": 6,
-    "resting_count": 9,
+    "open_count": 7,
+    "resting_count": 8,
     "settled": 0,
     "wins": 0,
     "losses": 0,
@@ -25,11 +25,11 @@
     "bots_running": 4,
     "bots_total": 4,
     "startingCapital": 4000.0,
-    "mtmPnl": -3.39,
-    "mtmRoiPct": -0.08,
+    "mtmPnl": -3.43,
+    "mtmRoiPct": -0.09,
     "openCost": 157.47,
-    "openCount": 6,
-    "pendingCount": 9
+    "openCount": 7,
+    "pendingCount": 8
   },
   "accounts": [
     {
@@ -53,9 +53,9 @@
       "settled": 0,
       "open_count": 3,
       "resting_count": 3,
-      "last_cycle_et": "Dec 23 05:52:35 PM ET",
-      "cycle_duration_s": 5.08,
-      "run_gap_s": 229.4,
+      "last_cycle_et": "Dec 23 05:59:31 PM ET",
+      "cycle_duration_s": 4.02,
+      "run_gap_s": 412.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [
@@ -141,7 +141,7 @@
           "limit_price": 0.55,
           "tier_pct": 0.01,
           "cost_est": 9.98,
-          "queue_ahead": 9879.56,
+          "queue_ahead": 9846.4,
           "placed_et": "Dec 23 5:17 PM ET"
         },
         {
@@ -169,7 +169,7 @@
           "limit_price": 0.58,
           "tier_pct": 0.01,
           "cost_est": 9.93,
-          "queue_ahead": 8602.0,
+          "queue_ahead": 8552.58,
           "placed_et": "Dec 23 5:17 PM ET"
         }
       ],
@@ -185,7 +185,7 @@
           "limit_price": 0.55,
           "tier_pct": 0.01,
           "cost_est": 9.98,
-          "queue_ahead": 9879.56,
+          "queue_ahead": 9846.4,
           "placed_et": "Dec 23 5:17 PM ET"
         },
         {
@@ -213,7 +213,7 @@
           "limit_price": 0.58,
           "tier_pct": 0.01,
           "cost_est": 9.93,
-          "queue_ahead": 8602.0,
+          "queue_ahead": 8552.58,
           "placed_et": "Dec 23 5:17 PM ET"
         }
       ],
@@ -247,12 +247,16 @@
         {
           "t": "Dec 23 5:52 PM ET",
           "v": 999.41
+        },
+        {
+          "t": "Dec 23 5:59 PM ET",
+          "v": 999.41
         }
       ],
       "openCost": 69.52,
       "openCount": 3,
       "pendingCount": 3,
-      "lastCycle": "Dec 23 05:52:35 PM ET"
+      "lastCycle": "Dec 23 05:59:31 PM ET"
     },
     {
       "key": "v3_weather",
@@ -275,9 +279,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 23 05:52:53 PM ET",
-      "cycle_duration_s": 22.96,
-      "run_gap_s": 221.4,
+      "last_cycle_et": "Dec 23 06:00:31 PM ET",
+      "cycle_duration_s": 63.9,
+      "run_gap_s": 394.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
@@ -313,37 +317,41 @@
         {
           "t": "Dec 23 5:52 PM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 23 6:00 PM ET",
+          "v": 1000.0
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 23 05:52:53 PM ET"
+      "lastCycle": "Dec 23 06:00:31 PM ET"
     },
     {
       "key": "v3_favorites",
       "name": "Favorites V3 (NBA/NCAAB/NFL 60-82c · 1-3%)",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 999.81,
-      "mtm_pnl": -0.19,
+      "equity": 999.77,
+      "mtm_pnl": -0.23,
       "mtm_roi_pct": -0.02,
       "peak_equity": 1000.0,
       "drawdown_pct": 0.02,
-      "cash": 980.61,
+      "cash": 970.82,
       "open_cost": 77.96,
-      "positions_cost": 19.39,
-      "positions_mark_value": 19.2,
+      "positions_cost": 29.18,
+      "positions_mark_value": 28.95,
       "realized": 0.0,
       "wins": 0,
       "losses": 0,
       "win_rate_pct": null,
       "settled": 0,
-      "open_count": 2,
-      "resting_count": 6,
-      "last_cycle_et": "Dec 23 05:52:34 PM ET",
-      "cycle_duration_s": 4.54,
-      "run_gap_s": 231.4,
+      "open_count": 3,
+      "resting_count": 5,
+      "last_cycle_et": "Dec 23 05:59:32 PM ET",
+      "cycle_duration_s": 4.86,
+      "run_gap_s": 413.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [
@@ -392,6 +400,29 @@
           "orig_contracts": null,
           "clv_books_c": null,
           "opened_et": "Dec 23 5:52 PM ET"
+        },
+        {
+          "trade_id": "FV3-0011",
+          "ticker": "KXNCAAMBGAME-26DEC23SJUHALL-SJU",
+          "title": "St. John's wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23sjuhall",
+          "side": "YES",
+          "contracts": 13,
+          "entry_price": 0.75,
+          "tier_pct": 0.01,
+          "cost": 9.79,
+          "mark_bid": 0.75,
+          "peak_bid": 0.75,
+          "mark_value": 9.75,
+          "unrealized": -0.04,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.75,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 23 5:59 PM ET"
         }
       ],
       "resting_orders": [
@@ -406,7 +437,7 @@
           "limit_price": 0.81,
           "tier_pct": 0.01,
           "cost_est": 9.75,
-          "queue_ahead": 29755.42,
+          "queue_ahead": 29684.23,
           "placed_et": "Dec 23 5:08 PM ET"
         },
         {
@@ -420,7 +451,7 @@
           "limit_price": 0.68,
           "tier_pct": 0.01,
           "cost_est": 9.57,
-          "queue_ahead": 30734.78,
+          "queue_ahead": 30707.46,
           "placed_et": "Dec 23 5:08 PM ET"
         },
         {
@@ -434,7 +465,7 @@
           "limit_price": 0.75,
           "tier_pct": 0.01,
           "cost_est": 9.79,
-          "queue_ahead": 21286.63,
+          "queue_ahead": 21090.74,
           "placed_et": "Dec 23 5:08 PM ET"
         },
         {
@@ -448,7 +479,7 @@
           "limit_price": 0.7,
           "tier_pct": 0.01,
           "cost_est": 9.85,
-          "queue_ahead": 19304.34,
+          "queue_ahead": 18782.75,
           "placed_et": "Dec 23 5:08 PM ET"
         },
         {
@@ -462,21 +493,7 @@
           "limit_price": 0.65,
           "tier_pct": 0.01,
           "cost_est": 9.81,
-          "queue_ahead": 63963.58,
-          "placed_et": "Dec 23 5:08 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "ORD-FV3-0008",
-          "ticker": "KXNCAAMBGAME-26DEC23SJUHALL-SJU",
-          "title": "St. John's wins",
-          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23sjuhall",
-          "side": "YES",
-          "contracts": 13,
-          "limit_price": 0.75,
-          "tier_pct": 0.01,
-          "cost_est": 9.79,
-          "queue_ahead": 115.59,
+          "queue_ahead": 63194.27,
           "placed_et": "Dec 23 5:08 PM ET"
         }
       ],
@@ -492,7 +509,7 @@
           "limit_price": 0.81,
           "tier_pct": 0.01,
           "cost_est": 9.75,
-          "queue_ahead": 29755.42,
+          "queue_ahead": 29684.23,
           "placed_et": "Dec 23 5:08 PM ET"
         },
         {
@@ -506,7 +523,7 @@
           "limit_price": 0.68,
           "tier_pct": 0.01,
           "cost_est": 9.57,
-          "queue_ahead": 30734.78,
+          "queue_ahead": 30707.46,
           "placed_et": "Dec 23 5:08 PM ET"
         },
         {
@@ -520,7 +537,7 @@
           "limit_price": 0.75,
           "tier_pct": 0.01,
           "cost_est": 9.79,
-          "queue_ahead": 21286.63,
+          "queue_ahead": 21090.74,
           "placed_et": "Dec 23 5:08 PM ET"
         },
         {
@@ -534,7 +551,7 @@
           "limit_price": 0.7,
           "tier_pct": 0.01,
           "cost_est": 9.85,
-          "queue_ahead": 19304.34,
+          "queue_ahead": 18782.75,
           "placed_et": "Dec 23 5:08 PM ET"
         },
         {
@@ -548,21 +565,7 @@
           "limit_price": 0.65,
           "tier_pct": 0.01,
           "cost_est": 9.81,
-          "queue_ahead": 63963.58,
-          "placed_et": "Dec 23 5:08 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "ORD-FV3-0008",
-          "ticker": "KXNCAAMBGAME-26DEC23SJUHALL-SJU",
-          "title": "St. John's wins",
-          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23sjuhall",
-          "side": "YES",
-          "contracts": 13,
-          "limit_price": 0.75,
-          "tier_pct": 0.01,
-          "cost_est": 9.79,
-          "queue_ahead": 115.59,
+          "queue_ahead": 63194.27,
           "placed_et": "Dec 23 5:08 PM ET"
         }
       ],
@@ -596,12 +599,16 @@
         {
           "t": "Dec 23 5:52 PM ET",
           "v": 999.81
+        },
+        {
+          "t": "Dec 23 5:59 PM ET",
+          "v": 999.77
         }
       ],
       "openCost": 77.96,
-      "openCount": 2,
-      "pendingCount": 6,
-      "lastCycle": "Dec 23 05:52:34 PM ET"
+      "openCount": 3,
+      "pendingCount": 5,
+      "lastCycle": "Dec 23 05:59:32 PM ET"
     },
     {
       "key": "v3_underdog_weather",
@@ -624,9 +631,9 @@
       "settled": 0,
       "open_count": 1,
       "resting_count": 0,
-      "last_cycle_et": "Dec 23 05:52:47 PM ET",
-      "cycle_duration_s": 17.24,
-      "run_gap_s": 229.4,
+      "last_cycle_et": "Dec 23 05:59:38 PM ET",
+      "cycle_duration_s": 10.89,
+      "run_gap_s": 400.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [
@@ -703,12 +710,16 @@
         {
           "t": "Dec 23 5:52 PM ET",
           "v": 997.39
+        },
+        {
+          "t": "Dec 23 5:59 PM ET",
+          "v": 997.39
         }
       ],
       "openCost": 9.99,
       "openCount": 1,
       "pendingCount": 0,
-      "lastCycle": "Dec 23 05:52:47 PM ET"
+      "lastCycle": "Dec 23 05:59:38 PM ET"
     }
   ]
 }
