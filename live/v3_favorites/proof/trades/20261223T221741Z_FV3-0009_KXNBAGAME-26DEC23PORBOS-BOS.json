@@ -1,0 +1,169 @@
+{
+  "contracts": 12,
+  "cost": 9.6336,
+  "extra": {
+    "order": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.89,
+        "limit_c": 80.0,
+        "limit_queue_qty": 23.22,
+        "opp_top3_qty": 631876.79,
+        "opp_top_levels": [
+          [
+            19.0,
+            270953.16
+          ],
+          [
+            18.0,
+            205185.18
+          ],
+          [
+            17.0,
+            155738.45
+          ]
+        ],
+        "opp_within2c_qty": 631876.79,
+        "side": "yes",
+        "side_top3_qty": 36740.72,
+        "side_top_levels": [
+          [
+            80.0,
+            23.22
+          ],
+          [
+            79.0,
+            24457.41
+          ],
+          [
+            78.0,
+            12260.09
+          ]
+        ],
+        "side_within2c_qty": 36740.72
+      },
+      "book_disagreement": 0.0201,
+      "contracts": 12,
+      "cost_est": 9.6336,
+      "entry_edge": 0.0054,
+      "estimate": 0.8082,
+      "game_start_utc": "2026-12-24T00:30:00.000Z",
+      "group_key": "26DEC23PORBOS",
+      "last_volume": 61233.02,
+      "limit_price": 0.8,
+      "order_id": "ORD-FV3-0006",
+      "placed_utc": "2026-12-23T22:08:15+00:00",
+      "queue_ahead": 0.0,
+      "side": "yes",
+      "ticker": "KXNBAGAME-26DEC23PORBOS-BOS",
+      "tier_pct": 0.01,
+      "title": "Boston wins",
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23porbos"
+    }
+  },
+  "fee": 0.0336,
+  "fetched_utc": "2026-12-23T22:17:41+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-26T00:30:00Z",
+    "created_time": "2026-12-19T01:02:08.689004Z",
+    "custom_strike": {
+      "basketball_team": "6dd427f5-fa02-40ef-aa90-cfa73e0c539e"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNBAGAME-26DEC23PORBOS",
+    "exchange_index": 3,
+    "expected_expiration_time": "2026-12-24T03:30:00Z",
+    "expiration_value": "",
+    "last_price_dollars": "0.8100",
+    "latest_expiration_time": "2026-12-26T00:30:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.2000",
+    "no_bid_dollars": "0.1900",
+    "no_sub_title": "Boston",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-24T03:30:00Z",
+    "open_interest_fp": "55001.02",
+    "open_time": "2026-12-19T01:06:41.479169Z",
+    "previous_price_dollars": "0.7800",
+    "previous_yes_ask_dollars": "0.8000",
+    "previous_yes_bid_dollars": "0.7800",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Boston wins the Portland vs Boston Pro Basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the Portland vs Boston game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "status": "active",
+    "strike_type": "structured",
+    "ticker": "KXNBAGAME-26DEC23PORBOS-BOS",
+    "title": "Boston wins",
+    "updated_time": "2026-12-19T01:06:41.802502Z",
+    "volume_24h_fp": "51834.38",
+    "volume_fp": "61233.02",
+    "yes_ask_dollars": "0.8100",
+    "yes_ask_size_fp": "321099.05",
+    "yes_bid_dollars": "0.8000",
+    "yes_bid_size_fp": "23.44",
+    "yes_sub_title": "Boston"
+  },
+  "meta": {
+    "book_count": 5,
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.89,
+      "limit_c": 80.0,
+      "limit_queue_qty": 23.22,
+      "opp_top3_qty": 631876.79,
+      "opp_top_levels": [
+        [
+          19.0,
+          270953.16
+        ],
+        [
+          18.0,
+          205185.18
+        ],
+        [
+          17.0,
+          155738.45
+        ]
+      ],
+      "opp_within2c_qty": 631876.79,
+      "side": "yes",
+      "side_top3_qty": 36740.72,
+      "side_top_levels": [
+        [
+          80.0,
+          23.22
+        ],
+        [
+          79.0,
+          24457.41
+        ],
+        [
+          78.0,
+          12260.09
+        ]
+      ],
+      "side_within2c_qty": 36740.72
+    },
+    "book_disagreement": 0.0201,
+    "entry_edge": 0.0054,
+    "estimate": 0.8082,
+    "fill_trigger": "queue_cleared",
+    "game_start_utc": "2026-12-24T00:30:00.000Z",
+    "group_key": "26DEC23PORBOS",
+    "tier_pct": 0.01
+  },
+  "price": 0.8,
+  "side": "yes"
+}
