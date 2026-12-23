@@ -122,6 +122,23 @@ def _ob_levels(ob, side: str) -> list[tuple[float, float]]:
     return out
 
 
+def queue_ahead_from_orderbook(ob, side: str, limit_price: float) -> float:
+    """Resting contracts on `side` at or above our maker limit (the real FIFO queue ahead).
+
+    Reads Kalshi's `orderbook_fp` (falling back to `orderbook` only if absent) and handles both
+    dollar-string levels (yes_dollars/no_dollars) and cent-int levels (yes/no), via the same
+    parser as summarize_orderbook, so the result equals summarize_orderbook(...)["limit_queue_qty"].
+    """
+    s = str(side or "yes").lower()
+    if s not in ("yes", "no"):
+        s = "yes"
+    try:
+        lim_c = round(float(limit_price) * 100.0, 2)
+    except Exception:  # noqa: BLE001
+        return 0.0
+    return round(sum(q for p_, q in _ob_levels(ob, s) if p_ >= lim_c - 0.05), 2)
+
+
 def summarize_orderbook(ob: dict, side: str, limit_price: float) -> dict:
     """Log-only top-3 order-book depth / imbalance summary (never affects trading decisions).
 

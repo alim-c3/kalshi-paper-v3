@@ -6,10 +6,14 @@ model as v3_weather: 24 US degF + 5 EU degC daily-high series).
 
 Rules
   Entry : maker limit L (= bid+1c if spread>=2c else bid, never crossing the ask).
-          L <= 15c; 15c < L <= 20c only if disagreement (model fair - market ask) >= 8c.
+          5c <= L <= 15c; 15c < L <= 20c only if disagreement (model fair - market ask) >= 8c.
+          (1-4c lottery entries skipped.) Net model edge (fair - L - maker fee) must be >= 0.
+          |model fair - side ask| must be <= 20c (sanity cap on model-vs-market disagreement).
+          YES on a `between`/`less` bracket is blocked once the station's same-day METAR
+          high-so-far (rounded to nearest integer) is above the bracket top.
           Same-day markets, local 9:00 AM - 4:30 PM, >= 60 min to close, OI/vol >= 100,
           spread <= 10c, >= 2 forecast sources, v3_weather adverse-momentum veto (bid-side
-          price fell >= 6c from its 30-min peak). No minimum model edge (Logan specified none).
+          price fell >= 6c from its 30-min peak).
   Size  : 0.5% of equity baseline; 1.0% when net model edge (fair - L - maker fee) >= 6c.
   Caps  : max 2 brackets per city-day (open + resting + already closed brackets, distinct tickers);
           total exposure (positions at cost + resting orders) <= 15% of equity;
@@ -19,10 +23,10 @@ Rules
     rolled_over = bid <= peak_bid - 2c.   (a 1c one-tick wiggle does not count)
     1. Partial: bid >= 2.5 x entry and not yet done -> sell floor(n/2) contracts
        (n = 1: nothing sold, position flagged partial_armed and treated as the remainder).
-    2. Salvage: rolled_over AND bid < entry AND bid >= 8c -> sell all remaining.
-    3. Remainder (= after partial, or armed single contract):
-         trail: bid <= peak_bid - 15c -> sell all remaining;
-         rollover cut: < 2h to close AND bid < peak_bid -> sell all remaining.
+    2. Remainder: held to settlement (early salvage cut and remainder trail/rollover cut removed
+       Dec 23 reset; they bled winners).
+  Log-only: dead_tail_watch.jsonl in the state dir records brackets METAR-dead by >= 2 deg with a
+    live NO ask <= 98c. Never places orders.
   Logs per position: entry price, peak bid, partial-exit price, hold-to-settlement P&L
     (counterfactual: all original contracts held to settlement, net of entry fee), CLV as v3_weather.
 """
@@ -42,7 +46,7 @@ sys.path.insert(0, str(CODE))
 from kalshi_desk.agents.expect import kalshi_fee  # noqa: E402
 from paper import weather_model as wm  # noqa: E402
 from paper.engine import f, iso, market_url, now_utc, ts  # noqa: E402
-from paper.v3_common import maker_limit, queue_ahead_at_limit, run_cli, summarize_orderbook  # noqa: E402
+from paper.v3_common import maker_limit, queue_ahead_from_orderbook, run_cli, summarize_orderbook  # noqa: E402
 from paper.v3_weather import V3_CITIES, V3WeatherDesk, event_date  # noqa: E402
 
 log = logging.getLogger("paper.v3_underdog_weather")
@@ -74,6 +78,66 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
         self.state.setdefault("ud_journal", {})
 
     # ------------------------------------------------------------ helpers
+
+    @staticmethod
+    def _round_half_up(x: float) -> int:
+        return int(math.floor(float(x) + 0.5))
+
+    @staticmethod
+    def _bracket_top(m: dict, unit: str):
+        """Highest settled value (integer degF for US; 0.1 degC for EU) at which YES on a
+        `between`/`less` bracket can still win. None for `greater` or unknown brackets."""
+        st = m.get("strike_type")
+        try:
+            if st == "between" and m.get("cap_strike") is not None:
+                return float(m["cap_strike"])
+            if st == "less" and m.get("cap_strike") is not None:
+                return float(m["cap_strike"]) - (1.0 if unit == "F" else 0.1)
+        except (TypeError, ValueError):
+            return None
+        return None
+
+    def _dead_tail_watch(self, by_series: dict) -> int:
+        """LOG-ONLY: record brackets that are METAR-dead by >= 2 deg while a live NO ask <= 98c exists."""
+        n_logged = 0
+        try:
+            path = self.dir_state / "dead_tail_watch.jsonl"
+            now = now_utc()
+            lines = []
+            for series, markets in by_series.items():
+                meta = V3_CITIES.get(series)
+                if not meta:
+                    continue
+                for m in markets:
+                    tk = m["ticker"]
+                    day = event_date(m.get("event_ticker") or tk)
+                    sig = self.signals.get((series, day)) if day else None
+                    if not sig or sig.get("lead_days") != 0:
+                        continue
+                    hsf = (sig.get("obs") or {}).get("obs_max")
+                    top = self._bracket_top(m, sig["unit"])
+                    if hsf is None or top is None:
+                        continue
+                    r_hsf = self._round_half_up(hsf) if sig["unit"] == "F" else round(float(hsf), 1)
+                    margin = round(r_hsf - top, 2)
+                    if margin < 2.0 - 1e-9:
+                        continue
+                    no_bid, no_ask = self.side_bid_ask(m, "no")
+                    if no_ask <= 0 or no_ask > 0.98 + 1e-9:
+                        continue
+                    lines.append(json.dumps({
+                        "utc": iso(now), "et": now.astimezone(ZoneInfo("America/New_York")).strftime("%b %d %I:%M:%S %p ET"),
+                        "ticker": tk, "strike_type": m.get("strike_type"), "no_ask": no_ask, "no_bid": no_bid,
+                        "hsf": hsf, "rounded_hsf": r_hsf, "bracket_top": top, "margin": margin,
+                        "unit": sig["unit"], "status": m.get("status"), "log_only": True,
+                    }, sort_keys=True))
+            if lines:
+                with path.open("a", encoding="utf-8") as fh:
+                    fh.write("\n".join(lines) + "\n")
+                n_logged = len(lines)
+        except Exception as exc:  # noqa: BLE001
+            log.warning("[v3_underdog_weather] dead-tail watch failed: %s", exc)
+        return n_logged
     def _journal(self) -> dict:
         return self.state.setdefault("ud_journal", {})
 
@@ -210,11 +274,7 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
             return out
         fetched = self.api.get_markets_many(tickers)
         now = now_utc()
-        roll = float(self.u.get("rollover_drop", 0.02))
         mult = float(self.u.get("partial_multiple", 2.5))
-        trail = float(self.u.get("trail_drop", 0.15))
-        salvage_min = float(self.u.get("salvage_min_bid", 0.08))
-        late_h = float(self.u.get("late_cut_hours", 2.0))
         for tk in tickers:
             p = self.state["positions"].get(tk)
             item = fetched.get(tk)
@@ -230,7 +290,6 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
             peak = max(f(p.get("peak_bid"), bid), bid)
             p["peak_bid"] = round(peak, 4)
             n = int(p["contracts"])
-            rolled = bid <= peak - roll + 1e-9
 
             # 1. partial at 2.5x entry
             if not p.get("partial_done") and not p.get("partial_armed") and bid >= mult * entry - 1e-9:
@@ -249,36 +308,24 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
                                                   "trade_id": p.get("trade_id"), "contracts": n,
                                                   "reason": "single_contract_floor_half_zero", "bid": bid})
 
-            # 2. salvage a rolled-over loser while a live bid >= 8c exists
-            if rolled and bid < entry - 1e-9 and bid >= salvage_min - 1e-9:
-                self.sell_position(tk, p, m, bid, "salvage_rollover_bid_ge_8c", is_taker=True)
-                out["salvage_exits"] += 1
-                continue
-
-            # 3. remainder management
-            if p.get("partial_done") or p.get("partial_armed"):
-                if bid <= peak - trail + 1e-9:
-                    self.sell_position(tk, p, m, bid, "trail_15c_from_peak", is_taker=True)
-                    out["trail_exits"] += 1
-                    continue
-                close_dt = ts(m.get("close_time") or m.get("expected_expiration_time"))
-                if close_dt and (close_dt - now).total_seconds() < late_h * 3600 and bid < peak - 1e-9:
-                    self.sell_position(tk, p, m, bid, "rollover_cut_lt_2h", is_taker=True)
-                    out["rollover_cuts"] += 1
-                    continue
+            # 2. remainder is held to settlement (salvage / trail / rollover cut removed)
         self._sync_journal_from_positions()
         return out
 
     # ------------------------------------------------------------ entries
     def scan(self, by_series: dict[str, list[dict]]) -> dict:
-        c = {"scanned": 0, "in_window": 0, "price_eligible": 0, "placed": 0, "vetoed": 0, "cap_blocked": 0}
+        c = {"scanned": 0, "in_window": 0, "price_eligible": 0, "placed": 0, "vetoed": 0, "cap_blocked": 0,
+             "skip_metar_passed": 0, "skip_disagreement": 0, "skip_neg_edge": 0, "dead_tail_logged": 0}
+        c["dead_tail_logged"] = self._dead_tail_watch(by_series)  # log-only, never trades
         if self.no_new_trades:
             return c
         u = self.u
         base_max = float(u.get("max_entry_price", 0.15))
         ext_max = float(u.get("extended_max_entry_price", 0.20))
         ext_dis = float(u.get("extended_min_disagreement", 0.08))
-        min_p = float(u.get("min_entry_price", 0.01))
+        min_p = max(0.05, float(u.get("min_entry_price", 0.05)))  # skip 1-4c lottery noise
+        max_dis_abs = float(u.get("max_abs_disagreement", 0.20))
+        min_net_edge = float(u.get("min_net_edge", 0.0))
         base_tier = float(u.get("base_tier", 0.005))
         strong_tier = float(u.get("strong_tier", 0.010))
         strong_edge = float(u.get("strong_edge", 0.06))
@@ -346,6 +393,20 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
                     fee_mult = f(m.get("fee_multiplier"), 1.0)
                     fee_per = kalshi_fee(L, 10, maker_rate, fee_mult, "centicent") / 10.0
                     edge = round(fair - (L + fee_per), 4)
+                    if side == "yes":
+                        hsf = (sig.get("obs") or {}).get("obs_max")
+                        top = self._bracket_top(m, sig["unit"])
+                        if hsf is not None and top is not None:
+                            r_hsf = self._round_half_up(hsf) if sig["unit"] == "F" else round(float(hsf), 1)
+                            if r_hsf > top + 1e-9:
+                                c["skip_metar_passed"] += 1
+                                continue
+                    if abs(fair - ask) > max_dis_abs + 1e-9:
+                        c["skip_disagreement"] += 1
+                        continue
+                    if edge < min_net_edge - 1e-9:
+                        c["skip_neg_edge"] += 1
+                        continue
                     if ym is not None:
                         adv, _ = self._adverse_momentum(tk, side, ym)
                         if adv:
@@ -377,9 +438,7 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
             q_ahead = 20.0
             try:
                 ob_resp = self.api.get(f"/markets/{tk}/orderbook", {"depth": 10})[0]
-                ob = ob_resp.get("orderbook") or {}  # unchanged queue extraction
-                lvl_key = "yes_dollars" if side == "yes" else "no_dollars"
-                q_ahead = queue_ahead_at_limit(ob.get(lvl_key) or ob.get(side) or [], L)
+                q_ahead = queue_ahead_from_orderbook(ob_resp, side, L)  # orderbook_fp-aware FIFO queue
             except Exception:  # noqa: BLE001
                 pass
 

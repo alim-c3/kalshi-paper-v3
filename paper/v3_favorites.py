@@ -30,7 +30,7 @@ from kalshi_desk.agents.expect import kalshi_fee  # noqa: E402
 from paper.engine import f, iso, market_url, now_utc, ts  # noqa: E402
 from paper.families import game_key  # noqa: E402
 from paper.sportsbooks import SportsbookConsensus  # noqa: E402
-from paper.v3_common import V3Desk, maker_limit, queue_ahead_at_limit, run_cli, summarize_orderbook  # noqa: E402
+from paper.v3_common import V3Desk, maker_limit, queue_ahead_from_orderbook, run_cli, summarize_orderbook  # noqa: E402
 
 log = logging.getLogger("paper.v3_favorites")
 
@@ -292,8 +292,7 @@ class V3FavoritesDesk(V3Desk):
                 q_ahead = 25.0
                 try:
                     ob_resp = self.api.get(f"/markets/{tk}/orderbook", {"depth": 10})[0]
-                    ob = ob_resp.get("orderbook") or {}  # unchanged queue extraction
-                    q_ahead = queue_ahead_at_limit(ob.get("yes_dollars") or ob.get("yes") or [], L)
+                    q_ahead = queue_ahead_from_orderbook(ob_resp, "yes", L)  # orderbook_fp-aware FIFO queue
                 except Exception:  # noqa: BLE001
                     pass
 

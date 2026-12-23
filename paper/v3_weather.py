@@ -35,7 +35,7 @@ sys.path.insert(0, "/workspace/kalshi-desk")
 from kalshi_desk.agents.expect import kalshi_fee  # noqa: E402
 from paper import weather_model as wm  # noqa: E402
 from paper.engine import ET, f, iso, market_url, now_utc, ts  # noqa: E402
-from paper.v3_common import V3Desk, atomic_write_text, maker_limit, queue_ahead_at_limit, run_cli, summarize_orderbook  # noqa: E402
+from paper.v3_common import V3Desk, atomic_write_text, maker_limit, queue_ahead_from_orderbook, run_cli, summarize_orderbook  # noqa: E402
 
 log = logging.getLogger("paper.v3_weather")
 
@@ -502,9 +502,7 @@ class V3WeatherDesk(V3Desk):
             q_ahead = 20.0
             try:
                 ob_resp = self.api.get(f"/markets/{tk}/orderbook", {"depth": 10})[0]
-                ob = ob_resp.get("orderbook") or {}  # unchanged queue extraction
-                lvl_key = "yes_dollars" if side == "yes" else "no_dollars"
-                q_ahead = queue_ahead_at_limit(ob.get(lvl_key) or ob.get(side) or [], L)
+                q_ahead = queue_ahead_from_orderbook(ob_resp, side, L)  # orderbook_fp-aware FIFO queue
             except Exception:  # noqa: BLE001
                 pass
 
