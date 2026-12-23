@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 22, 2026 8:43:05 PM ET",
-  "updated_at_iso": "2026-12-22T20:43:05-05:00",
-  "updated_at_utc": "2026-12-23T01:43:05+00:00",
-  "updatedAt": "2026-12-22T20:43:05-05:00",
-  "updatedAtLabel": "Dec 22, 2026 8:43 PM ET",
+  "updated_at_et": "Dec 22, 2026 9:04:39 PM ET",
+  "updated_at_iso": "2026-12-22T21:04:39-05:00",
+  "updated_at_utc": "2026-12-23T02:04:39+00:00",
+  "updatedAt": "2026-12-22T21:04:39-05:00",
+  "updatedAtLabel": "Dec 22, 2026 9:04 PM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 3000.0,
-    "equity": 3057.26,
-    "mtm_pnl": 57.26,
-    "mtm_roi_pct": 1.91,
+    "equity": 3059.74,
+    "mtm_pnl": 59.74,
+    "mtm_roi_pct": 1.99,
     "cash": 2986.54,
-    "open_cost": 219.39,
+    "open_cost": 228.99,
     "realized": 205.94,
     "open_count": 20,
-    "resting_count": 0,
+    "resting_count": 1,
     "settled": 25,
     "wins": 20,
     "losses": 5,
@@ -25,11 +25,11 @@
     "bots_running": 3,
     "bots_total": 3,
     "startingCapital": 3000.0,
-    "mtmPnl": 57.26,
-    "mtmRoiPct": 1.91,
-    "openCost": 219.39,
+    "mtmPnl": 59.74,
+    "mtmRoiPct": 1.99,
+    "openCost": 228.99,
     "openCount": 20,
-    "pendingCount": 0
+    "pendingCount": 1
   },
   "accounts": [
     {
@@ -43,7 +43,7 @@
       "peak_equity": 1000.0,
       "drawdown_pct": 0.01,
       "cash": 970.81,
-      "open_cost": 29.19,
+      "open_cost": 38.79,
       "positions_cost": 29.19,
       "positions_mark_value": 29.14,
       "realized": 0.0,
@@ -52,10 +52,10 @@
       "win_rate_pct": null,
       "settled": 0,
       "open_count": 3,
-      "resting_count": 0,
-      "last_cycle_et": "Dec 22 08:43:05 PM ET",
-      "cycle_duration_s": 11.37,
-      "run_gap_s": 287.6,
+      "resting_count": 1,
+      "last_cycle_et": "Dec 22 09:04:39 PM ET",
+      "cycle_duration_s": 10.18,
+      "run_gap_s": 1284.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [
@@ -114,8 +114,38 @@
           "opened_et": "Dec 22 8:38 PM ET"
         }
       ],
-      "resting_orders": [],
-      "pending_orders": [],
+      "resting_orders": [
+        {
+          "kind": "entry",
+          "order_id": "ORD-RV3-0009",
+          "ticker": "KXNCAAMBSPREAD-26DEC22ALSTHAW-HAW21",
+          "title": "Hawai'i wins by over 20.5 points",
+          "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec22alsthaw",
+          "side": "YES",
+          "contracts": 17,
+          "limit_price": 0.56,
+          "tier_pct": 0.01,
+          "cost_est": 9.59,
+          "queue_ahead": 0,
+          "placed_et": "Dec 22 9:04 PM ET"
+        }
+      ],
+      "pending_orders": [
+        {
+          "kind": "entry",
+          "order_id": "ORD-RV3-0009",
+          "ticker": "KXNCAAMBSPREAD-26DEC22ALSTHAW-HAW21",
+          "title": "Hawai'i wins by over 20.5 points",
+          "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec22alsthaw",
+          "side": "YES",
+          "contracts": 17,
+          "limit_price": 0.56,
+          "tier_pct": 0.01,
+          "cost_est": 9.59,
+          "queue_ahead": 0,
+          "placed_et": "Dec 22 9:04 PM ET"
+        }
+      ],
       "recent_settled": [],
       "equity_curve": [
         {
@@ -309,12 +339,16 @@
         {
           "t": "Dec 22 8:43 PM ET",
           "v": 999.95
+        },
+        {
+          "t": "Dec 22 9:04 PM ET",
+          "v": 999.95
         }
       ],
-      "openCost": 29.19,
+      "openCost": 38.79,
       "openCount": 3,
-      "pendingCount": 0,
-      "lastCycle": "Dec 22 08:43:05 PM ET"
+      "pendingCount": 1,
+      "lastCycle": "Dec 22 09:04:39 PM ET"
     },
     {
       "key": "v3_weather",
@@ -337,9 +371,9 @@
       "settled": 18,
       "open_count": 13,
       "resting_count": 0,
-      "last_cycle_et": "Dec 22 08:43:03 PM ET",
-      "cycle_duration_s": 8.7,
-      "run_gap_s": 284.6,
+      "last_cycle_et": "Dec 22 09:04:33 PM ET",
+      "cycle_duration_s": 4.26,
+      "run_gap_s": 1286.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [
@@ -1332,27 +1366,31 @@
         {
           "t": "Dec 22 8:43 PM ET",
           "v": 1082.1
+        },
+        {
+          "t": "Dec 22 9:04 PM ET",
+          "v": 1082.1
         }
       ],
       "openCost": 141.47,
       "openCount": 13,
       "pendingCount": 0,
-      "lastCycle": "Dec 22 08:43:03 PM ET"
+      "lastCycle": "Dec 22 09:04:33 PM ET"
     },
     {
       "key": "v3_favorites",
       "name": "Favorites V3 (NBA/NCAAB/NFL 60-82c · 1-3%)",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 975.21,
-      "mtm_pnl": -24.79,
-      "mtm_roi_pct": -2.48,
+      "equity": 977.69,
+      "mtm_pnl": -22.31,
+      "mtm_roi_pct": -2.23,
       "peak_equity": 1000.2,
-      "drawdown_pct": 2.5,
+      "drawdown_pct": 2.25,
       "cash": 933.63,
       "open_cost": 48.73,
       "positions_cost": 48.73,
-      "positions_mark_value": 41.58,
+      "positions_mark_value": 44.06,
       "realized": -17.64,
       "wins": 4,
       "losses": 3,
@@ -1360,9 +1398,9 @@
       "settled": 7,
       "open_count": 4,
       "resting_count": 0,
-      "last_cycle_et": "Dec 22 08:42:59 PM ET",
-      "cycle_duration_s": 4.54,
-      "run_gap_s": 289.6,
+      "last_cycle_et": "Dec 22 09:04:34 PM ET",
+      "cycle_duration_s": 5.59,
+      "run_gap_s": 1290.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 22 12:06 PM ET",
       "open_positions": [
@@ -1376,10 +1414,10 @@
           "entry_price": 0.62,
           "tier_pct": 0.01,
           "cost": 9.99,
-          "mark_bid": 0.63,
+          "mark_bid": 0.51,
           "peak_bid": 0.63,
-          "mark_value": 10.08,
-          "unrealized": 0.09,
+          "mark_value": 8.16,
+          "unrealized": -1.83,
           "clv_kalshi_c": 0.5,
           "clv_books_c": 1.53,
           "opened_et": "Dec 22 2:57 PM ET"
@@ -1394,10 +1432,10 @@
           "entry_price": 0.81,
           "tier_pct": 0.02,
           "cost": 19.5,
-          "mark_bid": 0.57,
+          "mark_bid": 0.68,
           "peak_bid": 0.84,
-          "mark_value": 13.68,
-          "unrealized": -5.82,
+          "mark_value": 16.32,
+          "unrealized": -3.18,
           "clv_kalshi_c": null,
           "clv_books_c": null,
           "opened_et": "Dec 22 12:07 PM ET"
@@ -1430,10 +1468,10 @@
           "entry_price": 0.6,
           "tier_pct": 0.01,
           "cost": 9.67,
-          "mark_bid": 0.51,
-          "peak_bid": 0.6,
-          "mark_value": 8.16,
-          "unrealized": -1.51,
+          "mark_bid": 0.62,
+          "peak_bid": 0.62,
+          "mark_value": 9.92,
+          "unrealized": 0.25,
           "clv_kalshi_c": -0.5,
           "clv_books_c": 0.33,
           "opened_et": "Dec 22 5:27 PM ET"
@@ -1856,12 +1894,16 @@
         {
           "t": "Dec 22 8:42 PM ET",
           "v": 975.21
+        },
+        {
+          "t": "Dec 22 9:04 PM ET",
+          "v": 977.69
         }
       ],
       "openCost": 48.73,
       "openCount": 4,
       "pendingCount": 0,
-      "lastCycle": "Dec 22 08:42:59 PM ET"
+      "lastCycle": "Dec 22 09:04:34 PM ET"
     }
   ]
 }
