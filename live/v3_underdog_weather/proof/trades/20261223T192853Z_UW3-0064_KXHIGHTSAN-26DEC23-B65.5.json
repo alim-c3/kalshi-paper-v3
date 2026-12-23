@@ -1,0 +1,92 @@
+{
+  "contracts": 14,
+  "cost": 0.996,
+  "extra": {
+    "order": {
+      "ask_at_place": 0.1,
+      "contracts": 14,
+      "cost_est": 0.996,
+      "entry_edge": 0.0969,
+      "estimate": 0.168,
+      "group_key": "KXHIGHTSAN|2026-12-23",
+      "last_volume": 856.95,
+      "limit_price": 0.07,
+      "model_disagreement_c": 6.8,
+      "order_id": "ORD-UW3-0060",
+      "placed_utc": "2026-12-23T19:00:40+00:00",
+      "queue_ahead": 0,
+      "side": "yes",
+      "ticker": "KXHIGHTSAN-26DEC23-B65.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 65-66\u00b0 on Dec 23, 2026?",
+      "unit": "F",
+      "url": "https://kalshi.com/markets/kxhightsan/kxhightsan-26dec23"
+    }
+  },
+  "fee": 0.016,
+  "fetched_utc": "2026-12-23T19:28:53+00:00",
+  "market": {
+    "can_close_early": true,
+    "cap_strike": 66,
+    "close_time": "2026-12-24T07:59:00Z",
+    "created_time": "2026-12-22T10:30:58.453888Z",
+    "custom_strike": {
+      "City": "San Diego",
+      "structured_city_id": "db97be17-6f29-4dcb-b669-37595ac90413"
+    },
+    "early_close_condition": "The Last Trading Time will be 11:59 PM local time on December 23, 2026 regardless of any data releases or events occurring. Expiration will occur on the sooner of the first 7:00 or 8:00\nAM ET following the release of the data for December 23, 2026, or one week after December 23, 2026.",
+    "event_ticker": "KXHIGHTSAN-26DEC23",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-24T20:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 65,
+    "last_price_dollars": "0.1000",
+    "latest_expiration_time": "2026-12-30T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.9300",
+    "no_bid_dollars": "0.8800",
+    "no_sub_title": "65\u00b0 to 66\u00b0",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-24T15:00:00Z",
+    "open_interest_fp": "647.93",
+    "open_time": "2026-12-22T15:00:00Z",
+    "previous_price_dollars": "0.1500",
+    "previous_yes_ask_dollars": "0.1600",
+    "previous_yes_bid_dollars": "0.0800",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If the maximum temperature recorded at San Diego (CLISAN) for Dec 23, 2026, is between 65-66\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 300,
+    "status": "active",
+    "strike_type": "between",
+    "ticker": "KXHIGHTSAN-26DEC23-B65.5",
+    "title": "Will the maximum temperature be 65-66\u00b0 on Dec 23, 2026?",
+    "updated_time": "2026-12-22T15:00:01.421377Z",
+    "volume_24h_fp": "752.95",
+    "volume_fp": "856.95",
+    "yes_ask_dollars": "0.1200",
+    "yes_ask_size_fp": "18.00",
+    "yes_bid_dollars": "0.0700",
+    "yes_bid_size_fp": "15.00",
+    "yes_sub_title": "65\u00b0 to 66\u00b0"
+  },
+  "meta": {
+    "entry_edge": 0.0969,
+    "estimate": 0.168,
+    "fill_trigger": "queue_cleared",
+    "group_key": "KXHIGHTSAN|2026-12-23",
+    "tier_pct": 0.01,
+    "unit": "F"
+  },
+  "price": 0.07,
+  "side": "yes"
+}
