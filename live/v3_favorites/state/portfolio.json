@@ -1,6 +1,6 @@
 {
-  "cash": 983.6285,
-  "checksum": "fb6111aa9d37d4cd",
+  "cash": 997.6285,
+  "checksum": "07d13da3587377d9",
   "closed": [
     {
       "book_count": 6,
@@ -425,28 +425,17 @@
       "trade_id": "FV3-0021",
       "unrealized_pnl": 5.8528,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22oklasmu"
-    }
-  ],
-  "cycle_duration_s": 3.76,
-  "cycles": 52,
-  "day": "2026-12-22",
-  "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 22 10:08:12 PM ET",
-  "last_cycle_finished_utc": "2026-12-23T03:08:12+00:00",
-  "last_cycle_started_et": "Dec 22 10:08:08 PM ET",
-  "last_cycle_started_utc": "2026-12-23T03:08:08+00:00",
-  "last_cycle_utc": "2026-12-23T03:08:12+00:00",
-  "open_orders": {},
-  "peak_equity": 1000.1961,
-  "positions": {
-    "KXNCAAMBGAME-26DEC22NDSUCSN-CSN": {
+    },
+    {
       "book_count": 6,
       "book_disagreement": 0.0249,
       "contracts": 14,
       "cost": 9.5734,
+      "early_exit": false,
       "entry_edge": 0.0135,
       "estimate": 0.6973,
       "event_ticker": "KXNCAAMBGAME-26DEC22NDSUCSN",
+      "exit_reason": "settlement",
       "fee": 0.0534,
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-23T03:00:00.000Z",
@@ -456,8 +445,12 @@
       "mark_value": 8.54,
       "min_bid": 0.61,
       "opened_utc": "2026-12-22T17:21:19+00:00",
+      "payout": 14.0,
       "peak_bid": 0.69,
+      "pnl": 4.4266,
       "price": 0.68,
+      "result": "yes",
+      "settled_utc": "2026-12-23T07:41:29+00:00",
       "side": "yes",
       "snapshot_file": "proof/trades/20261222T172119Z_FV3-0008_KXNCAAMBGAME-26DEC22NDSUCSN-CSN.json",
       "snapshot_sha256": "512c104a24e35f851582fd74698ad1c6cd151eaffe87b62ef6cb1a04ef983c4c",
@@ -468,8 +461,20 @@
       "unrealized_pnl": -1.0334,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ndsucsn"
     }
-  },
-  "run_gap_s": 3435.9,
+  ],
+  "cycle_duration_s": 2.86,
+  "cycles": 53,
+  "day": "2026-12-23",
+  "day_start_equity": 992.1685,
+  "last_cycle_finished_et": "Dec 23 02:41:31 AM ET",
+  "last_cycle_finished_utc": "2026-12-23T07:41:31+00:00",
+  "last_cycle_started_et": "Dec 23 02:41:29 AM ET",
+  "last_cycle_started_utc": "2026-12-23T07:41:29+00:00",
+  "last_cycle_utc": "2026-12-23T07:41:31+00:00",
+  "open_orders": {},
+  "peak_equity": 1000.1961,
+  "positions": {},
+  "run_gap_s": 16397.1,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-22T17:06:55+00:00",
   "state_version": 3,
@@ -488,5 +493,5 @@
     "26DEC22OKLASMU",
     "26DEC22UCSBFRES"
   ],
-  "trades_today": 11
+  "trades_today": 0
 }
