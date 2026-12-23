@@ -1,6 +1,6 @@
 {
-  "cash": 952.027,
-  "checksum": "03cec71b2833e97f",
+  "cash": 942.049,
+  "checksum": "a5c78cb9ded1fa40",
   "closed": [
     {
       "book_count": 5,
@@ -159,40 +159,16 @@
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec22wmuusc"
     }
   ],
-  "cycle_duration_s": 6.9,
-  "cycles": 81,
+  "cycle_duration_s": 2.96,
+  "cycles": 82,
   "day": "2026-12-23",
   "day_start_equity": 1000.2235,
-  "last_cycle_finished_et": "Dec 23 04:43:49 PM ET",
-  "last_cycle_finished_utc": "2026-12-23T21:43:49+00:00",
-  "last_cycle_started_et": "Dec 23 04:43:42 PM ET",
-  "last_cycle_started_utc": "2026-12-23T21:43:42+00:00",
-  "last_cycle_utc": "2026-12-23T21:43:49+00:00",
-  "open_orders": {
-    "ORD-RV3-0023": {
-      "book_count": 6,
-      "book_disagreement": 0.0192,
-      "bucket": "college",
-      "contracts": 18,
-      "cost_est": 9.9781,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0163,
-      "estimate": 0.5706,
-      "game_start_utc": "2026-12-24T00:30:00+00:00",
-      "group_key": "26DEC23STANORST",
-      "hrs_to_end": 5.77,
-      "last_volume": 2272.17,
-      "limit_price": 0.55,
-      "order_id": "ORD-RV3-0023",
-      "placed_utc": "2026-12-23T21:43:44+00:00",
-      "queue_ahead": 0,
-      "side": "no",
-      "ticker": "KXNCAAFSPREAD-26DEC23STANORST-STAN2",
-      "tier_pct": 0.01,
-      "title": "Stanford wins by over 1.5 points",
-      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23stanorst"
-    }
-  },
+  "last_cycle_finished_et": "Dec 23 04:45:39 PM ET",
+  "last_cycle_finished_utc": "2026-12-23T21:45:39+00:00",
+  "last_cycle_started_et": "Dec 23 04:45:36 PM ET",
+  "last_cycle_started_utc": "2026-12-23T21:45:36+00:00",
+  "last_cycle_utc": "2026-12-23T21:45:39+00:00",
+  "open_orders": {},
   "peak_equity": 1015.277,
   "positions": {
     "KXNBASPREAD-26DEC23CHAORL-CHA2": {
@@ -225,6 +201,7 @@
       "tier_pct": 0.01,
       "title": "Charlotte wins by over 1.5 points",
       "trade_id": "RV3-0022",
+      "unrealized_pnl": -0.066,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23chaorl"
     },
     "KXNBASPREAD-26DEC23DETATL-DET3": {
@@ -257,7 +234,41 @@
       "tier_pct": 0.01,
       "title": "Detroit wins by over 2.5 points",
       "trade_id": "RV3-0021",
+      "unrealized_pnl": -0.0672,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23detatl"
+    },
+    "KXNCAAFSPREAD-26DEC23STANORST-STAN2": {
+      "book_count": 6,
+      "book_depth": null,
+      "book_disagreement": 0.0192,
+      "bucket": "college",
+      "contracts": 18,
+      "cost": 9.978,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0163,
+      "estimate": 0.5706,
+      "event_ticker": "KXNCAAFSPREAD-26DEC23STANORST",
+      "fee": 0.078,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-24T00:30:00+00:00",
+      "group_key": "26DEC23STANORST",
+      "hrs_to_end": 5.77,
+      "maker": true,
+      "mark_ask": 0.56,
+      "mark_bid": 0.55,
+      "mark_value": 9.9,
+      "min_bid": 0.55,
+      "opened_utc": "2026-12-23T21:45:38+00:00",
+      "peak_bid": 0.55,
+      "price": 0.55,
+      "side": "no",
+      "snapshot_file": "proof/trades/20261223T214538Z_RV3-0024_KXNCAAFSPREAD-26DEC23STANORST-STAN2.json",
+      "snapshot_sha256": "a4f7e966152aa9fdd94bbf9063ea91406aa392553b694e46c6d9fcb5d83c88e5",
+      "ticker": "KXNCAAFSPREAD-26DEC23STANORST-STAN2",
+      "tier_pct": 0.01,
+      "title": "Stanford wins by over 1.5 points",
+      "trade_id": "RV3-0024",
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23stanorst"
     },
     "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA8": {
       "book_count": 6,
@@ -374,9 +385,9 @@
       "group_key": "26DEC23UNMBSU",
       "hrs_to_end": 5.76,
       "maker": true,
-      "mark_ask": 0.91,
-      "mark_bid": 0.9,
-      "mark_value": 14.4,
+      "mark_ask": 0.9,
+      "mark_bid": 0.89,
+      "mark_value": 14.24,
       "min_bid": 0.61,
       "opened_utc": "2026-12-23T17:53:32+00:00",
       "peak_bid": 0.9,
@@ -388,16 +399,16 @@
       "tier_pct": 0.01,
       "title": "Boise St. wins by over 1.5 points",
       "trade_id": "RV3-0012",
-      "unrealized_pnl": 4.414,
+      "unrealized_pnl": 4.254,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23unmbsu"
     }
   },
-  "run_gap_s": 521.6,
+  "run_gap_s": 107.8,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-22T17:06:55+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 23,
+  "trade_seq": 24,
   "traded_games": [
     "26DEC22WMUUSC",
     "26DEC22PACSAC",
@@ -408,7 +419,8 @@
     "26DEC23ORSTSCU",
     "26DEC23SELADAY",
     "26DEC23DETATL",
-    "26DEC23CHAORL"
+    "26DEC23CHAORL",
+    "26DEC23STANORST"
   ],
-  "trades_today": 6
+  "trades_today": 7
 }
