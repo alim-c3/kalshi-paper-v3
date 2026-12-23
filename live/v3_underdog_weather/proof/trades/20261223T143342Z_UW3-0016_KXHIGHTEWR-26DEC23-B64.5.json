@@ -1,0 +1,92 @@
+{
+  "contracts": 61,
+  "cost": 4.9586,
+  "extra": {
+    "order": {
+      "ask_at_place": 0.15,
+      "contracts": 61,
+      "cost_est": 4.9587,
+      "entry_edge": 0.0144,
+      "estimate": 0.0957,
+      "group_key": "KXHIGHTEWR|2026-12-23",
+      "last_volume": 178.0,
+      "limit_price": 0.08,
+      "model_disagreement_c": -5.43,
+      "order_id": "ORD-UW3-0007",
+      "placed_utc": "2026-12-23T14:22:40+00:00",
+      "queue_ahead": 0,
+      "side": "yes",
+      "ticker": "KXHIGHTEWR-26DEC23-B64.5",
+      "tier_pct": 0.005,
+      "title": "Will the maximum temperature be 64-65\u00b0 on Dec 23, 2026?",
+      "unit": "F",
+      "url": "https://kalshi.com/markets/kxhightewr/kxhightewr-26dec23"
+    }
+  },
+  "fee": 0.0786,
+  "fetched_utc": "2026-12-23T14:33:42+00:00",
+  "market": {
+    "can_close_early": true,
+    "cap_strike": 65,
+    "close_time": "2026-12-24T04:59:00Z",
+    "created_time": "2026-12-22T10:30:59.153204Z",
+    "custom_strike": {
+      "City": "Newark",
+      "structured_city_id": "13330c04-02cc-4c7b-b884-975f45bb8c87"
+    },
+    "early_close_condition": "The Last Trading Time will be 11:59 PM local time on December 23, 2026 regardless of any data releases or events occurring. Expiration will occur on the sooner of the first 7:00 or 8:00\nAM ET following the release of the data for December 23, 2026, or one week after December 23, 2026.",
+    "event_ticker": "KXHIGHTEWR-26DEC23",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-24T20:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 64,
+    "last_price_dollars": "0.1600",
+    "latest_expiration_time": "2026-12-30T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.9400",
+    "no_bid_dollars": "0.8600",
+    "no_sub_title": "64\u00b0 to 65\u00b0",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-24T15:00:00Z",
+    "open_interest_fp": "178.00",
+    "open_time": "2026-12-22T15:00:00Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If the maximum temperature recorded at Newark (CLIEWR) for Dec 23, 2026, is between 64-65\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 300,
+    "status": "active",
+    "strike_type": "between",
+    "ticker": "KXHIGHTEWR-26DEC23-B64.5",
+    "title": "Will the maximum temperature be 64-65\u00b0 on Dec 23, 2026?",
+    "updated_time": "2026-12-22T15:00:01.421377Z",
+    "volume_24h_fp": "178.00",
+    "volume_fp": "178.00",
+    "yes_ask_dollars": "0.1400",
+    "yes_ask_size_fp": "7.00",
+    "yes_bid_dollars": "0.0600",
+    "yes_bid_size_fp": "1.00",
+    "yes_sub_title": "64\u00b0 to 65\u00b0"
+  },
+  "meta": {
+    "entry_edge": 0.0144,
+    "estimate": 0.0957,
+    "fill_trigger": "queue_cleared",
+    "group_key": "KXHIGHTEWR|2026-12-23",
+    "tier_pct": 0.005,
+    "unit": "F"
+  },
+  "price": 0.08,
+  "side": "yes"
+}
