@@ -1,41 +1,17 @@
 {
-  "cash": 970.8069,
-  "checksum": "643aa993caa42a96",
+  "cash": 961.2135,
+  "checksum": "104061634ec8479f",
   "closed": [],
-  "cycle_duration_s": 10.18,
-  "cycles": 49,
+  "cycle_duration_s": 10.64,
+  "cycles": 50,
   "day": "2026-12-22",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 22 09:04:39 PM ET",
-  "last_cycle_finished_utc": "2026-12-23T02:04:39+00:00",
-  "last_cycle_started_et": "Dec 22 09:04:29 PM ET",
-  "last_cycle_started_utc": "2026-12-23T02:04:29+00:00",
-  "last_cycle_utc": "2026-12-23T02:04:39+00:00",
-  "open_orders": {
-    "ORD-RV3-0009": {
-      "book_count": 6,
-      "book_disagreement": 0.0178,
-      "bucket": "college",
-      "contracts": 17,
-      "cost_est": 9.5934,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0192,
-      "estimate": 0.5835,
-      "game_start_utc": "2026-12-23T05:00:00+00:00",
-      "group_key": "26DEC22ALSTHAW",
-      "hrs_to_end": 5.91,
-      "last_volume": 298.3,
-      "limit_price": 0.56,
-      "order_id": "ORD-RV3-0009",
-      "placed_utc": "2026-12-23T02:04:29+00:00",
-      "queue_ahead": 0,
-      "side": "yes",
-      "ticker": "KXNCAAMBSPREAD-26DEC22ALSTHAW-HAW21",
-      "tier_pct": 0.01,
-      "title": "Hawai'i wins by over 20.5 points",
-      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec22alsthaw"
-    }
-  },
+  "last_cycle_finished_et": "Dec 22 09:11:01 PM ET",
+  "last_cycle_finished_utc": "2026-12-23T02:11:01+00:00",
+  "last_cycle_started_et": "Dec 22 09:10:50 PM ET",
+  "last_cycle_started_utc": "2026-12-23T02:10:50+00:00",
+  "last_cycle_utc": "2026-12-23T02:11:01+00:00",
+  "open_orders": {},
   "peak_equity": 1000.0,
   "positions": {
     "KXNBASPREAD-26DEC22DALGSW-GSW2": {
@@ -70,6 +46,38 @@
       "trade_id": "RV3-0007",
       "unrealized_pnl": 0.0928,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec22dalgsw"
+    },
+    "KXNCAAMBSPREAD-26DEC22ALSTHAW-HAW21": {
+      "book_count": 6,
+      "book_disagreement": 0.0178,
+      "bucket": "college",
+      "contracts": 17,
+      "cost": 9.5934,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0192,
+      "estimate": 0.5835,
+      "event_ticker": "KXNCAAMBSPREAD-26DEC22ALSTHAW",
+      "fee": 0.0734,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-23T05:00:00+00:00",
+      "group_key": "26DEC22ALSTHAW",
+      "hrs_to_end": 5.91,
+      "maker": true,
+      "mark_ask": 0.57,
+      "mark_bid": 0.56,
+      "mark_value": 9.52,
+      "min_bid": 0.56,
+      "opened_utc": "2026-12-23T02:10:53+00:00",
+      "peak_bid": 0.56,
+      "price": 0.56,
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261223T021053Z_RV3-0010_KXNCAAMBSPREAD-26DEC22ALSTHAW-HAW21.json",
+      "snapshot_sha256": "6451f9d2910c70ce729edf79dd39f9dd6205b0ee7e8c41e29b70f788cb023703",
+      "ticker": "KXNCAAMBSPREAD-26DEC22ALSTHAW-HAW21",
+      "tier_pct": 0.01,
+      "title": "Hawai'i wins by over 20.5 points",
+      "trade_id": "RV3-0010",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec22alsthaw"
     },
     "KXNCAAMBSPREAD-26DEC22PACSAC-SAC2": {
       "book_count": 6,
@@ -138,16 +146,17 @@
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec22wmuusc"
     }
   },
-  "run_gap_s": 1284.3,
+  "run_gap_s": 371.8,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-22T17:06:55+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 9,
+  "trade_seq": 10,
   "traded_games": [
     "26DEC22WMUUSC",
     "26DEC22PACSAC",
-    "26DEC22DALGSW"
+    "26DEC22DALGSW",
+    "26DEC22ALSTHAW"
   ],
-  "trades_today": 3
+  "trades_today": 4
 }
