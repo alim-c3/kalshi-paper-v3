@@ -1,6 +1,6 @@
 {
-  "cash": 1011.2135,
-  "checksum": "20d4e8bcb8621dfe",
+  "cash": 1001.2275,
+  "checksum": "8da3236c2b8df8d8",
   "closed": [
     {
       "book_count": 5,
@@ -159,53 +159,63 @@
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec22wmuusc"
     }
   ],
-  "cycle_duration_s": 9.63,
-  "cycles": 72,
+  "cycle_duration_s": 9.69,
+  "cycles": 73,
   "day": "2026-12-23",
   "day_start_equity": 1000.2235,
-  "last_cycle_finished_et": "Dec 23 12:44:39 PM ET",
-  "last_cycle_finished_utc": "2026-12-23T17:44:39+00:00",
-  "last_cycle_started_et": "Dec 23 12:44:30 PM ET",
-  "last_cycle_started_utc": "2026-12-23T17:44:30+00:00",
-  "last_cycle_utc": "2026-12-23T17:44:39+00:00",
-  "open_orders": {
-    "ORD-RV3-0011": {
+  "last_cycle_finished_et": "Dec 23 12:53:40 PM ET",
+  "last_cycle_finished_utc": "2026-12-23T17:53:40+00:00",
+  "last_cycle_started_et": "Dec 23 12:53:30 PM ET",
+  "last_cycle_started_utc": "2026-12-23T17:53:30+00:00",
+  "last_cycle_utc": "2026-12-23T17:53:40+00:00",
+  "open_orders": {},
+  "peak_equity": 1011.2135,
+  "positions": {
+    "KXNCAAMBSPREAD-26DEC23UNMBSU-BSU2": {
       "book_count": 6,
       "book_disagreement": 0.0301,
       "bucket": "college",
       "contracts": 16,
-      "cost_est": 9.9861,
+      "cost": 9.986,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.038,
       "estimate": 0.6621,
+      "event_ticker": "KXNCAAMBSPREAD-26DEC23UNMBSU",
+      "fee": 0.066,
+      "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-23T20:30:00+00:00",
       "group_key": "26DEC23UNMBSU",
       "hrs_to_end": 5.76,
-      "last_volume": 495.88,
-      "limit_price": 0.62,
-      "order_id": "ORD-RV3-0011",
-      "placed_utc": "2026-12-23T17:44:30+00:00",
-      "queue_ahead": 0,
+      "maker": true,
+      "mark_ask": 0.63,
+      "mark_bid": 0.62,
+      "mark_value": 9.92,
+      "min_bid": 0.62,
+      "opened_utc": "2026-12-23T17:53:32+00:00",
+      "peak_bid": 0.62,
+      "price": 0.62,
       "side": "no",
+      "snapshot_file": "proof/trades/20261223T175332Z_RV3-0012_KXNCAAMBSPREAD-26DEC23UNMBSU-BSU2.json",
+      "snapshot_sha256": "45a7ee1a6aaf73e20fd09349b44851f97842989f016efa9f8c033eff54417126",
       "ticker": "KXNCAAMBSPREAD-26DEC23UNMBSU-BSU2",
       "tier_pct": 0.01,
       "title": "Boise St. wins by over 1.5 points",
+      "trade_id": "RV3-0012",
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23unmbsu"
     }
   },
-  "peak_equity": 1011.2135,
-  "positions": {},
-  "run_gap_s": 2086.3,
+  "run_gap_s": 531.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-22T17:06:55+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 11,
+  "trade_seq": 12,
   "traded_games": [
     "26DEC22WMUUSC",
     "26DEC22PACSAC",
     "26DEC22DALGSW",
-    "26DEC22ALSTHAW"
+    "26DEC22ALSTHAW",
+    "26DEC23UNMBSU"
   ],
-  "trades_today": 0
+  "trades_today": 1
 }
