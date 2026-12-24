@@ -1,16 +1,16 @@
 {
   "cash": 1000.0,
-  "checksum": "6512bba8e0df36cc",
+  "checksum": "c6f7c0e5ff92fab1",
   "closed": [],
-  "cycle_duration_s": 18.76,
-  "cycles": 20,
+  "cycle_duration_s": 22.67,
+  "cycles": 21,
   "day": "2026-12-24",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 24 08:12:00 AM ET",
-  "last_cycle_finished_utc": "2026-12-24T13:12:00+00:00",
-  "last_cycle_started_et": "Dec 24 08:11:42 AM ET",
-  "last_cycle_started_utc": "2026-12-24T13:11:42+00:00",
-  "last_cycle_utc": "2026-12-24T13:12:00+00:00",
+  "last_cycle_finished_et": "Dec 24 08:34:28 AM ET",
+  "last_cycle_finished_utc": "2026-12-24T13:34:28+00:00",
+  "last_cycle_started_et": "Dec 24 08:34:05 AM ET",
+  "last_cycle_started_utc": "2026-12-24T13:34:05+00:00",
+  "last_cycle_utc": "2026-12-24T13:34:28+00:00",
   "open_orders": {
     "C2O-1798117920637-EC24-B62.5": {
       "book_depth": {
@@ -61,12 +61,12 @@
       "full_kelly": 0.250372,
       "group_key": "KXHIGHTBOS|2026-12-24",
       "implied_temp": 63.15,
-      "last_bid": 0.54,
-      "last_volume": 291.36,
+      "last_bid": 0.55,
+      "last_volume": 296.36,
       "limit_price": 0.55,
       "order_id": "C2O-1798117920637-EC24-B62.5",
       "placed_utc": "2026-12-24T13:12:00+00:00",
-      "queue_ahead": 0,
+      "queue_ahead": 0.0,
       "queue_init": 0,
       "side": "no",
       "sigma": 2.34,
@@ -128,8 +128,8 @@
       "full_kelly": 0.122347,
       "group_key": "KXHIGHTBOS|2026-12-24",
       "implied_temp": 63.15,
-      "last_bid": 0.1,
-      "last_volume": 999.36,
+      "last_bid": 0.13,
+      "last_volume": 1021.36,
       "limit_price": 0.11,
       "order_id": "C2O-1798117920680-EC24-B60.5",
       "placed_utc": "2026-12-24T13:12:00+00:00",
@@ -145,11 +145,78 @@
       "title": "Will the maximum temperature be 60-61\u00b0 on Dec 24, 2026?",
       "unit": "F",
       "url": "https://kalshi.com/markets/kxhightbos/kxhightbos-26dec24"
+    },
+    "C2O-1798119268426-EC24-B87.5": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.11,
+        "limit_c": 74.0,
+        "limit_queue_qty": 95.0,
+        "opp_top3_qty": 134.79,
+        "opp_top_levels": [
+          [
+            25.0,
+            56.99
+          ],
+          [
+            24.0,
+            56.8
+          ],
+          [
+            23.0,
+            21.0
+          ]
+        ],
+        "opp_within2c_qty": 134.79,
+        "side": "no",
+        "side_top3_qty": 168.0,
+        "side_top_levels": [
+          [
+            74.0,
+            95.0
+          ],
+          [
+            73.0,
+            11.0
+          ],
+          [
+            72.0,
+            62.0
+          ]
+        ],
+        "side_within2c_qty": 168.0
+      },
+      "contracts": 33,
+      "cost_est": 24.5312,
+      "entry_edge": 0.1115,
+      "estimate": 0.8549,
+      "event_ticker": "KXHIGHMIA-26DEC24",
+      "fee_est": 0.1112,
+      "full_kelly": 0.434427,
+      "group_key": "KXHIGHMIA|2026-12-24",
+      "implied_temp": 85.81,
+      "last_bid": 0.74,
+      "last_volume": 2020.91,
+      "limit_price": 0.74,
+      "order_id": "C2O-1798119268426-EC24-B87.5",
+      "placed_utc": "2026-12-24T13:34:28+00:00",
+      "queue_ahead": 95.0,
+      "queue_init": 95.0,
+      "side": "no",
+      "sigma": 1.67,
+      "sigma_penalty": 1.0,
+      "sleeve": "main",
+      "t_peak_local": 13.5,
+      "ticker": "KXHIGHMIA-26DEC24-B87.5",
+      "tier_pct": 0.025,
+      "title": "Will the maximum temperature be 87-88\u00b0 on Dec 24, 2026?",
+      "unit": "F",
+      "url": "https://kalshi.com/markets/kxhighmia/kxhighmia-26dec24"
     }
   },
   "peak_equity": 1000.0,
   "positions": {},
-  "run_gap_s": 5557.0,
+  "run_gap_s": 1325.9,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:23:49+00:00",
   "state_version": 3,
