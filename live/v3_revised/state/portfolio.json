@@ -1,16 +1,104 @@
 {
-  "cash": 960.3748,
-  "checksum": "0f2ef10656b159c6",
-  "closed": [],
-  "cycle_duration_s": 6.46,
-  "cycles": 11,
+  "cash": 984.2862,
+  "checksum": "ab88ddfba49d09d0",
+  "closed": [
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.511,
+        "limit_c": 62.0,
+        "limit_queue_qty": 11.05,
+        "opp_top3_qty": 13848.94,
+        "opp_top_levels": [
+          [
+            37.0,
+            8431.42
+          ],
+          [
+            36.0,
+            1864.02
+          ],
+          [
+            35.0,
+            3553.5
+          ]
+        ],
+        "opp_within2c_qty": 13848.94,
+        "side": "no",
+        "side_top3_qty": 4480.31,
+        "side_top_levels": [
+          [
+            62.0,
+            11.05
+          ],
+          [
+            61.0,
+            2370.01
+          ],
+          [
+            60.0,
+            2099.25
+          ]
+        ],
+        "side_within2c_qty": 4480.31
+      },
+      "book_disagreement": 0.0098,
+      "bucket": "college",
+      "clv_books_c": 4.08,
+      "clv_books_fair": 0.6608,
+      "clv_kalshi_c": 0.5,
+      "clv_kalshi_mid": 0.625,
+      "clv_locked": true,
+      "clv_mins_to_start": 7.5,
+      "clv_ts_utc": "2026-12-23T22:52:30+00:00",
+      "contracts": 32,
+      "cost": 19.972,
+      "early_exit": true,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0276,
+      "estimate": 0.6517,
+      "event_ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU",
+      "exit_price": 0.76,
+      "exit_reason": "trailing_stop",
+      "fee": 0.132,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-23T23:00:00+00:00",
+      "group_key": "26DEC23ORSTSCU",
+      "hrs_to_end": 3.71,
+      "maker": true,
+      "mark_ask": 0.77,
+      "mark_bid": 0.76,
+      "mark_value": 24.32,
+      "min_bid": 0.62,
+      "opened_utc": "2026-12-23T22:48:35+00:00",
+      "partial_exit": false,
+      "payout": 23.9114,
+      "peak_bid": 0.88,
+      "pnl": 3.9394,
+      "price": 0.62,
+      "result": "early_exit_trailing_stop",
+      "settled_utc": "2026-12-24T00:38:00+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261223T224835Z_RV3-0008_KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2.json",
+      "snapshot_sha256": "a0c8f22c61f23113ec5f4a7757b285fc7e3bc042f8d3eedbae0805e688b10e55",
+      "ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2",
+      "tier_pct": 0.02,
+      "title": "Santa Clara wins by over 1.5 points",
+      "trade_id": "RV3-0008",
+      "unrealized_pnl": 4.348,
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23orstscu"
+    }
+  ],
+  "cycle_duration_s": 11.36,
+  "cycles": 12,
   "day": "2026-12-23",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 23 07:31:13 PM ET",
-  "last_cycle_finished_utc": "2026-12-24T00:31:13+00:00",
-  "last_cycle_started_et": "Dec 23 07:31:06 PM ET",
-  "last_cycle_started_utc": "2026-12-24T00:31:06+00:00",
-  "last_cycle_utc": "2026-12-24T00:31:13+00:00",
+  "last_cycle_finished_et": "Dec 23 07:38:11 PM ET",
+  "last_cycle_finished_utc": "2026-12-24T00:38:11+00:00",
+  "last_cycle_started_et": "Dec 23 07:38:00 PM ET",
+  "last_cycle_started_utc": "2026-12-24T00:38:00+00:00",
+  "last_cycle_utc": "2026-12-24T00:38:11+00:00",
   "open_orders": {
     "ORD-RV3-0002": {
       "book_count": 6,
@@ -64,11 +152,11 @@
       "game_start_utc": "2026-12-24T01:00:00+00:00",
       "group_key": "26DEC23IDHOASU",
       "hrs_to_end": 5.71,
-      "last_volume": 2133.7,
+      "last_volume": 2272.95,
       "limit_price": 0.62,
       "order_id": "ORD-RV3-0002",
       "placed_utc": "2026-12-23T22:17:40+00:00",
-      "queue_ahead": 4580.74,
+      "queue_ahead": 4511.11,
       "side": "yes",
       "ticker": "KXNCAAMBSPREAD-26DEC23IDHOASU-ASU18",
       "tier_pct": 0.01,
@@ -190,11 +278,11 @@
       "game_start_utc": "2026-12-24T02:00:00+00:00",
       "group_key": "26DEC23LIBUNM",
       "hrs_to_end": 4.96,
-      "last_volume": 11716.17,
+      "last_volume": 11940.11,
       "limit_price": 0.62,
       "order_id": "ORD-RV3-0011",
       "placed_utc": "2026-12-24T00:02:17+00:00",
-      "queue_ahead": 10542.49,
+      "queue_ahead": 10430.52,
       "side": "no",
       "ticker": "KXNCAAFSPREAD-26DEC23LIBUNM-UNM3",
       "tier_pct": 0.01,
@@ -246,7 +334,7 @@
       "bucket": "us_pro",
       "contracts": 18,
       "cost_est": 9.9781,
-      "current_edge": 0.0489,
+      "current_edge": 0.0506,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0489,
       "estimate": 0.6032,
@@ -309,7 +397,7 @@
       "bucket": "us_pro",
       "contracts": 16,
       "cost_est": 9.8267,
-      "current_edge": 0.0388,
+      "current_edge": 0.0399,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0388,
       "estimate": 0.653,
@@ -327,62 +415,62 @@
       "title": "Denver wins by over 1.5 points",
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23denlal"
     },
-    "ORD-RV3-0014": {
+    "ORD-RV3-0015": {
       "book_count": 6,
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": 0.091,
+        "imbalance_top3": -0.051,
         "limit_c": 54.0,
-        "limit_queue_qty": 21361.98,
-        "opp_top3_qty": 72751.4,
+        "limit_queue_qty": 20156.02,
+        "opp_top3_qty": 97762.61,
         "opp_top_levels": [
           [
-            45.0,
-            10852.28
-          ],
-          [
             44.0,
-            20023.0
+            35550.61
           ],
           [
             43.0,
-            41876.12
+            51575.0
+          ],
+          [
+            42.0,
+            10637.0
           ]
         ],
-        "opp_within2c_qty": 72751.4,
+        "opp_within2c_qty": 97762.61,
         "side": "no",
-        "side_top3_qty": 87387.78,
+        "side_top3_qty": 88196.29,
         "side_top_levels": [
           [
             54.0,
-            21361.98
+            20156.02
           ],
           [
             53.0,
-            42681.1
+            54147.83
           ],
           [
             52.0,
-            23344.7
+            13892.44
           ]
         ],
-        "side_within2c_qty": 87387.78
+        "side_within2c_qty": 88196.29
       },
       "book_disagreement": 0.0113,
       "bucket": "college",
-      "contracts": 37,
-      "cost_est": 20.141,
+      "contracts": 36,
+      "cost_est": 19.5966,
       "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0302,
-      "estimate": 0.5746,
+      "entry_edge": 0.032,
+      "estimate": 0.5763,
       "game_start_utc": "2026-12-24T00:30:00+00:00",
       "group_key": "26DEC23STANORST",
-      "hrs_to_end": 2.98,
-      "last_volume": 34022.68,
+      "hrs_to_end": 2.86,
+      "last_volume": 34271.69,
       "limit_price": 0.54,
-      "order_id": "ORD-RV3-0014",
-      "placed_utc": "2026-12-24T00:31:10+00:00",
-      "queue_ahead": 21361.98,
+      "order_id": "ORD-RV3-0015",
+      "placed_utc": "2026-12-24T00:38:06+00:00",
+      "queue_ahead": 20156.02,
       "side": "no",
       "ticker": "KXNCAAFSPREAD-26DEC23STANORST-STAN2",
       "tier_pct": 0.02,
@@ -447,9 +535,9 @@
       "group_key": "26DEC23CHAORL",
       "hrs_to_end": 4.71,
       "maker": true,
-      "mark_ask": 0.67,
-      "mark_bid": 0.66,
-      "mark_value": 10.56,
+      "mark_ask": 0.64,
+      "mark_bid": 0.63,
+      "mark_value": 10.08,
       "min_bid": 0.61,
       "opened_utc": "2026-12-23T22:29:26+00:00",
       "peak_bid": 0.66,
@@ -461,7 +549,7 @@
       "tier_pct": 0.01,
       "title": "Charlotte wins by over 1.5 points",
       "trade_id": "RV3-0007",
-      "unrealized_pnl": 0.574,
+      "unrealized_pnl": 0.094,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23chaorl"
     },
     "KXNBASPREAD-26DEC23DETATL-DET3": {
@@ -535,93 +623,14 @@
       "trade_id": "RV3-0009",
       "unrealized_pnl": 1.0528,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23detatl"
-    },
-    "KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.511,
-        "limit_c": 62.0,
-        "limit_queue_qty": 11.05,
-        "opp_top3_qty": 13848.94,
-        "opp_top_levels": [
-          [
-            37.0,
-            8431.42
-          ],
-          [
-            36.0,
-            1864.02
-          ],
-          [
-            35.0,
-            3553.5
-          ]
-        ],
-        "opp_within2c_qty": 13848.94,
-        "side": "no",
-        "side_top3_qty": 4480.31,
-        "side_top_levels": [
-          [
-            62.0,
-            11.05
-          ],
-          [
-            61.0,
-            2370.01
-          ],
-          [
-            60.0,
-            2099.25
-          ]
-        ],
-        "side_within2c_qty": 4480.31
-      },
-      "book_disagreement": 0.0098,
-      "bucket": "college",
-      "clv_books_c": 4.08,
-      "clv_books_fair": 0.6608,
-      "clv_kalshi_c": 0.5,
-      "clv_kalshi_mid": 0.625,
-      "clv_locked": true,
-      "clv_mins_to_start": 7.5,
-      "clv_ts_utc": "2026-12-23T22:52:30+00:00",
-      "contracts": 32,
-      "cost": 19.972,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0276,
-      "estimate": 0.6517,
-      "event_ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU",
-      "fee": 0.132,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2026-12-23T23:00:00+00:00",
-      "group_key": "26DEC23ORSTSCU",
-      "hrs_to_end": 3.71,
-      "maker": true,
-      "mark_ask": 0.88,
-      "mark_bid": 0.87,
-      "mark_value": 27.84,
-      "min_bid": 0.62,
-      "opened_utc": "2026-12-23T22:48:35+00:00",
-      "peak_bid": 0.88,
-      "price": 0.62,
-      "side": "no",
-      "snapshot_file": "proof/trades/20261223T224835Z_RV3-0008_KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2.json",
-      "snapshot_sha256": "a0c8f22c61f23113ec5f4a7757b285fc7e3bc042f8d3eedbae0805e688b10e55",
-      "ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2",
-      "tier_pct": 0.02,
-      "title": "Santa Clara wins by over 1.5 points",
-      "trade_id": "RV3-0008",
-      "unrealized_pnl": 7.868,
-      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23orstscu"
     }
   },
-  "run_gap_s": 1558.6,
+  "run_gap_s": 407.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 14,
+  "trade_seq": 15,
   "traded_games": [
     "26DEC23CHAORL",
     "26DEC23ORSTSCU",

@@ -1,16 +1,16 @@
 {
   "cash": 970.8213,
-  "checksum": "553e91a0d6ce866b",
+  "checksum": "6351d75a36b5e2b3",
   "closed": [],
-  "cycle_duration_s": 2.05,
-  "cycles": 11,
+  "cycle_duration_s": 6.22,
+  "cycles": 12,
   "day": "2026-12-23",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 23 07:31:08 PM ET",
-  "last_cycle_finished_utc": "2026-12-24T00:31:08+00:00",
-  "last_cycle_started_et": "Dec 23 07:31:06 PM ET",
-  "last_cycle_started_utc": "2026-12-24T00:31:06+00:00",
-  "last_cycle_utc": "2026-12-24T00:31:08+00:00",
+  "last_cycle_finished_et": "Dec 23 07:38:06 PM ET",
+  "last_cycle_finished_utc": "2026-12-24T00:38:06+00:00",
+  "last_cycle_started_et": "Dec 23 07:38:00 PM ET",
+  "last_cycle_started_utc": "2026-12-24T00:38:00+00:00",
+  "last_cycle_utc": "2026-12-24T00:38:06+00:00",
   "open_orders": {
     "ORD-FV3-0001": {
       "book_count": 5,
@@ -60,7 +60,7 @@
       "estimate": 0.8256,
       "game_start_utc": "2026-12-24T01:00:00.000Z",
       "group_key": "26DEC23MINMIL",
-      "last_volume": 58023.85,
+      "last_volume": 72007.71,
       "limit_price": 0.81,
       "order_id": "ORD-FV3-0001",
       "placed_utc": "2026-12-23T22:08:15+00:00",
@@ -119,7 +119,7 @@
       "estimate": 0.6973,
       "game_start_utc": "2026-12-24T01:00:00.000Z",
       "group_key": "26DEC23TORMEM",
-      "last_volume": 19288.29,
+      "last_volume": 27906.27,
       "limit_price": 0.68,
       "order_id": "ORD-FV3-0002",
       "placed_utc": "2026-12-23T22:08:15+00:00",
@@ -178,7 +178,7 @@
       "estimate": 0.7131,
       "game_start_utc": "2026-12-24T03:00:00.000Z",
       "group_key": "26DEC23DALSAC",
-      "last_volume": 47835.47,
+      "last_volume": 48490.27,
       "limit_price": 0.7,
       "order_id": "ORD-FV3-0005",
       "placed_utc": "2026-12-23T22:08:15+00:00",
@@ -188,6 +188,65 @@
       "tier_pct": 0.01,
       "title": "Dallas wins",
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23dalsac"
+    },
+    "ORD-FV3-0012": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.76,
+        "limit_c": 62.0,
+        "limit_queue_qty": 23596.71,
+        "opp_top3_qty": 438604.64,
+        "opp_top_levels": [
+          [
+            36.0,
+            188281.8
+          ],
+          [
+            35.0,
+            137946.86
+          ],
+          [
+            34.0,
+            112375.98
+          ]
+        ],
+        "opp_within2c_qty": 438604.64,
+        "side": "yes",
+        "side_top3_qty": 59795.25,
+        "side_top_levels": [
+          [
+            62.0,
+            23596.71
+          ],
+          [
+            61.0,
+            5328.78
+          ],
+          [
+            60.0,
+            30869.76
+          ]
+        ],
+        "side_within2c_qty": 59795.25
+      },
+      "book_disagreement": 0.0186,
+      "contracts": 16,
+      "cost_est": 9.9861,
+      "entry_edge": 0.007,
+      "estimate": 0.6311,
+      "game_start_utc": "2026-12-24T03:30:00.000Z",
+      "group_key": "26DEC23GSWLAC",
+      "last_volume": 244478.19,
+      "limit_price": 0.62,
+      "order_id": "ORD-FV3-0012",
+      "placed_utc": "2026-12-24T00:38:04+00:00",
+      "queue_ahead": 23596.71,
+      "side": "yes",
+      "ticker": "KXNBAGAME-26DEC23GSWLAC-GSW",
+      "tier_pct": 0.01,
+      "title": "Golden State wins",
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23gswlac"
     }
   },
   "peak_equity": 1000.0,
@@ -397,12 +456,12 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23sjuhall"
     }
   },
-  "run_gap_s": 1561.6,
+  "run_gap_s": 412.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_favorites",
-  "trade_seq": 11,
+  "trade_seq": 12,
   "traded_games": [
     "26DEC23PORBOS",
     "26DEC23SASBKN",

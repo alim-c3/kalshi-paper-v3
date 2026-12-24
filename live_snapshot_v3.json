@@ -1,35 +1,35 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 23, 2026 7:31:16 PM ET",
-  "updated_at_iso": "2026-12-23T19:31:16-05:00",
-  "updated_at_utc": "2026-12-24T00:31:16+00:00",
-  "updatedAt": "2026-12-23T19:31:16-05:00",
-  "updatedAtLabel": "Dec 23, 2026 7:31 PM ET",
+  "updated_at_et": "Dec 23, 2026 7:38:20 PM ET",
+  "updated_at_iso": "2026-12-23T19:38:20-05:00",
+  "updated_at_utc": "2026-12-24T00:38:20+00:00",
+  "updatedAt": "2026-12-23T19:38:20-05:00",
+  "updatedAtLabel": "Dec 23, 2026 7:38 PM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 6000.0,
-    "equity": 6075.39,
-    "mtm_pnl": 75.39,
-    "mtm_roi_pct": 1.26,
-    "cash": 5957.84,
-    "open_cost": 472.44,
-    "realized": 31.65,
-    "open_count": 7,
-    "resting_count": 22,
-    "settled": 1,
-    "wins": 1,
+    "equity": 6070.17,
+    "mtm_pnl": 70.17,
+    "mtm_roi_pct": 1.17,
+    "cash": 5981.76,
+    "open_cost": 461.9,
+    "realized": 35.59,
+    "open_count": 6,
+    "resting_count": 23,
+    "settled": 2,
+    "wins": 2,
     "losses": 0,
     "win_rate_pct": 100.0,
     "bots_running": 6,
     "bots_total": 6,
     "startingCapital": 6000.0,
-    "mtmPnl": 75.39,
-    "mtmRoiPct": 1.26,
-    "openCost": 472.44,
-    "openCount": 7,
-    "pendingCount": 22
+    "mtmPnl": 70.17,
+    "mtmRoiPct": 1.17,
+    "openCost": 461.9,
+    "openCount": 6,
+    "pendingCount": 23
   },
   "accounts": [
     {
@@ -37,25 +37,25 @@
       "name": "Revised V3 (Spreads 55-64c · 1-3%)",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1009.49,
-      "mtm_pnl": 9.49,
-      "mtm_roi_pct": 0.95,
+      "equity": 1005.09,
+      "mtm_pnl": 5.09,
+      "mtm_roi_pct": 0.51,
       "peak_equity": 1009.49,
-      "drawdown_pct": 0.0,
-      "cash": 960.37,
-      "open_cost": 109.48,
-      "positions_cost": 39.63,
-      "positions_mark_value": 49.12,
-      "realized": 0.0,
-      "wins": 0,
+      "drawdown_pct": 0.44,
+      "cash": 984.29,
+      "open_cost": 88.96,
+      "positions_cost": 19.65,
+      "positions_mark_value": 20.8,
+      "realized": 3.94,
+      "wins": 1,
       "losses": 0,
-      "win_rate_pct": null,
-      "settled": 0,
-      "open_count": 3,
+      "win_rate_pct": 100.0,
+      "settled": 1,
+      "open_count": 2,
       "resting_count": 6,
-      "last_cycle_et": "Dec 23 07:31:13 PM ET",
-      "cycle_duration_s": 6.46,
-      "run_gap_s": 1558.6,
+      "last_cycle_et": "Dec 23 07:38:11 PM ET",
+      "cycle_duration_s": 11.36,
+      "run_gap_s": 407.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [
@@ -69,10 +69,10 @@
           "entry_price": 0.62,
           "tier_pct": 0.01,
           "cost": 9.99,
-          "mark_bid": 0.66,
+          "mark_bid": 0.63,
           "peak_bid": 0.66,
-          "mark_value": 10.56,
-          "unrealized": 0.57,
+          "mark_value": 10.08,
+          "unrealized": 0.09,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.62,
           "partial_exit_price": null,
@@ -104,29 +104,6 @@
           "orig_contracts": null,
           "clv_books_c": null,
           "opened_et": "Dec 23 5:52 PM ET"
-        },
-        {
-          "trade_id": "RV3-0008",
-          "ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2",
-          "title": "Santa Clara wins by over 1.5 points",
-          "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23orstscu",
-          "side": "NO",
-          "contracts": 32,
-          "entry_price": 0.62,
-          "tier_pct": 0.02,
-          "cost": 19.97,
-          "mark_bid": 0.87,
-          "peak_bid": 0.88,
-          "mark_value": 27.84,
-          "unrealized": 7.87,
-          "clv_kalshi_c": 0.5,
-          "entry_price_logged": 0.62,
-          "partial_exit_price": null,
-          "partial_exit_contracts": null,
-          "hold_to_settlement_pnl": null,
-          "orig_contracts": null,
-          "clv_books_c": 4.08,
-          "opened_et": "Dec 23 5:48 PM ET"
         }
       ],
       "resting_orders": [
@@ -141,7 +118,7 @@
           "limit_price": 0.62,
           "tier_pct": 0.01,
           "cost_est": 9.99,
-          "queue_ahead": 4580.74,
+          "queue_ahead": 4511.11,
           "placed_et": "Dec 23 5:17 PM ET"
         },
         {
@@ -169,7 +146,7 @@
           "limit_price": 0.62,
           "tier_pct": 0.01,
           "cost_est": 9.99,
-          "queue_ahead": 10542.49,
+          "queue_ahead": 10430.52,
           "placed_et": "Dec 23 7:02 PM ET"
         },
         {
@@ -202,17 +179,17 @@
         },
         {
           "kind": "entry",
-          "order_id": "ORD-RV3-0014",
+          "order_id": "ORD-RV3-0015",
           "ticker": "KXNCAAFSPREAD-26DEC23STANORST-STAN2",
           "title": "Stanford wins by over 1.5 points",
           "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23stanorst",
           "side": "NO",
-          "contracts": 37,
+          "contracts": 36,
           "limit_price": 0.54,
           "tier_pct": 0.02,
-          "cost_est": 20.14,
-          "queue_ahead": 21361.98,
-          "placed_et": "Dec 23 7:31 PM ET"
+          "cost_est": 19.6,
+          "queue_ahead": 20156.02,
+          "placed_et": "Dec 23 7:38 PM ET"
         }
       ],
       "pending_orders": [
@@ -227,7 +204,7 @@
           "limit_price": 0.62,
           "tier_pct": 0.01,
           "cost_est": 9.99,
-          "queue_ahead": 4580.74,
+          "queue_ahead": 4511.11,
           "placed_et": "Dec 23 5:17 PM ET"
         },
         {
@@ -255,7 +232,7 @@
           "limit_price": 0.62,
           "tier_pct": 0.01,
           "cost_est": 9.99,
-          "queue_ahead": 10542.49,
+          "queue_ahead": 10430.52,
           "placed_et": "Dec 23 7:02 PM ET"
         },
         {
@@ -288,20 +265,52 @@
         },
         {
           "kind": "entry",
-          "order_id": "ORD-RV3-0014",
+          "order_id": "ORD-RV3-0015",
           "ticker": "KXNCAAFSPREAD-26DEC23STANORST-STAN2",
           "title": "Stanford wins by over 1.5 points",
           "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23stanorst",
           "side": "NO",
-          "contracts": 37,
+          "contracts": 36,
           "limit_price": 0.54,
           "tier_pct": 0.02,
-          "cost_est": 20.14,
-          "queue_ahead": 21361.98,
-          "placed_et": "Dec 23 7:31 PM ET"
+          "cost_est": 19.6,
+          "queue_ahead": 20156.02,
+          "placed_et": "Dec 23 7:38 PM ET"
         }
       ],
-      "recent_settled": [],
+      "recent_settled": [
+        {
+          "clv_books_c": 4.08,
+          "clv_kalshi_c": 0.5,
+          "clv_ts_utc": "2026-12-23T22:52:30+00:00",
+          "contracts": 32,
+          "cost_or_payout": 23.9114,
+          "eastern": "2026-12-23T19:38:00-05:00",
+          "entry_cost": 19.972,
+          "entry_price": 0.62,
+          "exit_reason": "trailing_stop",
+          "fee": 0.4086,
+          "group_key": "26DEC23ORSTSCU",
+          "min_bid": 0.62,
+          "partial_exit": false,
+          "peak_bid": 0.88,
+          "pnl": 3.9394,
+          "price": 0.76,
+          "side": "no",
+          "snapshot_file": "proof/exits/20261224T003800Z_RV3-0008_trailing_stop.json",
+          "snapshot_sha256": "ce81995ebb8e652098b229f092b49900e07c310bd462d2e736b790abc887344f",
+          "ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2",
+          "tier_pct": 0.02,
+          "title": "Santa Clara wins by over 1.5 points",
+          "trade_id": "RV3-0008",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23orstscu",
+          "utc": "2026-12-24T00:38:00+00:00",
+          "entry_utc": "2026-12-23T22:48:35+00:00",
+          "entry_eastern": "2026-12-23T17:48:35-05:00",
+          "entry_et": "Dec 23 5:48 PM ET"
+        }
+      ],
       "underdog_journal": [],
       "equity_curve": [
         {
@@ -347,12 +356,16 @@
         {
           "t": "Dec 23 7:31 PM ET",
           "v": 1009.49
+        },
+        {
+          "t": "Dec 23 7:38 PM ET",
+          "v": 1005.09
         }
       ],
-      "openCost": 109.48,
-      "openCount": 3,
+      "openCost": 88.96,
+      "openCount": 2,
       "pendingCount": 6,
-      "lastCycle": "Dec 23 07:31:13 PM ET"
+      "lastCycle": "Dec 23 07:38:11 PM ET"
     },
     {
       "key": "v3_weather",
@@ -375,9 +388,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 23 07:31:11 PM ET",
-      "cycle_duration_s": 5.26,
-      "run_gap_s": 1541.6,
+      "last_cycle_et": "Dec 23 07:38:20 PM ET",
+      "cycle_duration_s": 20.51,
+      "run_gap_s": 409.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
@@ -429,12 +442,16 @@
         {
           "t": "Dec 23 7:31 PM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:38 PM ET",
+          "v": 1000.0
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 23 07:31:11 PM ET"
+      "lastCycle": "Dec 23 07:38:20 PM ET"
     },
     {
       "key": "v3_favorites",
@@ -447,7 +464,7 @@
       "peak_equity": 1000.0,
       "drawdown_pct": 0.01,
       "cash": 970.82,
-      "open_cost": 58.36,
+      "open_cost": 68.34,
       "positions_cost": 29.18,
       "positions_mark_value": 29.07,
       "realized": 0.0,
@@ -456,10 +473,10 @@
       "win_rate_pct": null,
       "settled": 0,
       "open_count": 3,
-      "resting_count": 3,
-      "last_cycle_et": "Dec 23 07:31:08 PM ET",
-      "cycle_duration_s": 2.05,
-      "run_gap_s": 1561.6,
+      "resting_count": 4,
+      "last_cycle_et": "Dec 23 07:38:06 PM ET",
+      "cycle_duration_s": 6.22,
+      "run_gap_s": 412.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [
@@ -575,6 +592,20 @@
           "cost_est": 9.85,
           "queue_ahead": 18782.75,
           "placed_et": "Dec 23 5:08 PM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0012",
+          "ticker": "KXNBAGAME-26DEC23GSWLAC-GSW",
+          "title": "Golden State wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23gswlac",
+          "side": "YES",
+          "contracts": 16,
+          "limit_price": 0.62,
+          "tier_pct": 0.01,
+          "cost_est": 9.99,
+          "queue_ahead": 23596.71,
+          "placed_et": "Dec 23 7:38 PM ET"
         }
       ],
       "pending_orders": [
@@ -619,6 +650,20 @@
           "cost_est": 9.85,
           "queue_ahead": 18782.75,
           "placed_et": "Dec 23 5:08 PM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0012",
+          "ticker": "KXNBAGAME-26DEC23GSWLAC-GSW",
+          "title": "Golden State wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23gswlac",
+          "side": "YES",
+          "contracts": 16,
+          "limit_price": 0.62,
+          "tier_pct": 0.01,
+          "cost_est": 9.99,
+          "queue_ahead": 23596.71,
+          "placed_et": "Dec 23 7:38 PM ET"
         }
       ],
       "recent_settled": [],
@@ -667,27 +712,31 @@
         {
           "t": "Dec 23 7:31 PM ET",
           "v": 999.89
+        },
+        {
+          "t": "Dec 23 7:38 PM ET",
+          "v": 999.89
         }
       ],
-      "openCost": 58.36,
+      "openCost": 68.34,
       "openCount": 3,
-      "pendingCount": 3,
-      "lastCycle": "Dec 23 07:31:08 PM ET"
+      "pendingCount": 4,
+      "lastCycle": "Dec 23 07:38:06 PM ET"
     },
     {
       "key": "v3_underdog_weather",
       "name": "Underdog Weather (brackets <=15c, <=20c if disagreement >=8c · 0.5-1%)",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1066.01,
-      "mtm_pnl": 66.01,
-      "mtm_roi_pct": 6.6,
+      "equity": 1065.19,
+      "mtm_pnl": 65.19,
+      "mtm_roi_pct": 6.52,
       "peak_equity": 1066.01,
-      "drawdown_pct": 0.0,
+      "drawdown_pct": 0.08,
       "cash": 1026.65,
       "open_cost": 5.0,
       "positions_cost": 5.0,
-      "positions_mark_value": 39.36,
+      "positions_mark_value": 38.54,
       "realized": 31.65,
       "wins": 1,
       "losses": 0,
@@ -695,9 +744,9 @@
       "settled": 1,
       "open_count": 1,
       "resting_count": 0,
-      "last_cycle_et": "Dec 23 07:31:12 PM ET",
-      "cycle_duration_s": 5.53,
-      "run_gap_s": 1549.6,
+      "last_cycle_et": "Dec 23 07:38:16 PM ET",
+      "cycle_duration_s": 16.48,
+      "run_gap_s": 408.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [
@@ -711,10 +760,10 @@
           "entry_price": 0.12,
           "tier_pct": 0.01,
           "cost": 5.0,
-          "mark_bid": 0.96,
+          "mark_bid": 0.94,
           "peak_bid": 0.96,
-          "mark_value": 39.36,
-          "unrealized": 34.36,
+          "mark_value": 38.54,
+          "unrealized": 33.54,
           "clv_kalshi_c": -0.5,
           "entry_price_logged": 0.12,
           "partial_exit_price": 0.9,
@@ -827,12 +876,16 @@
         {
           "t": "Dec 23 7:31 PM ET",
           "v": 1066.01
+        },
+        {
+          "t": "Dec 23 7:38 PM ET",
+          "v": 1065.19
         }
       ],
       "openCost": 5.0,
       "openCount": 1,
       "pendingCount": 0,
-      "lastCycle": "Dec 23 07:31:12 PM ET"
+      "lastCycle": "Dec 23 07:38:16 PM ET"
     },
     {
       "key": "computer_one",
@@ -855,9 +908,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 13,
-      "last_cycle_et": "Dec 23 07:31:13 PM ET",
-      "cycle_duration_s": 6.9,
-      "run_gap_s": 1556.6,
+      "last_cycle_et": "Dec 23 07:38:07 PM ET",
+      "cycle_duration_s": 7.58,
+      "run_gap_s": 407.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [],
@@ -1259,12 +1312,16 @@
         {
           "t": "Dec 23 7:31 PM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:38 PM ET",
+          "v": 1000.0
         }
       ],
       "openCost": 299.6,
       "openCount": 0,
       "pendingCount": 13,
-      "lastCycle": "Dec 23 07:31:13 PM ET"
+      "lastCycle": "Dec 23 07:38:07 PM ET"
     },
     {
       "key": "computer_two",
@@ -1287,9 +1344,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 23 07:31:16 PM ET",
-      "cycle_duration_s": 9.94,
-      "run_gap_s": 1513.6,
+      "last_cycle_et": "Dec 23 07:38:09 PM ET",
+      "cycle_duration_s": 9.22,
+      "run_gap_s": 404.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [],
@@ -1321,12 +1378,16 @@
         {
           "t": "Dec 23 7:31 PM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:38 PM ET",
+          "v": 1000.0
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 23 07:31:16 PM ET"
+      "lastCycle": "Dec 23 07:38:09 PM ET"
     }
   ]
 }
