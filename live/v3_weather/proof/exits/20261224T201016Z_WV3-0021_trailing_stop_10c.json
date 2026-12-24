@@ -1,0 +1,134 @@
+{
+  "contracts": 26,
+  "exit_reason": "trailing_stop_10c",
+  "fee": 0.3588,
+  "fetched_utc": "2026-12-24T20:10:16+00:00",
+  "is_taker": true,
+  "market": {
+    "can_close_early": true,
+    "cap_strike": 58,
+    "close_time": "2026-12-25T06:59:00Z",
+    "created_time": "2026-12-23T10:31:30.228637Z",
+    "custom_strike": {
+      "City": "Phoenix",
+      "structured_city_id": "f949c437-0250-4c0a-b74a-4f0f2c910626"
+    },
+    "early_close_condition": "The Last Trading Time will be 11:59 PM local time on December 24, 2026 regardless of any data releases or events occurring. Expiration will occur on the sooner of the first 7:00 or 8:00\nAM ET following the release of the data for December 24, 2026, or one week after December 24, 2026.",
+    "event_ticker": "KXHIGHTPHX-26DEC24",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-25T20:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 57,
+    "last_price_dollars": "0.5200",
+    "latest_expiration_time": "2026-12-31T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.4800",
+    "no_bid_dollars": "0.2700",
+    "no_sub_title": "57\u00b0 to 58\u00b0",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-25T15:00:00Z",
+    "open_interest_fp": "1175.20",
+    "open_time": "2026-12-23T15:00:00Z",
+    "previous_price_dollars": "0.3800",
+    "previous_yes_ask_dollars": "0.3700",
+    "previous_yes_bid_dollars": "0.3200",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If the maximum temperature recorded at Phoenix (CLIPHX) for Dec 24, 2026, is between 57-58\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 300,
+    "status": "active",
+    "strike_type": "between",
+    "ticker": "KXHIGHTPHX-26DEC24-B57.5",
+    "title": "Will the maximum temperature be 57-58\u00b0 on Dec 24, 2026?",
+    "updated_time": "2026-12-23T15:00:01.420866Z",
+    "volume_24h_fp": "2611.00",
+    "volume_fp": "2760.89",
+    "yes_ask_dollars": "0.7300",
+    "yes_ask_size_fp": "6.00",
+    "yes_bid_dollars": "0.5200",
+    "yes_bid_size_fp": "2.00",
+    "yes_sub_title": "57\u00b0 to 58\u00b0"
+  },
+  "pnl": -3.0649,
+  "position": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.306,
+      "limit_c": 37.0,
+      "limit_queue_qty": 7.0,
+      "opp_top3_qty": 64.0,
+      "opp_top_levels": [
+        [
+          62.0,
+          24.0
+        ],
+        [
+          61.0,
+          20.0
+        ],
+        [
+          60.0,
+          20.0
+        ]
+      ],
+      "opp_within2c_qty": 64.0,
+      "side": "no",
+      "side_top3_qty": 120.34,
+      "side_top_levels": [
+        [
+          37.0,
+          7.0
+        ],
+        [
+          36.0,
+          105.34
+        ],
+        [
+          35.0,
+          8.0
+        ]
+      ],
+      "side_within2c_qty": 120.34
+    },
+    "clv_kalshi_c": 0.5,
+    "clv_kalshi_mid": 0.375,
+    "clv_ref": "early_exit_mid",
+    "clv_ts_utc": "2026-12-24T20:10:16+00:00",
+    "contracts": 26,
+    "cost": 9.7261,
+    "entry_edge": 0.1655,
+    "estimate": 0.5396,
+    "event_ticker": "KXHIGHTPHX-26DEC24",
+    "fee": 0.1061,
+    "fill_trigger": "queue_cleared",
+    "group_key": "KXHIGHTPHX|2026-12-24",
+    "mark_ask": 0.48,
+    "mark_bid": 0.27,
+    "mark_value": 7.02,
+    "min_bid": 0.27,
+    "opened_utc": "2026-12-24T17:29:14+00:00",
+    "peak_bid": 0.5,
+    "price": 0.37,
+    "side": "no",
+    "snapshot_file": "proof/trades/20261224T172914Z_WV3-0021_KXHIGHTPHX-26DEC24-B57.5.json",
+    "snapshot_sha256": "e55032b830f303b755360bfc398fd29b5371cd122fb889761fe7c00e44c1f6da",
+    "ticker": "KXHIGHTPHX-26DEC24-B57.5",
+    "tier_pct": 0.01,
+    "title": "Will the maximum temperature be 57-58\u00b0 on Dec 24, 2026?",
+    "trade_id": "WV3-0021",
+    "unit": "F",
+    "unrealized_pnl": -2.7061,
+    "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-26dec24"
+  },
+  "proceeds": 6.6612,
+  "sell_price": 0.27
+}
