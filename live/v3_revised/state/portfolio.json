@@ -1,6 +1,6 @@
 {
-  "cash": 990.4369,
-  "checksum": "c1b3cd4c7c1d2743",
+  "cash": 980.6102,
+  "checksum": "f05168dde9d9f067",
   "closed": [
     {
       "book_count": 6,
@@ -250,80 +250,19 @@
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23chaorl"
     }
   ],
-  "cycle_duration_s": 11.75,
-  "cycles": 18,
+  "cycle_duration_s": 4.53,
+  "cycles": 19,
   "day": "2026-12-23",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 23 08:54:10 PM ET",
-  "last_cycle_finished_utc": "2026-12-24T01:54:10+00:00",
-  "last_cycle_started_et": "Dec 23 08:53:58 PM ET",
-  "last_cycle_started_utc": "2026-12-24T01:53:58+00:00",
-  "last_cycle_utc": "2026-12-24T01:54:10+00:00",
-  "open_orders": {
-    "ORD-RV3-0012": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.172,
-        "limit_c": 55.0,
-        "limit_queue_qty": 22602.26,
-        "opp_top3_qty": 49325.98,
-        "opp_top_levels": [
-          [
-            44.0,
-            2182.0
-          ],
-          [
-            43.0,
-            12140.38
-          ],
-          [
-            42.0,
-            35003.6
-          ]
-        ],
-        "opp_within2c_qty": 49325.98,
-        "side": "no",
-        "side_top3_qty": 69752.44,
-        "side_top_levels": [
-          [
-            55.0,
-            22602.26
-          ],
-          [
-            54.0,
-            24393.35
-          ],
-          [
-            53.0,
-            22756.83
-          ]
-        ],
-        "side_within2c_qty": 69752.44
-      },
-      "book_disagreement": 0.0165,
-      "bucket": "us_pro",
-      "contracts": 18,
-      "cost_est": 9.9781,
-      "current_edge": 0.059,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0489,
-      "estimate": 0.6032,
-      "game_start_utc": "2026-12-24T02:00:00+00:00",
-      "group_key": "26DEC23INDPHX",
-      "hrs_to_end": 4.96,
-      "last_volume": 4485.88,
-      "limit_price": 0.55,
-      "order_id": "ORD-RV3-0012",
-      "placed_utc": "2026-12-24T00:02:17+00:00",
-      "queue_ahead": 22593.79,
-      "side": "no",
-      "ticker": "KXNBASPREAD-26DEC23INDPHX-IND2",
-      "tier_pct": 0.01,
-      "title": "Indiana wins by over 1.5 points",
-      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23indphx"
-    },
-    "ORD-RV3-0013": {
+  "last_cycle_finished_et": "Dec 23 09:12:07 PM ET",
+  "last_cycle_finished_utc": "2026-12-24T02:12:07+00:00",
+  "last_cycle_started_et": "Dec 23 09:12:02 PM ET",
+  "last_cycle_started_utc": "2026-12-24T02:12:02+00:00",
+  "last_cycle_utc": "2026-12-24T02:12:07+00:00",
+  "open_orders": {},
+  "peak_equity": 1009.4948,
+  "positions": {
+    "KXNBASPREAD-26DEC23DENLAL-DEN2": {
       "book_count": 5,
       "book_depth": {
         "book_seen": true,
@@ -367,28 +306,33 @@
       "book_disagreement": 0.031,
       "bucket": "us_pro",
       "contracts": 16,
-      "cost_est": 9.8267,
-      "current_edge": 0.0388,
+      "cost": 9.8267,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0388,
       "estimate": 0.653,
+      "event_ticker": "KXNBASPREAD-26DEC23DENLAL",
+      "fee": 0.0667,
+      "fill_trigger": "ask_crossed",
       "game_start_utc": "2026-12-24T03:00:00+00:00",
       "group_key": "26DEC23DENLAL",
       "hrs_to_end": 5.96,
-      "last_volume": 532.34,
-      "limit_price": 0.61,
-      "order_id": "ORD-RV3-0013",
-      "placed_utc": "2026-12-24T00:02:17+00:00",
-      "queue_ahead": 3147.72,
+      "maker": true,
+      "mark_ask": 0.61,
+      "mark_bid": 0.6,
+      "mark_value": 9.6,
+      "min_bid": 0.6,
+      "opened_utc": "2026-12-24T02:12:05+00:00",
+      "peak_bid": 0.61,
+      "price": 0.61,
       "side": "no",
+      "snapshot_file": "proof/trades/20261224T021205Z_RV3-0018_KXNBASPREAD-26DEC23DENLAL-DEN2.json",
+      "snapshot_sha256": "31835bc91c09c695dabbd0c8be960972266ca72837ad89d47348d35dec8b8000",
       "ticker": "KXNBASPREAD-26DEC23DENLAL-DEN2",
       "tier_pct": 0.01,
       "title": "Denver wins by over 1.5 points",
+      "trade_id": "RV3-0018",
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23denlal"
-    }
-  },
-  "peak_equity": 1009.4948,
-  "positions": {
+    },
     "KXNCAAFSPREAD-26DEC23LIBUNM-UNM3": {
       "book_count": 6,
       "book_depth": {
@@ -451,10 +395,10 @@
       "group_key": "26DEC23LIBUNM",
       "hrs_to_end": 4.96,
       "maker": true,
-      "mark_ask": 0.59,
-      "mark_bid": 0.58,
-      "mark_value": 9.28,
-      "min_bid": 0.58,
+      "mark_ask": 0.54,
+      "mark_bid": 0.53,
+      "mark_value": 8.48,
+      "min_bid": 0.53,
       "opened_utc": "2026-12-24T01:33:55+00:00",
       "peak_bid": 0.62,
       "price": 0.62,
@@ -465,21 +409,22 @@
       "tier_pct": 0.01,
       "title": "New Mexico wins by over 2.5 points",
       "trade_id": "RV3-0017",
-      "unrealized_pnl": -0.706,
+      "unrealized_pnl": -1.506,
       "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23libunm"
     }
   },
-  "run_gap_s": 1201.8,
+  "run_gap_s": 1072.8,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 17,
+  "trade_seq": 18,
   "traded_games": [
     "26DEC23CHAORL",
     "26DEC23ORSTSCU",
     "26DEC23DETATL",
-    "26DEC23LIBUNM"
+    "26DEC23LIBUNM",
+    "26DEC23DENLAL"
   ],
-  "trades_today": 4
+  "trades_today": 5
 }
