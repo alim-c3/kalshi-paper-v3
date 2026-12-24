@@ -243,6 +243,23 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
             if p.get("trade_id") == tid:
                 p["hold_to_settlement_pnl"] = pnl
 
+    @staticmethod
+    def _hold_settle_per_contract(c: dict) -> float | None:
+        """Settlement value per contract of the held side for a settled closed row.
+
+        The closed row keeps the ENTRY price in "price" (it is a copy of the position), so it must
+        not be used here (UW3-0003 Seattle logged 0.12 instead of 1.00). Prefer the market result;
+        fall back to payout / contracts, which is the settlement value per contract.
+        """
+        side = str(c.get("side") or "").lower()
+        result = str(c.get("result") or "").lower()
+        if result in ("yes", "no") and side in ("yes", "no"):
+            return 1.0 if result == side else 0.0
+        n = int(c.get("contracts") or 0)
+        if n > 0 and c.get("payout") is not None:
+            return round(min(1.0, max(0.0, f(c.get("payout")) / n)), 4)
+        return None
+
     def settle_and_mark(self):
         out = super().settle_and_mark()
         # positions whose remainder settled: the base recorded result; fill the counterfactual
@@ -250,7 +267,10 @@ class V3UnderdogWeatherDesk(V3WeatherDesk):
             if c.get("early_exit") is False and c.get("trade_id") in self._journal():
                 e = self._journal()[c["trade_id"]]
                 if not e.get("done"):
-                    self._apply_resolution(c["trade_id"], f(c.get("price")))
+                    per = self._hold_settle_per_contract(c)
+                    if per is None:
+                        continue
+                    self._apply_resolution(c["trade_id"], per)
         self._resolve_exited_early()
         self._sync_journal_from_positions()
         return out

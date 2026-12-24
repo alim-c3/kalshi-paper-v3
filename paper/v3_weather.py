@@ -226,6 +226,10 @@ def event_date(event_ticker: str) -> date | None:
         return None
 
 
+# Minimum maker entry price for the v3_weather portfolio (Dec 24, 2026 ring-fence).
+V3_WEATHER_MIN_ENTRY_PRICE = 0.25
+
+
 class V3WeatherDesk(V3Desk):
     name = "v3_weather"
     prefix = "WV3"
@@ -570,6 +574,15 @@ class V3WeatherDesk(V3Desk):
 
             bid, ask = self.side_bid_ask(mk, o["side"])
             L = float(o["limit_price"])
+            if getattr(self, "name", "") == "v3_weather" and L < max(
+                    float(self.w.get("min_price", 0.08)), V3_WEATHER_MIN_ENTRY_PRICE) - 1e-9:
+                # resting entry below the 25c floor (placed before the ring-fence): cancel, never fill.
+                # Open positions are untouched.
+                del self.state["open_orders"][oid]
+                self._append("orders.jsonl", {"event": "CANCEL", "utc": iso(now), "order_id": oid, "ticker": tk,
+                                             "reason": "below_min_entry_price_25c", "limit_price": L})
+                cancels += 1
+                continue
             if bid > 0 and bid < L - float(self.w.get("cancel_adverse_bid_drift", 0.03)):
                 del self.state["open_orders"][oid]
                 self._append("orders.jsonl", {"event": "CANCEL", "utc": iso(now), "order_id": oid, "ticker": tk, "reason": "adverse_bid_drift"})
@@ -612,6 +625,12 @@ class V3WeatherDesk(V3Desk):
         if self.no_new_trades:
             return c
         min_p = float(self.w.get("min_price", 0.08))
+        # Dec 24 ring-fence: v3_weather only enters at >= 25c; cheaper brackets belong to
+        # v3_underdog_weather. Enforced in code because v3-state restores its own paper.yaml
+        # (min_price 0.08) over the checkout on every GitHub Actions run. Subclasses
+        # (v3_underdog_weather) and computer_two are not affected.
+        if getattr(self, "name", "") == "v3_weather":
+            min_p = max(min_p, V3_WEATHER_MIN_ENTRY_PRICE)
         max_p = float(self.w.get("max_price", 0.45))
         min_edge = float(self.w.get("min_edge", 0.06))
         max_edge = float(self.w.get("max_edge", 0.18))
