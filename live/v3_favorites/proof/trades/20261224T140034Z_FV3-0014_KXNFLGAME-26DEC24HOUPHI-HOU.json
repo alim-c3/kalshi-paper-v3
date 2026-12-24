@@ -1,0 +1,169 @@
+{
+  "contracts": 13,
+  "cost": 9.7927,
+  "extra": {
+    "order": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.779,
+        "limit_c": 75.0,
+        "limit_queue_qty": 427852.32,
+        "opp_top3_qty": 5281189.6,
+        "opp_top_levels": [
+          [
+            24.0,
+            2181016.71
+          ],
+          [
+            23.0,
+            1647085.79
+          ],
+          [
+            22.0,
+            1453087.1
+          ]
+        ],
+        "opp_within2c_qty": 5281189.6,
+        "side": "yes",
+        "side_top3_qty": 657332.59,
+        "side_top_levels": [
+          [
+            75.0,
+            427852.32
+          ],
+          [
+            74.0,
+            141070.04
+          ],
+          [
+            73.0,
+            88410.23
+          ]
+        ],
+        "side_within2c_qty": 657332.59
+      },
+      "book_disagreement": 0.0159,
+      "contracts": 13,
+      "cost_est": 9.7928,
+      "entry_edge": 0.0136,
+      "estimate": 0.7669,
+      "game_start_utc": "2026-12-25T01:15:00.000Z",
+      "group_key": "26DEC24HOUPHI",
+      "last_volume": 458673.61,
+      "limit_price": 0.75,
+      "order_id": "ORD-FV3-0013",
+      "placed_utc": "2026-12-24T01:24:40+00:00",
+      "queue_ahead": 280638.17,
+      "side": "yes",
+      "ticker": "KXNFLGAME-26DEC24HOUPHI-HOU",
+      "tier_pct": 0.01,
+      "title": "Houston wins",
+      "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec24houphi"
+    }
+  },
+  "fee": 0.0427,
+  "fetched_utc": "2026-12-24T14:00:34+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-27T01:15:00Z",
+    "created_time": "2026-12-15T05:01:05.829584Z",
+    "custom_strike": {
+      "football_team": "96edbad3-1be5-4528-a3ed-c6e0c28c5fa0"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLGAME-26DEC24HOUPHI",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-25T04:15:00Z",
+    "expiration_value": "",
+    "last_price_dollars": "0.7500",
+    "latest_expiration_time": "2026-12-27T01:15:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.2600",
+    "no_bid_dollars": "0.2500",
+    "no_sub_title": "Houston",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-25T04:15:00Z",
+    "open_interest_fp": "420594.54",
+    "open_time": "2026-12-15T05:05:00Z",
+    "previous_price_dollars": "0.7600",
+    "previous_yes_ask_dollars": "0.7600",
+    "previous_yes_bid_dollars": "0.7500",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Houston wins the Houston vs Philadelphia Pro Football game originally scheduled for Dec 24, 2026, then the market resolves to Yes.",
+    "rules_secondary": "The following market refers to the team who wins the Houston vs Philadelphia Pro Football game originally scheduled for Dec 24, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "structured",
+    "ticker": "KXNFLGAME-26DEC24HOUPHI-HOU",
+    "title": "Houston wins",
+    "updated_time": "2026-12-15T05:05:01.168499Z",
+    "volume_24h_fp": "338317.25",
+    "volume_fp": "458673.61",
+    "yes_ask_dollars": "0.7500",
+    "yes_ask_size_fp": "4396449.39",
+    "yes_bid_dollars": "0.7400",
+    "yes_bid_size_fp": "547746.77",
+    "yes_sub_title": "Houston"
+  },
+  "meta": {
+    "book_count": 6,
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.779,
+      "limit_c": 75.0,
+      "limit_queue_qty": 427852.32,
+      "opp_top3_qty": 5281189.6,
+      "opp_top_levels": [
+        [
+          24.0,
+          2181016.71
+        ],
+        [
+          23.0,
+          1647085.79
+        ],
+        [
+          22.0,
+          1453087.1
+        ]
+      ],
+      "opp_within2c_qty": 5281189.6,
+      "side": "yes",
+      "side_top3_qty": 657332.59,
+      "side_top_levels": [
+        [
+          75.0,
+          427852.32
+        ],
+        [
+          74.0,
+          141070.04
+        ],
+        [
+          73.0,
+          88410.23
+        ]
+      ],
+      "side_within2c_qty": 657332.59
+    },
+    "book_disagreement": 0.0159,
+    "entry_edge": 0.0136,
+    "estimate": 0.7669,
+    "fill_trigger": "ask_crossed",
+    "game_start_utc": "2026-12-25T01:15:00.000Z",
+    "group_key": "26DEC24HOUPHI",
+    "tier_pct": 0.01
+  },
+  "price": 0.75,
+  "side": "yes"
+}
