@@ -1,6 +1,6 @@
 {
-  "cash": 982.3022,
-  "checksum": "81b1eae9da705b0c",
+  "cash": 1006.3022,
+  "checksum": "6c83fd0e491f73df",
   "closed": [
     {
       "book_count": 5,
@@ -84,136 +84,166 @@
       "trade_id": "FV3-0011",
       "unrealized_pnl": 1.7773,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23sjuhall"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.89,
+        "limit_c": 80.0,
+        "limit_queue_qty": 23.22,
+        "opp_top3_qty": 631876.79,
+        "opp_top_levels": [
+          [
+            19.0,
+            270953.16
+          ],
+          [
+            18.0,
+            205185.18
+          ],
+          [
+            17.0,
+            155738.45
+          ]
+        ],
+        "opp_within2c_qty": 631876.79,
+        "side": "yes",
+        "side_top3_qty": 36740.72,
+        "side_top_levels": [
+          [
+            80.0,
+            23.22
+          ],
+          [
+            79.0,
+            24457.41
+          ],
+          [
+            78.0,
+            12260.09
+          ]
+        ],
+        "side_within2c_qty": 36740.72
+      },
+      "book_disagreement": 0.0201,
+      "contracts": 12,
+      "cost": 9.6336,
+      "early_exit": false,
+      "entry_edge": 0.0054,
+      "estimate": 0.8082,
+      "event_ticker": "KXNBAGAME-26DEC23PORBOS",
+      "exit_reason": "settlement",
+      "fee": 0.0336,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-24T00:30:00.000Z",
+      "group_key": "26DEC23PORBOS",
+      "mark_ask": 0.74,
+      "mark_bid": 0.73,
+      "mark_value": 8.76,
+      "min_bid": 0.47,
+      "opened_utc": "2026-12-23T22:17:41+00:00",
+      "payout": 12.0,
+      "peak_bid": 0.83,
+      "pnl": 2.3664,
+      "price": 0.8,
+      "result": "yes",
+      "settled_utc": "2026-12-24T05:08:38+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261223T221741Z_FV3-0009_KXNBAGAME-26DEC23PORBOS-BOS.json",
+      "snapshot_sha256": "072a26aaa0e53a868806a1654b4b74c6443ac91f50e28fec83d3d3f008e1bb4d",
+      "ticker": "KXNBAGAME-26DEC23PORBOS-BOS",
+      "tier_pct": 0.01,
+      "title": "Boston wins",
+      "trade_id": "FV3-0009",
+      "unrealized_pnl": -0.8736,
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23porbos"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.877,
+        "limit_c": 81.0,
+        "limit_queue_qty": 9428.38,
+        "opp_top3_qty": 996574.73,
+        "opp_top_levels": [
+          [
+            18.0,
+            356017.23
+          ],
+          [
+            17.0,
+            334582.53
+          ],
+          [
+            16.0,
+            305974.97
+          ]
+        ],
+        "opp_within2c_qty": 996574.73,
+        "side": "yes",
+        "side_top3_qty": 65157.97,
+        "side_top_levels": [
+          [
+            81.0,
+            9428.38
+          ],
+          [
+            80.0,
+            28443.63
+          ],
+          [
+            79.0,
+            27285.96
+          ]
+        ],
+        "side_within2c_qty": 65157.97
+      },
+      "book_disagreement": 0.0326,
+      "contracts": 12,
+      "cost": 9.7524,
+      "early_exit": false,
+      "entry_edge": 0.0114,
+      "estimate": 0.8241,
+      "event_ticker": "KXNBAGAME-26DEC23SASBKN",
+      "exit_reason": "settlement",
+      "fee": 0.0324,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-24T00:30:00.000Z",
+      "group_key": "26DEC23SASBKN",
+      "mark_ask": 0.9,
+      "mark_bid": 0.89,
+      "mark_value": 10.68,
+      "min_bid": 0.6,
+      "opened_utc": "2026-12-23T22:52:33+00:00",
+      "payout": 12.0,
+      "peak_bid": 0.9,
+      "pnl": 2.2476,
+      "price": 0.81,
+      "result": "yes",
+      "settled_utc": "2026-12-24T05:08:38+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261223T225233Z_FV3-0010_KXNBAGAME-26DEC23SASBKN-SAS.json",
+      "snapshot_sha256": "db0fd10612d7da20e313d773f6978845873176894c75056a65a6f916806d9d5f",
+      "ticker": "KXNBAGAME-26DEC23SASBKN-SAS",
+      "tier_pct": 0.01,
+      "title": "San Antonio wins",
+      "trade_id": "FV3-0010",
+      "unrealized_pnl": 0.9276,
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23sasbkn"
     }
   ],
-  "cycle_duration_s": 3.94,
-  "cycles": 19,
-  "day": "2026-12-23",
-  "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 23 09:12:06 PM ET",
-  "last_cycle_finished_utc": "2026-12-24T02:12:06+00:00",
-  "last_cycle_started_et": "Dec 23 09:12:02 PM ET",
-  "last_cycle_started_utc": "2026-12-24T02:12:02+00:00",
-  "last_cycle_utc": "2026-12-24T02:12:06+00:00",
+  "cycle_duration_s": 2.39,
+  "cycles": 20,
+  "day": "2026-12-24",
+  "day_start_equity": 1001.7422,
+  "last_cycle_finished_et": "Dec 24 12:08:40 AM ET",
+  "last_cycle_finished_utc": "2026-12-24T05:08:40+00:00",
+  "last_cycle_started_et": "Dec 24 12:08:38 AM ET",
+  "last_cycle_started_utc": "2026-12-24T05:08:38+00:00",
+  "last_cycle_utc": "2026-12-24T05:08:40+00:00",
   "open_orders": {
-    "ORD-FV3-0005": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.762,
-        "limit_c": 70.0,
-        "limit_queue_qty": 20285.19,
-        "opp_top3_qty": 308316.53,
-        "opp_top_levels": [
-          [
-            29.0,
-            83522.18
-          ],
-          [
-            28.0,
-            109177.1
-          ],
-          [
-            27.0,
-            115617.25
-          ]
-        ],
-        "opp_within2c_qty": 308316.53,
-        "side": "yes",
-        "side_top3_qty": 41743.45,
-        "side_top_levels": [
-          [
-            70.0,
-            20285.19
-          ],
-          [
-            69.0,
-            5237.89
-          ],
-          [
-            68.0,
-            16220.37
-          ]
-        ],
-        "side_within2c_qty": 41743.45
-      },
-      "book_disagreement": 0.0152,
-      "contracts": 14,
-      "cost_est": 9.8515,
-      "entry_edge": 0.0094,
-      "estimate": 0.7131,
-      "game_start_utc": "2026-12-24T03:00:00.000Z",
-      "group_key": "26DEC23DALSAC",
-      "last_volume": 74420.75,
-      "limit_price": 0.7,
-      "order_id": "ORD-FV3-0005",
-      "placed_utc": "2026-12-23T22:08:15+00:00",
-      "queue_ahead": 18782.75,
-      "side": "yes",
-      "ticker": "KXNBAGAME-26DEC23DALSAC-DAL",
-      "tier_pct": 0.01,
-      "title": "Dallas wins",
-      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23dalsac"
-    },
-    "ORD-FV3-0012": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.76,
-        "limit_c": 62.0,
-        "limit_queue_qty": 23596.71,
-        "opp_top3_qty": 438604.64,
-        "opp_top_levels": [
-          [
-            36.0,
-            188281.8
-          ],
-          [
-            35.0,
-            137946.86
-          ],
-          [
-            34.0,
-            112375.98
-          ]
-        ],
-        "opp_within2c_qty": 438604.64,
-        "side": "yes",
-        "side_top3_qty": 59795.25,
-        "side_top_levels": [
-          [
-            62.0,
-            23596.71
-          ],
-          [
-            61.0,
-            5328.78
-          ],
-          [
-            60.0,
-            30869.76
-          ]
-        ],
-        "side_within2c_qty": 59795.25
-      },
-      "book_disagreement": 0.0186,
-      "contracts": 16,
-      "cost_est": 9.9861,
-      "entry_edge": 0.007,
-      "estimate": 0.6311,
-      "game_start_utc": "2026-12-24T03:30:00.000Z",
-      "group_key": "26DEC23GSWLAC",
-      "last_volume": 259186.08,
-      "limit_price": 0.62,
-      "order_id": "ORD-FV3-0012",
-      "placed_utc": "2026-12-24T00:38:04+00:00",
-      "queue_ahead": 19004.32,
-      "side": "yes",
-      "ticker": "KXNBAGAME-26DEC23GSWLAC-GSW",
-      "tier_pct": 0.01,
-      "title": "Golden State wins",
-      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23gswlac"
-    },
     "ORD-FV3-0013": {
       "book_count": 6,
       "book_depth": {
@@ -262,11 +292,11 @@
       "estimate": 0.7669,
       "game_start_utc": "2026-12-25T01:15:00.000Z",
       "group_key": "26DEC24HOUPHI",
-      "last_volume": 137455.21,
+      "last_volume": 156691.35,
       "limit_price": 0.75,
       "order_id": "ORD-FV3-0013",
       "placed_utc": "2026-12-24T01:24:40+00:00",
-      "queue_ahead": 426347.37,
+      "queue_ahead": 416729.3,
       "side": "yes",
       "ticker": "KXNFLGAME-26DEC24HOUPHI-HOU",
       "tier_pct": 0.01,
@@ -274,146 +304,9 @@
       "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec24houphi"
     }
   },
-  "peak_equity": 1001.7422,
-  "positions": {
-    "KXNBAGAME-26DEC23PORBOS-BOS": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.89,
-        "limit_c": 80.0,
-        "limit_queue_qty": 23.22,
-        "opp_top3_qty": 631876.79,
-        "opp_top_levels": [
-          [
-            19.0,
-            270953.16
-          ],
-          [
-            18.0,
-            205185.18
-          ],
-          [
-            17.0,
-            155738.45
-          ]
-        ],
-        "opp_within2c_qty": 631876.79,
-        "side": "yes",
-        "side_top3_qty": 36740.72,
-        "side_top_levels": [
-          [
-            80.0,
-            23.22
-          ],
-          [
-            79.0,
-            24457.41
-          ],
-          [
-            78.0,
-            12260.09
-          ]
-        ],
-        "side_within2c_qty": 36740.72
-      },
-      "book_disagreement": 0.0201,
-      "contracts": 12,
-      "cost": 9.6336,
-      "entry_edge": 0.0054,
-      "estimate": 0.8082,
-      "event_ticker": "KXNBAGAME-26DEC23PORBOS",
-      "fee": 0.0336,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2026-12-24T00:30:00.000Z",
-      "group_key": "26DEC23PORBOS",
-      "mark_ask": 0.74,
-      "mark_bid": 0.73,
-      "mark_value": 8.76,
-      "min_bid": 0.47,
-      "opened_utc": "2026-12-23T22:17:41+00:00",
-      "peak_bid": 0.83,
-      "price": 0.8,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20261223T221741Z_FV3-0009_KXNBAGAME-26DEC23PORBOS-BOS.json",
-      "snapshot_sha256": "072a26aaa0e53a868806a1654b4b74c6443ac91f50e28fec83d3d3f008e1bb4d",
-      "ticker": "KXNBAGAME-26DEC23PORBOS-BOS",
-      "tier_pct": 0.01,
-      "title": "Boston wins",
-      "trade_id": "FV3-0009",
-      "unrealized_pnl": -0.8736,
-      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23porbos"
-    },
-    "KXNBAGAME-26DEC23SASBKN-SAS": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.877,
-        "limit_c": 81.0,
-        "limit_queue_qty": 9428.38,
-        "opp_top3_qty": 996574.73,
-        "opp_top_levels": [
-          [
-            18.0,
-            356017.23
-          ],
-          [
-            17.0,
-            334582.53
-          ],
-          [
-            16.0,
-            305974.97
-          ]
-        ],
-        "opp_within2c_qty": 996574.73,
-        "side": "yes",
-        "side_top3_qty": 65157.97,
-        "side_top_levels": [
-          [
-            81.0,
-            9428.38
-          ],
-          [
-            80.0,
-            28443.63
-          ],
-          [
-            79.0,
-            27285.96
-          ]
-        ],
-        "side_within2c_qty": 65157.97
-      },
-      "book_disagreement": 0.0326,
-      "contracts": 12,
-      "cost": 9.7524,
-      "entry_edge": 0.0114,
-      "estimate": 0.8241,
-      "event_ticker": "KXNBAGAME-26DEC23SASBKN",
-      "fee": 0.0324,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2026-12-24T00:30:00.000Z",
-      "group_key": "26DEC23SASBKN",
-      "mark_ask": 0.9,
-      "mark_bid": 0.89,
-      "mark_value": 10.68,
-      "min_bid": 0.6,
-      "opened_utc": "2026-12-23T22:52:33+00:00",
-      "peak_bid": 0.9,
-      "price": 0.81,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20261223T225233Z_FV3-0010_KXNBAGAME-26DEC23SASBKN-SAS.json",
-      "snapshot_sha256": "db0fd10612d7da20e313d773f6978845873176894c75056a65a6f916806d9d5f",
-      "ticker": "KXNBAGAME-26DEC23SASBKN-SAS",
-      "tier_pct": 0.01,
-      "title": "San Antonio wins",
-      "trade_id": "FV3-0010",
-      "unrealized_pnl": 0.9276,
-      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23sasbkn"
-    }
-  },
-  "run_gap_s": 1081.8,
+  "peak_equity": 1006.3022,
+  "positions": {},
+  "run_gap_s": 10592.1,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
@@ -424,5 +317,5 @@
     "26DEC23SASBKN",
     "26DEC23SJUHALL"
   ],
-  "trades_today": 3
+  "trades_today": 0
 }
