@@ -1,6 +1,6 @@
 {
   "cash": 910.5047,
-  "checksum": "cb50a88f16984ce3",
+  "checksum": "963877064f7f1c6e",
   "closed": [
     {
       "book_depth": {
@@ -159,15 +159,15 @@
       "url": "https://kalshi.com/markets/kxhighny/kxhighny-26dec24"
     }
   ],
-  "cycle_duration_s": 13.54,
-  "cycles": 38,
+  "cycle_duration_s": 50.74,
+  "cycles": 39,
   "day": "2026-12-24",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 24 01:32:35 PM ET",
-  "last_cycle_finished_utc": "2026-12-24T18:32:35+00:00",
-  "last_cycle_started_et": "Dec 24 01:32:21 PM ET",
-  "last_cycle_started_utc": "2026-12-24T18:32:21+00:00",
-  "last_cycle_utc": "2026-12-24T18:32:35+00:00",
+  "last_cycle_finished_et": "Dec 24 02:17:04 PM ET",
+  "last_cycle_finished_utc": "2026-12-24T19:17:04+00:00",
+  "last_cycle_started_et": "Dec 24 02:16:13 PM ET",
+  "last_cycle_started_utc": "2026-12-24T19:16:13+00:00",
+  "last_cycle_utc": "2026-12-24T19:17:04+00:00",
   "mid_history": {
     "KXHIGHAUS-26DEC23-B59.5": [
       [
@@ -2820,122 +2820,7 @@
       ]
     ]
   },
-  "open_orders": {
-    "ORD-WV3-0027": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.143,
-        "limit_c": 21.0,
-        "limit_queue_qty": 7.0,
-        "opp_top3_qty": 36.0,
-        "opp_top_levels": [
-          [
-            74.0,
-            4.0
-          ],
-          [
-            73.0,
-            19.0
-          ],
-          [
-            72.0,
-            13.0
-          ]
-        ],
-        "opp_within2c_qty": 36.0,
-        "side": "yes",
-        "side_top3_qty": 27.0,
-        "side_top_levels": [
-          [
-            21.0,
-            7.0
-          ],
-          [
-            20.0,
-            18.0
-          ],
-          [
-            19.0,
-            2.0
-          ]
-        ],
-        "side_within2c_qty": 27.0
-      },
-      "contracts": 46,
-      "cost_est": 9.7939,
-      "entry_edge": 0.1421,
-      "estimate": 0.355,
-      "group_key": "KXHIGHDEN|2026-12-24",
-      "last_volume": 2651.0,
-      "limit_price": 0.21,
-      "order_id": "ORD-WV3-0027",
-      "placed_utc": "2026-12-24T18:01:19+00:00",
-      "queue_ahead": 7.0,
-      "side": "yes",
-      "ticker": "KXHIGHDEN-26DEC24-B42.5",
-      "tier_pct": 0.01,
-      "title": "Will the maximum temperature be 42-43\u00b0 on Dec 24, 2026?",
-      "unit": "F",
-      "url": "https://kalshi.com/markets/kxhighden/kxhighden-26dec24"
-    },
-    "ORD-WV3-0030": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.764,
-        "limit_c": 43.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 37.5,
-        "opp_top_levels": [
-          [
-            56.0,
-            2.5
-          ],
-          [
-            55.0,
-            5.0
-          ],
-          [
-            54.0,
-            30.0
-          ]
-        ],
-        "opp_within2c_qty": 37.5,
-        "side": "no",
-        "side_top3_qty": 280.04,
-        "side_top_levels": [
-          [
-            42.0,
-            27.04
-          ],
-          [
-            41.0,
-            195.0
-          ],
-          [
-            40.0,
-            58.0
-          ]
-        ],
-        "side_within2c_qty": 280.04
-      },
-      "contracts": 23,
-      "cost_est": 9.9887,
-      "entry_edge": 0.1666,
-      "estimate": 0.6009,
-      "group_key": "KXHIGHLAX|2026-12-24",
-      "last_volume": 5095.04,
-      "limit_price": 0.43,
-      "order_id": "ORD-WV3-0030",
-      "placed_utc": "2026-12-24T18:32:35+00:00",
-      "queue_ahead": 0,
-      "side": "no",
-      "ticker": "KXHIGHLAX-26DEC24-B66.5",
-      "tier_pct": 0.01,
-      "title": "Will the maximum temperature be 66-67\u00b0 on Dec 24, 2026?",
-      "unit": "F",
-      "url": "https://kalshi.com/markets/kxhighlax/kxhighlax-26dec24"
-    }
-  },
+  "open_orders": {},
   "peak_equity": 1003.4347,
   "positions": {
     "KXHIGHPHIL-26DEC24-B67.5": {
@@ -2978,6 +2863,11 @@
         ],
         "side_within2c_qty": 26.0
       },
+      "clv_kalshi_c": -32.0,
+      "clv_kalshi_mid": 0.02,
+      "clv_locked": true,
+      "clv_ref": "local_1400",
+      "clv_ts_utc": "2026-12-24T19:17:04+00:00",
       "contracts": 58,
       "cost": 19.9478,
       "entry_edge": 0.1099,
@@ -2986,10 +2876,10 @@
       "fee": 0.2278,
       "fill_trigger": "queue_cleared",
       "group_key": "KXHIGHPHIL|2026-12-24",
-      "mark_ask": 0.34,
-      "mark_bid": 0.25,
-      "mark_value": 14.5,
-      "min_bid": 0.17,
+      "mark_ask": 0.03,
+      "mark_bid": 0.01,
+      "mark_value": 0.58,
+      "min_bid": 0.01,
       "opened_utc": "2026-12-24T16:10:57+00:00",
       "peak_bid": 0.39,
       "price": 0.34,
@@ -3001,7 +2891,7 @@
       "title": "Will the maximum temperature be 67-68\u00b0 on Dec 24, 2026?",
       "trade_id": "WV3-0014",
       "unit": "F",
-      "unrealized_pnl": -5.4478,
+      "unrealized_pnl": -19.3678,
       "url": "https://kalshi.com/markets/kxhighphil/kxhighphil-26dec24"
     },
     "KXHIGHTBOS-26DEC24-B60.5": {
@@ -3044,6 +2934,11 @@
         ],
         "side_within2c_qty": 26.0
       },
+      "clv_kalshi_c": 22.5,
+      "clv_kalshi_mid": 0.345,
+      "clv_locked": true,
+      "clv_ref": "local_1400",
+      "clv_ts_utc": "2026-12-24T19:17:04+00:00",
       "contracts": 80,
       "cost": 9.7479,
       "entry_edge": 0.089,
@@ -3052,7 +2947,7 @@
       "fee": 0.1479,
       "fill_trigger": "queue_cleared",
       "group_key": "KXHIGHTBOS|2026-12-24",
-      "mark_ask": 0.34,
+      "mark_ask": 0.38,
       "mark_bid": 0.31,
       "mark_value": 24.8,
       "min_bid": 0.21,
@@ -3118,9 +3013,9 @@
       "fee": 0.2816,
       "fill_trigger": "queue_cleared",
       "group_key": "KXHIGHTHOU|2026-12-24",
-      "mark_ask": 0.39,
-      "mark_bid": 0.33,
-      "mark_value": 35.97,
+      "mark_ask": 0.35,
+      "mark_bid": 0.28,
+      "mark_value": 30.52,
       "min_bid": 0.13,
       "opened_utc": "2026-12-24T16:10:57+00:00",
       "peak_bid": 0.33,
@@ -3133,7 +3028,7 @@
       "title": "Will the maximum temperature be 49-50\u00b0 on Dec 24, 2026?",
       "trade_id": "WV3-0013",
       "unit": "F",
-      "unrealized_pnl": 16.0684,
+      "unrealized_pnl": 10.6184,
       "url": "https://kalshi.com/markets/kxhighthou/kxhighthou-26dec24"
     },
     "KXHIGHTPHX-26DEC24-B57.5": {
@@ -3184,12 +3079,12 @@
       "fee": 0.1061,
       "fill_trigger": "queue_cleared",
       "group_key": "KXHIGHTPHX|2026-12-24",
-      "mark_ask": 0.47,
-      "mark_bid": 0.43,
-      "mark_value": 11.18,
+      "mark_ask": 0.51,
+      "mark_bid": 0.5,
+      "mark_value": 13.0,
       "min_bid": 0.35,
       "opened_utc": "2026-12-24T17:29:14+00:00",
-      "peak_bid": 0.43,
+      "peak_bid": 0.5,
       "price": 0.37,
       "side": "no",
       "snapshot_file": "proof/trades/20261224T172914Z_WV3-0021_KXHIGHTPHX-26DEC24-B57.5.json",
@@ -3199,7 +3094,7 @@
       "title": "Will the maximum temperature be 57-58\u00b0 on Dec 24, 2026?",
       "trade_id": "WV3-0021",
       "unit": "F",
-      "unrealized_pnl": 1.4539,
+      "unrealized_pnl": 3.2739,
       "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-26dec24"
     },
     "KXHIGHTSFO-26DEC24-B60.5": {
@@ -3250,10 +3145,10 @@
       "fee": 0.1548,
       "fill_trigger": "queue_cleared",
       "group_key": "KXHIGHTSFO|2026-12-24",
-      "mark_ask": 0.1,
-      "mark_bid": 0.06,
-      "mark_value": 6.48,
-      "min_bid": 0.06,
+      "mark_ask": 0.06,
+      "mark_bid": 0.02,
+      "mark_value": 2.16,
+      "min_bid": 0.02,
       "opened_utc": "2026-12-24T18:32:35+00:00",
       "peak_bid": 0.09,
       "price": 0.09,
@@ -3265,10 +3160,11 @@
       "title": "Will the maximum temperature be 60-61\u00b0 on Dec 24, 2026?",
       "trade_id": "WV3-0029",
       "unit": "F",
+      "unrealized_pnl": -7.7148,
       "url": "https://kalshi.com/markets/kxhightsfo/kxhightsfo-26dec24"
     }
   },
-  "run_gap_s": 1862.8,
+  "run_gap_s": 2619.0,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
