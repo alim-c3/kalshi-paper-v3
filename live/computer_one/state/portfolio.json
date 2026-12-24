@@ -1,697 +1,17 @@
 {
   "cash": 1000.0,
-  "checksum": "52986a5c9359744d",
+  "checksum": "b9960426d7e4e97f",
   "closed": [],
-  "cycle_duration_s": 7.37,
-  "cycles": 6,
+  "cycle_duration_s": 6.9,
+  "cycles": 7,
   "day": "2026-12-23",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 23 07:05:10 PM ET",
-  "last_cycle_finished_utc": "2026-12-24T00:05:10+00:00",
-  "last_cycle_started_et": "Dec 23 07:05:02 PM ET",
-  "last_cycle_started_utc": "2026-12-24T00:05:02+00:00",
-  "last_cycle_utc": "2026-12-24T00:05:10+00:00",
+  "last_cycle_finished_et": "Dec 23 07:31:13 PM ET",
+  "last_cycle_finished_utc": "2026-12-24T00:31:13+00:00",
+  "last_cycle_started_et": "Dec 23 07:31:06 PM ET",
+  "last_cycle_started_utc": "2026-12-24T00:31:06+00:00",
+  "last_cycle_utc": "2026-12-24T00:31:13+00:00",
   "open_orders": {
-    "C1O-1798068181111-NURKIC30-4": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.125,
-        "limit_c": 72.0,
-        "limit_queue_qty": 8.0,
-        "opp_top3_qty": 1801.0,
-        "opp_top_levels": [
-          [
-            27.0,
-            381.0
-          ],
-          [
-            26.0,
-            802.0
-          ],
-          [
-            25.0,
-            618.0
-          ]
-        ],
-        "opp_within2c_qty": 1801.0,
-        "side": "yes",
-        "side_top3_qty": 1402.0,
-        "side_top_levels": [
-          [
-            72.0,
-            8.0
-          ],
-          [
-            71.0,
-            334.0
-          ],
-          [
-            70.0,
-            1060.0
-          ]
-        ],
-        "side_within2c_qty": 1402.0
-      },
-      "contracts": 34,
-      "cost_est": 24.6,
-      "entry_edge": 0.1753,
-      "estimate": 0.8989,
-      "event_ticker": "KXNBAAST-26DEC23UTANYK",
-      "fee_est": 0.12,
-      "full_kelly": 0.63426,
-      "group_key": "26DEC23UTANYK|UTAJNURKIC30",
-      "kelly_mult": 0.377,
-      "last_bid": 0.72,
-      "last_volume": 88.02,
-      "limit_price": 0.72,
-      "order_id": "C1O-1798068181111-NURKIC30-4",
-      "placed_utc": "2026-12-23T23:23:01+00:00",
-      "player_name": "Jusuf Nurki\u0107",
-      "projection": {
-        "base_rate_pm": 0.3024,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9678,
-        "mu": 7.1629,
-        "n_games": 11,
-        "pace_factor": 0.9959,
-        "playable": true,
-        "position": "C",
-        "proj_min": 23.29,
-        "rest_days": 2,
-        "rest_factor": 1.012,
-        "sigma": 3.0349,
-        "stat": "ast",
-        "usage_factor": 1.0429,
-        "var": 9.2108
-      },
-      "queue_ahead": 8.0,
-      "queue_init": 8.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "ast",
-      "threshold": 4,
-      "ticker": "KXNBAAST-26DEC23UTANYK-UTAJNURKIC30-4",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-24T00:30:00+00:00",
-      "title": "Jusuf Nurki\u0107: 4+ assists",
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec23utanyk"
-    },
-    "C1O-1798068181295-ESMITH23-2": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.232,
-        "limit_c": 66.0,
-        "limit_queue_qty": 46.0,
-        "opp_top3_qty": 807.23,
-        "opp_top_levels": [
-          [
-            33.0,
-            51.0
-          ],
-          [
-            32.0,
-            114.23
-          ],
-          [
-            31.0,
-            642.0
-          ]
-        ],
-        "opp_within2c_qty": 807.23,
-        "side": "yes",
-        "side_top3_qty": 1296.0,
-        "side_top_levels": [
-          [
-            66.0,
-            46.0
-          ],
-          [
-            65.0,
-            141.0
-          ],
-          [
-            64.0,
-            1109.0
-          ]
-        ],
-        "side_within2c_qty": 1296.0
-      },
-      "contracts": 37,
-      "cost_est": 24.5653,
-      "entry_edge": 0.1711,
-      "estimate": 0.8351,
-      "event_ticker": "KXNBAAST-26DEC23INDPHX",
-      "fee_est": 0.1453,
-      "full_kelly": 0.509093,
-      "group_key": "26DEC23INDPHX|INDANESMITH23",
-      "kelly_mult": 0.45,
-      "last_bid": 0.66,
-      "last_volume": 87.0,
-      "limit_price": 0.66,
-      "order_id": "C1O-1798068181295-ESMITH23-2",
-      "placed_utc": "2026-12-23T23:23:01+00:00",
-      "player_name": "Aaron Nesmith",
-      "projection": {
-        "base_rate_pm": 0.0939,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.0075,
-        "mu": 3.3811,
-        "n_games": 15,
-        "pace_factor": 0.9967,
-        "playable": true,
-        "position": "G",
-        "proj_min": 33.09,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 1.946,
-        "stat": "ast",
-        "usage_factor": 1.0842,
-        "var": 3.7868
-      },
-      "queue_ahead": 46.0,
-      "queue_init": 46.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "ast",
-      "threshold": 2,
-      "ticker": "KXNBAAST-26DEC23INDPHX-INDANESMITH23-2",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-24T02:00:00+00:00",
-      "title": "Aaron Nesmith: 2+ assists",
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec23indphx"
-    },
-    "C1O-1798068181321-SJTATUM0-8": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.196,
-        "limit_c": 29.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 4164.7,
-        "opp_top_levels": [
-          [
-            70.0,
-            1542.0
-          ],
-          [
-            69.0,
-            652.54
-          ],
-          [
-            68.0,
-            1970.16
-          ]
-        ],
-        "opp_within2c_qty": 4164.7,
-        "side": "yes",
-        "side_top3_qty": 2797.04,
-        "side_top_levels": [
-          [
-            28.0,
-            53.71
-          ],
-          [
-            27.0,
-            519.33
-          ],
-          [
-            26.0,
-            2224.0
-          ]
-        ],
-        "side_within2c_qty": 2797.04
-      },
-      "contracts": 85,
-      "cost_est": 24.9563,
-      "entry_edge": 0.171,
-      "estimate": 0.4647,
-      "event_ticker": "KXNBAAST-26DEC23PORBOS",
-      "fee_est": 0.3063,
-      "full_kelly": 0.242045,
-      "group_key": "26DEC23PORBOS|BOSJTATUM0",
-      "kelly_mult": 0.45,
-      "last_bid": 0.27,
-      "last_volume": 718.09,
-      "limit_price": 0.29,
-      "order_id": "C1O-1798068181321-SJTATUM0-8",
-      "placed_utc": "2026-12-23T23:23:01+00:00",
-      "player_name": "Jayson Tatum",
-      "projection": {
-        "base_rate_pm": 0.1902,
-        "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 0.9885,
-        "mu": 7.4667,
-        "n_games": 15,
-        "pace_factor": 1.0004,
-        "playable": true,
-        "position": "F",
-        "proj_min": 37.87,
-        "rest_days": 2,
-        "rest_factor": 1.012,
-        "sigma": 2.9705,
-        "stat": "ast",
-        "usage_factor": 1.0357,
-        "var": 8.8239
-      },
-      "queue_ahead": 0.0,
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "ast",
-      "threshold": 8,
-      "ticker": "KXNBAAST-26DEC23PORBOS-BOSJTATUM0-8",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-24T00:30:00+00:00",
-      "title": "Jayson Tatum: 8+ assists",
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec23porbos"
-    },
-    "C1O-1798068181345-SDWHITE9-6": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.045,
-        "limit_c": 34.0,
-        "limit_queue_qty": 24.0,
-        "opp_top3_qty": 1936.68,
-        "opp_top_levels": [
-          [
-            65.0,
-            147.0
-          ],
-          [
-            64.0,
-            1538.0
-          ],
-          [
-            63.0,
-            251.68
-          ]
-        ],
-        "opp_within2c_qty": 1936.68,
-        "side": "yes",
-        "side_top3_qty": 1770.0,
-        "side_top_levels": [
-          [
-            34.0,
-            24.0
-          ],
-          [
-            33.0,
-            1396.0
-          ],
-          [
-            32.0,
-            350.0
-          ]
-        ],
-        "side_within2c_qty": 1770.0
-      },
-      "contracts": 72,
-      "cost_est": 24.7628,
-      "entry_edge": 0.1709,
-      "estimate": 0.5149,
-      "event_ticker": "KXNBAAST-26DEC23PORBOS",
-      "fee_est": 0.2828,
-      "full_kelly": 0.260576,
-      "group_key": "26DEC23PORBOS|BOSDWHITE9",
-      "kelly_mult": 0.45,
-      "last_bid": 0.33,
-      "last_volume": 127.58,
-      "limit_price": 0.34,
-      "order_id": "C1O-1798068181345-SDWHITE9-6",
-      "placed_utc": "2026-12-23T23:23:01+00:00",
-      "player_name": "Derrick White",
-      "projection": {
-        "base_rate_pm": 0.1704,
-        "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 0.9847,
-        "mu": 5.8201,
-        "n_games": 15,
-        "pace_factor": 1.0004,
-        "playable": true,
-        "position": "G",
-        "proj_min": 33.21,
-        "rest_days": 2,
-        "rest_factor": 1.012,
-        "sigma": 2.5996,
-        "stat": "ast",
-        "usage_factor": 1.0318,
-        "var": 6.7579
-      },
-      "queue_ahead": 24.0,
-      "queue_init": 24.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "ast",
-      "threshold": 6,
-      "ticker": "KXNBAAST-26DEC23PORBOS-BOSDWHITE9-6",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-24T00:30:00+00:00",
-      "title": "Derrick White: 6+ assists",
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec23porbos"
-    },
-    "C1O-1798068181458-HAYES11-15": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.348,
-        "limit_c": 8.0,
-        "limit_queue_qty": 9.0,
-        "opp_top3_qty": 7034.25,
-        "opp_top_levels": [
-          [
-            91.0,
-            4439.0
-          ],
-          [
-            90.0,
-            583.25
-          ],
-          [
-            89.0,
-            2012.0
-          ]
-        ],
-        "opp_within2c_qty": 7034.25,
-        "side": "yes",
-        "side_top3_qty": 3400.0,
-        "side_top_levels": [
-          [
-            8.0,
-            9.0
-          ],
-          [
-            7.0,
-            660.0
-          ],
-          [
-            6.0,
-            2731.0
-          ]
-        ],
-        "side_within2c_qty": 3400.0
-      },
-      "contracts": 307,
-      "cost_est": 24.9555,
-      "entry_edge": 0.1697,
-      "estimate": 0.251,
-      "event_ticker": "KXNBAPTS-26DEC23UTANYK",
-      "fee_est": 0.3955,
-      "full_kelly": 0.184757,
-      "group_key": "26DEC23UTANYK|UTAJHAYES11",
-      "kelly_mult": 0.45,
-      "last_bid": 0.08,
-      "last_volume": 1119.23,
-      "limit_price": 0.08,
-      "order_id": "C1O-1798068181458-HAYES11-15",
-      "placed_utc": "2026-12-23T23:23:01+00:00",
-      "player_name": "Jaxson Hayes",
-      "projection": {
-        "base_rate_pm": 0.4612,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9651,
-        "mu": 10.9316,
-        "n_games": 15,
-        "pace_factor": 0.9959,
-        "playable": true,
-        "position": "C",
-        "proj_min": 23.49,
-        "rest_days": 2,
-        "rest_factor": 1.012,
-        "sigma": 6.5668,
-        "stat": "pts",
-        "usage_factor": 1.0372,
-        "var": 43.1223
-      },
-      "queue_ahead": 0.0,
-      "queue_init": 9.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 15,
-      "ticker": "KXNBAPTS-26DEC23UTANYK-UTAJHAYES11-15",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-24T00:30:00+00:00",
-      "title": "Jaxson Hayes: 15+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23utanyk"
-    },
-    "C1O-1798068181484-CGDICKSG-6": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.081,
-        "limit_c": 10.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 1140.0,
-        "opp_top_levels": [
-          [
-            86.0,
-            25.0
-          ],
-          [
-            85.0,
-            345.0
-          ],
-          [
-            84.0,
-            770.0
-          ]
-        ],
-        "opp_within2c_qty": 1140.0,
-        "side": "yes",
-        "side_top3_qty": 1340.0,
-        "side_top_levels": [
-          [
-            9.0,
-            25.0
-          ],
-          [
-            8.0,
-            770.0
-          ],
-          [
-            7.0,
-            545.0
-          ]
-        ],
-        "side_within2c_qty": 1340.0
-      },
-      "contracts": 246,
-      "cost_est": 24.9875,
-      "entry_edge": 0.1696,
-      "estimate": 0.2712,
-      "event_ticker": "KXNBAREB-26DEC23GSWLAC",
-      "fee_est": 0.3875,
-      "full_kelly": 0.18882,
-      "group_key": "26DEC23GSWLAC|LACGDICKSG",
-      "kelly_mult": 0.45,
-      "last_bid": 0.09,
-      "last_volume": 0.0,
-      "limit_price": 0.1,
-      "order_id": "C1O-1798068181484-CGDICKSG-6",
-      "placed_utc": "2026-12-23T23:23:01+00:00",
-      "player_name": "Gradey Dick",
-      "projection": {
-        "base_rate_pm": 0.2231,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.0015,
-        "mu": 4.1089,
-        "n_games": 15,
-        "pace_factor": 1.0022,
-        "playable": true,
-        "position": "G",
-        "proj_min": 17.48,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 3.1281,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 9.7849
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 6,
-      "ticker": "KXNBAREB-26DEC23GSWLAC-LACGDICKSG-6",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-24T03:30:00+00:00",
-      "title": "Gradey Dick: 6+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec23gswlac"
-    },
-    "C1O-1798068181616-BAUGH28-20": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.318,
-        "limit_c": 9.0,
-        "limit_queue_qty": 49.66,
-        "opp_top3_qty": 5945.38,
-        "opp_top_levels": [
-          [
-            90.0,
-            377.32
-          ],
-          [
-            89.0,
-            264.06
-          ],
-          [
-            88.0,
-            5304.0
-          ]
-        ],
-        "opp_within2c_qty": 5945.38,
-        "side": "yes",
-        "side_top3_qty": 3075.66,
-        "side_top_levels": [
-          [
-            9.0,
-            49.66
-          ],
-          [
-            8.0,
-            821.0
-          ],
-          [
-            7.0,
-            2205.0
-          ]
-        ],
-        "side_within2c_qty": 3075.66
-      },
-      "contracts": 273,
-      "cost_est": 24.9613,
-      "entry_edge": 0.1688,
-      "estimate": 0.2603,
-      "event_ticker": "KXNBAPTS-26DEC23UTANYK",
-      "fee_est": 0.3913,
-      "full_kelly": 0.185761,
-      "group_key": "26DEC23UTANYK|UTABSENSABAUGH28",
-      "kelly_mult": 0.45,
-      "last_bid": 0.09,
-      "last_volume": 267.61,
-      "limit_price": 0.09,
-      "order_id": "C1O-1798068181616-BAUGH28-20",
-      "placed_utc": "2026-12-23T23:23:01+00:00",
-      "player_name": "Brice Sensabaugh",
-      "projection": {
-        "base_rate_pm": 0.5983,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9597,
-        "mu": 15.5887,
-        "n_games": 15,
-        "pace_factor": 0.9959,
-        "playable": true,
-        "position": "F",
-        "proj_min": 25.64,
-        "rest_days": 2,
-        "rest_factor": 1.012,
-        "sigma": 7.1069,
-        "stat": "pts",
-        "usage_factor": 1.0507,
-        "var": 50.508
-      },
-      "queue_ahead": 0.0,
-      "queue_init": 49.66,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 20,
-      "ticker": "KXNBAPTS-26DEC23UTANYK-UTABSENSABAUGH28-20",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-24T00:30:00+00:00",
-      "title": "Brice Sensabaugh: 20+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23utanyk"
-    },
-    "C1O-1798068181645-BONIS11-16": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.111,
-        "limit_c": 16.0,
-        "limit_queue_qty": 25.0,
-        "opp_top3_qty": 2141.0,
-        "opp_top_levels": [
-          [
-            83.0,
-            7.0
-          ],
-          [
-            82.0,
-            1552.0
-          ],
-          [
-            81.0,
-            582.0
-          ]
-        ],
-        "opp_within2c_qty": 2141.0,
-        "side": "yes",
-        "side_top3_qty": 1713.0,
-        "side_top_levels": [
-          [
-            16.0,
-            25.0
-          ],
-          [
-            15.0,
-            697.0
-          ],
-          [
-            14.0,
-            991.0
-          ]
-        ],
-        "side_within2c_qty": 1713.0
-      },
-      "contracts": 134,
-      "cost_est": 21.7552,
-      "entry_edge": 0.1681,
-      "estimate": 0.3305,
-      "event_ticker": "KXNBAREB-26DEC23DALSAC",
-      "fee_est": 0.3152,
-      "full_kelly": 0.200694,
-      "group_key": "26DEC23DALSAC|SACDSABONIS11",
-      "kelly_mult": 0.45,
-      "last_bid": 0.16,
-      "last_volume": 41.32,
-      "limit_price": 0.16,
-      "order_id": "C1O-1798068181645-BONIS11-16",
-      "placed_utc": "2026-12-23T23:23:01+00:00",
-      "player_name": "Domantas Sabonis",
-      "projection": {
-        "base_rate_pm": 0.4371,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9975,
-        "mu": 13.874,
-        "n_games": 15,
-        "pace_factor": 1.0005,
-        "playable": true,
-        "position": "F",
-        "proj_min": 30.29,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 4.2117,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 17.7384
-      },
-      "queue_ahead": 25.0,
-      "queue_init": 25.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 16,
-      "ticker": "KXNBAREB-26DEC23DALSAC-SACDSABONIS11-16",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-24T03:00:00+00:00",
-      "title": "Domantas Sabonis: 16+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec23dalsac"
-    },
     "C1O-1798070659393-RLAND10-10": {
       "book_depth": {
         "book_seen": true,
@@ -741,7 +61,7 @@
       "full_kelly": 0.213095,
       "group_key": "26DEC23GSWLAC|LACDGARLAND10",
       "kelly_mult": 0.45,
-      "last_bid": 0.17,
+      "last_bid": 0.2,
       "last_volume": 45.88,
       "limit_price": 0.18,
       "order_id": "C1O-1798070659393-RLAND10-10",
@@ -826,7 +146,7 @@
       "full_kelly": 0.438864,
       "group_key": "26DEC23TORMEM|TORIQUICKLEY5",
       "kelly_mult": 0.45,
-      "last_bid": 0.59,
+      "last_bid": 0.62,
       "last_volume": 1.0,
       "limit_price": 0.6,
       "order_id": "C1O-1798070659419-UICKLEY5-6",
@@ -912,7 +232,7 @@
       "group_key": "26DEC23TORMEM|TORRBARRETT9",
       "kelly_mult": 0.45,
       "last_bid": 0.45,
-      "last_volume": 841.83,
+      "last_volume": 867.98,
       "limit_price": 0.45,
       "order_id": "C1O-1798070659440-ARRETT9-20",
       "placed_utc": "2026-12-24T00:04:19+00:00",
@@ -935,7 +255,7 @@
         "usage_factor": 1.0424,
         "var": 34.7346
       },
-      "queue_ahead": 565.0,
+      "queue_ahead": 538.85,
       "queue_init": 565.0,
       "side": "no",
       "sleeve": "nba_props",
@@ -996,8 +316,8 @@
       "full_kelly": 0.260012,
       "group_key": "26DEC23TORMEM|TORJSHEAD1",
       "kelly_mult": 0.45,
-      "last_bid": 0.34,
-      "last_volume": 2.0,
+      "last_bid": 0.35,
+      "last_volume": 14.61,
       "limit_price": 0.34,
       "order_id": "C1O-1798070659649-RJSHEAD1-2",
       "placed_utc": "2026-12-24T00:04:19+00:00",
@@ -1020,7 +340,7 @@
         "usage_factor": 1.05,
         "var": 2.7476
       },
-      "queue_ahead": 0,
+      "queue_ahead": 0.0,
       "queue_init": 0,
       "side": "no",
       "sleeve": "nba_props",
@@ -1032,95 +352,775 @@
       "title": "Jamal Shead: 2+ rebounds",
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec23tormem"
     },
-    "C1O-1798070659699-ZELIS14-15": {
+    "C1O-1798072273002-INGRAM7-15": {
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": -0.142,
-        "limit_c": 58.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 2208.85,
+        "imbalance_top3": 0.891,
+        "limit_c": 26.0,
+        "limit_queue_qty": 495.0,
+        "opp_top3_qty": 183.0,
         "opp_top_levels": [
           [
-            41.0,
-            1074.0
+            73.0,
+            64.0
           ],
           [
-            40.0,
-            792.85
+            72.0,
+            105.0
           ],
           [
-            39.0,
-            342.0
+            71.0,
+            14.0
           ]
         ],
-        "opp_within2c_qty": 2208.85,
-        "side": "yes",
-        "side_top3_qty": 1660.0,
+        "opp_within2c_qty": 183.0,
+        "side": "no",
+        "side_top3_qty": 3161.0,
         "side_top_levels": [
           [
-            57.0,
-            33.0
+            26.0,
+            495.0
           ],
           [
-            56.0,
-            810.0
+            25.0,
+            750.0
           ],
           [
-            55.0,
-            817.0
+            24.0,
+            1916.0
           ]
         ],
-        "side_within2c_qty": 1660.0
+        "side_within2c_qty": 3161.0
       },
-      "contracts": 8,
-      "cost_est": 4.6742,
-      "entry_edge": 0.1696,
-      "estimate": 0.7539,
-      "event_ticker": "KXNBAPTS-26DEC23CHIMIA",
-      "fee_est": 0.0342,
-      "full_kelly": 0.408042,
-      "group_key": "26DEC23CHIMIA|CHIMBUZELIS14",
-      "kelly_mult": 0.45,
-      "last_bid": 0.57,
-      "last_volume": 1538.68,
-      "limit_price": 0.58,
-      "order_id": "C1O-1798070659699-ZELIS14-15",
-      "placed_utc": "2026-12-24T00:04:19+00:00",
-      "player_name": "Matas Buzelis",
+      "contracts": 94,
+      "cost_est": 24.7565,
+      "entry_edge": 0.1712,
+      "estimate": 0.4346,
+      "event_ticker": "KXNBAPTS-26DEC23GSWLAC",
+      "fee_est": 0.3165,
+      "full_kelly": 0.232386,
+      "group_key": "26DEC23GSWLAC|LACBINGRAM7",
+      "kelly_mult": 0.395,
+      "last_bid": 0.26,
+      "last_volume": 23.0,
+      "limit_price": 0.26,
+      "order_id": "C1O-1798072273002-INGRAM7-15",
+      "placed_utc": "2026-12-24T00:31:13+00:00",
+      "player_name": "Brandon Ingram",
       "projection": {
-        "base_rate_pm": 0.5581,
+        "base_rate_pm": 0.5374,
         "injury_status": "active",
         "key_teammates_out": 2,
-        "matchup_factor": 1.0215,
-        "mu": 18.4429,
-        "n_games": 15,
-        "pace_factor": 1.0229,
+        "matchup_factor": 1.0072,
+        "mu": 16.6532,
+        "n_games": 12,
+        "pace_factor": 0.9986,
         "playable": true,
         "position": "F",
-        "proj_min": 30.19,
+        "proj_min": 30.11,
         "rest_days": 1,
         "rest_factor": 1.0,
-        "sigma": 5.489,
+        "sigma": 7.5592,
         "stat": "pts",
-        "usage_factor": 1.0477,
-        "var": 30.1296
+        "usage_factor": 1.0232,
+        "var": 57.1418
+      },
+      "queue_ahead": 495.0,
+      "queue_init": 495.0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-26DEC23GSWLAC-LACBINGRAM7-15",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-24T03:30:00+00:00",
+      "title": "Brandon Ingram: 15+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23gswlac"
+    },
+    "C1O-1798072273190-INGRAM7-20": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.046,
+        "limit_c": 52.0,
+        "limit_queue_qty": 1187.89,
+        "opp_top3_qty": 2773.0,
+        "opp_top_levels": [
+          [
+            47.0,
+            433.0
+          ],
+          [
+            46.0,
+            438.0
+          ],
+          [
+            45.0,
+            1902.0
+          ]
+        ],
+        "opp_within2c_qty": 2773.0,
+        "side": "no",
+        "side_top3_qty": 2526.7,
+        "side_top_levels": [
+          [
+            52.0,
+            1187.89
+          ],
+          [
+            51.0,
+            379.81
+          ],
+          [
+            50.0,
+            959.0
+          ]
+        ],
+        "side_within2c_qty": 2526.7
+      },
+      "contracts": 9,
+      "cost_est": 4.7194,
+      "entry_edge": 0.1628,
+      "estimate": 0.6872,
+      "event_ticker": "KXNBAPTS-26DEC23GSWLAC",
+      "fee_est": 0.0394,
+      "full_kelly": 0.34235,
+      "group_key": "26DEC23GSWLAC|LACBINGRAM7",
+      "kelly_mult": 0.395,
+      "last_bid": 0.52,
+      "last_volume": 258.34,
+      "limit_price": 0.52,
+      "order_id": "C1O-1798072273190-INGRAM7-20",
+      "placed_utc": "2026-12-24T00:31:13+00:00",
+      "player_name": "Brandon Ingram",
+      "projection": {
+        "base_rate_pm": 0.5374,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0072,
+        "mu": 16.6532,
+        "n_games": 12,
+        "pace_factor": 0.9986,
+        "playable": true,
+        "position": "F",
+        "proj_min": 30.11,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.5592,
+        "stat": "pts",
+        "usage_factor": 1.0232,
+        "var": 57.1418
+      },
+      "queue_ahead": 1187.89,
+      "queue_init": 1187.89,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-26DEC23GSWLAC-LACBINGRAM7-20",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-24T03:30:00+00:00",
+      "title": "Brandon Ingram: 20+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23gswlac"
+    },
+    "C1O-1798072273267-MURRAY5-20": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.586,
+        "limit_c": 71.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 360.0,
+        "opp_top_levels": [
+          [
+            28.0,
+            3.0
+          ],
+          [
+            27.0,
+            55.0
+          ],
+          [
+            26.0,
+            302.0
+          ]
+        ],
+        "opp_within2c_qty": 360.0,
+        "side": "no",
+        "side_top3_qty": 1379.0,
+        "side_top_levels": [
+          [
+            70.0,
+            1.0
+          ],
+          [
+            69.0,
+            735.0
+          ],
+          [
+            68.0,
+            643.0
+          ]
+        ],
+        "side_within2c_qty": 1379.0
+      },
+      "contracts": 35,
+      "cost_est": 24.9762,
+      "entry_edge": 0.1615,
+      "estimate": 0.8752,
+      "event_ticker": "KXNBAPTS-26DEC23INDPHX",
+      "fee_est": 0.1262,
+      "full_kelly": 0.564225,
+      "group_key": "26DEC23INDPHX|PHXDMURRAY5",
+      "kelly_mult": 0.45,
+      "last_bid": 0.7,
+      "last_volume": 128.61,
+      "limit_price": 0.71,
+      "order_id": "C1O-1798072273267-MURRAY5-20",
+      "placed_utc": "2026-12-24T00:31:13+00:00",
+      "player_name": "Dejounte Murray",
+      "projection": {
+        "base_rate_pm": 0.4385,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0085,
+        "mu": 13.5932,
+        "n_games": 15,
+        "pace_factor": 0.9931,
+        "playable": true,
+        "position": "G",
+        "proj_min": 28.98,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 5.0599,
+        "stat": "pts",
+        "usage_factor": 1.0681,
+        "var": 25.603
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-26DEC23INDPHX-PHXDMURRAY5-20",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-24T02:00:00+00:00",
+      "title": "Dejounte Murray: 20+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23indphx"
+    },
+    "C1O-1798072273326-JFEARS0-20": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.444,
+        "limit_c": 66.0,
+        "limit_queue_qty": 527.0,
+        "opp_top3_qty": 825.0,
+        "opp_top_levels": [
+          [
+            33.0,
+            103.0
+          ],
+          [
+            32.0,
+            311.0
+          ],
+          [
+            31.0,
+            411.0
+          ]
+        ],
+        "opp_within2c_qty": 825.0,
+        "side": "no",
+        "side_top3_qty": 2141.0,
+        "side_top_levels": [
+          [
+            66.0,
+            527.0
+          ],
+          [
+            65.0,
+            1001.0
+          ],
+          [
+            64.0,
+            613.0
+          ]
+        ],
+        "side_within2c_qty": 2141.0
+      },
+      "contracts": 37,
+      "cost_est": 24.5653,
+      "entry_edge": 0.1598,
+      "estimate": 0.8238,
+      "event_ticker": "KXNBAPTS-26DEC23OKCNOP",
+      "fee_est": 0.1453,
+      "full_kelly": 0.475646,
+      "group_key": "26DEC23OKCNOP|NOPJFEARS0",
+      "kelly_mult": 0.45,
+      "last_bid": 0.66,
+      "last_volume": 2375.47,
+      "limit_price": 0.66,
+      "order_id": "C1O-1798072273326-JFEARS0-20",
+      "placed_utc": "2026-12-24T00:31:13+00:00",
+      "player_name": "Jeremiah Fears",
+      "projection": {
+        "base_rate_pm": 0.4179,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9897,
+        "mu": 14.5936,
+        "n_games": 15,
+        "pace_factor": 1.0066,
+        "playable": true,
+        "position": "G",
+        "proj_min": 34.19,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 5.4202,
+        "stat": "pts",
+        "usage_factor": 1.0253,
+        "var": 29.3784
+      },
+      "queue_ahead": 527.0,
+      "queue_init": 527.0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-26DEC23OKCNOP-NOPJFEARS0-20",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-24T01:00:00+00:00",
+      "title": "Jeremiah Fears: 20+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23okcnop"
+    },
+    "C1O-1798072273352-GRIMES5-20": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.314,
+        "limit_c": 5.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 5208.06,
+        "opp_top_levels": [
+          [
+            94.0,
+            2326.0
+          ],
+          [
+            93.0,
+            564.06
+          ],
+          [
+            92.0,
+            2318.0
+          ]
+        ],
+        "opp_within2c_qty": 5208.06,
+        "side": "yes",
+        "side_top3_qty": 2720.0,
+        "side_top_levels": [
+          [
+            4.0,
+            18.0
+          ],
+          [
+            3.0,
+            70.0
+          ],
+          [
+            2.0,
+            2632.0
+          ]
+        ],
+        "side_within2c_qty": 2720.0
+      },
+      "contracts": 491,
+      "cost_est": 24.9582,
+      "entry_edge": 0.1583,
+      "estimate": 0.2092,
+      "event_ticker": "KXNBAPTS-26DEC23DENLAL",
+      "fee_est": 0.4082,
+      "full_kelly": 0.166746,
+      "group_key": "26DEC23DENLAL|LALQGRIMES5",
+      "kelly_mult": 0.45,
+      "last_bid": 0.04,
+      "last_volume": 85.81,
+      "limit_price": 0.05,
+      "order_id": "C1O-1798072273352-GRIMES5-20",
+      "placed_utc": "2026-12-24T00:31:13+00:00",
+      "player_name": "Quentin Grimes",
+      "projection": {
+        "base_rate_pm": 0.4539,
+        "injury_status": "active",
+        "key_teammates_out": 0,
+        "matchup_factor": 1.0181,
+        "mu": 13.8134,
+        "n_games": 15,
+        "pace_factor": 0.9996,
+        "playable": true,
+        "position": "G",
+        "proj_min": 30.67,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.964,
+        "stat": "pts",
+        "usage_factor": 0.9751,
+        "var": 63.4261
       },
       "queue_ahead": 0,
       "queue_init": 0,
       "side": "yes",
       "sleeve": "nba_props",
       "stat": "pts",
-      "threshold": 15,
-      "ticker": "KXNBAPTS-26DEC23CHIMIA-CHIMBUZELIS14-15",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-26DEC23DENLAL-LALQGRIMES5-20",
       "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-24T00:30:00+00:00",
-      "title": "Matas Buzelis: 15+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23chimia"
+      "tipoff_utc": "2026-12-24T03:00:00+00:00",
+      "title": "Quentin Grimes: 20+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23denlal"
+    },
+    "C1O-1798072273403-SACHER10-4": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.283,
+        "limit_c": 33.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1017.0,
+        "opp_top_levels": [
+          [
+            66.0,
+            8.0
+          ],
+          [
+            65.0,
+            13.0
+          ],
+          [
+            64.0,
+            996.0
+          ]
+        ],
+        "opp_within2c_qty": 1017.0,
+        "side": "no",
+        "side_top3_qty": 568.0,
+        "side_top_levels": [
+          [
+            32.0,
+            25.0
+          ],
+          [
+            31.0,
+            176.0
+          ],
+          [
+            30.0,
+            367.0
+          ]
+        ],
+        "side_within2c_qty": 568.0
+      },
+      "contracts": 74,
+      "cost_est": 24.7064,
+      "entry_edge": 0.1579,
+      "estimate": 0.4918,
+      "event_ticker": "KXNBAREB-26DEC23DALSAC",
+      "fee_est": 0.2864,
+      "full_kelly": 0.237079,
+      "group_key": "26DEC23DALSAC|DALZRISACHER10",
+      "kelly_mult": 0.45,
+      "last_bid": 0.32,
+      "last_volume": 6.0,
+      "limit_price": 0.33,
+      "order_id": "C1O-1798072273403-SACHER10-4",
+      "placed_utc": "2026-12-24T00:31:13+00:00",
+      "player_name": "Zaccharie Risacher",
+      "projection": {
+        "base_rate_pm": 0.1381,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0255,
+        "mu": 3.764,
+        "n_games": 15,
+        "pace_factor": 0.9968,
+        "playable": true,
+        "position": "F",
+        "proj_min": 26.04,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 2.08,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 4.3264
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 4,
+      "ticker": "KXNBAREB-26DEC23DALSAC-DALZRISACHER10-4",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-24T03:00:00+00:00",
+      "title": "Zaccharie Risacher: 4+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec23dalsac"
+    },
+    "C1O-1798072273433-ZIEMSKI2-4": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.208,
+        "limit_c": 55.0,
+        "limit_queue_qty": 142.29,
+        "opp_top3_qty": 1295.9,
+        "opp_top_levels": [
+          [
+            44.0,
+            195.0
+          ],
+          [
+            43.0,
+            642.9
+          ],
+          [
+            42.0,
+            458.0
+          ]
+        ],
+        "opp_within2c_qty": 1295.9,
+        "side": "yes",
+        "side_top3_qty": 1975.29,
+        "side_top_levels": [
+          [
+            55.0,
+            142.29
+          ],
+          [
+            54.0,
+            200.0
+          ],
+          [
+            53.0,
+            1633.0
+          ]
+        ],
+        "side_within2c_qty": 1975.29
+      },
+      "contracts": 45,
+      "cost_est": 24.945,
+      "entry_edge": 0.1578,
+      "estimate": 0.7122,
+      "event_ticker": "KXNBAAST-26DEC23GSWLAC",
+      "fee_est": 0.195,
+      "full_kelly": 0.354044,
+      "group_key": "26DEC23GSWLAC|GSWBPODZIEMSKI2",
+      "kelly_mult": 0.45,
+      "last_bid": 0.55,
+      "last_volume": 183.72,
+      "limit_price": 0.55,
+      "order_id": "C1O-1798072273433-ZIEMSKI2-4",
+      "placed_utc": "2026-12-24T00:31:13+00:00",
+      "player_name": "Brandin Podziemski",
+      "projection": {
+        "base_rate_pm": 0.1455,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0244,
+        "mu": 5.2771,
+        "n_games": 15,
+        "pace_factor": 0.9986,
+        "playable": true,
+        "position": "G",
+        "proj_min": 34.49,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 2.8184,
+        "stat": "ast",
+        "usage_factor": 1.0542,
+        "var": 7.9433
+      },
+      "queue_ahead": 142.29,
+      "queue_init": 142.29,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 4,
+      "ticker": "KXNBAAST-26DEC23GSWLAC-GSWBPODZIEMSKI2-4",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-24T03:30:00+00:00",
+      "title": "Brandin Podziemski: 4+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec23gswlac"
+    },
+    "C1O-1798072273462-HNSON14-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.887,
+        "limit_c": 71.0,
+        "limit_queue_qty": 1.0,
+        "opp_top3_qty": 96.0,
+        "opp_top_levels": [
+          [
+            28.0,
+            8.0
+          ],
+          [
+            27.0,
+            26.0
+          ],
+          [
+            26.0,
+            62.0
+          ]
+        ],
+        "opp_within2c_qty": 96.0,
+        "side": "no",
+        "side_top3_qty": 1598.18,
+        "side_top_levels": [
+          [
+            71.0,
+            1.0
+          ],
+          [
+            70.0,
+            803.18
+          ],
+          [
+            69.0,
+            794.0
+          ]
+        ],
+        "side_within2c_qty": 1598.18
+      },
+      "contracts": 35,
+      "cost_est": 24.9762,
+      "entry_edge": 0.1577,
+      "estimate": 0.8714,
+      "event_ticker": "KXNBAPTS-26DEC23DALSAC",
+      "fee_est": 0.1262,
+      "full_kelly": 0.550701,
+      "group_key": "26DEC23DALSAC|DALMJOHNSON14",
+      "kelly_mult": 0.45,
+      "last_bid": 0.71,
+      "last_volume": 1.12,
+      "limit_price": 0.71,
+      "order_id": "C1O-1798072273462-HNSON14-15",
+      "placed_utc": "2026-12-24T00:31:13+00:00",
+      "player_name": "Morez Johnson Jr.",
+      "projection": {
+        "base_rate_pm": 0.3735,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0409,
+        "mu": 9.0501,
+        "n_games": 15,
+        "pace_factor": 0.9968,
+        "playable": true,
+        "position": "F",
+        "proj_min": 22.76,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 4.7788,
+        "stat": "pts",
+        "usage_factor": 1.0525,
+        "var": 22.8365
+      },
+      "queue_ahead": 1.0,
+      "queue_init": 1.0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-26DEC23DALSAC-DALMJOHNSON14-15",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-24T03:00:00+00:00",
+      "title": "Morez Johnson Jr.: 15+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23dalsac"
+    },
+    "C1O-1798072273488-ODARO11-10": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.235,
+        "limit_c": 77.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 96.0,
+        "opp_top_levels": [
+          [
+            21.0,
+            7.0
+          ],
+          [
+            20.0,
+            32.0
+          ],
+          [
+            19.0,
+            57.0
+          ]
+        ],
+        "opp_within2c_qty": 96.0,
+        "side": "no",
+        "side_top3_qty": 155.02,
+        "side_top_levels": [
+          [
+            76.0,
+            5.02
+          ],
+          [
+            74.0,
+            100.0
+          ],
+          [
+            73.0,
+            50.0
+          ]
+        ],
+        "side_within2c_qty": 105.02
+      },
+      "contracts": 28,
+      "cost_est": 21.6468,
+      "entry_edge": 0.1575,
+      "estimate": 0.9306,
+      "event_ticker": "KXNBAPTS-26DEC23INDPHX",
+      "fee_est": 0.0868,
+      "full_kelly": 0.694238,
+      "group_key": "26DEC23INDPHX|PHXOIGHODARO11",
+      "kelly_mult": 0.45,
+      "last_bid": 0.76,
+      "last_volume": 13.62,
+      "limit_price": 0.77,
+      "order_id": "C1O-1798072273488-ODARO11-10",
+      "placed_utc": "2026-12-24T00:31:13+00:00",
+      "player_name": "Oso Ighodaro",
+      "projection": {
+        "base_rate_pm": 0.2065,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0075,
+        "mu": 5.0088,
+        "n_games": 15,
+        "pace_factor": 0.9931,
+        "playable": true,
+        "position": "F",
+        "proj_min": 23.62,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.8076,
+        "stat": "pts",
+        "usage_factor": 1.0263,
+        "var": 7.8829
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 10,
+      "ticker": "KXNBAPTS-26DEC23INDPHX-PHXOIGHODARO11-10",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-24T02:00:00+00:00",
+      "title": "Oso Ighodaro: 10+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23indphx"
     }
   },
   "peak_equity": 1000.0,
   "positions": {},
-  "run_gap_s": 44.0,
+  "run_gap_s": 1556.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
