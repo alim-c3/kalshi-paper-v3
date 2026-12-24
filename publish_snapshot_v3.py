@@ -29,6 +29,8 @@ BOTS = [
     ("v3_weather", "Weather V3 (24 US °F + 5 EU °C · 1-3%)"),
     ("v3_favorites", "Favorites V3 (NBA/NCAAB/NFL 60-82c · 1-3%)"),
     ("v3_underdog_weather", "Underdog Weather (brackets <=15c, <=20c if disagreement >=8c · 0.5-1%)"),
+    ("computer_one", "Computer One — NBA Player Props"),
+    ("computer_two", "Computer Two — Weather Physics + Microstructure"),
 ]
 EXIT_TYPES = {"SETTLE", "SELL"}
 
