@@ -1,16 +1,16 @@
 {
   "cash": 970.8213,
-  "checksum": "3f6ca972a7c54a44",
+  "checksum": "96a056a1f1765d72",
   "closed": [],
-  "cycle_duration_s": 4.39,
-  "cycles": 14,
+  "cycle_duration_s": 2.73,
+  "cycles": 15,
   "day": "2026-12-23",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 23 08:08:55 PM ET",
-  "last_cycle_finished_utc": "2026-12-24T01:08:55+00:00",
-  "last_cycle_started_et": "Dec 23 08:08:51 PM ET",
-  "last_cycle_started_utc": "2026-12-24T01:08:51+00:00",
-  "last_cycle_utc": "2026-12-24T01:08:55+00:00",
+  "last_cycle_finished_et": "Dec 23 08:24:41 PM ET",
+  "last_cycle_finished_utc": "2026-12-24T01:24:41+00:00",
+  "last_cycle_started_et": "Dec 23 08:24:38 PM ET",
+  "last_cycle_started_utc": "2026-12-24T01:24:38+00:00",
+  "last_cycle_utc": "2026-12-24T01:24:41+00:00",
   "open_orders": {
     "ORD-FV3-0005": {
       "book_count": 5,
@@ -60,7 +60,7 @@
       "estimate": 0.7131,
       "game_start_utc": "2026-12-24T03:00:00.000Z",
       "group_key": "26DEC23DALSAC",
-      "last_volume": 52167.5,
+      "last_volume": 57612.02,
       "limit_price": 0.7,
       "order_id": "ORD-FV3-0005",
       "placed_utc": "2026-12-23T22:08:15+00:00",
@@ -119,7 +119,7 @@
       "estimate": 0.6311,
       "game_start_utc": "2026-12-24T03:30:00.000Z",
       "group_key": "26DEC23GSWLAC",
-      "last_volume": 249465.89,
+      "last_volume": 250832.59,
       "limit_price": 0.62,
       "order_id": "ORD-FV3-0012",
       "placed_utc": "2026-12-24T00:38:04+00:00",
@@ -129,9 +129,68 @@
       "tier_pct": 0.01,
       "title": "Golden State wins",
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23gswlac"
+    },
+    "ORD-FV3-0013": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.779,
+        "limit_c": 75.0,
+        "limit_queue_qty": 427852.32,
+        "opp_top3_qty": 5281189.6,
+        "opp_top_levels": [
+          [
+            24.0,
+            2181016.71
+          ],
+          [
+            23.0,
+            1647085.79
+          ],
+          [
+            22.0,
+            1453087.1
+          ]
+        ],
+        "opp_within2c_qty": 5281189.6,
+        "side": "yes",
+        "side_top3_qty": 657332.59,
+        "side_top_levels": [
+          [
+            75.0,
+            427852.32
+          ],
+          [
+            74.0,
+            141070.04
+          ],
+          [
+            73.0,
+            88410.23
+          ]
+        ],
+        "side_within2c_qty": 657332.59
+      },
+      "book_disagreement": 0.0159,
+      "contracts": 13,
+      "cost_est": 9.7928,
+      "entry_edge": 0.0136,
+      "estimate": 0.7669,
+      "game_start_utc": "2026-12-25T01:15:00.000Z",
+      "group_key": "26DEC24HOUPHI",
+      "last_volume": 134445.33,
+      "limit_price": 0.75,
+      "order_id": "ORD-FV3-0013",
+      "placed_utc": "2026-12-24T01:24:40+00:00",
+      "queue_ahead": 427852.32,
+      "side": "yes",
+      "ticker": "KXNFLGAME-26DEC24HOUPHI-HOU",
+      "tier_pct": 0.01,
+      "title": "Houston wins",
+      "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec24houphi"
     }
   },
-  "peak_equity": 1000.0,
+  "peak_equity": 1001.2713,
   "positions": {
     "KXNBAGAME-26DEC23PORBOS-BOS": {
       "book_count": 5,
@@ -184,12 +243,12 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-24T00:30:00.000Z",
       "group_key": "26DEC23PORBOS",
-      "mark_ask": 0.81,
-      "mark_bid": 0.8,
-      "mark_value": 9.6,
+      "mark_ask": 0.84,
+      "mark_bid": 0.83,
+      "mark_value": 9.96,
       "min_bid": 0.7,
       "opened_utc": "2026-12-23T22:17:41+00:00",
-      "peak_bid": 0.8,
+      "peak_bid": 0.83,
       "price": 0.8,
       "side": "yes",
       "snapshot_file": "proof/trades/20261223T221741Z_FV3-0009_KXNBAGAME-26DEC23PORBOS-BOS.json",
@@ -198,7 +257,7 @@
       "tier_pct": 0.01,
       "title": "Boston wins",
       "trade_id": "FV3-0009",
-      "unrealized_pnl": -0.0336,
+      "unrealized_pnl": 0.3264,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23porbos"
     },
     "KXNBAGAME-26DEC23SASBKN-SAS": {
@@ -252,12 +311,12 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-24T00:30:00.000Z",
       "group_key": "26DEC23SASBKN",
-      "mark_ask": 0.61,
-      "mark_bid": 0.6,
-      "mark_value": 7.2,
+      "mark_ask": 0.84,
+      "mark_bid": 0.83,
+      "mark_value": 9.96,
       "min_bid": 0.6,
       "opened_utc": "2026-12-23T22:52:33+00:00",
-      "peak_bid": 0.81,
+      "peak_bid": 0.83,
       "price": 0.81,
       "side": "yes",
       "snapshot_file": "proof/trades/20261223T225233Z_FV3-0010_KXNBAGAME-26DEC23SASBKN-SAS.json",
@@ -266,7 +325,7 @@
       "tier_pct": 0.01,
       "title": "San Antonio wins",
       "trade_id": "FV3-0010",
-      "unrealized_pnl": -2.5524,
+      "unrealized_pnl": 0.2076,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23sasbkn"
     },
     "KXNCAAMBGAME-26DEC23SJUHALL-SJU": {
@@ -327,12 +386,12 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-24T01:00:00.000Z",
       "group_key": "26DEC23SJUHALL",
-      "mark_ask": 0.74,
-      "mark_bid": 0.73,
-      "mark_value": 9.49,
+      "mark_ask": 0.82,
+      "mark_bid": 0.81,
+      "mark_value": 10.53,
       "min_bid": 0.73,
       "opened_utc": "2026-12-23T22:59:30+00:00",
-      "peak_bid": 0.75,
+      "peak_bid": 0.81,
       "price": 0.75,
       "side": "yes",
       "snapshot_file": "proof/trades/20261223T225930Z_FV3-0011_KXNCAAMBGAME-26DEC23SJUHALL-SJU.json",
@@ -341,16 +400,16 @@
       "tier_pct": 0.01,
       "title": "St. John's wins",
       "trade_id": "FV3-0011",
-      "unrealized_pnl": -0.3027,
+      "unrealized_pnl": 0.7373,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23sjuhall"
     }
   },
-  "run_gap_s": 935.5,
+  "run_gap_s": 943.9,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_favorites",
-  "trade_seq": 12,
+  "trade_seq": 13,
   "traded_games": [
     "26DEC23PORBOS",
     "26DEC23SASBKN",
