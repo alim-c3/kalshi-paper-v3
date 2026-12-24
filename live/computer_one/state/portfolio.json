@@ -1,6 +1,6 @@
 {
   "cash": 1011.9231,
-  "checksum": "b33c7585c88d525f",
+  "checksum": "6ed2ab93651434d9",
   "closed": [
     {
       "book_depth": {
@@ -307,21 +307,8 @@
       "trade_id": "C1-0003",
       "unrealized_pnl": -2.6068,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23indphx"
-    }
-  ],
-  "cycle_duration_s": 1.55,
-  "cycles": 16,
-  "day": "2026-12-24",
-  "day_start_equity": 987.8031,
-  "last_cycle_finished_et": "Dec 24 12:08:39 AM ET",
-  "last_cycle_finished_utc": "2026-12-24T05:08:39+00:00",
-  "last_cycle_started_et": "Dec 24 12:08:38 AM ET",
-  "last_cycle_started_utc": "2026-12-24T05:08:38+00:00",
-  "last_cycle_utc": "2026-12-24T05:08:39+00:00",
-  "open_orders": {},
-  "peak_equity": 1011.9231,
-  "positions": {
-    "KXNBAPTS-26DEC23DENLAL-LALQGRIMES5-20": {
+    },
+    {
       "book_depth": {
         "book_seen": true,
         "imbalance_top3": -0.314,
@@ -368,9 +355,11 @@
       "clv_ts_utc": "2026-12-24T05:08:38+00:00",
       "contracts": 491,
       "cost": 24.9582,
+      "early_exit": false,
       "entry_edge": 0.1583,
       "estimate": 0.2092,
       "event_ticker": "KXNBAPTS-26DEC23DENLAL",
+      "exit_reason": "settlement",
       "fee": 0.4082,
       "fill_reason": "ask_crossed_limit",
       "full_kelly": 0.166746,
@@ -381,8 +370,10 @@
       "mark_value": 0.0,
       "min_bid": 0.04,
       "opened_utc": "2026-12-24T00:53:16+00:00",
+      "payout": 0.0,
       "peak_bid": 0.05,
       "player_name": "Quentin Grimes",
+      "pnl": -24.9582,
       "price": 0.05,
       "projection": {
         "base_rate_pm": 0.4539,
@@ -403,6 +394,8 @@
         "var": 63.4261
       },
       "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2026-12-24T06:46:17+00:00",
       "side": "yes",
       "sleeve": "nba_props",
       "snapshot_file": "proof/trades/20261224T005316Z_C1-0002_KXNBAPTS-26DEC23DENLAL-LALQGRIMES5-20.json",
@@ -417,8 +410,20 @@
       "unrealized_pnl": -24.9582,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23denlal"
     }
-  },
-  "run_gap_s": 10591.1,
+  ],
+  "cycle_duration_s": 0.59,
+  "cycles": 17,
+  "day": "2026-12-24",
+  "day_start_equity": 987.8031,
+  "last_cycle_finished_et": "Dec 24 01:46:17 AM ET",
+  "last_cycle_finished_utc": "2026-12-24T06:46:17+00:00",
+  "last_cycle_started_et": "Dec 24 01:46:16 AM ET",
+  "last_cycle_started_utc": "2026-12-24T06:46:16+00:00",
+  "last_cycle_utc": "2026-12-24T06:46:17+00:00",
+  "open_orders": {},
+  "peak_equity": 1011.9231,
+  "positions": {},
+  "run_gap_s": 5858.0,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
