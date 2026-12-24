@@ -1,6 +1,6 @@
 {
-  "cash": 980.6102,
-  "checksum": "7a876a25132011b0",
+  "cash": 961.2086,
+  "checksum": "0a925c4d00610085",
   "closed": [
     {
       "book_count": 6,
@@ -413,17 +413,19 @@
       "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23libunm"
     }
   ],
-  "cycle_duration_s": 7.35,
-  "cycles": 36,
+  "cycle_duration_s": 9.9,
+  "cycles": 37,
   "day": "2026-12-24",
   "day_start_equity": 998.6902,
-  "last_cycle_finished_et": "Dec 24 12:29:11 PM ET",
-  "last_cycle_finished_utc": "2026-12-24T17:29:11+00:00",
-  "last_cycle_started_et": "Dec 24 12:29:03 PM ET",
-  "last_cycle_started_utc": "2026-12-24T17:29:03+00:00",
-  "last_cycle_utc": "2026-12-24T17:29:11+00:00",
-  "open_orders": {
-    "ORD-RV3-0019": {
+  "last_cycle_finished_et": "Dec 24 01:01:10 PM ET",
+  "last_cycle_finished_utc": "2026-12-24T18:01:10+00:00",
+  "last_cycle_started_et": "Dec 24 01:01:00 PM ET",
+  "last_cycle_started_utc": "2026-12-24T18:01:00+00:00",
+  "last_cycle_utc": "2026-12-24T18:01:10+00:00",
+  "open_orders": {},
+  "peak_equity": 1009.4948,
+  "positions": {
+    "KXNCAAFSPREAD-26DEC24WYOTULN-TULN3": {
       "book_count": 6,
       "book_depth": {
         "book_seen": true,
@@ -467,40 +469,47 @@
       "book_disagreement": 0.0516,
       "bucket": "college",
       "contracts": 35,
-      "cost_est": 19.4019,
-      "current_edge": 0.0319,
+      "cost": 19.4016,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0332,
       "estimate": 0.5875,
+      "event_ticker": "KXNCAAFSPREAD-26DEC24WYOTULN",
+      "fee": 0.1516,
+      "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-24T19:30:00+00:00",
       "group_key": "26DEC24WYOTULN",
       "hrs_to_end": 5.55,
-      "last_volume": 36804.69,
-      "limit_price": 0.55,
-      "order_id": "ORD-RV3-0019",
-      "placed_utc": "2026-12-24T16:56:57+00:00",
-      "queue_ahead": 1998.64,
+      "maker": true,
+      "mark_ask": 0.56,
+      "mark_bid": 0.55,
+      "mark_value": 19.25,
+      "min_bid": 0.55,
+      "opened_utc": "2026-12-24T18:01:01+00:00",
+      "peak_bid": 0.55,
+      "price": 0.55,
       "side": "no",
+      "snapshot_file": "proof/trades/20261224T180101Z_RV3-0020_KXNCAAFSPREAD-26DEC24WYOTULN-TULN3.json",
+      "snapshot_sha256": "74e4589b4531c0ae02ed26fd8d395da5d51f7adce6d765c9d8cc50039fcd740c",
       "ticker": "KXNCAAFSPREAD-26DEC24WYOTULN-TULN3",
       "tier_pct": 0.02,
       "title": "Tulane wins by over 2.5 points",
+      "trade_id": "RV3-0020",
       "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec24wyotuln"
     }
   },
-  "peak_equity": 1009.4948,
-  "positions": {},
-  "run_gap_s": 1920.7,
+  "run_gap_s": 1909.2,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 19,
+  "trade_seq": 20,
   "traded_games": [
     "26DEC23CHAORL",
     "26DEC23ORSTSCU",
     "26DEC23DETATL",
     "26DEC23LIBUNM",
-    "26DEC23DENLAL"
+    "26DEC23DENLAL",
+    "26DEC24WYOTULN"
   ],
-  "trades_today": 0
+  "trades_today": 1
 }
