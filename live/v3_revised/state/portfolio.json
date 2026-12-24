@@ -1,6 +1,6 @@
 {
-  "cash": 998.9237,
-  "checksum": "9cf2d0262e41fda6",
+  "cash": 988.9377,
+  "checksum": "be8f52257946aca2",
   "closed": [
     {
       "book_count": 6,
@@ -170,79 +170,16 @@
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23detatl"
     }
   ],
-  "cycle_duration_s": 9.2,
-  "cycles": 16,
+  "cycle_duration_s": 5.2,
+  "cycles": 17,
   "day": "2026-12-23",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 23 08:31:58 PM ET",
-  "last_cycle_finished_utc": "2026-12-24T01:31:58+00:00",
-  "last_cycle_started_et": "Dec 23 08:31:49 PM ET",
-  "last_cycle_started_utc": "2026-12-24T01:31:49+00:00",
-  "last_cycle_utc": "2026-12-24T01:31:58+00:00",
+  "last_cycle_finished_et": "Dec 23 08:33:57 PM ET",
+  "last_cycle_finished_utc": "2026-12-24T01:33:57+00:00",
+  "last_cycle_started_et": "Dec 23 08:33:52 PM ET",
+  "last_cycle_started_utc": "2026-12-24T01:33:52+00:00",
+  "last_cycle_utc": "2026-12-24T01:33:57+00:00",
   "open_orders": {
-    "ORD-RV3-0011": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.189,
-        "limit_c": 62.0,
-        "limit_queue_qty": 11690.6,
-        "opp_top3_qty": 63490.39,
-        "opp_top_levels": [
-          [
-            37.0,
-            9317.39
-          ],
-          [
-            36.0,
-            9422.0
-          ],
-          [
-            35.0,
-            44751.0
-          ]
-        ],
-        "opp_within2c_qty": 63490.39,
-        "side": "no",
-        "side_top3_qty": 93170.08,
-        "side_top_levels": [
-          [
-            62.0,
-            11690.6
-          ],
-          [
-            61.0,
-            36532.48
-          ],
-          [
-            60.0,
-            44947.0
-          ]
-        ],
-        "side_within2c_qty": 93170.08
-      },
-      "book_disagreement": 0.0431,
-      "bucket": "college",
-      "contracts": 16,
-      "cost_est": 9.9861,
-      "current_edge": 0.0182,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0182,
-      "estimate": 0.6423,
-      "game_start_utc": "2026-12-24T02:00:00+00:00",
-      "group_key": "26DEC23LIBUNM",
-      "hrs_to_end": 4.96,
-      "last_volume": 23540.51,
-      "limit_price": 0.62,
-      "order_id": "ORD-RV3-0011",
-      "placed_utc": "2026-12-24T00:02:17+00:00",
-      "queue_ahead": 4630.32,
-      "side": "no",
-      "ticker": "KXNCAAFSPREAD-26DEC23LIBUNM-UNM3",
-      "tier_pct": 0.01,
-      "title": "New Mexico wins by over 2.5 points",
-      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23libunm"
-    },
     "ORD-RV3-0012": {
       "book_count": 5,
       "book_depth": {
@@ -288,7 +225,7 @@
       "bucket": "us_pro",
       "contracts": 18,
       "cost_est": 9.9781,
-      "current_edge": 0.0534,
+      "current_edge": 0.0556,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0489,
       "estimate": 0.6032,
@@ -427,9 +364,9 @@
       "group_key": "26DEC23CHAORL",
       "hrs_to_end": 4.71,
       "maker": true,
-      "mark_ask": 0.45,
-      "mark_bid": 0.44,
-      "mark_value": 7.04,
+      "mark_ask": 0.52,
+      "mark_bid": 0.51,
+      "mark_value": 8.16,
       "min_bid": 0.39,
       "opened_utc": "2026-12-23T22:29:26+00:00",
       "peak_bid": 0.66,
@@ -441,20 +378,92 @@
       "tier_pct": 0.01,
       "title": "Charlotte wins by over 1.5 points",
       "trade_id": "RV3-0007",
-      "unrealized_pnl": -2.946,
+      "unrealized_pnl": -1.826,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23chaorl"
+    },
+    "KXNCAAFSPREAD-26DEC23LIBUNM-UNM3": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.189,
+        "limit_c": 62.0,
+        "limit_queue_qty": 11690.6,
+        "opp_top3_qty": 63490.39,
+        "opp_top_levels": [
+          [
+            37.0,
+            9317.39
+          ],
+          [
+            36.0,
+            9422.0
+          ],
+          [
+            35.0,
+            44751.0
+          ]
+        ],
+        "opp_within2c_qty": 63490.39,
+        "side": "no",
+        "side_top3_qty": 93170.08,
+        "side_top_levels": [
+          [
+            62.0,
+            11690.6
+          ],
+          [
+            61.0,
+            36532.48
+          ],
+          [
+            60.0,
+            44947.0
+          ]
+        ],
+        "side_within2c_qty": 93170.08
+      },
+      "book_disagreement": 0.0431,
+      "bucket": "college",
+      "contracts": 16,
+      "cost": 9.986,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0182,
+      "estimate": 0.6423,
+      "event_ticker": "KXNCAAFSPREAD-26DEC23LIBUNM",
+      "fee": 0.066,
+      "fill_trigger": "ask_crossed",
+      "game_start_utc": "2026-12-24T02:00:00+00:00",
+      "group_key": "26DEC23LIBUNM",
+      "hrs_to_end": 4.96,
+      "maker": true,
+      "mark_ask": 0.62,
+      "mark_bid": 0.61,
+      "mark_value": 9.76,
+      "min_bid": 0.61,
+      "opened_utc": "2026-12-24T01:33:55+00:00",
+      "peak_bid": 0.62,
+      "price": 0.62,
+      "side": "no",
+      "snapshot_file": "proof/trades/20261224T013355Z_RV3-0017_KXNCAAFSPREAD-26DEC23LIBUNM-UNM3.json",
+      "snapshot_sha256": "0779840f8d987c21a8fe43514de38e7cc14c14e4cc0e65a4ee68d85c5390dca4",
+      "ticker": "KXNCAAFSPREAD-26DEC23LIBUNM-UNM3",
+      "tier_pct": 0.01,
+      "title": "New Mexico wins by over 2.5 points",
+      "trade_id": "RV3-0017",
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23libunm"
     }
   },
-  "run_gap_s": 421.7,
+  "run_gap_s": 114.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 16,
+  "trade_seq": 17,
   "traded_games": [
     "26DEC23CHAORL",
     "26DEC23ORSTSCU",
-    "26DEC23DETATL"
+    "26DEC23DETATL",
+    "26DEC23LIBUNM"
   ],
-  "trades_today": 3
+  "trades_today": 4
 }
