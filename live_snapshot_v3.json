@@ -1,35 +1,35 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 23, 2026 8:34:01 PM ET",
-  "updated_at_iso": "2026-12-23T20:34:01-05:00",
-  "updated_at_utc": "2026-12-24T01:34:01+00:00",
-  "updatedAt": "2026-12-23T20:34:01-05:00",
-  "updatedAtLabel": "Dec 23, 2026 8:34 PM ET",
+  "updated_at_et": "Dec 23, 2026 8:54:39 PM ET",
+  "updated_at_iso": "2026-12-23T20:54:39-05:00",
+  "updated_at_utc": "2026-12-24T01:54:39+00:00",
+  "updatedAt": "2026-12-23T20:54:39-05:00",
+  "updatedAtLabel": "Dec 23, 2026 8:54 PM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 6000.0,
-    "equity": 6065.37,
-    "mtm_pnl": 65.37,
-    "mtm_roi_pct": 1.09,
-    "cash": 5901.81,
-    "open_cost": 391.99,
-    "realized": 42.25,
-    "open_count": 9,
-    "resting_count": 15,
-    "settled": 4,
+    "equity": 6059.43,
+    "mtm_pnl": 59.43,
+    "mtm_roi_pct": 0.99,
+    "cash": 5903.31,
+    "open_cost": 239.74,
+    "realized": 33.76,
+    "open_count": 8,
+    "resting_count": 9,
+    "settled": 5,
     "wins": 4,
-    "losses": 0,
-    "win_rate_pct": 100.0,
+    "losses": 1,
+    "win_rate_pct": 80.0,
     "bots_running": 6,
     "bots_total": 6,
     "startingCapital": 6000.0,
-    "mtmPnl": 65.37,
-    "mtmRoiPct": 1.09,
-    "openCost": 391.99,
-    "openCount": 9,
-    "pendingCount": 15
+    "mtmPnl": 59.43,
+    "mtmRoiPct": 0.99,
+    "openCost": 239.74,
+    "openCount": 8,
+    "pendingCount": 9
   },
   "accounts": [
     {
@@ -37,51 +37,28 @@
       "name": "Revised V3 (Spreads 55-64c · 1-3%)",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1006.86,
-      "mtm_pnl": 6.86,
-      "mtm_roi_pct": 0.69,
+      "equity": 999.72,
+      "mtm_pnl": -0.28,
+      "mtm_roi_pct": -0.03,
       "peak_equity": 1009.49,
-      "drawdown_pct": 0.26,
-      "cash": 988.94,
-      "open_cost": 39.78,
-      "positions_cost": 19.97,
-      "positions_mark_value": 17.92,
-      "realized": 8.91,
+      "drawdown_pct": 0.97,
+      "cash": 990.44,
+      "open_cost": 29.79,
+      "positions_cost": 9.99,
+      "positions_mark_value": 9.28,
+      "realized": 0.42,
       "wins": 2,
-      "losses": 0,
-      "win_rate_pct": 100.0,
-      "settled": 2,
-      "open_count": 2,
+      "losses": 1,
+      "win_rate_pct": 66.67,
+      "settled": 3,
+      "open_count": 1,
       "resting_count": 2,
-      "last_cycle_et": "Dec 23 08:33:57 PM ET",
-      "cycle_duration_s": 5.2,
-      "run_gap_s": 114.6,
+      "last_cycle_et": "Dec 23 08:54:10 PM ET",
+      "cycle_duration_s": 11.75,
+      "run_gap_s": 1201.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [
-        {
-          "trade_id": "RV3-0007",
-          "ticker": "KXNBASPREAD-26DEC23CHAORL-CHA2",
-          "title": "Charlotte wins by over 1.5 points",
-          "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23chaorl",
-          "side": "NO",
-          "contracts": 16,
-          "entry_price": 0.62,
-          "tier_pct": 0.01,
-          "cost": 9.99,
-          "mark_bid": 0.51,
-          "peak_bid": 0.66,
-          "mark_value": 8.16,
-          "unrealized": -1.83,
-          "clv_kalshi_c": null,
-          "entry_price_logged": 0.62,
-          "partial_exit_price": null,
-          "partial_exit_contracts": null,
-          "hold_to_settlement_pnl": null,
-          "orig_contracts": null,
-          "clv_books_c": null,
-          "opened_et": "Dec 23 5:29 PM ET"
-        },
         {
           "trade_id": "RV3-0017",
           "ticker": "KXNCAAFSPREAD-26DEC23LIBUNM-UNM3",
@@ -92,17 +69,17 @@
           "entry_price": 0.62,
           "tier_pct": 0.01,
           "cost": 9.99,
-          "mark_bid": 0.61,
+          "mark_bid": 0.58,
           "peak_bid": 0.62,
-          "mark_value": 9.76,
-          "unrealized": -0.23,
-          "clv_kalshi_c": null,
+          "mark_value": 9.28,
+          "unrealized": -0.71,
+          "clv_kalshi_c": -3.5,
           "entry_price_logged": 0.62,
           "partial_exit_price": null,
           "partial_exit_contracts": null,
           "hold_to_settlement_pnl": null,
           "orig_contracts": null,
-          "clv_books_c": null,
+          "clv_books_c": 0.07,
           "opened_et": "Dec 23 8:33 PM ET"
         }
       ],
@@ -167,6 +144,37 @@
         }
       ],
       "recent_settled": [
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 16,
+          "cost_or_payout": 1.4992,
+          "eastern": "2026-12-23T20:54:01-05:00",
+          "entry_cost": 9.986,
+          "entry_price": 0.62,
+          "exit_reason": "salvage_18c",
+          "fee": 0.1008,
+          "group_key": "26DEC23CHAORL",
+          "min_bid": 0.1,
+          "partial_exit": false,
+          "peak_bid": 0.66,
+          "pnl": -8.4868,
+          "price": 0.1,
+          "side": "no",
+          "snapshot_file": "proof/exits/20261224T015401Z_RV3-0007_salvage_18c.json",
+          "snapshot_sha256": "200534426d9e7df05bbb0b8d3ef33753e3438d95a1d638e85a12425ebed099e0",
+          "ticker": "KXNBASPREAD-26DEC23CHAORL-CHA2",
+          "tier_pct": 0.01,
+          "title": "Charlotte wins by over 1.5 points",
+          "trade_id": "RV3-0007",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23chaorl",
+          "utc": "2026-12-24T01:54:01+00:00",
+          "entry_utc": "2026-12-23T22:29:26+00:00",
+          "entry_eastern": "2026-12-23T17:29:26-05:00",
+          "entry_et": "Dec 23 5:29 PM ET"
+        },
         {
           "clv_books_c": null,
           "clv_kalshi_c": null,
@@ -299,12 +307,16 @@
         {
           "t": "Dec 23 8:33 PM ET",
           "v": 1006.86
+        },
+        {
+          "t": "Dec 23 8:54 PM ET",
+          "v": 999.72
         }
       ],
-      "openCost": 39.78,
-      "openCount": 2,
+      "openCost": 29.79,
+      "openCount": 1,
       "pendingCount": 2,
-      "lastCycle": "Dec 23 08:33:57 PM ET"
+      "lastCycle": "Dec 23 08:54:10 PM ET"
     },
     {
       "key": "v3_weather",
@@ -327,9 +339,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 23 08:33:56 PM ET",
-      "cycle_duration_s": 4.37,
-      "run_gap_s": 112.6,
+      "last_cycle_et": "Dec 23 08:54:21 PM ET",
+      "cycle_duration_s": 22.91,
+      "run_gap_s": 1202.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
@@ -405,27 +417,31 @@
         {
           "t": "Dec 23 8:33 PM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 23 8:54 PM ET",
+          "v": 1000.0
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 23 08:33:56 PM ET"
+      "lastCycle": "Dec 23 08:54:21 PM ET"
     },
     {
       "key": "v3_favorites",
       "name": "Favorites V3 (NBA/NCAAB/NFL 60-82c · 1-3%)",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 997.78,
-      "mtm_pnl": -2.22,
-      "mtm_roi_pct": -0.22,
+      "equity": 998.98,
+      "mtm_pnl": -1.02,
+      "mtm_roi_pct": -0.1,
       "peak_equity": 1001.27,
-      "drawdown_pct": 0.35,
+      "drawdown_pct": 0.23,
       "cash": 982.3,
       "open_cost": 49.02,
       "positions_cost": 19.39,
-      "positions_mark_value": 15.48,
+      "positions_mark_value": 16.68,
       "realized": 1.69,
       "wins": 1,
       "losses": 0,
@@ -433,9 +449,9 @@
       "settled": 1,
       "open_count": 2,
       "resting_count": 3,
-      "last_cycle_et": "Dec 23 08:33:57 PM ET",
-      "cycle_duration_s": 5.0,
-      "run_gap_s": 120.6,
+      "last_cycle_et": "Dec 23 08:54:01 PM ET",
+      "cycle_duration_s": 2.99,
+      "run_gap_s": 1201.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [
@@ -449,10 +465,10 @@
           "entry_price": 0.8,
           "tier_pct": 0.01,
           "cost": 9.63,
-          "mark_bid": 0.47,
+          "mark_bid": 0.49,
           "peak_bid": 0.83,
-          "mark_value": 5.64,
-          "unrealized": -3.99,
+          "mark_value": 5.88,
+          "unrealized": -3.75,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.8,
           "partial_exit_price": null,
@@ -472,10 +488,10 @@
           "entry_price": 0.81,
           "tier_pct": 0.01,
           "cost": 9.75,
-          "mark_bid": 0.82,
-          "peak_bid": 0.85,
-          "mark_value": 9.84,
-          "unrealized": 0.09,
+          "mark_bid": 0.9,
+          "peak_bid": 0.9,
+          "mark_value": 10.8,
+          "unrealized": 1.05,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.81,
           "partial_exit_price": null,
@@ -512,7 +528,7 @@
           "limit_price": 0.62,
           "tier_pct": 0.01,
           "cost_est": 9.99,
-          "queue_ahead": 22687.04,
+          "queue_ahead": 20632.05,
           "placed_et": "Dec 23 7:38 PM ET"
         },
         {
@@ -526,7 +542,7 @@
           "limit_price": 0.75,
           "tier_pct": 0.01,
           "cost_est": 9.79,
-          "queue_ahead": 427699.62,
+          "queue_ahead": 426936.42,
           "placed_et": "Dec 23 8:24 PM ET"
         }
       ],
@@ -556,7 +572,7 @@
           "limit_price": 0.62,
           "tier_pct": 0.01,
           "cost_est": 9.99,
-          "queue_ahead": 22687.04,
+          "queue_ahead": 20632.05,
           "placed_et": "Dec 23 7:38 PM ET"
         },
         {
@@ -570,7 +586,7 @@
           "limit_price": 0.75,
           "tier_pct": 0.01,
           "cost_est": 9.79,
-          "queue_ahead": 427699.62,
+          "queue_ahead": 426936.42,
           "placed_et": "Dec 23 8:24 PM ET"
         }
       ],
@@ -676,12 +692,16 @@
         {
           "t": "Dec 23 8:33 PM ET",
           "v": 997.78
+        },
+        {
+          "t": "Dec 23 8:54 PM ET",
+          "v": 998.98
         }
       ],
       "openCost": 49.02,
       "openCount": 2,
       "pendingCount": 3,
-      "lastCycle": "Dec 23 08:33:57 PM ET"
+      "lastCycle": "Dec 23 08:54:01 PM ET"
     },
     {
       "key": "v3_underdog_weather",
@@ -704,9 +724,9 @@
       "settled": 1,
       "open_count": 1,
       "resting_count": 0,
-      "last_cycle_et": "Dec 23 08:34:01 PM ET",
-      "cycle_duration_s": 8.47,
-      "run_gap_s": 114.6,
+      "last_cycle_et": "Dec 23 08:54:39 PM ET",
+      "cycle_duration_s": 41.05,
+      "run_gap_s": 1197.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [
@@ -860,12 +880,16 @@
         {
           "t": "Dec 23 8:34 PM ET",
           "v": 1066.42
+        },
+        {
+          "t": "Dec 23 8:54 PM ET",
+          "v": 1066.42
         }
       ],
       "openCost": 5.0,
       "openCount": 1,
       "pendingCount": 0,
-      "lastCycle": "Dec 23 08:34:01 PM ET"
+      "lastCycle": "Dec 23 08:54:39 PM ET"
     },
     {
       "key": "computer_one",
@@ -878,7 +902,7 @@
       "peak_equity": 1000.0,
       "drawdown_pct": 0.57,
       "cash": 903.92,
-      "open_cost": 298.19,
+      "open_cost": 155.93,
       "positions_cost": 96.08,
       "positions_mark_value": 90.39,
       "realized": 0.0,
@@ -887,10 +911,10 @@
       "win_rate_pct": null,
       "settled": 0,
       "open_count": 4,
-      "resting_count": 10,
-      "last_cycle_et": "Dec 23 08:33:56 PM ET",
-      "cycle_duration_s": 3.74,
-      "run_gap_s": 120.6,
+      "resting_count": 4,
+      "last_cycle_et": "Dec 23 08:54:03 PM ET",
+      "cycle_duration_s": 4.94,
+      "run_gap_s": 1202.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [
@@ -931,7 +955,7 @@
           "peak_bid": 0.54,
           "mark_value": 23.85,
           "unrealized": -0.65,
-          "clv_kalshi_c": null,
+          "clv_kalshi_c": -0.5,
           "entry_price_logged": 0.54,
           "partial_exit_price": null,
           "partial_exit_contracts": null,
@@ -954,7 +978,7 @@
           "peak_bid": 0.71,
           "mark_value": 24.5,
           "unrealized": -0.48,
-          "clv_kalshi_c": null,
+          "clv_kalshi_c": 0.0,
           "entry_price_logged": 0.71,
           "partial_exit_price": null,
           "partial_exit_contracts": null,
@@ -977,7 +1001,7 @@
           "peak_bid": 0.8,
           "mark_value": 22.4,
           "unrealized": 0.75,
-          "clv_kalshi_c": null,
+          "clv_kalshi_c": 4.0,
           "entry_price_logged": 0.77,
           "partial_exit_price": null,
           "partial_exit_contracts": null,
@@ -990,90 +1014,6 @@
       "resting_orders": [
         {
           "kind": "entry",
-          "order_id": "C1O-1798073597901-CGDICKSG-6",
-          "ticker": "KXNBAREB-26DEC23GSWLAC-LACGDICKSG-6",
-          "title": "Gradey Dick: 6+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec23gswlac",
-          "side": "YES",
-          "contracts": 244,
-          "limit_price": 0.1,
-          "tier_pct": 0.025,
-          "cost_est": 24.78,
-          "queue_ahead": 0,
-          "placed_et": "Dec 23 7:53 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798073597928-RLAND10-10",
-          "ticker": "KXNBAAST-26DEC23GSWLAC-LACDGARLAND10-10",
-          "title": "Darius Garland: 10+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec23gswlac",
-          "side": "YES",
-          "contracts": 128,
-          "limit_price": 0.19,
-          "tier_pct": 0.025,
-          "cost_est": 24.66,
-          "queue_ahead": 0,
-          "placed_et": "Dec 23 7:53 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798073597985-ENKDUNN8-4",
-          "ticker": "KXNBAAST-26DEC23DENLAL-DENKDUNN8-4",
-          "title": "Kris Dunn: 4+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec23denlal",
-          "side": "YES",
-          "contracts": 81,
-          "limit_price": 0.3,
-          "tier_pct": 0.025,
-          "cost_est": 24.6,
-          "queue_ahead": 0,
-          "placed_et": "Dec 23 7:53 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798073598124-SANDERS4-2",
-          "ticker": "KXNBAREB-26DEC23GSWLAC-LACKSANDERS4-2",
-          "title": "Kobe Sanders: 2+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec23gswlac",
-          "side": "NO",
-          "contracts": 98,
-          "limit_price": 0.25,
-          "tier_pct": 0.025,
-          "cost_est": 24.82,
-          "queue_ahead": 323.0,
-          "placed_et": "Dec 23 7:53 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798073598237-OOKER15-40",
-          "ticker": "KXNBAPTS-26DEC23INDPHX-PHXDBOOKER15-40",
-          "title": "Devin Booker: 40+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23indphx",
-          "side": "YES",
-          "contracts": 153,
-          "limit_price": 0.12,
-          "tier_pct": 0.025,
-          "cost_est": 18.64,
-          "queue_ahead": 0.0,
-          "placed_et": "Dec 23 7:53 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798075483183-SMITH23-20",
-          "ticker": "KXNBAPTS-26DEC23INDPHX-INDANESMITH23-20",
-          "title": "Aaron Nesmith: 20+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23indphx",
-          "side": "YES",
-          "contracts": 122,
-          "limit_price": 0.2,
-          "tier_pct": 0.025,
-          "cost_est": 24.74,
-          "queue_ahead": 33.0,
-          "placed_et": "Dec 23 8:24 PM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798075483513-INGRAM7-15",
           "ticker": "KXNBAPTS-26DEC23GSWLAC-LACBINGRAM7-15",
           "title": "Brandon Ingram: 15+ points",
@@ -1125,97 +1065,13 @@
           "limit_price": 0.41,
           "tier_pct": 0.025,
           "cost_est": 5.8,
-          "queue_ahead": 269.0,
+          "queue_ahead": 268.0,
           "placed_et": "Dec 23 8:24 PM ET"
         }
       ],
       "pending_orders": [
         {
           "kind": "entry",
-          "order_id": "C1O-1798073597901-CGDICKSG-6",
-          "ticker": "KXNBAREB-26DEC23GSWLAC-LACGDICKSG-6",
-          "title": "Gradey Dick: 6+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec23gswlac",
-          "side": "YES",
-          "contracts": 244,
-          "limit_price": 0.1,
-          "tier_pct": 0.025,
-          "cost_est": 24.78,
-          "queue_ahead": 0,
-          "placed_et": "Dec 23 7:53 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798073597928-RLAND10-10",
-          "ticker": "KXNBAAST-26DEC23GSWLAC-LACDGARLAND10-10",
-          "title": "Darius Garland: 10+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec23gswlac",
-          "side": "YES",
-          "contracts": 128,
-          "limit_price": 0.19,
-          "tier_pct": 0.025,
-          "cost_est": 24.66,
-          "queue_ahead": 0,
-          "placed_et": "Dec 23 7:53 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798073597985-ENKDUNN8-4",
-          "ticker": "KXNBAAST-26DEC23DENLAL-DENKDUNN8-4",
-          "title": "Kris Dunn: 4+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec23denlal",
-          "side": "YES",
-          "contracts": 81,
-          "limit_price": 0.3,
-          "tier_pct": 0.025,
-          "cost_est": 24.6,
-          "queue_ahead": 0,
-          "placed_et": "Dec 23 7:53 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798073598124-SANDERS4-2",
-          "ticker": "KXNBAREB-26DEC23GSWLAC-LACKSANDERS4-2",
-          "title": "Kobe Sanders: 2+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec23gswlac",
-          "side": "NO",
-          "contracts": 98,
-          "limit_price": 0.25,
-          "tier_pct": 0.025,
-          "cost_est": 24.82,
-          "queue_ahead": 323.0,
-          "placed_et": "Dec 23 7:53 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798073598237-OOKER15-40",
-          "ticker": "KXNBAPTS-26DEC23INDPHX-PHXDBOOKER15-40",
-          "title": "Devin Booker: 40+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23indphx",
-          "side": "YES",
-          "contracts": 153,
-          "limit_price": 0.12,
-          "tier_pct": 0.025,
-          "cost_est": 18.64,
-          "queue_ahead": 0.0,
-          "placed_et": "Dec 23 7:53 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798075483183-SMITH23-20",
-          "ticker": "KXNBAPTS-26DEC23INDPHX-INDANESMITH23-20",
-          "title": "Aaron Nesmith: 20+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23indphx",
-          "side": "YES",
-          "contracts": 122,
-          "limit_price": 0.2,
-          "tier_pct": 0.025,
-          "cost_est": 24.74,
-          "queue_ahead": 33.0,
-          "placed_et": "Dec 23 8:24 PM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798075483513-INGRAM7-15",
           "ticker": "KXNBAPTS-26DEC23GSWLAC-LACBINGRAM7-15",
           "title": "Brandon Ingram: 15+ points",
@@ -1267,7 +1123,7 @@
           "limit_price": 0.41,
           "tier_pct": 0.025,
           "cost_est": 5.8,
-          "queue_ahead": 269.0,
+          "queue_ahead": 268.0,
           "placed_et": "Dec 23 8:24 PM ET"
         }
       ],
@@ -1325,12 +1181,16 @@
         {
           "t": "Dec 23 8:33 PM ET",
           "v": 994.31
+        },
+        {
+          "t": "Dec 23 8:54 PM ET",
+          "v": 994.31
         }
       ],
-      "openCost": 298.19,
+      "openCost": 155.93,
       "openCount": 4,
-      "pendingCount": 10,
-      "lastCycle": "Dec 23 08:33:56 PM ET"
+      "pendingCount": 4,
+      "lastCycle": "Dec 23 08:54:03 PM ET"
     },
     {
       "key": "computer_two",
@@ -1353,9 +1213,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 23 08:33:56 PM ET",
-      "cycle_duration_s": 3.61,
-      "run_gap_s": 112.6,
+      "last_cycle_et": "Dec 23 08:54:16 PM ET",
+      "cycle_duration_s": 18.08,
+      "run_gap_s": 1202.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [],
@@ -1411,12 +1271,16 @@
         {
           "t": "Dec 23 8:33 PM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 23 8:54 PM ET",
+          "v": 1000.0
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 23 08:33:56 PM ET"
+      "lastCycle": "Dec 23 08:54:16 PM ET"
     }
   ]
 }
