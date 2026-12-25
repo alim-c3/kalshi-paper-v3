@@ -1,6 +1,6 @@
 {
   "cash": 1058.924,
-  "checksum": "d3864104bec8cfb6",
+  "checksum": "7b4deaae422fc3c2",
   "closed": [
     {
       "book_depth": {
@@ -233,7 +233,8 @@
       "fee": 0.1608,
       "fill_trigger": "queue_cleared",
       "group_key": "KXHIGHTBOS|2026-12-24",
-      "hold_to_settlement_pnl": null,
+      "hold_settle_per_contract": 0.0,
+      "hold_to_settlement_pnl": -10.6008,
       "mark_ask": 0.33,
       "mark_bid": 0.31,
       "mark_value": 26.97,
@@ -247,7 +248,7 @@
       "partial_exit_contracts": 43,
       "partial_exit_price": 0.31,
       "payout": 12.6861,
-      "peak_bid": 0.31,
+      "peak_bid": 0.35,
       "pnl": 7.4466,
       "price": 0.12,
       "result": "early_exit_partial_exit_2_5x",
@@ -262,17 +263,189 @@
       "unit": "F",
       "unrealized_pnl": 16.3692,
       "url": "https://kalshi.com/markets/kxhightbos/kxhightbos-26dec24"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.521,
+        "limit_c": 8.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 71.0,
+        "opp_top_levels": [
+          [
+            87.0,
+            15.0
+          ],
+          [
+            86.0,
+            51.0
+          ],
+          [
+            85.0,
+            5.0
+          ]
+        ],
+        "opp_within2c_qty": 71.0,
+        "side": "yes",
+        "side_top3_qty": 225.33,
+        "side_top_levels": [
+          [
+            7.0,
+            24.39
+          ],
+          [
+            6.0,
+            12.0
+          ],
+          [
+            5.0,
+            188.94
+          ]
+        ],
+        "side_within2c_qty": 225.33
+      },
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.075,
+      "clv_locked": true,
+      "clv_ref": "local_1400",
+      "clv_ts_utc": "2026-12-24T21:18:36+00:00",
+      "contracts": 133,
+      "cost": 10.8114,
+      "early_exit": false,
+      "entry_edge": 0.094,
+      "entry_price": 0.08,
+      "estimate": 0.1753,
+      "event_ticker": "KXHIGHDEN-26DEC24",
+      "exit_reason": "settlement",
+      "fee": 0.1714,
+      "fill_trigger": "queue_cleared",
+      "group_key": "KXHIGHDEN|2026-12-24",
+      "hold_settle_per_contract": 0.0,
+      "hold_to_settlement_pnl": -10.8114,
+      "mark_ask": 1.0,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.01,
+      "opened_utc": "2026-12-24T20:18:03+00:00",
+      "orig_contracts": 133,
+      "orig_cost": 10.8114,
+      "partial_armed": false,
+      "partial_done": false,
+      "partial_exit_contracts": 0,
+      "partial_exit_price": null,
+      "payout": 0.0,
+      "peak_bid": 0.07,
+      "pnl": -10.8114,
+      "price": 0.08,
+      "result": "no",
+      "settled_utc": "2026-12-25T14:08:04+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261224T201803Z_UW3-0011_KXHIGHDEN-26DEC24-B46.5.json",
+      "snapshot_sha256": "ef8319c083feb8800b3a2e11095850d07b85b21c9aaba1ebb6f69edfb9260cda",
+      "ticker": "KXHIGHDEN-26DEC24-B46.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 46-47\u00b0 on Dec 24, 2026?",
+      "trade_id": "UW3-0011",
+      "unit": "F",
+      "unrealized_pnl": -10.8114,
+      "url": "https://kalshi.com/markets/kxhighden/kxhighden-26dec24"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.224,
+        "limit_c": 12.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 41.0,
+        "opp_top_levels": [
+          [
+            82.0,
+            4.0
+          ],
+          [
+            80.0,
+            32.0
+          ],
+          [
+            79.0,
+            5.0
+          ]
+        ],
+        "opp_within2c_qty": 36.0,
+        "side": "yes",
+        "side_top3_qty": 26.0,
+        "side_top_levels": [
+          [
+            11.0,
+            3.0
+          ],
+          [
+            10.0,
+            9.0
+          ],
+          [
+            9.0,
+            14.0
+          ]
+        ],
+        "side_within2c_qty": 26.0
+      },
+      "clv_kalshi_c": 20.0,
+      "clv_kalshi_mid": 0.32,
+      "clv_ref": "early_exit_mid",
+      "clv_ts_utc": "2026-12-24T18:32:55+00:00",
+      "contracts": 44,
+      "cost": 5.3613,
+      "early_exit": false,
+      "entry_edge": 0.089,
+      "entry_price": 0.12,
+      "estimate": 0.2108,
+      "event_ticker": "KXHIGHTBOS-26DEC24",
+      "exit_reason": "settlement",
+      "fee": 0.0813,
+      "fill_trigger": "queue_cleared",
+      "group_key": "KXHIGHTBOS|2026-12-24",
+      "hold_settle_per_contract": 0.0,
+      "hold_to_settlement_pnl": -10.6008,
+      "mark_ask": 1.0,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.05,
+      "opened_utc": "2026-12-24T17:29:13+00:00",
+      "orig_contracts": 87,
+      "orig_cost": 10.6008,
+      "partial_armed": false,
+      "partial_done": true,
+      "partial_exit_contracts": 43,
+      "partial_exit_price": 0.31,
+      "partial_tp_done": true,
+      "payout": 0.0,
+      "peak_bid": 0.35,
+      "pnl": -5.3613,
+      "price": 0.12,
+      "result": "no",
+      "settled_utc": "2026-12-25T14:08:04+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261224T172913Z_UW3-0009_KXHIGHTBOS-26DEC24-B60.5.json",
+      "snapshot_sha256": "b5e1fdb98bda22c91b3fc9b4f9993ec4e85fcaec56a8a0248878f7b38626b5d6",
+      "ticker": "KXHIGHTBOS-26DEC24-B60.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 60-61\u00b0 on Dec 24, 2026?",
+      "trade_id": "UW3-0009",
+      "unit": "F",
+      "unrealized_pnl": -5.3613,
+      "url": "https://kalshi.com/markets/kxhightbos/kxhightbos-26dec24"
     }
   ],
-  "cycle_duration_s": 13.35,
-  "cycles": 56,
+  "cycle_duration_s": 18.41,
+  "cycles": 57,
   "day": "2026-12-25",
   "day_start_equity": 1058.924,
-  "last_cycle_finished_et": "Dec 25 06:29:08 AM ET",
-  "last_cycle_finished_utc": "2026-12-25T11:29:08+00:00",
-  "last_cycle_started_et": "Dec 25 06:28:54 AM ET",
-  "last_cycle_started_utc": "2026-12-25T11:28:54+00:00",
-  "last_cycle_utc": "2026-12-25T11:29:08+00:00",
+  "last_cycle_finished_et": "Dec 25 09:08:04 AM ET",
+  "last_cycle_finished_utc": "2026-12-25T14:08:04+00:00",
+  "last_cycle_started_et": "Dec 25 09:07:46 AM ET",
+  "last_cycle_started_utc": "2026-12-25T14:07:46+00:00",
+  "last_cycle_utc": "2026-12-25T14:08:04+00:00",
   "mid_history": {
     "KXHIGHAUS-26DEC23-B59.5": [
       [
@@ -452,12 +625,8 @@
     ],
     "KXHIGHCEDDB-26DEC25-B5.95": [
       [
-        1798193895.2,
+        1798207684.5,
         0.01
-      ],
-      [
-        1798195816.8,
-        0.09
       ]
     ],
     "KXHIGHCHI-26DEC23-B56.5": [
@@ -1072,6 +1241,42 @@
         0.01
       ]
     ],
+    "KXHIGHMIA-26DEC25-B67.5": [
+      [
+        1798207684.5,
+        0.04
+      ]
+    ],
+    "KXHIGHMIA-26DEC25-B69.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHMIA-26DEC25-B71.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHMIA-26DEC25-B73.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHMIA-26DEC25-T67": [
+      [
+        1798207684.5,
+        0.965
+      ]
+    ],
+    "KXHIGHMIA-26DEC25-T74": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
     "KXHIGHNY-26DEC24-B62.5": [
       [
         1798145278.8,
@@ -1129,6 +1334,42 @@
       ],
       [
         1798147116.6,
+        0.01
+      ]
+    ],
+    "KXHIGHNY-26DEC25-B51.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHNY-26DEC25-B53.5": [
+      [
+        1798207684.5,
+        0.275
+      ]
+    ],
+    "KXHIGHNY-26DEC25-B55.5": [
+      [
+        1798207684.5,
+        0.695
+      ]
+    ],
+    "KXHIGHNY-26DEC25-B57.5": [
+      [
+        1798207684.5,
+        0.015
+      ]
+    ],
+    "KXHIGHNY-26DEC25-T51": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHNY-26DEC25-T58": [
+      [
+        1798207684.5,
         0.01
       ]
     ],
@@ -1192,6 +1433,42 @@
         0.01
       ]
     ],
+    "KXHIGHPHIL-26DEC25-B45.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHPHIL-26DEC25-B47.5": [
+      [
+        1798207684.5,
+        0.995
+      ]
+    ],
+    "KXHIGHPHIL-26DEC25-B49.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHPHIL-26DEC25-B51.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHPHIL-26DEC25-T45": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHPHIL-26DEC25-T52": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
     "KXHIGHTATL-26DEC24-B63.5": [
       [
         1798145278.8,
@@ -1252,6 +1529,42 @@
         0.01
       ]
     ],
+    "KXHIGHTATL-26DEC25-B42.5": [
+      [
+        1798207684.5,
+        0.015
+      ]
+    ],
+    "KXHIGHTATL-26DEC25-B44.5": [
+      [
+        1798207684.5,
+        0.465
+      ]
+    ],
+    "KXHIGHTATL-26DEC25-B46.5": [
+      [
+        1798207684.5,
+        0.51
+      ]
+    ],
+    "KXHIGHTATL-26DEC25-B48.5": [
+      [
+        1798207684.5,
+        0.015
+      ]
+    ],
+    "KXHIGHTATL-26DEC25-T42": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTATL-26DEC25-T49": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
     "KXHIGHTBOS-26DEC24-B60.5": [
       [
         1798131434.9,
@@ -1295,6 +1608,42 @@
       ],
       [
         1798147116.6,
+        0.01
+      ]
+    ],
+    "KXHIGHTBOS-26DEC25-B59.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTBOS-26DEC25-B61.5": [
+      [
+        1798207684.5,
+        0.995
+      ]
+    ],
+    "KXHIGHTBOS-26DEC25-B63.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTBOS-26DEC25-B65.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTBOS-26DEC25-T59": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTBOS-26DEC25-T66": [
+      [
+        1798207684.5,
         0.01
       ]
     ],
@@ -1508,6 +1857,42 @@
         0.01
       ]
     ],
+    "KXHIGHTDC-26DEC25-B39.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTDC-26DEC25-B41.5": [
+      [
+        1798207684.5,
+        0.32
+      ]
+    ],
+    "KXHIGHTDC-26DEC25-B43.5": [
+      [
+        1798207684.5,
+        0.685
+      ]
+    ],
+    "KXHIGHTDC-26DEC25-B45.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTDC-26DEC25-T39": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTDC-26DEC25-T46": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
     "KXHIGHTEWR-26DEC24-B64.5": [
       [
         1798145278.8,
@@ -1565,6 +1950,36 @@
       ],
       [
         1798147116.6,
+        0.01
+      ]
+    ],
+    "KXHIGHTEWR-26DEC25-B51.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTEWR-26DEC25-B53.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTEWR-26DEC25-B55.5": [
+      [
+        1798207684.5,
+        0.995
+      ]
+    ],
+    "KXHIGHTEWR-26DEC25-B57.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTEWR-26DEC25-T58": [
+      [
+        1798207684.5,
         0.01
       ]
     ],
@@ -2658,6 +3073,30 @@
         0.995
       ]
     ],
+    "KXHIGHTSDF-26DEC25-B38.5": [
+      [
+        1798207684.5,
+        0.015
+      ]
+    ],
+    "KXHIGHTSDF-26DEC25-B40.5": [
+      [
+        1798207684.5,
+        0.285
+      ]
+    ],
+    "KXHIGHTSDF-26DEC25-B42.5": [
+      [
+        1798207684.5,
+        0.69
+      ]
+    ],
+    "KXHIGHTSDF-26DEC25-T45": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
     "KXHIGHTSEA-26DEC23-B40.5": [
       [
         1798070577.4,
@@ -2961,171 +3400,48 @@
         1798147116.6,
         0.96
       ]
+    ],
+    "KXHIGHTTTN-26DEC25-B45.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTTTN-26DEC25-B47.5": [
+      [
+        1798207684.5,
+        0.995
+      ]
+    ],
+    "KXHIGHTTTN-26DEC25-B49.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTTTN-26DEC25-B51.5": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTTTN-26DEC25-T45": [
+      [
+        1798207684.5,
+        0.01
+      ]
+    ],
+    "KXHIGHTTTN-26DEC25-T52": [
+      [
+        1798207684.5,
+        0.01
+      ]
     ]
   },
   "open_orders": {},
   "peak_equity": 1085.1354,
-  "positions": {
-    "KXHIGHDEN-26DEC24-B46.5": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.521,
-        "limit_c": 8.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 71.0,
-        "opp_top_levels": [
-          [
-            87.0,
-            15.0
-          ],
-          [
-            86.0,
-            51.0
-          ],
-          [
-            85.0,
-            5.0
-          ]
-        ],
-        "opp_within2c_qty": 71.0,
-        "side": "yes",
-        "side_top3_qty": 225.33,
-        "side_top_levels": [
-          [
-            7.0,
-            24.39
-          ],
-          [
-            6.0,
-            12.0
-          ],
-          [
-            5.0,
-            188.94
-          ]
-        ],
-        "side_within2c_qty": 225.33
-      },
-      "clv_kalshi_c": -0.5,
-      "clv_kalshi_mid": 0.075,
-      "clv_locked": true,
-      "clv_ref": "local_1400",
-      "clv_ts_utc": "2026-12-24T21:18:36+00:00",
-      "contracts": 133,
-      "cost": 10.8114,
-      "entry_edge": 0.094,
-      "entry_price": 0.08,
-      "estimate": 0.1753,
-      "event_ticker": "KXHIGHDEN-26DEC24",
-      "fee": 0.1714,
-      "fill_trigger": "queue_cleared",
-      "group_key": "KXHIGHDEN|2026-12-24",
-      "hold_to_settlement_pnl": null,
-      "mark_ask": 1.0,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.01,
-      "opened_utc": "2026-12-24T20:18:03+00:00",
-      "orig_contracts": 133,
-      "orig_cost": 10.8114,
-      "partial_armed": false,
-      "partial_done": false,
-      "partial_exit_contracts": 0,
-      "partial_exit_price": null,
-      "peak_bid": 0.07,
-      "price": 0.08,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20261224T201803Z_UW3-0011_KXHIGHDEN-26DEC24-B46.5.json",
-      "snapshot_sha256": "ef8319c083feb8800b3a2e11095850d07b85b21c9aaba1ebb6f69edfb9260cda",
-      "ticker": "KXHIGHDEN-26DEC24-B46.5",
-      "tier_pct": 0.01,
-      "title": "Will the maximum temperature be 46-47\u00b0 on Dec 24, 2026?",
-      "trade_id": "UW3-0011",
-      "unit": "F",
-      "unrealized_pnl": -10.8114,
-      "url": "https://kalshi.com/markets/kxhighden/kxhighden-26dec24"
-    },
-    "KXHIGHTBOS-26DEC24-B60.5": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.224,
-        "limit_c": 12.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 41.0,
-        "opp_top_levels": [
-          [
-            82.0,
-            4.0
-          ],
-          [
-            80.0,
-            32.0
-          ],
-          [
-            79.0,
-            5.0
-          ]
-        ],
-        "opp_within2c_qty": 36.0,
-        "side": "yes",
-        "side_top3_qty": 26.0,
-        "side_top_levels": [
-          [
-            11.0,
-            3.0
-          ],
-          [
-            10.0,
-            9.0
-          ],
-          [
-            9.0,
-            14.0
-          ]
-        ],
-        "side_within2c_qty": 26.0
-      },
-      "clv_kalshi_c": 20.0,
-      "clv_kalshi_mid": 0.32,
-      "clv_ref": "early_exit_mid",
-      "clv_ts_utc": "2026-12-24T18:32:55+00:00",
-      "contracts": 44,
-      "cost": 5.3613,
-      "entry_edge": 0.089,
-      "entry_price": 0.12,
-      "estimate": 0.2108,
-      "event_ticker": "KXHIGHTBOS-26DEC24",
-      "fee": 0.0813,
-      "fill_trigger": "queue_cleared",
-      "group_key": "KXHIGHTBOS|2026-12-24",
-      "hold_to_settlement_pnl": null,
-      "mark_ask": 1.0,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.05,
-      "opened_utc": "2026-12-24T17:29:13+00:00",
-      "orig_contracts": 87,
-      "orig_cost": 10.6008,
-      "partial_armed": false,
-      "partial_done": true,
-      "partial_exit_contracts": 43,
-      "partial_exit_price": 0.31,
-      "partial_tp_done": true,
-      "peak_bid": 0.35,
-      "price": 0.12,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20261224T172913Z_UW3-0009_KXHIGHTBOS-26DEC24-B60.5.json",
-      "snapshot_sha256": "b5e1fdb98bda22c91b3fc9b4f9993ec4e85fcaec56a8a0248878f7b38626b5d6",
-      "ticker": "KXHIGHTBOS-26DEC24-B60.5",
-      "tier_pct": 0.01,
-      "title": "Will the maximum temperature be 60-61\u00b0 on Dec 24, 2026?",
-      "trade_id": "UW3-0009",
-      "unit": "F",
-      "unrealized_pnl": -5.3613,
-      "url": "https://kalshi.com/markets/kxhightbos/kxhightbos-26dec24"
-    }
-  },
-  "run_gap_s": 2318.8,
+  "positions": {},
+  "run_gap_s": 9518.1,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
@@ -3151,10 +3467,10 @@
       "trade_id": "UW3-0003"
     },
     "UW3-0009": {
-      "done": false,
+      "done": true,
       "entry_price": 0.12,
-      "hold_settle_per_contract": null,
-      "hold_to_settlement_pnl": null,
+      "hold_settle_per_contract": 0.0,
+      "hold_to_settlement_pnl": -10.6008,
       "model_disagreement_c": null,
       "opened_utc": "2026-12-24T17:29:13+00:00",
       "orig_contracts": 87,
@@ -3162,15 +3478,16 @@
       "partial_exit_contracts": 43,
       "partial_exit_price": 0.31,
       "peak_bid": 0.35,
+      "resolved_utc": "2026-12-25T14:08:04+00:00",
       "side": "yes",
       "ticker": "KXHIGHTBOS-26DEC24-B60.5",
       "trade_id": "UW3-0009"
     },
     "UW3-0011": {
-      "done": false,
+      "done": true,
       "entry_price": 0.08,
-      "hold_settle_per_contract": null,
-      "hold_to_settlement_pnl": null,
+      "hold_settle_per_contract": 0.0,
+      "hold_to_settlement_pnl": -10.8114,
       "model_disagreement_c": null,
       "opened_utc": "2026-12-24T20:18:03+00:00",
       "orig_contracts": 133,
@@ -3178,6 +3495,7 @@
       "partial_exit_contracts": 0,
       "partial_exit_price": null,
       "peak_bid": 0.07,
+      "resolved_utc": "2026-12-25T14:08:04+00:00",
       "side": "yes",
       "ticker": "KXHIGHDEN-26DEC24-B46.5",
       "trade_id": "UW3-0011"
