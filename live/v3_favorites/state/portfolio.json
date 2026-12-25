@@ -1,6 +1,6 @@
 {
-  "cash": 996.5095,
-  "checksum": "ee402ec6d3b5dfde",
+  "cash": 1009.5095,
+  "checksum": "239b738ef4879604",
   "closed": [
     {
       "book_count": 5,
@@ -232,21 +232,8 @@
       "trade_id": "FV3-0010",
       "unrealized_pnl": 0.9276,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23sasbkn"
-    }
-  ],
-  "cycle_duration_s": 2.3,
-  "cycles": 51,
-  "day": "2026-12-24",
-  "day_start_equity": 1001.7422,
-  "last_cycle_finished_et": "Dec 24 08:28:41 PM ET",
-  "last_cycle_finished_utc": "2026-12-25T01:28:41+00:00",
-  "last_cycle_started_et": "Dec 24 08:28:39 PM ET",
-  "last_cycle_started_utc": "2026-12-25T01:28:39+00:00",
-  "last_cycle_utc": "2026-12-25T01:28:41+00:00",
-  "open_orders": {},
-  "peak_equity": 1006.3022,
-  "positions": {
-    "KXNFLGAME-26DEC24HOUPHI-HOU": {
+    },
+    {
       "book_count": 6,
       "book_depth": {
         "book_seen": true,
@@ -297,9 +284,11 @@
       "clv_ts_utc": "2026-12-25T01:03:31+00:00",
       "contracts": 13,
       "cost": 9.7927,
+      "early_exit": false,
       "entry_edge": 0.0136,
       "estimate": 0.7669,
       "event_ticker": "KXNFLGAME-26DEC24HOUPHI",
+      "exit_reason": "settlement",
       "fee": 0.0427,
       "fill_trigger": "ask_crossed",
       "game_start_utc": "2026-12-25T01:15:00.000Z",
@@ -309,8 +298,12 @@
       "mark_value": 9.49,
       "min_bid": 0.72,
       "opened_utc": "2026-12-24T14:00:34+00:00",
+      "payout": 13.0,
       "peak_bid": 0.75,
+      "pnl": 3.2073,
       "price": 0.75,
+      "result": "yes",
+      "settled_utc": "2026-12-25T06:45:11+00:00",
       "side": "yes",
       "snapshot_file": "proof/trades/20261224T140034Z_FV3-0014_KXNFLGAME-26DEC24HOUPHI-HOU.json",
       "snapshot_sha256": "1d461f3377cfb189c53c672235597c3ef036d48faf9b686e1d81df2c58f42222",
@@ -321,8 +314,20 @@
       "unrealized_pnl": -0.3027,
       "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec24houphi"
     }
-  },
-  "run_gap_s": 1505.1,
+  ],
+  "cycle_duration_s": 2.94,
+  "cycles": 52,
+  "day": "2026-12-25",
+  "day_start_equity": 1005.9995,
+  "last_cycle_finished_et": "Dec 25 01:45:13 AM ET",
+  "last_cycle_finished_utc": "2026-12-25T06:45:13+00:00",
+  "last_cycle_started_et": "Dec 25 01:45:10 AM ET",
+  "last_cycle_started_utc": "2026-12-25T06:45:10+00:00",
+  "last_cycle_utc": "2026-12-25T06:45:13+00:00",
+  "open_orders": {},
+  "peak_equity": 1009.5095,
+  "positions": {},
+  "run_gap_s": 18990.0,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
@@ -334,5 +339,5 @@
     "26DEC23SJUHALL",
     "26DEC24HOUPHI"
   ],
-  "trades_today": 1
+  "trades_today": 0
 }

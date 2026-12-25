@@ -1,6 +1,6 @@
 {
   "cash": 1011.9231,
-  "checksum": "6ed2ab93651434d9",
+  "checksum": "98e5b1cdc6cc6ae2",
   "closed": [
     {
       "book_depth": {
@@ -411,19 +411,1295 @@
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23denlal"
     }
   ],
-  "cycle_duration_s": 2.9,
-  "cycles": 47,
-  "day": "2026-12-24",
-  "day_start_equity": 987.8031,
-  "last_cycle_finished_et": "Dec 24 08:28:42 PM ET",
-  "last_cycle_finished_utc": "2026-12-25T01:28:42+00:00",
-  "last_cycle_started_et": "Dec 24 08:28:39 PM ET",
-  "last_cycle_started_utc": "2026-12-25T01:28:39+00:00",
-  "last_cycle_utc": "2026-12-25T01:28:42+00:00",
-  "open_orders": {},
+  "cycle_duration_s": 3.53,
+  "cycles": 48,
+  "day": "2026-12-25",
+  "day_start_equity": 1011.9231,
+  "last_cycle_finished_et": "Dec 25 01:45:14 AM ET",
+  "last_cycle_finished_utc": "2026-12-25T06:45:14+00:00",
+  "last_cycle_started_et": "Dec 25 01:45:10 AM ET",
+  "last_cycle_started_utc": "2026-12-25T06:45:10+00:00",
+  "last_cycle_utc": "2026-12-25T06:45:14+00:00",
+  "open_orders": {
+    "C1O-1798181112540-ANYAMA1-10": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.689,
+        "limit_c": 75.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 399.18,
+        "opp_top_levels": [
+          [
+            24.0,
+            47.59
+          ],
+          [
+            23.0,
+            124.0
+          ],
+          [
+            22.0,
+            227.59
+          ]
+        ],
+        "opp_within2c_qty": 399.18,
+        "side": "yes",
+        "side_top3_qty": 2166.36,
+        "side_top_levels": [
+          [
+            74.0,
+            22.0
+          ],
+          [
+            73.0,
+            512.36
+          ],
+          [
+            72.0,
+            1632.0
+          ]
+        ],
+        "side_within2c_qty": 2166.36
+      },
+      "contracts": 33,
+      "cost_est": 24.8583,
+      "entry_edge": 0.1692,
+      "estimate": 0.9225,
+      "event_ticker": "KXNBAREB-26DEC25SASNYK",
+      "fee_est": 0.1083,
+      "full_kelly": 0.685721,
+      "group_key": "26DEC25SASNYK|SASVWEMBANYAMA1",
+      "kelly_mult": 0.45,
+      "last_bid": 0.74,
+      "last_volume": 381.85,
+      "limit_price": 0.75,
+      "order_id": "C1O-1798181112540-ANYAMA1-10",
+      "placed_utc": "2026-12-25T06:45:12+00:00",
+      "player_name": "Victor Wembanyama",
+      "projection": {
+        "base_rate_pm": 0.4015,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.995,
+        "mu": 15.1121,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "F",
+        "proj_min": 36.03,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.1141,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 16.9255
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 10,
+      "ticker": "KXNBAREB-26DEC25SASNYK-SASVWEMBANYAMA1-10",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Victor Wembanyama: 10+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25sasnyk"
+    },
+    "C1O-1798181112589-BRYANT11-5": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.611,
+        "limit_c": 54.0,
+        "limit_queue_qty": 5.0,
+        "opp_top3_qty": 212.0,
+        "opp_top_levels": [
+          [
+            45.0,
+            100.0
+          ],
+          [
+            44.0,
+            22.0
+          ],
+          [
+            43.0,
+            90.0
+          ]
+        ],
+        "opp_within2c_qty": 212.0,
+        "side": "yes",
+        "side_top3_qty": 878.0,
+        "side_top_levels": [
+          [
+            54.0,
+            5.0
+          ],
+          [
+            53.0,
+            44.0
+          ],
+          [
+            52.0,
+            829.0
+          ]
+        ],
+        "side_within2c_qty": 878.0
+      },
+      "contracts": 46,
+      "cost_est": 25.04,
+      "entry_edge": 0.1668,
+      "estimate": 0.7112,
+      "event_ticker": "KXNBAPTS-26DEC25SASNYK",
+      "fee_est": 0.2,
+      "full_kelly": 0.366038,
+      "group_key": "26DEC25SASNYK|SASCBRYANT11",
+      "kelly_mult": 0.45,
+      "last_bid": 0.54,
+      "last_volume": 25.76,
+      "limit_price": 0.54,
+      "order_id": "C1O-1798181112589-BRYANT11-5",
+      "placed_utc": "2026-12-25T06:45:12+00:00",
+      "player_name": "Carter Bryant",
+      "projection": {
+        "base_rate_pm": 0.3019,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9644,
+        "mu": 7.6955,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "F",
+        "proj_min": 24.37,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.9238,
+        "stat": "pts",
+        "usage_factor": 1.0844,
+        "var": 24.2433
+      },
+      "queue_ahead": 5.0,
+      "queue_init": 5.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 5,
+      "ticker": "KXNBAPTS-26DEC25SASNYK-SASCBRYANT11-5",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Carter Bryant: 5+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
+    },
+    "C1O-1798181112707-TOWNS32-14": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.001,
+        "limit_c": 43.0,
+        "limit_queue_qty": 4000.48,
+        "opp_top3_qty": 4246.7,
+        "opp_top_levels": [
+          [
+            56.0,
+            2370.51
+          ],
+          [
+            55.0,
+            949.19
+          ],
+          [
+            54.0,
+            927.0
+          ]
+        ],
+        "opp_within2c_qty": 4246.7,
+        "side": "yes",
+        "side_top3_qty": 4237.49,
+        "side_top_levels": [
+          [
+            43.0,
+            4000.48
+          ],
+          [
+            40.0,
+            84.0
+          ],
+          [
+            39.0,
+            153.01
+          ]
+        ],
+        "side_within2c_qty": 4000.48
+      },
+      "contracts": 58,
+      "cost_est": 25.1888,
+      "entry_edge": 0.1557,
+      "estimate": 0.59,
+      "event_ticker": "KXNBAREB-26DEC25SASNYK",
+      "fee_est": 0.2488,
+      "full_kelly": 0.275241,
+      "group_key": "26DEC25SASNYK|NYKKTOWNS32",
+      "kelly_mult": 0.45,
+      "last_bid": 0.43,
+      "last_volume": 1927.45,
+      "limit_price": 0.43,
+      "order_id": "C1O-1798181112707-TOWNS32-14",
+      "placed_utc": "2026-12-25T06:45:12+00:00",
+      "player_name": "Karl-Anthony Towns",
+      "projection": {
+        "base_rate_pm": 0.4018,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9632,
+        "mu": 14.615,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "C",
+        "proj_min": 35.97,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.0458,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 16.3688
+      },
+      "queue_ahead": 4000.48,
+      "queue_init": 4000.48,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 14,
+      "ticker": "KXNBAREB-26DEC25SASNYK-NYKKTOWNS32-14",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Karl-Anthony Towns: 14+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25sasnyk"
+    },
+    "C1O-1798181112774-RYANT11-10": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.845,
+        "limit_c": 15.0,
+        "limit_queue_qty": 939.0,
+        "opp_top3_qty": 174.0,
+        "opp_top_levels": [
+          [
+            84.0,
+            6.0
+          ],
+          [
+            83.0,
+            44.0
+          ],
+          [
+            82.0,
+            124.0
+          ]
+        ],
+        "opp_within2c_qty": 174.0,
+        "side": "yes",
+        "side_top3_qty": 2075.35,
+        "side_top_levels": [
+          [
+            15.0,
+            939.0
+          ],
+          [
+            14.0,
+            238.35
+          ],
+          [
+            13.0,
+            898.0
+          ]
+        ],
+        "side_within2c_qty": 2075.35
+      },
+      "contracts": 34,
+      "cost_est": 5.1759,
+      "entry_edge": 0.1482,
+      "estimate": 0.3005,
+      "event_ticker": "KXNBAPTS-26DEC25SASNYK",
+      "fee_est": 0.0759,
+      "full_kelly": 0.17481,
+      "group_key": "26DEC25SASNYK|SASCBRYANT11",
+      "kelly_mult": 0.45,
+      "last_bid": 0.15,
+      "last_volume": 9.0,
+      "limit_price": 0.15,
+      "order_id": "C1O-1798181112774-RYANT11-10",
+      "placed_utc": "2026-12-25T06:45:12+00:00",
+      "player_name": "Carter Bryant",
+      "projection": {
+        "base_rate_pm": 0.3019,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9644,
+        "mu": 7.6955,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "F",
+        "proj_min": 24.37,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.9238,
+        "stat": "pts",
+        "usage_factor": 1.0844,
+        "var": 24.2433
+      },
+      "queue_ahead": 939.0,
+      "queue_init": 939.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 10,
+      "ticker": "KXNBAPTS-26DEC25SASNYK-SASCBRYANT11-10",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Carter Bryant: 10+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
+    },
+    "C1O-1798181112873-NUNOBY8-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.181,
+        "limit_c": 52.0,
+        "limit_queue_qty": 10.0,
+        "opp_top3_qty": 1615.1,
+        "opp_top_levels": [
+          [
+            47.0,
+            1206.0
+          ],
+          [
+            46.0,
+            87.0
+          ],
+          [
+            45.0,
+            322.1
+          ]
+        ],
+        "opp_within2c_qty": 1615.1,
+        "side": "yes",
+        "side_top3_qty": 1120.79,
+        "side_top_levels": [
+          [
+            52.0,
+            10.0
+          ],
+          [
+            51.0,
+            145.0
+          ],
+          [
+            50.0,
+            965.79
+          ]
+        ],
+        "side_within2c_qty": 1120.79
+      },
+      "contracts": 48,
+      "cost_est": 25.1697,
+      "entry_edge": 0.135,
+      "estimate": 0.6594,
+      "event_ticker": "KXNBAPTS-26DEC25SASNYK",
+      "fee_est": 0.2097,
+      "full_kelly": 0.283899,
+      "group_key": "26DEC25SASNYK|NYKOANUNOBY8",
+      "kelly_mult": 0.45,
+      "last_bid": 0.52,
+      "last_volume": 444.79,
+      "limit_price": 0.52,
+      "order_id": "C1O-1798181112873-NUNOBY8-15",
+      "placed_utc": "2026-12-25T06:45:12+00:00",
+      "player_name": "OG Anunoby",
+      "projection": {
+        "base_rate_pm": 0.4717,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9536,
+        "mu": 16.7284,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "F",
+        "proj_min": 35.26,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.8413,
+        "stat": "pts",
+        "usage_factor": 1.0546,
+        "var": 23.4378
+      },
+      "queue_ahead": 10.0,
+      "queue_init": 10.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-26DEC25SASNYK-NYKOANUNOBY8-15",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "OG Anunoby: 15+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
+    },
+    "C1O-1798181112919-TOWNS32-25": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.822,
+        "limit_c": 20.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 117.0,
+        "opp_top_levels": [
+          [
+            79.0,
+            6.0
+          ],
+          [
+            78.0,
+            32.0
+          ],
+          [
+            77.0,
+            79.0
+          ]
+        ],
+        "opp_within2c_qty": 117.0,
+        "side": "yes",
+        "side_top3_qty": 1200.0,
+        "side_top_levels": [
+          [
+            19.0,
+            46.0
+          ],
+          [
+            18.0,
+            160.0
+          ],
+          [
+            17.0,
+            994.0
+          ]
+        ],
+        "side_within2c_qty": 1200.0
+      },
+      "contracts": 25,
+      "cost_est": 5.07,
+      "entry_edge": 0.1264,
+      "estimate": 0.3292,
+      "event_ticker": "KXNBAPTS-26DEC25SASNYK",
+      "fee_est": 0.07,
+      "full_kelly": 0.158548,
+      "group_key": "26DEC25SASNYK|NYKKTOWNS32",
+      "kelly_mult": 0.45,
+      "last_bid": 0.2,
+      "last_volume": 8.43,
+      "limit_price": 0.2,
+      "order_id": "C1O-1798181112919-TOWNS32-25",
+      "placed_utc": "2026-12-25T06:45:12+00:00",
+      "player_name": "Karl-Anthony Towns",
+      "projection": {
+        "base_rate_pm": 0.6231,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9598,
+        "mu": 22.1905,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "C",
+        "proj_min": 35.97,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 5.9103,
+        "stat": "pts",
+        "usage_factor": 1.0315,
+        "var": 34.9312
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 25,
+      "ticker": "KXNBAPTS-26DEC25SASNYK-NYKKTOWNS32-25",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Karl-Anthony Towns: 25+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
+    },
+    "C1O-1798181113834-ANUNOBY8-6": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.586,
+        "limit_c": 39.0,
+        "limit_queue_qty": 13.0,
+        "opp_top3_qty": 210.0,
+        "opp_top_levels": [
+          [
+            60.0,
+            6.0
+          ],
+          [
+            59.0,
+            74.0
+          ],
+          [
+            58.0,
+            130.0
+          ]
+        ],
+        "opp_within2c_qty": 210.0,
+        "side": "yes",
+        "side_top3_qty": 805.0,
+        "side_top_levels": [
+          [
+            39.0,
+            13.0
+          ],
+          [
+            38.0,
+            44.0
+          ],
+          [
+            37.0,
+            748.0
+          ]
+        ],
+        "side_within2c_qty": 805.0
+      },
+      "contracts": 13,
+      "cost_est": 5.1242,
+      "entry_edge": 0.1208,
+      "estimate": 0.515,
+      "event_ticker": "KXNBAREB-26DEC25SASNYK",
+      "fee_est": 0.0542,
+      "full_kelly": 0.199484,
+      "group_key": "26DEC25SASNYK|NYKOANUNOBY8",
+      "kelly_mult": 0.45,
+      "last_bid": 0.39,
+      "last_volume": 0.0,
+      "limit_price": 0.39,
+      "order_id": "C1O-1798181113834-ANUNOBY8-6",
+      "placed_utc": "2026-12-25T06:45:13+00:00",
+      "player_name": "OG Anunoby",
+      "projection": {
+        "base_rate_pm": 0.1664,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9701,
+        "mu": 5.9763,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "F",
+        "proj_min": 35.26,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 3.0751,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 9.4561
+      },
+      "queue_ahead": 13.0,
+      "queue_init": 13.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 6,
+      "ticker": "KXNBAREB-26DEC25SASNYK-NYKOANUNOBY8-6",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "OG Anunoby: 6+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25sasnyk"
+    },
+    "C1O-1798181113858-HARPER2-20": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.125,
+        "limit_c": 45.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1883.0,
+        "opp_top_levels": [
+          [
+            54.0,
+            232.0
+          ],
+          [
+            53.0,
+            439.0
+          ],
+          [
+            52.0,
+            1212.0
+          ]
+        ],
+        "opp_within2c_qty": 1883.0,
+        "side": "yes",
+        "side_top3_qty": 1464.6,
+        "side_top_levels": [
+          [
+            44.0,
+            117.0
+          ],
+          [
+            43.0,
+            909.0
+          ],
+          [
+            42.0,
+            438.6
+          ]
+        ],
+        "side_within2c_qty": 1464.6
+      },
+      "contracts": 55,
+      "cost_est": 24.9883,
+      "entry_edge": 0.12,
+      "estimate": 0.5744,
+      "event_ticker": "KXNBAPTS-26DEC25SASNYK",
+      "fee_est": 0.2383,
+      "full_kelly": 0.219909,
+      "group_key": "26DEC25SASNYK|SASDHARPER2",
+      "kelly_mult": 0.45,
+      "last_bid": 0.44,
+      "last_volume": 3272.09,
+      "limit_price": 0.45,
+      "order_id": "C1O-1798181113858-HARPER2-20",
+      "placed_utc": "2026-12-25T06:45:13+00:00",
+      "player_name": "Dylan Harper",
+      "projection": {
+        "base_rate_pm": 0.6564,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9596,
+        "mu": 21.6491,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "G",
+        "proj_min": 32.44,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.7256,
+        "stat": "pts",
+        "usage_factor": 1.0595,
+        "var": 59.6841
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-26DEC25SASNYK-SASDHARPER2-20",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Dylan Harper: 20+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
+    },
+    "C1O-1798181113952-HARPER2-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.222,
+        "limit_c": 70.0,
+        "limit_queue_qty": 10.0,
+        "opp_top3_qty": 826.0,
+        "opp_top_levels": [
+          [
+            29.0,
+            21.0
+          ],
+          [
+            28.0,
+            125.0
+          ],
+          [
+            27.0,
+            680.0
+          ]
+        ],
+        "opp_within2c_qty": 826.0,
+        "side": "yes",
+        "side_top3_qty": 526.4,
+        "side_top_levels": [
+          [
+            70.0,
+            10.0
+          ],
+          [
+            69.0,
+            92.0
+          ],
+          [
+            68.0,
+            424.4
+          ]
+        ],
+        "side_within2c_qty": 526.4
+      },
+      "contracts": 7,
+      "cost_est": 4.9258,
+      "entry_edge": 0.1188,
+      "estimate": 0.8225,
+      "event_ticker": "KXNBAPTS-26DEC25SASNYK",
+      "fee_est": 0.0258,
+      "full_kelly": 0.400863,
+      "group_key": "26DEC25SASNYK|SASDHARPER2",
+      "kelly_mult": 0.45,
+      "last_bid": 0.7,
+      "last_volume": 161.65,
+      "limit_price": 0.7,
+      "order_id": "C1O-1798181113952-HARPER2-15",
+      "placed_utc": "2026-12-25T06:45:13+00:00",
+      "player_name": "Dylan Harper",
+      "projection": {
+        "base_rate_pm": 0.6564,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9596,
+        "mu": 21.6491,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "G",
+        "proj_min": 32.44,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.7256,
+        "stat": "pts",
+        "usage_factor": 1.0595,
+        "var": 59.6841
+      },
+      "queue_ahead": 10.0,
+      "queue_init": 10.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-26DEC25SASNYK-SASDHARPER2-15",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Dylan Harper: 15+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
+    },
+    "C1O-1798181113975-BANYAMA1-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.799,
+        "limit_c": 26.0,
+        "limit_queue_qty": 116.0,
+        "opp_top3_qty": 43.0,
+        "opp_top_levels": [
+          [
+            73.0,
+            6.0
+          ],
+          [
+            72.0,
+            30.0
+          ],
+          [
+            71.0,
+            7.0
+          ]
+        ],
+        "opp_within2c_qty": 43.0,
+        "side": "no",
+        "side_top3_qty": 385.0,
+        "side_top_levels": [
+          [
+            26.0,
+            116.0
+          ],
+          [
+            25.0,
+            125.0
+          ],
+          [
+            24.0,
+            144.0
+          ]
+        ],
+        "side_within2c_qty": 385.0
+      },
+      "contracts": 20,
+      "cost_est": 5.2674,
+      "entry_edge": 0.1171,
+      "estimate": 0.3805,
+      "event_ticker": "KXNBAAST-26DEC25SASNYK",
+      "fee_est": 0.0674,
+      "full_kelly": 0.158997,
+      "group_key": "26DEC25SASNYK|SASVWEMBANYAMA1",
+      "kelly_mult": 0.45,
+      "last_bid": 0.26,
+      "last_volume": 0.0,
+      "limit_price": 0.26,
+      "order_id": "C1O-1798181113975-BANYAMA1-2",
+      "placed_utc": "2026-12-25T06:45:13+00:00",
+      "player_name": "Victor Wembanyama",
+      "projection": {
+        "base_rate_pm": 0.0671,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9715,
+        "mu": 2.437,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "F",
+        "proj_min": 36.03,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.0155,
+        "stat": "ast",
+        "usage_factor": 1.0371,
+        "var": 4.0621
+      },
+      "queue_ahead": 116.0,
+      "queue_init": 116.0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 2,
+      "ticker": "KXNBAAST-26DEC25SASNYK-SASVWEMBANYAMA1-2",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Victor Wembanyama: 2+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec25sasnyk"
+    },
+    "C1O-1798181114049-RUNSON11-8": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.808,
+        "limit_c": 25.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 25.0,
+        "opp_top_levels": [
+          [
+            74.0,
+            10.0
+          ],
+          [
+            73.0,
+            10.0
+          ],
+          [
+            72.0,
+            5.0
+          ]
+        ],
+        "opp_within2c_qty": 25.0,
+        "side": "yes",
+        "side_top3_qty": 236.0,
+        "side_top_levels": [
+          [
+            24.0,
+            63.0
+          ],
+          [
+            23.0,
+            74.0
+          ],
+          [
+            22.0,
+            99.0
+          ]
+        ],
+        "side_within2c_qty": 236.0
+      },
+      "contracts": 99,
+      "cost_est": 25.0749,
+      "entry_edge": 0.1011,
+      "estimate": 0.3544,
+      "event_ticker": "KXNBAAST-26DEC25SASNYK",
+      "fee_est": 0.3249,
+      "full_kelly": 0.135403,
+      "group_key": "26DEC25SASNYK|NYKJBRUNSON11",
+      "kelly_mult": 0.45,
+      "last_bid": 0.24,
+      "last_volume": 0.76,
+      "limit_price": 0.25,
+      "order_id": "C1O-1798181114049-RUNSON11-8",
+      "placed_utc": "2026-12-25T06:45:14+00:00",
+      "player_name": "Jalen Brunson",
+      "projection": {
+        "base_rate_pm": 0.1713,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9505,
+        "mu": 6.6604,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "G",
+        "proj_min": 38.94,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.7995,
+        "stat": "ast",
+        "usage_factor": 1.0502,
+        "var": 7.8373
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 8,
+      "ticker": "KXNBAAST-26DEC25SASNYK-NYKJBRUNSON11-8",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Jalen Brunson: 8+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec25sasnyk"
+    },
+    "C1O-1798181114200-RUNSON11-6": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.654,
+        "limit_c": 54.0,
+        "limit_queue_qty": 50.0,
+        "opp_top3_qty": 108.0,
+        "opp_top_levels": [
+          [
+            45.0,
+            14.0
+          ],
+          [
+            44.0,
+            14.0
+          ],
+          [
+            43.0,
+            80.0
+          ]
+        ],
+        "opp_within2c_qty": 108.0,
+        "side": "yes",
+        "side_top3_qty": 517.0,
+        "side_top_levels": [
+          [
+            54.0,
+            50.0
+          ],
+          [
+            53.0,
+            266.0
+          ],
+          [
+            52.0,
+            201.0
+          ]
+        ],
+        "side_within2c_qty": 517.0
+      },
+      "contracts": 9,
+      "cost_est": 4.8992,
+      "entry_edge": 0.0907,
+      "estimate": 0.6351,
+      "event_ticker": "KXNBAAST-26DEC25SASNYK",
+      "fee_est": 0.0392,
+      "full_kelly": 0.199078,
+      "group_key": "26DEC25SASNYK|NYKJBRUNSON11",
+      "kelly_mult": 0.45,
+      "last_bid": 0.54,
+      "last_volume": 137.52,
+      "limit_price": 0.54,
+      "order_id": "C1O-1798181114200-RUNSON11-6",
+      "placed_utc": "2026-12-25T06:45:14+00:00",
+      "player_name": "Jalen Brunson",
+      "projection": {
+        "base_rate_pm": 0.1713,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9505,
+        "mu": 6.6604,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "G",
+        "proj_min": 38.94,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.7995,
+        "stat": "ast",
+        "usage_factor": 1.0502,
+        "var": 7.8373
+      },
+      "queue_ahead": 50.0,
+      "queue_init": 50.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 6,
+      "ticker": "KXNBAAST-26DEC25SASNYK-NYKJBRUNSON11-6",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Jalen Brunson: 6+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec25sasnyk"
+    },
+    "C1O-1798181114224-SSELL24-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.077,
+        "limit_c": 29.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1018.0,
+        "opp_top_levels": [
+          [
+            68.0,
+            10.0
+          ],
+          [
+            67.0,
+            50.0
+          ],
+          [
+            66.0,
+            958.0
+          ]
+        ],
+        "opp_within2c_qty": 1018.0,
+        "side": "yes",
+        "side_top3_qty": 1187.0,
+        "side_top_levels": [
+          [
+            28.0,
+            77.0
+          ],
+          [
+            27.0,
+            142.0
+          ],
+          [
+            26.0,
+            968.0
+          ]
+        ],
+        "side_within2c_qty": 1187.0
+      },
+      "contracts": 86,
+      "cost_est": 25.2499,
+      "entry_edge": 0.0871,
+      "estimate": 0.3808,
+      "event_ticker": "KXNBAPTS-26DEC25SASNYK",
+      "fee_est": 0.3099,
+      "full_kelly": 0.123307,
+      "group_key": "26DEC25SASNYK|SASDVASSELL24",
+      "kelly_mult": 0.45,
+      "last_bid": 0.28,
+      "last_volume": 785.4,
+      "limit_price": 0.29,
+      "order_id": "C1O-1798181114224-SSELL24-15",
+      "placed_utc": "2026-12-25T06:45:14+00:00",
+      "player_name": "Devin Vassell",
+      "projection": {
+        "base_rate_pm": 0.3845,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9596,
+        "mu": 13.3985,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "G",
+        "proj_min": 34.85,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 5.3752,
+        "stat": "pts",
+        "usage_factor": 1.042,
+        "var": 28.8933
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-26DEC25SASNYK-SASDVASSELL24-15",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Devin Vassell: 15+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
+    },
+    "C1O-1798181114248-TKOLEK13-5": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.849,
+        "limit_c": 49.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 111.0,
+        "opp_top_levels": [
+          [
+            50.0,
+            20.0
+          ],
+          [
+            49.0,
+            42.0
+          ],
+          [
+            48.0,
+            49.0
+          ]
+        ],
+        "opp_within2c_qty": 111.0,
+        "side": "no",
+        "side_top3_qty": 1358.99,
+        "side_top_levels": [
+          [
+            48.0,
+            1049.0
+          ],
+          [
+            47.0,
+            76.0
+          ],
+          [
+            46.0,
+            233.99
+          ]
+        ],
+        "side_within2c_qty": 1358.99
+      },
+      "contracts": 51,
+      "cost_est": 25.2131,
+      "entry_edge": 0.0839,
+      "estimate": 0.5783,
+      "event_ticker": "KXNBAPTS-26DEC25SASNYK",
+      "fee_est": 0.2231,
+      "full_kelly": 0.165895,
+      "group_key": "26DEC25SASNYK|NYKTKOLEK13",
+      "kelly_mult": 0.45,
+      "last_bid": 0.48,
+      "last_volume": 37.15,
+      "limit_price": 0.49,
+      "order_id": "C1O-1798181114248-TKOLEK13-5",
+      "placed_utc": "2026-12-25T06:45:14+00:00",
+      "player_name": "Tyler Kolek",
+      "projection": {
+        "base_rate_pm": 0.3416,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9475,
+        "mu": 4.6776,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "G",
+        "proj_min": 13.91,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 3.9388,
+        "stat": "pts",
+        "usage_factor": 1.039,
+        "var": 15.5144
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 5,
+      "ticker": "KXNBAPTS-26DEC25SASNYK-NYKTKOLEK13-5",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Tyler Kolek: 5+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
+    },
+    "C1O-1798181114321-CASTLE5-12": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.34,
+        "limit_c": 9.0,
+        "limit_queue_qty": 1218.0,
+        "opp_top3_qty": 2533.0,
+        "opp_top_levels": [
+          [
+            90.0,
+            86.0
+          ],
+          [
+            89.0,
+            1614.0
+          ],
+          [
+            88.0,
+            833.0
+          ]
+        ],
+        "opp_within2c_qty": 2533.0,
+        "side": "yes",
+        "side_top3_qty": 1249.0,
+        "side_top_levels": [
+          [
+            9.0,
+            1218.0
+          ],
+          [
+            8.0,
+            18.0
+          ],
+          [
+            7.0,
+            13.0
+          ]
+        ],
+        "side_within2c_qty": 1249.0
+      },
+      "contracts": 276,
+      "cost_est": 25.2356,
+      "entry_edge": 0.0684,
+      "estimate": 0.1599,
+      "event_ticker": "KXNBAAST-26DEC25SASNYK",
+      "fee_est": 0.3956,
+      "full_kelly": 0.075309,
+      "group_key": "26DEC25SASNYK|SASSCASTLE5",
+      "kelly_mult": 0.45,
+      "last_bid": 0.09,
+      "last_volume": 72.0,
+      "limit_price": 0.09,
+      "order_id": "C1O-1798181114321-CASTLE5-12",
+      "placed_utc": "2026-12-25T06:45:14+00:00",
+      "player_name": "Stephon Castle",
+      "projection": {
+        "base_rate_pm": 0.2335,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.962,
+        "mu": 8.461,
+        "n_games": 15,
+        "pace_factor": 0.9999,
+        "playable": true,
+        "position": "G",
+        "proj_min": 35.77,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 3.0784,
+        "stat": "ast",
+        "usage_factor": 1.0535,
+        "var": 9.4764
+      },
+      "queue_ahead": 1218.0,
+      "queue_init": 1218.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 12,
+      "ticker": "KXNBAAST-26DEC25SASNYK-SASSCASTLE5-12",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Stephon Castle: 12+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec25sasnyk"
+    }
+  },
   "peak_equity": 1011.9231,
   "positions": {},
-  "run_gap_s": 1504.1,
+  "run_gap_s": 18989.0,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
