@@ -1,6 +1,6 @@
 {
   "cash": 1009.5095,
-  "checksum": "239b738ef4879604",
+  "checksum": "96998a9cb6077bb4",
   "closed": [
     {
       "book_count": 5,
@@ -315,24 +315,84 @@
       "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec24houphi"
     }
   ],
-  "cycle_duration_s": 2.23,
-  "cycles": 62,
+  "cycle_duration_s": 1.98,
+  "cycles": 63,
   "day": "2026-12-25",
   "day_start_equity": 1005.9995,
-  "last_cycle_finished_et": "Dec 25 03:52:23 PM ET",
-  "last_cycle_finished_utc": "2026-12-25T20:52:23+00:00",
-  "last_cycle_started_et": "Dec 25 03:52:21 PM ET",
-  "last_cycle_started_utc": "2026-12-25T20:52:21+00:00",
-  "last_cycle_utc": "2026-12-25T20:52:23+00:00",
-  "open_orders": {},
+  "last_cycle_finished_et": "Dec 25 06:09:30 PM ET",
+  "last_cycle_finished_utc": "2026-12-25T23:09:30+00:00",
+  "last_cycle_started_et": "Dec 25 06:09:28 PM ET",
+  "last_cycle_started_utc": "2026-12-25T23:09:28+00:00",
+  "last_cycle_utc": "2026-12-25T23:09:30+00:00",
+  "open_orders": {
+    "ORD-FV3-0015": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.572,
+        "limit_c": 78.0,
+        "limit_queue_qty": 20113.39,
+        "opp_top3_qty": 2430291.99,
+        "opp_top_levels": [
+          [
+            21.0,
+            1140749.27
+          ],
+          [
+            20.0,
+            859677.92
+          ],
+          [
+            19.0,
+            429864.8
+          ]
+        ],
+        "opp_within2c_qty": 2430291.99,
+        "side": "yes",
+        "side_top3_qty": 662546.2,
+        "side_top_levels": [
+          [
+            78.0,
+            20113.39
+          ],
+          [
+            77.0,
+            199407.0
+          ],
+          [
+            76.0,
+            443025.81
+          ]
+        ],
+        "side_within2c_qty": 662546.2
+      },
+      "book_disagreement": 0.0212,
+      "contracts": 12,
+      "cost_est": 9.3961,
+      "entry_edge": 0.0107,
+      "estimate": 0.7937,
+      "game_start_utc": "2026-12-26T21:30:00.000Z",
+      "group_key": "26DEC26CININD",
+      "last_volume": 1245027.29,
+      "limit_price": 0.78,
+      "order_id": "ORD-FV3-0015",
+      "placed_utc": "2026-12-25T23:09:28+00:00",
+      "queue_ahead": 20113.39,
+      "side": "yes",
+      "ticker": "KXNFLGAME-26DEC26CININD-CIN",
+      "tier_pct": 0.01,
+      "title": "Cincinnati wins",
+      "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec26cinind"
+    }
+  },
   "peak_equity": 1009.5095,
   "positions": {},
-  "run_gap_s": 5235.0,
+  "run_gap_s": 8225.2,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_favorites",
-  "trade_seq": 14,
+  "trade_seq": 15,
   "traded_games": [
     "26DEC23PORBOS",
     "26DEC23SASBKN",
