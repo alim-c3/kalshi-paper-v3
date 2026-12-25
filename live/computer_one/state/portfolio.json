@@ -1,6 +1,6 @@
 {
   "cash": 1011.9231,
-  "checksum": "63b8e05cebc8497a",
+  "checksum": "d6e41269daa00fdb",
   "closed": [
     {
       "book_depth": {
@@ -411,44 +411,129 @@
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23denlal"
     }
   ],
-  "cycle_duration_s": 2.87,
-  "cycles": 49,
+  "cycle_duration_s": 3.47,
+  "cycles": 50,
   "day": "2026-12-25",
   "day_start_equity": 1011.9231,
-  "last_cycle_finished_et": "Dec 25 03:00:18 AM ET",
-  "last_cycle_finished_utc": "2026-12-25T08:00:18+00:00",
-  "last_cycle_started_et": "Dec 25 03:00:15 AM ET",
-  "last_cycle_started_utc": "2026-12-25T08:00:15+00:00",
-  "last_cycle_utc": "2026-12-25T08:00:18+00:00",
+  "last_cycle_finished_et": "Dec 25 05:18:10 AM ET",
+  "last_cycle_finished_utc": "2026-12-25T10:18:10+00:00",
+  "last_cycle_started_et": "Dec 25 05:18:06 AM ET",
+  "last_cycle_started_utc": "2026-12-25T10:18:06+00:00",
+  "last_cycle_utc": "2026-12-25T10:18:10+00:00",
   "open_orders": {
-    "C1O-1798185617333-SDWHITE9-6": {
+    "C1O-1798193889328-QGRIMES5-2": {
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": 0.945,
+        "imbalance_top3": 0.941,
+        "limit_c": 10.0,
+        "limit_queue_qty": 125.0,
+        "opp_top3_qty": 73.0,
+        "opp_top_levels": [
+          [
+            89.0,
+            24.0
+          ],
+          [
+            88.0,
+            30.0
+          ],
+          [
+            87.0,
+            19.0
+          ]
+        ],
+        "opp_within2c_qty": 73.0,
+        "side": "no",
+        "side_top3_qty": 2409.0,
+        "side_top_levels": [
+          [
+            10.0,
+            125.0
+          ],
+          [
+            9.0,
+            100.0
+          ],
+          [
+            8.0,
+            2184.0
+          ]
+        ],
+        "side_within2c_qty": 2409.0
+      },
+      "contracts": 249,
+      "cost_est": 25.2922,
+      "entry_edge": 0.1737,
+      "estimate": 0.2753,
+      "event_ticker": "KXNBAAST-26DEC25PHILAL",
+      "fee_est": 0.3922,
+      "full_kelly": 0.193298,
+      "group_key": "26DEC25PHILAL|LALQGRIMES5",
+      "kelly_mult": 0.45,
+      "last_bid": 0.1,
+      "last_volume": 0.0,
+      "limit_price": 0.1,
+      "order_id": "C1O-1798193889328-QGRIMES5-2",
+      "placed_utc": "2026-12-25T10:18:09+00:00",
+      "player_name": "Quentin Grimes",
+      "projection": {
+        "base_rate_pm": 0.1016,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 0.9982,
+        "mu": 3.0675,
+        "n_games": 15,
+        "pace_factor": 0.9966,
+        "playable": true,
+        "position": "G",
+        "proj_min": 30.12,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.291,
+        "stat": "ast",
+        "usage_factor": 1.0076,
+        "var": 5.2489
+      },
+      "queue_ahead": 125.0,
+      "queue_init": 125.0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 2,
+      "ticker": "KXNBAAST-26DEC25PHILAL-LALQGRIMES5-2",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T22:00:00+00:00",
+      "title": "Quentin Grimes: 2+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec25philal"
+    },
+    "C1O-1798193889382-SDWHITE9-6": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.94,
         "limit_c": 16.0,
         "limit_queue_qty": 0,
-        "opp_top3_qty": 118.0,
+        "opp_top3_qty": 130.0,
         "opp_top_levels": [
           [
             82.0,
-            22.0
+            21.0
           ],
           [
             81.0,
-            44.0
+            43.0
           ],
           [
             80.0,
-            52.0
+            66.0
           ]
         ],
-        "opp_within2c_qty": 118.0,
+        "opp_within2c_qty": 130.0,
         "side": "yes",
-        "side_top3_qty": 4209.0,
+        "side_top3_qty": 4186.0,
         "side_top_levels": [
           [
             15.0,
-            859.0
+            884.0
           ],
           [
             14.0,
@@ -456,43 +541,43 @@
           ],
           [
             13.0,
-            337.0
+            289.0
           ]
         ],
-        "side_within2c_qty": 4209.0
+        "side_within2c_qty": 4186.0
       },
       "contracts": 155,
       "cost_est": 25.1646,
-      "entry_edge": 0.1741,
-      "estimate": 0.3365,
+      "entry_edge": 0.171,
+      "estimate": 0.3334,
       "event_ticker": "KXNBAREB-26DEC25MIABOS",
       "fee_est": 0.3646,
-      "full_kelly": 0.207849,
+      "full_kelly": 0.204104,
       "group_key": "26DEC25MIABOS|BOSDWHITE9",
       "kelly_mult": 0.45,
       "last_bid": 0.15,
       "last_volume": 4.0,
       "limit_price": 0.16,
-      "order_id": "C1O-1798185617333-SDWHITE9-6",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
+      "order_id": "C1O-1798193889382-SDWHITE9-6",
+      "placed_utc": "2026-12-25T10:18:09+00:00",
       "player_name": "Derrick White",
       "projection": {
         "base_rate_pm": 0.1321,
         "injury_status": "active",
         "key_teammates_out": 1,
-        "matchup_factor": 1.0176,
-        "mu": 4.6834,
+        "matchup_factor": 1.011,
+        "mu": 4.6609,
         "n_games": 15,
-        "pace_factor": 1.0101,
+        "pace_factor": 1.0118,
         "playable": true,
         "position": "G",
         "proj_min": 33.64,
         "rest_days": 1,
         "rest_factor": 1.0,
-        "sigma": 2.6864,
+        "sigma": 2.684,
         "stat": "reb",
         "usage_factor": 1.025,
-        "var": 7.2169
+        "var": 7.2039
       },
       "queue_ahead": 0,
       "queue_init": 0,
@@ -506,673 +591,78 @@
       "title": "Derrick White: 6+ rebounds",
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25miabos"
     },
-    "C1O-1798185617380-TOWNS32-15": {
+    "C1O-1798193889550-ERMAN55-10": {
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": 0.021,
-        "limit_c": 73.0,
-        "limit_queue_qty": 46.0,
-        "opp_top3_qty": 1143.12,
-        "opp_top_levels": [
-          [
-            26.0,
-            59.0
-          ],
-          [
-            25.0,
-            223.12
-          ],
-          [
-            24.0,
-            861.0
-          ]
-        ],
-        "opp_within2c_qty": 1143.12,
-        "side": "yes",
-        "side_top3_qty": 1192.42,
-        "side_top_levels": [
-          [
-            73.0,
-            46.0
-          ],
-          [
-            72.0,
-            382.42
-          ],
-          [
-            71.0,
-            764.0
-          ]
-        ],
-        "side_within2c_qty": 1192.42
-      },
-      "contracts": 34,
-      "cost_est": 24.9373,
-      "entry_edge": 0.1728,
-      "estimate": 0.9063,
-      "event_ticker": "KXNBAPTS-26DEC25SASNYK",
-      "fee_est": 0.1173,
-      "full_kelly": 0.648313,
-      "group_key": "26DEC25SASNYK|NYKKTOWNS32",
-      "kelly_mult": 0.45,
-      "last_bid": 0.73,
-      "last_volume": 475.46,
-      "limit_price": 0.73,
-      "order_id": "C1O-1798185617380-TOWNS32-15",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
-      "player_name": "Karl-Anthony Towns",
-      "projection": {
-        "base_rate_pm": 0.6231,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9598,
-        "mu": 21.9615,
-        "n_games": 15,
-        "pace_factor": 0.9896,
-        "playable": true,
-        "position": "C",
-        "proj_min": 35.97,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 5.894,
-        "stat": "pts",
-        "usage_factor": 1.0315,
-        "var": 34.7388
-      },
-      "queue_ahead": 46.0,
-      "queue_init": 46.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 15,
-      "ticker": "KXNBAPTS-26DEC25SASNYK-NYKKTOWNS32-15",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-25T17:00:00+00:00",
-      "title": "Karl-Anthony Towns: 15+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
-    },
-    "C1O-1798185617426-IGGINS22-4": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.959,
-        "limit_c": 65.0,
+        "imbalance_top3": 0.606,
+        "limit_c": 24.0,
         "limit_queue_qty": 0,
-        "opp_top3_qty": 55.0,
-        "opp_top_levels": [
-          [
-            31.0,
-            25.0
-          ],
-          [
-            30.0,
-            5.0
-          ],
-          [
-            28.0,
-            25.0
-          ]
-        ],
-        "opp_within2c_qty": 30.0,
-        "side": "no",
-        "side_top3_qty": 2650.0,
-        "side_top_levels": [
-          [
-            64.0,
-            171.0
-          ],
-          [
-            63.0,
-            1287.0
-          ],
-          [
-            62.0,
-            1192.0
-          ]
-        ],
-        "side_within2c_qty": 2650.0
-      },
-      "contracts": 38,
-      "cost_est": 24.8513,
-      "entry_edge": 0.1675,
-      "estimate": 0.8215,
-      "event_ticker": "KXNBAREB-26DEC25MIABOS",
-      "fee_est": 0.1513,
-      "full_kelly": 0.484086,
-      "group_key": "26DEC25MIABOS|MIAAWIGGINS22",
-      "kelly_mult": 0.45,
-      "last_bid": 0.64,
-      "last_volume": 0.0,
-      "limit_price": 0.65,
-      "order_id": "C1O-1798185617426-IGGINS22-4",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
-      "player_name": "Andrew Wiggins",
-      "projection": {
-        "base_rate_pm": 0.1083,
-        "injury_status": "active",
-        "key_teammates_out": 0,
-        "matchup_factor": 0.9746,
-        "mu": 2.1196,
-        "n_games": 15,
-        "pace_factor": 1.0101,
-        "playable": true,
-        "position": "F",
-        "proj_min": 19.88,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 1.5881,
-        "stat": "reb",
-        "usage_factor": 1.0,
-        "var": 2.5222
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 4,
-      "ticker": "KXNBAREB-26DEC25MIABOS-MIAAWIGGINS22-4",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-25T19:30:00+00:00",
-      "title": "Andrew Wiggins: 4+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25miabos"
-    },
-    "C1O-1798185617450-QUETA88-10": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.155,
-        "limit_c": 26.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 959.19,
-        "opp_top_levels": [
-          [
-            73.0,
-            41.19
-          ],
-          [
-            72.0,
-            171.0
-          ],
-          [
-            71.0,
-            747.0
-          ]
-        ],
-        "opp_within2c_qty": 959.19,
-        "side": "yes",
-        "side_top3_qty": 701.5,
-        "side_top_levels": [
-          [
-            25.0,
-            54.0
-          ],
-          [
-            24.0,
-            427.0
-          ],
-          [
-            23.0,
-            220.5
-          ]
-        ],
-        "side_within2c_qty": 701.5
-      },
-      "contracts": 96,
-      "cost_est": 25.2833,
-      "entry_edge": 0.1655,
-      "estimate": 0.4289,
-      "event_ticker": "KXNBAREB-26DEC25MIABOS",
-      "fee_est": 0.3233,
-      "full_kelly": 0.224745,
-      "group_key": "26DEC25MIABOS|BOSNQUETA88",
-      "kelly_mult": 0.45,
-      "last_bid": 0.25,
-      "last_volume": 660.62,
-      "limit_price": 0.26,
-      "order_id": "C1O-1798185617450-QUETA88-10",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
-      "player_name": "Neemias Queta",
-      "projection": {
-        "base_rate_pm": 0.3483,
-        "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 1.0314,
-        "mu": 9.2495,
-        "n_games": 15,
-        "pace_factor": 1.0101,
-        "playable": true,
-        "position": "C",
-        "proj_min": 24.87,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 4.433,
-        "stat": "reb",
-        "usage_factor": 1.025,
-        "var": 19.6515
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 10,
-      "ticker": "KXNBAREB-26DEC25MIABOS-BOSNQUETA88-10",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-25T19:30:00+00:00",
-      "title": "Neemias Queta: 10+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25miabos"
-    },
-    "C1O-1798185617472-JTATUM0-25": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.611,
-        "limit_c": 67.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 387.38,
-        "opp_top_levels": [
-          [
-            32.0,
-            39.0
-          ],
-          [
-            31.0,
-            48.38
-          ],
-          [
-            30.0,
-            300.0
-          ]
-        ],
-        "opp_within2c_qty": 387.38,
-        "side": "yes",
-        "side_top3_qty": 1605.0,
-        "side_top_levels": [
-          [
-            66.0,
-            11.0
-          ],
-          [
-            65.0,
-            281.0
-          ],
-          [
-            64.0,
-            1313.0
-          ]
-        ],
-        "side_within2c_qty": 1605.0
-      },
-      "contracts": 37,
-      "cost_est": 24.9332,
-      "entry_edge": 0.1629,
-      "estimate": 0.8368,
-      "event_ticker": "KXNBAPTS-26DEC25MIABOS",
-      "fee_est": 0.1432,
-      "full_kelly": 0.499593,
-      "group_key": "26DEC25MIABOS|BOSJTATUM0",
-      "kelly_mult": 0.45,
-      "last_bid": 0.66,
-      "last_volume": 461.64,
-      "limit_price": 0.67,
-      "order_id": "C1O-1798185617472-JTATUM0-25",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
-      "player_name": "Jayson Tatum",
-      "projection": {
-        "base_rate_pm": 0.785,
-        "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 1.0276,
-        "mu": 32.2907,
-        "n_games": 15,
-        "pace_factor": 1.0101,
-        "playable": true,
-        "position": "F",
-        "proj_min": 38.1,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 7.9645,
-        "stat": "pts",
-        "usage_factor": 1.0402,
-        "var": 63.4336
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 25,
-      "ticker": "KXNBAPTS-26DEC25MIABOS-BOSJTATUM0-25",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-25T19:30:00+00:00",
-      "title": "Jayson Tatum: 25+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25miabos"
-    },
-    "C1O-1798185617536-ANYAMA1-10": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.044,
-        "limit_c": 75.0,
-        "limit_queue_qty": 6.0,
-        "opp_top3_qty": 500.12,
-        "opp_top_levels": [
-          [
-            24.0,
-            65.53
-          ],
-          [
-            23.0,
-            240.0
-          ],
-          [
-            22.0,
-            194.59
-          ]
-        ],
-        "opp_within2c_qty": 500.12,
-        "side": "yes",
-        "side_top3_qty": 546.36,
-        "side_top_levels": [
-          [
-            75.0,
-            6.0
-          ],
-          [
-            74.0,
-            28.0
-          ],
-          [
-            73.0,
-            512.36
-          ]
-        ],
-        "side_within2c_qty": 546.36
-      },
-      "contracts": 33,
-      "cost_est": 24.8583,
-      "entry_edge": 0.1608,
-      "estimate": 0.9141,
-      "event_ticker": "KXNBAREB-26DEC25SASNYK",
-      "fee_est": 0.1083,
-      "full_kelly": 0.651721,
-      "group_key": "26DEC25SASNYK|SASVWEMBANYAMA1",
-      "kelly_mult": 0.45,
-      "last_bid": 0.75,
-      "last_volume": 388.32,
-      "limit_price": 0.75,
-      "order_id": "C1O-1798185617536-ANYAMA1-10",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
-      "player_name": "Victor Wembanyama",
-      "projection": {
-        "base_rate_pm": 0.4015,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9894,
-        "mu": 14.8724,
-        "n_games": 15,
-        "pace_factor": 0.9896,
-        "playable": true,
-        "position": "F",
-        "proj_min": 36.03,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 4.0813,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 16.657
-      },
-      "queue_ahead": 6.0,
-      "queue_init": 6.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 10,
-      "ticker": "KXNBAREB-26DEC25SASNYK-SASVWEMBANYAMA1-10",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-25T17:00:00+00:00",
-      "title": "Victor Wembanyama: 10+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25sasnyk"
-    },
-    "C1O-1798185617562-NQUETA88-8": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.219,
-        "limit_c": 45.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 1259.36,
-        "opp_top_levels": [
-          [
-            54.0,
-            291.0
-          ],
-          [
-            53.0,
-            676.0
-          ],
-          [
-            52.0,
-            292.36
-          ]
-        ],
-        "opp_within2c_qty": 1259.36,
-        "side": "yes",
-        "side_top3_qty": 1964.0,
-        "side_top_levels": [
-          [
-            44.0,
-            63.0
-          ],
-          [
-            43.0,
-            982.0
-          ],
-          [
-            42.0,
-            919.0
-          ]
-        ],
-        "side_within2c_qty": 1964.0
-      },
-      "contracts": 11,
-      "cost_est": 4.9977,
-      "entry_edge": 0.1597,
-      "estimate": 0.6141,
-      "event_ticker": "KXNBAREB-26DEC25MIABOS",
-      "fee_est": 0.0477,
-      "full_kelly": 0.292744,
-      "group_key": "26DEC25MIABOS|BOSNQUETA88",
-      "kelly_mult": 0.45,
-      "last_bid": 0.44,
-      "last_volume": 45.16,
-      "limit_price": 0.45,
-      "order_id": "C1O-1798185617562-NQUETA88-8",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
-      "player_name": "Neemias Queta",
-      "projection": {
-        "base_rate_pm": 0.3483,
-        "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 1.0314,
-        "mu": 9.2495,
-        "n_games": 15,
-        "pace_factor": 1.0101,
-        "playable": true,
-        "position": "C",
-        "proj_min": 24.87,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 4.433,
-        "stat": "reb",
-        "usage_factor": 1.025,
-        "var": 19.6515
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 8,
-      "ticker": "KXNBAREB-26DEC25MIABOS-BOSNQUETA88-8",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-25T19:30:00+00:00",
-      "title": "Neemias Queta: 8+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25miabos"
-    },
-    "C1O-1798185617700-BRYANT11-5": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.106,
-        "limit_c": 55.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 898.63,
-        "opp_top_levels": [
-          [
-            44.0,
-            45.0
-          ],
-          [
-            43.0,
-            133.25
-          ],
-          [
-            42.0,
-            720.38
-          ]
-        ],
-        "opp_within2c_qty": 898.63,
-        "side": "yes",
-        "side_top3_qty": 1112.78,
-        "side_top_levels": [
-          [
-            54.0,
-            40.0
-          ],
-          [
-            53.0,
-            197.78
-          ],
-          [
-            52.0,
-            875.0
-          ]
-        ],
-        "side_within2c_qty": 1112.78
-      },
-      "contracts": 45,
-      "cost_est": 24.945,
-      "entry_edge": 0.1495,
-      "estimate": 0.7039,
-      "event_ticker": "KXNBAPTS-26DEC25SASNYK",
-      "fee_est": 0.195,
-      "full_kelly": 0.33561,
-      "group_key": "26DEC25SASNYK|SASCBRYANT11",
-      "kelly_mult": 0.45,
-      "last_bid": 0.54,
-      "last_volume": 48.38,
-      "limit_price": 0.55,
-      "order_id": "C1O-1798185617700-BRYANT11-5",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
-      "player_name": "Carter Bryant",
-      "projection": {
-        "base_rate_pm": 0.3019,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9644,
-        "mu": 7.6161,
-        "n_games": 15,
-        "pace_factor": 0.9896,
-        "playable": true,
-        "position": "F",
-        "proj_min": 24.37,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 4.917,
-        "stat": "pts",
-        "usage_factor": 1.0844,
-        "var": 24.1766
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 5,
-      "ticker": "KXNBAPTS-26DEC25SASNYK-SASCBRYANT11-5",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-25T17:00:00+00:00",
-      "title": "Carter Bryant: 5+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
-    },
-    "C1O-1798185617722-ERMAN55-10": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.702,
-        "limit_c": 25.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 274.28,
+        "opp_top3_qty": 231.0,
         "opp_top_levels": [
           [
             74.0,
-            82.0
+            25.0
           ],
           [
             73.0,
-            86.28
+            66.0
           ],
           [
             72.0,
-            106.0
+            140.0
           ]
         ],
-        "opp_within2c_qty": 274.28,
+        "opp_within2c_qty": 231.0,
         "side": "yes",
-        "side_top3_qty": 1569.0,
+        "side_top3_qty": 942.0,
         "side_top_levels": [
           [
-            24.0,
-            60.0
-          ],
-          [
             23.0,
-            640.0
+            146.0
           ],
           [
             22.0,
-            869.0
+            575.0
+          ],
+          [
+            21.0,
+            221.0
           ]
         ],
-        "side_within2c_qty": 1569.0
+        "side_within2c_qty": 942.0
       },
-      "contracts": 99,
-      "cost_est": 25.0749,
-      "entry_edge": 0.1492,
-      "estimate": 0.4025,
+      "contracts": 104,
+      "cost_est": 25.292,
+      "entry_edge": 0.1603,
+      "estimate": 0.4035,
       "event_ticker": "KXNBAPTS-26DEC25MIABOS",
-      "fee_est": 0.3249,
-      "full_kelly": 0.199769,
+      "fee_est": 0.332,
+      "full_kelly": 0.211845,
       "group_key": "26DEC25MIABOS|BOSBSCHEIERMAN55",
       "kelly_mult": 0.45,
-      "last_bid": 0.24,
-      "last_volume": 10.75,
-      "limit_price": 0.25,
-      "order_id": "C1O-1798185617722-ERMAN55-10",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
+      "last_bid": 0.23,
+      "last_volume": 14.4,
+      "limit_price": 0.24,
+      "order_id": "C1O-1798193889550-ERMAN55-10",
+      "placed_utc": "2026-12-25T10:18:09+00:00",
       "player_name": "Baylor Scheierman",
       "projection": {
         "base_rate_pm": 0.3872,
         "injury_status": "active",
         "key_teammates_out": 1,
         "matchup_factor": 1.0313,
-        "mu": 9.2408,
+        "mu": 9.2564,
         "n_games": 15,
-        "pace_factor": 1.0101,
+        "pace_factor": 1.0118,
         "playable": true,
         "position": "G",
         "proj_min": 23.13,
         "rest_days": 1,
         "rest_factor": 1.0,
-        "sigma": 6.41,
+        "sigma": 6.411,
         "stat": "pts",
         "usage_factor": 0.9904,
-        "var": 41.0878
+        "var": 41.1009
       },
       "queue_ahead": 0,
       "queue_init": 0,
@@ -1186,333 +676,418 @@
       "title": "Baylor Scheierman: 10+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25miabos"
     },
-    "C1O-1798185617765-SDWHITE9-4": {
+    "C1O-1798193889574-IDWADE45-5": {
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": 0.187,
-        "limit_c": 48.0,
+        "imbalance_top3": 0.651,
+        "limit_c": 42.0,
         "limit_queue_qty": 0,
-        "opp_top3_qty": 691.87,
+        "opp_top3_qty": 143.0,
         "opp_top_levels": [
           [
-            51.0,
-            43.0
+            55.0,
+            15.0
           ],
           [
-            50.0,
-            278.87
+            54.0,
+            28.0
           ],
           [
-            49.0,
-            370.0
+            53.0,
+            100.0
           ]
         ],
-        "opp_within2c_qty": 691.87,
+        "opp_within2c_qty": 143.0,
         "side": "yes",
-        "side_top3_qty": 1010.69,
+        "side_top3_qty": 676.0,
         "side_top_levels": [
           [
-            47.0,
-            325.0
+            41.0,
+            44.0
           ],
           [
-            46.0,
-            120.69
+            40.0,
+            71.0
           ],
           [
-            45.0,
-            565.0
+            39.0,
+            561.0
           ]
         ],
-        "side_within2c_qty": 1010.69
+        "side_within2c_qty": 676.0
       },
-      "contracts": 10,
-      "cost_est": 4.8437,
-      "entry_edge": 0.146,
-      "estimate": 0.6304,
-      "event_ticker": "KXNBAREB-26DEC25MIABOS",
-      "fee_est": 0.0437,
-      "full_kelly": 0.283104,
-      "group_key": "26DEC25MIABOS|BOSDWHITE9",
+      "contracts": 59,
+      "cost_est": 25.0316,
+      "entry_edge": 0.1572,
+      "estimate": 0.5815,
+      "event_ticker": "KXNBAPTS-26DEC25PHILAL",
+      "fee_est": 0.2516,
+      "full_kelly": 0.272991,
+      "group_key": "26DEC25PHILAL|PHIDWADE45",
       "kelly_mult": 0.45,
-      "last_bid": 0.47,
-      "last_volume": 117.86,
-      "limit_price": 0.48,
-      "order_id": "C1O-1798185617765-SDWHITE9-4",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
-      "player_name": "Derrick White",
+      "last_bid": 0.41,
+      "last_volume": 1.76,
+      "limit_price": 0.42,
+      "order_id": "C1O-1798193889574-IDWADE45-5",
+      "placed_utc": "2026-12-25T10:18:09+00:00",
+      "player_name": "Dean Wade",
       "projection": {
-        "base_rate_pm": 0.1321,
+        "base_rate_pm": 0.195,
         "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 1.0176,
-        "mu": 4.6834,
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9985,
+        "mu": 5.6002,
         "n_games": 15,
-        "pace_factor": 1.0101,
+        "pace_factor": 0.9966,
         "playable": true,
-        "position": "G",
-        "proj_min": 33.64,
+        "position": "F",
+        "proj_min": 27.07,
         "rest_days": 1,
         "rest_factor": 1.0,
-        "sigma": 2.6864,
+        "sigma": 3.2694,
+        "stat": "pts",
+        "usage_factor": 1.0663,
+        "var": 10.6889
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 5,
+      "ticker": "KXNBAPTS-26DEC25PHILAL-PHIDWADE45-5",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T22:00:00+00:00",
+      "title": "Dean Wade: 5+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25philal"
+    },
+    "C1O-1798193889602-QUETA88-10": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.232,
+        "limit_c": 26.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 704.0,
+        "opp_top_levels": [
+          [
+            73.0,
+            16.0
+          ],
+          [
+            72.0,
+            141.0
+          ],
+          [
+            71.0,
+            547.0
+          ]
+        ],
+        "opp_within2c_qty": 704.0,
+        "side": "yes",
+        "side_top3_qty": 439.0,
+        "side_top_levels": [
+          [
+            25.0,
+            15.0
+          ],
+          [
+            24.0,
+            118.0
+          ],
+          [
+            23.0,
+            306.0
+          ]
+        ],
+        "side_within2c_qty": 439.0
+      },
+      "contracts": 96,
+      "cost_est": 25.2833,
+      "entry_edge": 0.1572,
+      "estimate": 0.4206,
+      "event_ticker": "KXNBAREB-26DEC25MIABOS",
+      "fee_est": 0.3233,
+      "full_kelly": 0.213446,
+      "group_key": "26DEC25MIABOS|BOSNQUETA88",
+      "kelly_mult": 0.45,
+      "last_bid": 0.25,
+      "last_volume": 660.62,
+      "limit_price": 0.26,
+      "order_id": "C1O-1798193889602-QUETA88-10",
+      "placed_utc": "2026-12-25T10:18:09+00:00",
+      "player_name": "Neemias Queta",
+      "projection": {
+        "base_rate_pm": 0.3483,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 1.0196,
+        "mu": 9.1597,
+        "n_games": 15,
+        "pace_factor": 1.0118,
+        "playable": true,
+        "position": "C",
+        "proj_min": 24.87,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.4272,
         "stat": "reb",
         "usage_factor": 1.025,
-        "var": 7.2169
+        "var": 19.5997
       },
       "queue_ahead": 0,
       "queue_init": 0,
       "side": "yes",
       "sleeve": "nba_props",
       "stat": "reb",
-      "threshold": 4,
-      "ticker": "KXNBAREB-26DEC25MIABOS-BOSDWHITE9-4",
+      "threshold": 10,
+      "ticker": "KXNBAREB-26DEC25MIABOS-BOSNQUETA88-10",
       "tier_pct": 0.025,
       "tipoff_utc": "2026-12-25T19:30:00+00:00",
-      "title": "Derrick White: 4+ rebounds",
+      "title": "Neemias Queta: 10+ rebounds",
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25miabos"
     },
-    "C1O-1798185617789-WALSH27-10": {
+    "C1O-1798193889658-ANYAMA1-10": {
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": 0.876,
-        "limit_c": 13.0,
+        "imbalance_top3": 0.045,
+        "limit_c": 75.0,
         "limit_queue_qty": 0,
-        "opp_top3_qty": 370.0,
+        "opp_top3_qty": 1668.12,
         "opp_top_levels": [
           [
-            86.0,
-            2.0
+            24.0,
+            224.94
           ],
           [
-            85.0,
-            121.0
+            23.0,
+            871.59
           ],
           [
-            84.0,
-            247.0
+            22.0,
+            571.59
           ]
         ],
-        "opp_within2c_qty": 370.0,
+        "opp_within2c_qty": 1668.12,
         "side": "yes",
-        "side_top3_qty": 5600.0,
+        "side_top3_qty": 1826.36,
         "side_top_levels": [
           [
-            12.0,
-            662.0
+            74.0,
+            41.0
           ],
           [
-            11.0,
-            4168.0
+            73.0,
+            473.36
           ],
           [
-            10.0,
-            770.0
+            72.0,
+            1312.0
           ]
         ],
-        "side_within2c_qty": 5600.0
+        "side_within2c_qty": 1826.36
       },
-      "contracts": 191,
-      "cost_est": 25.2081,
-      "entry_edge": 0.1456,
-      "estimate": 0.2776,
-      "event_ticker": "KXNBAPTS-26DEC25MIABOS",
-      "fee_est": 0.3781,
-      "full_kelly": 0.167718,
-      "group_key": "26DEC25MIABOS|BOSJWALSH27",
+      "contracts": 33,
+      "cost_est": 24.8583,
+      "entry_edge": 0.1565,
+      "estimate": 0.9098,
+      "event_ticker": "KXNBAREB-26DEC25SASNYK",
+      "fee_est": 0.1083,
+      "full_kelly": 0.634345,
+      "group_key": "26DEC25SASNYK|SASVWEMBANYAMA1",
       "kelly_mult": 0.45,
-      "last_bid": 0.12,
-      "last_volume": 483.77,
-      "limit_price": 0.13,
-      "order_id": "C1O-1798185617789-WALSH27-10",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
-      "player_name": "Jordan Walsh",
+      "last_bid": 0.74,
+      "last_volume": 388.38,
+      "limit_price": 0.75,
+      "order_id": "C1O-1798193889658-ANYAMA1-10",
+      "placed_utc": "2026-12-25T10:18:09+00:00",
+      "player_name": "Victor Wembanyama",
       "projection": {
-        "base_rate_pm": 0.4195,
+        "base_rate_pm": 0.4015,
         "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 1.0313,
-        "mu": 7.4231,
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9801,
+        "mu": 14.7575,
         "n_games": 15,
-        "pace_factor": 1.0101,
+        "pace_factor": 0.9912,
         "playable": true,
-        "position": "G",
-        "proj_min": 16.8,
+        "position": "F",
+        "proj_min": 36.03,
         "rest_days": 1,
         "rest_factor": 1.0,
-        "sigma": 4.5849,
-        "stat": "pts",
-        "usage_factor": 1.0107,
-        "var": 21.021
+        "sigma": 4.0655,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 16.5284
       },
       "queue_ahead": 0,
       "queue_init": 0,
       "side": "yes",
       "sleeve": "nba_props",
-      "stat": "pts",
+      "stat": "reb",
       "threshold": 10,
-      "ticker": "KXNBAPTS-26DEC25MIABOS-BOSJWALSH27-10",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-25T19:30:00+00:00",
-      "title": "Jordan Walsh: 10+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25miabos"
-    },
-    "C1O-1798185617811-CASTLE5-10": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.266,
-        "limit_c": 84.0,
-        "limit_queue_qty": 25.0,
-        "opp_top3_qty": 467.32,
-        "opp_top_levels": [
-          [
-            15.0,
-            104.0
-          ],
-          [
-            14.0,
-            210.32
-          ],
-          [
-            13.0,
-            153.0
-          ]
-        ],
-        "opp_within2c_qty": 467.32,
-        "side": "yes",
-        "side_top3_qty": 271.21,
-        "side_top_levels": [
-          [
-            84.0,
-            25.0
-          ],
-          [
-            83.0,
-            68.2
-          ],
-          [
-            82.0,
-            178.01
-          ]
-        ],
-        "side_within2c_qty": 271.21
-      },
-      "contracts": 30,
-      "cost_est": 25.2706,
-      "entry_edge": 0.1451,
-      "estimate": 0.9875,
-      "event_ticker": "KXNBAPTS-26DEC25SASNYK",
-      "fee_est": 0.0706,
-      "full_kelly": 0.920577,
-      "group_key": "26DEC25SASNYK|SASSCASTLE5",
-      "kelly_mult": 0.45,
-      "last_bid": 0.84,
-      "last_volume": 62.35,
-      "limit_price": 0.84,
-      "order_id": "C1O-1798185617811-CASTLE5-10",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
-      "player_name": "Stephon Castle",
-      "projection": {
-        "base_rate_pm": 0.573,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9596,
-        "mu": 20.5024,
-        "n_games": 15,
-        "pace_factor": 0.9896,
-        "playable": true,
-        "position": "G",
-        "proj_min": 35.77,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 5.5311,
-        "stat": "pts",
-        "usage_factor": 1.0535,
-        "var": 30.5927
-      },
-      "queue_ahead": 25.0,
-      "queue_init": 25.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 10,
-      "ticker": "KXNBAPTS-26DEC25SASNYK-SASSCASTLE5-10",
+      "ticker": "KXNBAREB-26DEC25SASNYK-SASVWEMBANYAMA1-10",
       "tier_pct": 0.025,
       "tipoff_utc": "2026-12-25T17:00:00+00:00",
-      "title": "Stephon Castle: 10+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
+      "title": "Victor Wembanyama: 10+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25sasnyk"
     },
-    "C1O-1798185617835-ORTIS95-10": {
+    "C1O-1798193889716-QUETA88-12": {
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": -0.238,
-        "limit_c": 71.0,
+        "imbalance_top3": 0.343,
+        "limit_c": 11.0,
         "limit_queue_qty": 0,
-        "opp_top3_qty": 2043.0,
+        "opp_top3_qty": 71.0,
         "opp_top_levels": [
           [
+            87.0,
+            6.0
+          ],
+          [
+            86.0,
+            23.0
+          ],
+          [
+            85.0,
+            42.0
+          ]
+        ],
+        "opp_within2c_qty": 71.0,
+        "side": "yes",
+        "side_top3_qty": 145.0,
+        "side_top_levels": [
+          [
+            10.0,
+            75.0
+          ],
+          [
+            9.0,
+            32.0
+          ],
+          [
+            8.0,
+            38.0
+          ]
+        ],
+        "side_within2c_qty": 145.0
+      },
+      "contracts": 45,
+      "cost_est": 5.0271,
+      "entry_edge": 0.1559,
+      "estimate": 0.2677,
+      "event_ticker": "KXNBAREB-26DEC25MIABOS",
+      "fee_est": 0.0771,
+      "full_kelly": 0.175551,
+      "group_key": "26DEC25MIABOS|BOSNQUETA88",
+      "kelly_mult": 0.45,
+      "last_bid": 0.1,
+      "last_volume": 0.0,
+      "limit_price": 0.11,
+      "order_id": "C1O-1798193889716-QUETA88-12",
+      "placed_utc": "2026-12-25T10:18:09+00:00",
+      "player_name": "Neemias Queta",
+      "projection": {
+        "base_rate_pm": 0.3483,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 1.0196,
+        "mu": 9.1597,
+        "n_games": 15,
+        "pace_factor": 1.0118,
+        "playable": true,
+        "position": "C",
+        "proj_min": 24.87,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.4272,
+        "stat": "reb",
+        "usage_factor": 1.025,
+        "var": 19.5997
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 12,
+      "ticker": "KXNBAREB-26DEC25MIABOS-BOSNQUETA88-12",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T19:30:00+00:00",
+      "title": "Neemias Queta: 12+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25miabos"
+    },
+    "C1O-1798193889801-ORTIS95-10": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.828,
+        "limit_c": 70.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 154.0,
+        "opp_top_levels": [
+          [
+            28.0,
+            9.0
+          ],
+          [
             27.0,
-            361.0
+            35.0
           ],
           [
             26.0,
-            858.0
-          ],
-          [
-            25.0,
-            824.0
+            110.0
           ]
         ],
-        "opp_within2c_qty": 2043.0,
+        "opp_within2c_qty": 154.0,
         "side": "no",
-        "side_top3_qty": 1258.0,
+        "side_top3_qty": 1634.0,
         "side_top_levels": [
           [
-            70.0,
-            115.0
-          ],
-          [
             69.0,
-            715.0
+            56.0
           ],
           [
             68.0,
-            428.0
+            129.0
+          ],
+          [
+            67.0,
+            1449.0
           ]
         ],
-        "side_within2c_qty": 1258.0
+        "side_within2c_qty": 1634.0
       },
       "contracts": 35,
-      "cost_est": 24.9762,
-      "entry_edge": 0.1416,
-      "estimate": 0.8553,
+      "cost_est": 24.6287,
+      "entry_edge": 0.151,
+      "estimate": 0.8547,
       "event_ticker": "KXNBAPTS-26DEC25MIABOS",
-      "fee_est": 0.1262,
-      "full_kelly": 0.494605,
+      "fee_est": 0.1287,
+      "full_kelly": 0.509711,
       "group_key": "26DEC25MIABOS|MIABPORTIS95",
       "kelly_mult": 0.45,
-      "last_bid": 0.7,
-      "last_volume": 15.0,
-      "limit_price": 0.71,
-      "order_id": "C1O-1798185617835-ORTIS95-10",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
+      "last_bid": 0.69,
+      "last_volume": 18.17,
+      "limit_price": 0.7,
+      "order_id": "C1O-1798193889801-ORTIS95-10",
+      "placed_utc": "2026-12-25T10:18:09+00:00",
       "player_name": "Bobby Portis",
       "projection": {
         "base_rate_pm": 0.371,
         "injury_status": "active",
         "key_teammates_out": 0,
         "matchup_factor": 0.9459,
-        "mu": 5.8645,
+        "mu": 5.8744,
         "n_games": 15,
-        "pace_factor": 1.0101,
+        "pace_factor": 1.0118,
         "playable": true,
         "position": "F",
         "proj_min": 16.79,
         "rest_days": 1,
         "rest_factor": 1.0,
-        "sigma": 3.4869,
+        "sigma": 3.4881,
         "stat": "pts",
         "usage_factor": 0.9852,
-        "var": 12.1583
+        "var": 12.1666
       },
       "queue_ahead": 0,
       "queue_init": 0,
@@ -1526,166 +1101,506 @@
       "title": "Bobby Portis: 10+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25miabos"
     },
-    "C1O-1798185617952-JTATUM0-35": {
+    "C1O-1798193889835-BRYANT11-5": {
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": -0.035,
-        "limit_c": 23.0,
+        "imbalance_top3": -0.288,
+        "limit_c": 55.0,
         "limit_queue_qty": 0,
-        "opp_top3_qty": 1903.53,
+        "opp_top3_qty": 1611.38,
         "opp_top_levels": [
           [
-            75.0,
-            47.4
+            44.0,
+            12.0
           ],
           [
-            74.0,
-            439.13
+            43.0,
+            1045.38
           ],
           [
-            73.0,
-            1417.0
+            42.0,
+            554.0
           ]
         ],
-        "opp_within2c_qty": 1903.53,
+        "opp_within2c_qty": 1611.38,
         "side": "yes",
-        "side_top3_qty": 1776.38,
+        "side_top3_qty": 890.0,
         "side_top_levels": [
           [
-            22.0,
-            165.38
+            54.0,
+            10.0
           ],
           [
-            21.0,
-            377.0
+            53.0,
+            65.0
           ],
           [
-            20.0,
-            1234.0
+            52.0,
+            815.0
           ]
         ],
-        "side_within2c_qty": 1776.38
+        "side_within2c_qty": 890.0
       },
-      "contracts": 23,
-      "cost_est": 5.3613,
-      "entry_edge": 0.1361,
-      "estimate": 0.3692,
-      "event_ticker": "KXNBAPTS-26DEC25MIABOS",
-      "fee_est": 0.0713,
-      "full_kelly": 0.177496,
-      "group_key": "26DEC25MIABOS|BOSJTATUM0",
-      "kelly_mult": 0.45,
-      "last_bid": 0.22,
-      "last_volume": 174.03,
-      "limit_price": 0.23,
-      "order_id": "C1O-1798185617952-JTATUM0-35",
-      "placed_utc": "2026-12-25T08:00:17+00:00",
-      "player_name": "Jayson Tatum",
-      "projection": {
-        "base_rate_pm": 0.785,
-        "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 1.0276,
-        "mu": 32.2907,
-        "n_games": 15,
-        "pace_factor": 1.0101,
-        "playable": true,
-        "position": "F",
-        "proj_min": 38.1,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 7.9645,
-        "stat": "pts",
-        "usage_factor": 1.0402,
-        "var": 63.4336
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 35,
-      "ticker": "KXNBAPTS-26DEC25MIABOS-BOSJTATUM0-35",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-25T19:30:00+00:00",
-      "title": "Jayson Tatum: 35+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25miabos"
-    },
-    "C1O-1798185618021-RYANT11-10": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.63,
-        "limit_c": 16.0,
-        "limit_queue_qty": 126.0,
-        "opp_top3_qty": 248.0,
-        "opp_top_levels": [
-          [
-            83.0,
-            26.0
-          ],
-          [
-            82.0,
-            49.0
-          ],
-          [
-            81.0,
-            173.0
-          ]
-        ],
-        "opp_within2c_qty": 248.0,
-        "side": "yes",
-        "side_top3_qty": 1092.35,
-        "side_top_levels": [
-          [
-            16.0,
-            126.0
-          ],
-          [
-            15.0,
-            634.0
-          ],
-          [
-            14.0,
-            332.35
-          ]
-        ],
-        "side_within2c_qty": 1092.35
-      },
-      "contracts": 33,
-      "cost_est": 5.3577,
-      "entry_edge": 0.1325,
-      "estimate": 0.2949,
+      "contracts": 45,
+      "cost_est": 24.945,
+      "entry_edge": 0.1507,
+      "estimate": 0.7051,
       "event_ticker": "KXNBAPTS-26DEC25SASNYK",
-      "fee_est": 0.0777,
-      "full_kelly": 0.158136,
+      "fee_est": 0.195,
+      "full_kelly": 0.338236,
       "group_key": "26DEC25SASNYK|SASCBRYANT11",
       "kelly_mult": 0.45,
-      "last_bid": 0.16,
-      "last_volume": 9.0,
-      "limit_price": 0.16,
-      "order_id": "C1O-1798185618021-RYANT11-10",
-      "placed_utc": "2026-12-25T08:00:18+00:00",
+      "last_bid": 0.54,
+      "last_volume": 48.38,
+      "limit_price": 0.55,
+      "order_id": "C1O-1798193889835-BRYANT11-5",
+      "placed_utc": "2026-12-25T10:18:09+00:00",
       "player_name": "Carter Bryant",
       "projection": {
         "base_rate_pm": 0.3019,
         "injury_status": "active",
         "key_teammates_out": 2,
         "matchup_factor": 0.9644,
-        "mu": 7.6161,
+        "mu": 7.6289,
         "n_games": 15,
-        "pace_factor": 0.9896,
+        "pace_factor": 0.9912,
         "playable": true,
         "position": "F",
         "proj_min": 24.37,
         "rest_days": 1,
         "rest_factor": 1.0,
-        "sigma": 4.917,
+        "sigma": 4.9181,
         "stat": "pts",
         "usage_factor": 1.0844,
-        "var": 24.1766
+        "var": 24.1874
       },
-      "queue_ahead": 126.0,
-      "queue_init": 126.0,
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 5,
+      "ticker": "KXNBAPTS-26DEC25SASNYK-SASCBRYANT11-5",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Carter Bryant: 5+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
+    },
+    "C1O-1798193889865-IGGINS22-4": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.383,
+        "limit_c": 67.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 58.0,
+        "opp_top_levels": [
+          [
+            31.0,
+            26.0
+          ],
+          [
+            30.0,
+            6.0
+          ],
+          [
+            29.0,
+            26.0
+          ]
+        ],
+        "opp_within2c_qty": 58.0,
+        "side": "no",
+        "side_top3_qty": 130.0,
+        "side_top_levels": [
+          [
+            66.0,
+            5.0
+          ],
+          [
+            65.0,
+            25.0
+          ],
+          [
+            64.0,
+            100.0
+          ]
+        ],
+        "side_within2c_qty": 130.0
+      },
+      "contracts": 37,
+      "cost_est": 24.9332,
+      "entry_edge": 0.1502,
+      "estimate": 0.8241,
+      "event_ticker": "KXNBAREB-26DEC25MIABOS",
+      "fee_est": 0.1432,
+      "full_kelly": 0.460703,
+      "group_key": "26DEC25MIABOS|MIAAWIGGINS22",
+      "kelly_mult": 0.45,
+      "last_bid": 0.66,
+      "last_volume": 0.0,
+      "limit_price": 0.67,
+      "order_id": "C1O-1798193889865-IGGINS22-4",
+      "placed_utc": "2026-12-25T10:18:09+00:00",
+      "player_name": "Andrew Wiggins",
+      "projection": {
+        "base_rate_pm": 0.1083,
+        "injury_status": "active",
+        "key_teammates_out": 0,
+        "matchup_factor": 0.9655,
+        "mu": 2.1033,
+        "n_games": 15,
+        "pace_factor": 1.0118,
+        "playable": true,
+        "position": "F",
+        "proj_min": 19.88,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 1.5852,
+        "stat": "reb",
+        "usage_factor": 1.0,
+        "var": 2.5128
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 4,
+      "ticker": "KXNBAREB-26DEC25MIABOS-MIAAWIGGINS22-4",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T19:30:00+00:00",
+      "title": "Andrew Wiggins: 4+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25miabos"
+    },
+    "C1O-1798193889922-WALSH27-10": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.833,
+        "limit_c": 13.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 532.0,
+        "opp_top_levels": [
+          [
+            86.0,
+            1.0
+          ],
+          [
+            85.0,
+            121.0
+          ],
+          [
+            84.0,
+            410.0
+          ]
+        ],
+        "opp_within2c_qty": 532.0,
+        "side": "yes",
+        "side_top3_qty": 5850.0,
+        "side_top_levels": [
+          [
+            12.0,
+            963.0
+          ],
+          [
+            11.0,
+            4202.0
+          ],
+          [
+            10.0,
+            685.0
+          ]
+        ],
+        "side_within2c_qty": 5850.0
+      },
+      "contracts": 191,
+      "cost_est": 25.2081,
+      "entry_edge": 0.1465,
+      "estimate": 0.2785,
+      "event_ticker": "KXNBAPTS-26DEC25MIABOS",
+      "fee_est": 0.3781,
+      "full_kelly": 0.168759,
+      "group_key": "26DEC25MIABOS|BOSJWALSH27",
+      "kelly_mult": 0.45,
+      "last_bid": 0.12,
+      "last_volume": 490.17,
+      "limit_price": 0.13,
+      "order_id": "C1O-1798193889922-WALSH27-10",
+      "placed_utc": "2026-12-25T10:18:09+00:00",
+      "player_name": "Jordan Walsh",
+      "projection": {
+        "base_rate_pm": 0.4195,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 1.0313,
+        "mu": 7.4356,
+        "n_games": 15,
+        "pace_factor": 1.0118,
+        "playable": true,
+        "position": "G",
+        "proj_min": 16.8,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.586,
+        "stat": "pts",
+        "usage_factor": 1.0107,
+        "var": 21.0316
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 10,
+      "ticker": "KXNBAPTS-26DEC25MIABOS-BOSJWALSH27-10",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T19:30:00+00:00",
+      "title": "Jordan Walsh: 10+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25miabos"
+    },
+    "C1O-1798193889974-GRIMES5-25": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.285,
+        "limit_c": 80.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1361.12,
+        "opp_top_levels": [
+          [
+            19.0,
+            1.0
+          ],
+          [
+            18.0,
+            217.12
+          ],
+          [
+            17.0,
+            1143.0
+          ]
+        ],
+        "opp_within2c_qty": 1361.12,
+        "side": "no",
+        "side_top3_qty": 2446.32,
+        "side_top_levels": [
+          [
+            79.0,
+            157.62
+          ],
+          [
+            78.0,
+            1347.7
+          ],
+          [
+            77.0,
+            941.0
+          ]
+        ],
+        "side_within2c_qty": 2446.32
+      },
+      "contracts": 6,
+      "cost_est": 4.8168,
+      "entry_edge": 0.145,
+      "estimate": 0.9478,
+      "event_ticker": "KXNBAPTS-26DEC25PHILAL",
+      "fee_est": 0.0168,
+      "full_kelly": 0.735311,
+      "group_key": "26DEC25PHILAL|LALQGRIMES5",
+      "kelly_mult": 0.45,
+      "last_bid": 0.79,
+      "last_volume": 640.27,
+      "limit_price": 0.8,
+      "order_id": "C1O-1798193889974-GRIMES5-25",
+      "placed_utc": "2026-12-25T10:18:09+00:00",
+      "player_name": "Quentin Grimes",
+      "projection": {
+        "base_rate_pm": 0.3967,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 0.9981,
+        "mu": 11.9742,
+        "n_games": 15,
+        "pace_factor": 0.9966,
+        "playable": true,
+        "position": "G",
+        "proj_min": 30.12,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 6.8001,
+        "stat": "pts",
+        "usage_factor": 1.0076,
+        "var": 46.2408
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 25,
+      "ticker": "KXNBAPTS-26DEC25PHILAL-LALQGRIMES5-25",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T22:00:00+00:00",
+      "title": "Quentin Grimes: 25+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25philal"
+    },
+    "C1O-1798193890028-SDWHITE9-4": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.201,
+        "limit_c": 48.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 765.0,
+        "opp_top_levels": [
+          [
+            51.0,
+            88.0
+          ],
+          [
+            50.0,
+            147.0
+          ],
+          [
+            49.0,
+            530.0
+          ]
+        ],
+        "opp_within2c_qty": 765.0,
+        "side": "yes",
+        "side_top3_qty": 1150.42,
+        "side_top_levels": [
+          [
+            47.0,
+            334.0
+          ],
+          [
+            46.0,
+            164.42
+          ],
+          [
+            45.0,
+            652.0
+          ]
+        ],
+        "side_within2c_qty": 1150.42
+      },
+      "contracts": 10,
+      "cost_est": 4.8437,
+      "entry_edge": 0.1424,
+      "estimate": 0.6268,
+      "event_ticker": "KXNBAREB-26DEC25MIABOS",
+      "fee_est": 0.0437,
+      "full_kelly": 0.276092,
+      "group_key": "26DEC25MIABOS|BOSDWHITE9",
+      "kelly_mult": 0.45,
+      "last_bid": 0.47,
+      "last_volume": 215.86,
+      "limit_price": 0.48,
+      "order_id": "C1O-1798193890028-SDWHITE9-4",
+      "placed_utc": "2026-12-25T10:18:10+00:00",
+      "player_name": "Derrick White",
+      "projection": {
+        "base_rate_pm": 0.1321,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 1.011,
+        "mu": 4.6609,
+        "n_games": 15,
+        "pace_factor": 1.0118,
+        "playable": true,
+        "position": "G",
+        "proj_min": 33.64,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.684,
+        "stat": "reb",
+        "usage_factor": 1.025,
+        "var": 7.2039
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 4,
+      "ticker": "KXNBAREB-26DEC25MIABOS-BOSDWHITE9-4",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T19:30:00+00:00",
+      "title": "Derrick White: 4+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25miabos"
+    },
+    "C1O-1798193890169-RYANT11-10": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.303,
+        "limit_c": 16.0,
+        "limit_queue_qty": 54.0,
+        "opp_top3_qty": 522.47,
+        "opp_top_levels": [
+          [
+            83.0,
+            51.0
+          ],
+          [
+            82.0,
+            98.53
+          ],
+          [
+            81.0,
+            372.94
+          ]
+        ],
+        "opp_within2c_qty": 522.47,
+        "side": "yes",
+        "side_top3_qty": 977.2,
+        "side_top_levels": [
+          [
+            16.0,
+            54.0
+          ],
+          [
+            15.0,
+            724.2
+          ],
+          [
+            14.0,
+            199.0
+          ]
+        ],
+        "side_within2c_qty": 977.2
+      },
+      "contracts": 33,
+      "cost_est": 5.3577,
+      "entry_edge": 0.1334,
+      "estimate": 0.2958,
+      "event_ticker": "KXNBAPTS-26DEC25SASNYK",
+      "fee_est": 0.0777,
+      "full_kelly": 0.159215,
+      "group_key": "26DEC25SASNYK|SASCBRYANT11",
+      "kelly_mult": 0.45,
+      "last_bid": 0.16,
+      "last_volume": 170.53,
+      "limit_price": 0.16,
+      "order_id": "C1O-1798193890169-RYANT11-10",
+      "placed_utc": "2026-12-25T10:18:10+00:00",
+      "player_name": "Carter Bryant",
+      "projection": {
+        "base_rate_pm": 0.3019,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9644,
+        "mu": 7.6289,
+        "n_games": 15,
+        "pace_factor": 0.9912,
+        "playable": true,
+        "position": "F",
+        "proj_min": 24.37,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.9181,
+        "stat": "pts",
+        "usage_factor": 1.0844,
+        "var": 24.1874
+      },
+      "queue_ahead": 54.0,
+      "queue_init": 54.0,
       "side": "yes",
       "sleeve": "nba_props",
       "stat": "pts",
@@ -1695,11 +1610,181 @@
       "tipoff_utc": "2026-12-25T17:00:00+00:00",
       "title": "Carter Bryant: 10+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
+    },
+    "C1O-1798193890230-HARPER2-20": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.187,
+        "limit_c": 43.0,
+        "limit_queue_qty": 140.97,
+        "opp_top3_qty": 1599.0,
+        "opp_top_levels": [
+          [
+            56.0,
+            35.0
+          ],
+          [
+            55.0,
+            585.0
+          ],
+          [
+            54.0,
+            979.0
+          ]
+        ],
+        "opp_within2c_qty": 1599.0,
+        "side": "yes",
+        "side_top3_qty": 2333.97,
+        "side_top_levels": [
+          [
+            43.0,
+            140.97
+          ],
+          [
+            42.0,
+            1057.0
+          ],
+          [
+            41.0,
+            1136.0
+          ]
+        ],
+        "side_within2c_qty": 2333.97
+      },
+      "contracts": 58,
+      "cost_est": 25.1888,
+      "entry_edge": 0.1299,
+      "estimate": 0.5642,
+      "event_ticker": "KXNBAPTS-26DEC25SASNYK",
+      "fee_est": 0.2488,
+      "full_kelly": 0.229573,
+      "group_key": "26DEC25SASNYK|SASDHARPER2",
+      "kelly_mult": 0.45,
+      "last_bid": 0.43,
+      "last_volume": 4196.67,
+      "limit_price": 0.43,
+      "order_id": "C1O-1798193890230-HARPER2-20",
+      "placed_utc": "2026-12-25T10:18:10+00:00",
+      "player_name": "Dylan Harper",
+      "projection": {
+        "base_rate_pm": 0.6564,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9596,
+        "mu": 21.4617,
+        "n_games": 15,
+        "pace_factor": 0.9912,
+        "playable": true,
+        "position": "G",
+        "proj_min": 32.44,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.7154,
+        "stat": "pts",
+        "usage_factor": 1.0595,
+        "var": 59.5267
+      },
+      "queue_ahead": 140.97,
+      "queue_init": 140.97,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-26DEC25SASNYK-SASDHARPER2-20",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00",
+      "title": "Dylan Harper: 20+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk"
+    },
+    "C1O-1798193890267-OBINSON4-8": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.939,
+        "limit_c": 42.0,
+        "limit_queue_qty": 252.0,
+        "opp_top3_qty": 59.0,
+        "opp_top_levels": [
+          [
+            57.0,
+            10.0
+          ],
+          [
+            56.0,
+            10.0
+          ],
+          [
+            55.0,
+            39.0
+          ]
+        ],
+        "opp_within2c_qty": 59.0,
+        "side": "yes",
+        "side_top3_qty": 1864.0,
+        "side_top_levels": [
+          [
+            42.0,
+            252.0
+          ],
+          [
+            41.0,
+            795.0
+          ],
+          [
+            40.0,
+            817.0
+          ]
+        ],
+        "side_within2c_qty": 1864.0
+      },
+      "contracts": 9,
+      "cost_est": 3.8184,
+      "entry_edge": 0.1299,
+      "estimate": 0.5542,
+      "event_ticker": "KXNBAREB-26DEC25MIABOS",
+      "fee_est": 0.0384,
+      "full_kelly": 0.225582,
+      "group_key": "26DEC25MIABOS|BOSMROBINSON4",
+      "kelly_mult": 0.45,
+      "last_bid": 0.42,
+      "last_volume": 10.0,
+      "limit_price": 0.42,
+      "order_id": "C1O-1798193890267-OBINSON4-8",
+      "placed_utc": "2026-12-25T10:18:10+00:00",
+      "player_name": "Mitchell Robinson",
+      "projection": {
+        "base_rate_pm": 0.3568,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 1.0196,
+        "mu": 8.2364,
+        "n_games": 15,
+        "pace_factor": 1.0118,
+        "playable": true,
+        "position": "C",
+        "proj_min": 21.83,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 3.3514,
+        "stat": "reb",
+        "usage_factor": 1.025,
+        "var": 11.232
+      },
+      "queue_ahead": 252.0,
+      "queue_init": 252.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 8,
+      "ticker": "KXNBAREB-26DEC25MIABOS-BOSMROBINSON4-8",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-25T19:30:00+00:00",
+      "title": "Mitchell Robinson: 8+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25miabos"
     }
   },
   "peak_equity": 1011.9231,
   "positions": {},
-  "run_gap_s": 4501.2,
+  "run_gap_s": 8268.8,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
