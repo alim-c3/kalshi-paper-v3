@@ -1,6 +1,6 @@
 {
-  "cash": 993.5991,
-  "checksum": "e52f699b7203ab56",
+  "cash": 984.0879,
+  "checksum": "10b40efe5a905246",
   "closed": [
     {
       "book_count": 6,
@@ -500,15 +500,15 @@
       "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec24wyotuln"
     }
   ],
-  "cycle_duration_s": 10.04,
-  "cycles": 74,
+  "cycle_duration_s": 9.18,
+  "cycles": 75,
   "day": "2026-12-26",
   "day_start_equity": 993.5991,
-  "last_cycle_finished_et": "Dec 26 05:13:56 PM ET",
-  "last_cycle_finished_utc": "2026-12-26T22:13:56+00:00",
-  "last_cycle_started_et": "Dec 26 05:13:46 PM ET",
-  "last_cycle_started_utc": "2026-12-26T22:13:46+00:00",
-  "last_cycle_utc": "2026-12-26T22:13:56+00:00",
+  "last_cycle_finished_et": "Dec 26 05:20:39 PM ET",
+  "last_cycle_finished_utc": "2026-12-26T22:20:39+00:00",
+  "last_cycle_started_et": "Dec 26 05:20:29 PM ET",
+  "last_cycle_started_utc": "2026-12-26T22:20:29+00:00",
+  "last_cycle_utc": "2026-12-26T22:20:39+00:00",
   "open_orders": {
     "ORD-RV3-0024": {
       "book_count": 5,
@@ -555,6 +555,7 @@
       "bucket": "us_pro",
       "contracts": 16,
       "cost_est": 9.5078,
+      "current_edge": 0.0342,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0342,
       "estimate": 0.6284,
@@ -571,68 +572,6 @@
       "tier_pct": 0.01,
       "title": "Phoenix wins by over 1.5 points",
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26phxdal"
-    },
-    "ORD-RV3-0025": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.24,
-        "limit_c": 63.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 39537.35,
-        "opp_top_levels": [
-          [
-            36.0,
-            3776.0
-          ],
-          [
-            35.0,
-            16503.02
-          ],
-          [
-            34.0,
-            19258.33
-          ]
-        ],
-        "opp_within2c_qty": 39537.35,
-        "side": "no",
-        "side_top3_qty": 24223.99,
-        "side_top_levels": [
-          [
-            62.0,
-            7111.22
-          ],
-          [
-            61.0,
-            10356.92
-          ],
-          [
-            60.0,
-            6755.85
-          ]
-        ],
-        "side_within2c_qty": 24223.99
-      },
-      "book_disagreement": 0.0148,
-      "bucket": "us_pro",
-      "contracts": 15,
-      "cost_est": 9.5112,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0338,
-      "estimate": 0.6679,
-      "game_start_utc": "2026-12-26T23:00:00+00:00",
-      "group_key": "26DEC26NOPBKN",
-      "hrs_to_end": 3.77,
-      "last_volume": 311.21,
-      "limit_price": 0.63,
-      "order_id": "ORD-RV3-0025",
-      "placed_utc": "2026-12-26T22:13:46+00:00",
-      "queue_ahead": 0,
-      "side": "no",
-      "ticker": "KXNBASPREAD-26DEC26NOPBKN-NOP4",
-      "tier_pct": 0.01,
-      "title": "New Orleans wins by over 3.5 points",
-      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26nopbkn"
     },
     "ORD-RV3-0026": {
       "book_count": 5,
@@ -679,6 +618,7 @@
       "bucket": "us_pro",
       "contracts": 16,
       "cost_est": 9.8267,
+      "current_edge": 0.0484,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0484,
       "estimate": 0.6626,
@@ -698,20 +638,93 @@
     }
   },
   "peak_equity": 1009.4948,
-  "positions": {},
-  "run_gap_s": 3726.9,
+  "positions": {
+    "KXNBASPREAD-26DEC26NOPBKN-NOP4": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.24,
+        "limit_c": 63.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 39537.35,
+        "opp_top_levels": [
+          [
+            36.0,
+            3776.0
+          ],
+          [
+            35.0,
+            16503.02
+          ],
+          [
+            34.0,
+            19258.33
+          ]
+        ],
+        "opp_within2c_qty": 39537.35,
+        "side": "no",
+        "side_top3_qty": 24223.99,
+        "side_top_levels": [
+          [
+            62.0,
+            7111.22
+          ],
+          [
+            61.0,
+            10356.92
+          ],
+          [
+            60.0,
+            6755.85
+          ]
+        ],
+        "side_within2c_qty": 24223.99
+      },
+      "book_disagreement": 0.0148,
+      "bucket": "us_pro",
+      "contracts": 15,
+      "cost": 9.5112,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0338,
+      "estimate": 0.6679,
+      "event_ticker": "KXNBASPREAD-26DEC26NOPBKN",
+      "fee": 0.0612,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-26T23:00:00+00:00",
+      "group_key": "26DEC26NOPBKN",
+      "hrs_to_end": 3.77,
+      "maker": true,
+      "mark_ask": 0.64,
+      "mark_bid": 0.63,
+      "mark_value": 9.45,
+      "min_bid": 0.63,
+      "opened_utc": "2026-12-26T22:20:31+00:00",
+      "peak_bid": 0.63,
+      "price": 0.63,
+      "side": "no",
+      "snapshot_file": "proof/trades/20261226T222031Z_RV3-0027_KXNBASPREAD-26DEC26NOPBKN-NOP4.json",
+      "snapshot_sha256": "5efa3b18f40cb615ae671d5a405c188ce73678ad278eec85d839f413103fd8e9",
+      "ticker": "KXNBASPREAD-26DEC26NOPBKN-NOP4",
+      "tier_pct": 0.01,
+      "title": "New Orleans wins by over 3.5 points",
+      "trade_id": "RV3-0027",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26nopbkn"
+    }
+  },
+  "run_gap_s": 393.8,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 26,
+  "trade_seq": 27,
   "traded_games": [
     "26DEC23CHAORL",
     "26DEC23ORSTSCU",
     "26DEC23DETATL",
     "26DEC23LIBUNM",
     "26DEC23DENLAL",
-    "26DEC24WYOTULN"
+    "26DEC24WYOTULN",
+    "26DEC26NOPBKN"
   ],
-  "trades_today": 0
+  "trades_today": 1
 }

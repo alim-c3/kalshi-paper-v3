@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 26, 2026 5:13:57 PM ET",
-  "updated_at_iso": "2026-12-26T17:13:57-05:00",
-  "updated_at_utc": "2026-12-26T22:13:57+00:00",
-  "updatedAt": "2026-12-26T17:13:57-05:00",
-  "updatedAtLabel": "Dec 26, 2026 5:13 PM ET",
+  "updated_at_et": "Dec 26, 2026 5:20:55 PM ET",
+  "updated_at_iso": "2026-12-26T17:20:55-05:00",
+  "updated_at_utc": "2026-12-26T22:20:55+00:00",
+  "updatedAt": "2026-12-26T17:20:55-05:00",
+  "updatedAtLabel": "Dec 26, 2026 5:20 PM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 6000.0,
-    "equity": 6001.08,
-    "mtm_pnl": 1.08,
-    "mtm_roi_pct": 0.02,
-    "cash": 5958.51,
+    "equity": 6000.54,
+    "mtm_pnl": 0.54,
+    "mtm_roi_pct": 0.01,
+    "cash": 5923.67,
     "open_cost": 412.4,
     "realized": 25.43,
-    "open_count": 4,
-    "resting_count": 19,
+    "open_count": 6,
+    "resting_count": 17,
     "settled": 37,
     "wins": 20,
     "losses": 17,
@@ -25,11 +25,11 @@
     "bots_running": 6,
     "bots_total": 6,
     "startingCapital": 6000.0,
-    "mtmPnl": 1.08,
-    "mtmRoiPct": 0.02,
+    "mtmPnl": 0.54,
+    "mtmRoiPct": 0.01,
     "openCost": 412.4,
-    "openCount": 4,
-    "pendingCount": 19
+    "openCount": 6,
+    "pendingCount": 17
   },
   "accounts": [
     {
@@ -37,28 +37,52 @@
       "name": "Revised V3 (Spreads 55-64c · 1-3%)",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 993.6,
-      "mtm_pnl": -6.4,
-      "mtm_roi_pct": -0.64,
+      "equity": 993.54,
+      "mtm_pnl": -6.46,
+      "mtm_roi_pct": -0.65,
       "peak_equity": 1009.49,
-      "drawdown_pct": 1.57,
-      "cash": 993.6,
+      "drawdown_pct": 1.58,
+      "cash": 984.09,
       "open_cost": 28.85,
-      "positions_cost": 0.0,
-      "positions_mark_value": 0.0,
+      "positions_cost": 9.51,
+      "positions_mark_value": 9.45,
       "realized": -6.4,
       "wins": 3,
       "losses": 3,
       "win_rate_pct": 50.0,
       "settled": 6,
-      "open_count": 0,
-      "resting_count": 3,
-      "last_cycle_et": "Dec 26 05:13:56 PM ET",
-      "cycle_duration_s": 10.04,
-      "run_gap_s": 3726.9,
+      "open_count": 1,
+      "resting_count": 2,
+      "last_cycle_et": "Dec 26 05:20:39 PM ET",
+      "cycle_duration_s": 9.18,
+      "run_gap_s": 393.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
-      "open_positions": [],
+      "open_positions": [
+        {
+          "trade_id": "RV3-0027",
+          "ticker": "KXNBASPREAD-26DEC26NOPBKN-NOP4",
+          "title": "New Orleans wins by over 3.5 points",
+          "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26nopbkn",
+          "side": "NO",
+          "contracts": 15,
+          "entry_price": 0.63,
+          "tier_pct": 0.01,
+          "cost": 9.51,
+          "mark_bid": 0.63,
+          "peak_bid": 0.63,
+          "mark_value": 9.45,
+          "unrealized": -0.06,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.63,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 26 5:20 PM ET"
+        }
+      ],
       "resting_orders": [
         {
           "kind": "entry",
@@ -72,20 +96,6 @@
           "tier_pct": 0.01,
           "cost_est": 9.51,
           "queue_ahead": 199.66,
-          "placed_et": "Dec 26 5:13 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "ORD-RV3-0025",
-          "ticker": "KXNBASPREAD-26DEC26NOPBKN-NOP4",
-          "title": "New Orleans wins by over 3.5 points",
-          "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26nopbkn",
-          "side": "NO",
-          "contracts": 15,
-          "limit_price": 0.63,
-          "tier_pct": 0.01,
-          "cost_est": 9.51,
-          "queue_ahead": 0,
           "placed_et": "Dec 26 5:13 PM ET"
         },
         {
@@ -116,20 +126,6 @@
           "tier_pct": 0.01,
           "cost_est": 9.51,
           "queue_ahead": 199.66,
-          "placed_et": "Dec 26 5:13 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "ORD-RV3-0025",
-          "ticker": "KXNBASPREAD-26DEC26NOPBKN-NOP4",
-          "title": "New Orleans wins by over 3.5 points",
-          "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26nopbkn",
-          "side": "NO",
-          "contracts": 15,
-          "limit_price": 0.63,
-          "tier_pct": 0.01,
-          "cost_est": 9.51,
-          "queue_ahead": 0,
           "placed_et": "Dec 26 5:13 PM ET"
         },
         {
@@ -632,12 +628,16 @@
         {
           "t": "Dec 26 5:13 PM ET",
           "v": 993.6
+        },
+        {
+          "t": "Dec 26 5:20 PM ET",
+          "v": 993.54
         }
       ],
       "openCost": 28.85,
-      "openCount": 0,
-      "pendingCount": 3,
-      "lastCycle": "Dec 26 05:13:56 PM ET"
+      "openCount": 1,
+      "pendingCount": 2,
+      "lastCycle": "Dec 26 05:20:39 PM ET"
     },
     {
       "key": "v3_weather",
@@ -660,9 +660,9 @@
       "settled": 8,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 26 05:13:54 PM ET",
-      "cycle_duration_s": 7.76,
-      "run_gap_s": 3722.9,
+      "last_cycle_et": "Dec 26 05:20:41 PM ET",
+      "cycle_duration_s": 11.71,
+      "run_gap_s": 395.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
@@ -1215,12 +1215,16 @@
         {
           "t": "Dec 26 5:13 PM ET",
           "v": 907.0
+        },
+        {
+          "t": "Dec 26 5:20 PM ET",
+          "v": 907.0
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 26 05:13:54 PM ET"
+      "lastCycle": "Dec 26 05:20:41 PM ET"
     },
     {
       "key": "v3_favorites",
@@ -1243,9 +1247,9 @@
       "settled": 4,
       "open_count": 1,
       "resting_count": 4,
-      "last_cycle_et": "Dec 26 05:13:49 PM ET",
-      "cycle_duration_s": 2.84,
-      "run_gap_s": 3731.9,
+      "last_cycle_et": "Dec 26 05:20:33 PM ET",
+      "cycle_duration_s": 3.94,
+      "run_gap_s": 400.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [
@@ -1285,7 +1289,7 @@
           "limit_price": 0.61,
           "tier_pct": 0.02,
           "cost_est": 19.65,
-          "queue_ahead": 16337.73,
+          "queue_ahead": 16304.24,
           "placed_et": "Dec 26 1:29 PM ET"
         },
         {
@@ -1299,7 +1303,7 @@
           "limit_price": 0.6,
           "tier_pct": 0.01,
           "cost_est": 9.67,
-          "queue_ahead": 413482.39,
+          "queue_ahead": 413478.89,
           "placed_et": "Dec 26 1:29 PM ET"
         },
         {
@@ -1313,7 +1317,7 @@
           "limit_price": 0.66,
           "tier_pct": 0.01,
           "cost_est": 9.96,
-          "queue_ahead": 384578.35,
+          "queue_ahead": 384557.98,
           "placed_et": "Dec 26 1:29 PM ET"
         },
         {
@@ -1327,7 +1331,7 @@
           "limit_price": 0.76,
           "tier_pct": 0.01,
           "cost_est": 9.92,
-          "queue_ahead": 19244.53,
+          "queue_ahead": 18897.44,
           "placed_et": "Dec 26 4:11 PM ET"
         }
       ],
@@ -1343,7 +1347,7 @@
           "limit_price": 0.61,
           "tier_pct": 0.02,
           "cost_est": 19.65,
-          "queue_ahead": 16337.73,
+          "queue_ahead": 16304.24,
           "placed_et": "Dec 26 1:29 PM ET"
         },
         {
@@ -1357,7 +1361,7 @@
           "limit_price": 0.6,
           "tier_pct": 0.01,
           "cost_est": 9.67,
-          "queue_ahead": 413482.39,
+          "queue_ahead": 413478.89,
           "placed_et": "Dec 26 1:29 PM ET"
         },
         {
@@ -1371,7 +1375,7 @@
           "limit_price": 0.66,
           "tier_pct": 0.01,
           "cost_est": 9.96,
-          "queue_ahead": 384578.35,
+          "queue_ahead": 384557.98,
           "placed_et": "Dec 26 1:29 PM ET"
         },
         {
@@ -1385,7 +1389,7 @@
           "limit_price": 0.76,
           "tier_pct": 0.01,
           "cost_est": 9.92,
-          "queue_ahead": 19244.53,
+          "queue_ahead": 18897.44,
           "placed_et": "Dec 26 4:11 PM ET"
         }
       ],
@@ -1812,12 +1816,16 @@
         {
           "t": "Dec 26 5:13 PM ET",
           "v": 1009.47
+        },
+        {
+          "t": "Dec 26 5:20 PM ET",
+          "v": 1009.47
         }
       ],
       "openCost": 58.99,
       "openCount": 1,
       "pendingCount": 4,
-      "lastCycle": "Dec 26 05:13:49 PM ET"
+      "lastCycle": "Dec 26 05:20:33 PM ET"
     },
     {
       "key": "v3_underdog_weather",
@@ -1840,9 +1848,9 @@
       "settled": 5,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 26 05:13:57 PM ET",
-      "cycle_duration_s": 10.68,
-      "run_gap_s": 3719.9,
+      "last_cycle_et": "Dec 26 05:20:39 PM ET",
+      "cycle_duration_s": 9.65,
+      "run_gap_s": 392.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
@@ -2376,37 +2384,41 @@
         {
           "t": "Dec 26 5:13 PM ET",
           "v": 1058.92
+        },
+        {
+          "t": "Dec 26 5:20 PM ET",
+          "v": 1058.92
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 26 05:13:57 PM ET"
+      "lastCycle": "Dec 26 05:20:39 PM ET"
     },
     {
       "key": "computer_one",
       "name": "Computer One — NBA Player Props",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1038.58,
-      "mtm_pnl": 38.58,
-      "mtm_roi_pct": 3.86,
+      "equity": 1038.1,
+      "mtm_pnl": 38.1,
+      "mtm_roi_pct": 3.81,
       "peak_equity": 1039.24,
-      "drawdown_pct": 0.06,
-      "cash": 1005.76,
+      "drawdown_pct": 0.11,
+      "cash": 980.43,
       "open_cost": 299.99,
-      "positions_cost": 32.56,
-      "positions_mark_value": 32.82,
+      "positions_cost": 57.88,
+      "positions_mark_value": 57.67,
       "realized": 38.32,
       "wins": 6,
       "losses": 1,
       "win_rate_pct": 85.71,
       "settled": 7,
-      "open_count": 2,
-      "resting_count": 12,
-      "last_cycle_et": "Dec 26 05:13:50 PM ET",
-      "cycle_duration_s": 3.47,
-      "run_gap_s": 3729.9,
+      "open_count": 3,
+      "resting_count": 11,
+      "last_cycle_et": "Dec 26 05:20:37 PM ET",
+      "cycle_duration_s": 7.32,
+      "run_gap_s": 399.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [
@@ -2455,6 +2467,29 @@
           "orig_contracts": null,
           "clv_books_c": null,
           "opened_et": "Dec 26 8:49 AM ET"
+        },
+        {
+          "trade_id": "C1-0010",
+          "ticker": "KXNBAPTS-26DEC26DETCHI-DETDROBINSON55-10",
+          "title": "Duncan Robinson: 10+ points",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec26detchi",
+          "side": "YES",
+          "contracts": 35,
+          "entry_price": 0.72,
+          "tier_pct": 0.025,
+          "cost": 25.32,
+          "mark_bid": 0.71,
+          "peak_bid": 0.72,
+          "mark_value": 24.85,
+          "unrealized": -0.47,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.72,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 26 5:20 PM ET"
         }
       ],
       "resting_orders": [
@@ -2526,20 +2561,6 @@
           "tier_pct": 0.025,
           "cost_est": 25.58,
           "queue_ahead": 586.0,
-          "placed_et": "Dec 26 5:13 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798323229989-INSON55-10",
-          "ticker": "KXNBAPTS-26DEC26DETCHI-DETDROBINSON55-10",
-          "title": "Duncan Robinson: 10+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec26detchi",
-          "side": "YES",
-          "contracts": 35,
-          "limit_price": 0.72,
-          "tier_pct": 0.025,
-          "cost_est": 25.32,
-          "queue_ahead": 0,
           "placed_et": "Dec 26 5:13 PM ET"
         },
         {
@@ -2696,20 +2717,6 @@
           "tier_pct": 0.025,
           "cost_est": 25.58,
           "queue_ahead": 586.0,
-          "placed_et": "Dec 26 5:13 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798323229989-INSON55-10",
-          "ticker": "KXNBAPTS-26DEC26DETCHI-DETDROBINSON55-10",
-          "title": "Duncan Robinson: 10+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec26detchi",
-          "side": "YES",
-          "contracts": 35,
-          "limit_price": 0.72,
-          "tier_pct": 0.025,
-          "cost_est": 25.32,
-          "queue_ahead": 0,
           "placed_et": "Dec 26 5:13 PM ET"
         },
         {
@@ -3297,12 +3304,16 @@
         {
           "t": "Dec 26 5:13 PM ET",
           "v": 1038.58
+        },
+        {
+          "t": "Dec 26 5:20 PM ET",
+          "v": 1038.1
         }
       ],
       "openCost": 299.99,
-      "openCount": 2,
-      "pendingCount": 12,
-      "lastCycle": "Dec 26 05:13:50 PM ET"
+      "openCount": 3,
+      "pendingCount": 11,
+      "lastCycle": "Dec 26 05:20:37 PM ET"
     },
     {
       "key": "computer_two",
@@ -3325,9 +3336,9 @@
       "settled": 7,
       "open_count": 1,
       "resting_count": 0,
-      "last_cycle_et": "Dec 26 05:13:57 PM ET",
-      "cycle_duration_s": 10.74,
-      "run_gap_s": 3716.9,
+      "last_cycle_et": "Dec 26 05:20:55 PM ET",
+      "cycle_duration_s": 25.17,
+      "run_gap_s": 392.9,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -3853,12 +3864,16 @@
         {
           "t": "Dec 26 5:13 PM ET",
           "v": 993.51
+        },
+        {
+          "t": "Dec 26 5:20 PM ET",
+          "v": 993.51
         }
       ],
       "openCost": 24.57,
       "openCount": 1,
       "pendingCount": 0,
-      "lastCycle": "Dec 26 05:13:57 PM ET"
+      "lastCycle": "Dec 26 05:20:55 PM ET"
     }
   ]
 }
