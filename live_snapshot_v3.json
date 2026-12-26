@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 25, 2026 6:13:10 PM ET",
-  "updated_at_iso": "2026-12-25T18:13:10-05:00",
-  "updated_at_utc": "2026-12-25T23:13:10+00:00",
-  "updatedAt": "2026-12-25T18:13:10-05:00",
-  "updatedAtLabel": "Dec 25, 2026 6:13 PM ET",
+  "updated_at_et": "Dec 25, 2026 7:46:57 PM ET",
+  "updated_at_iso": "2026-12-25T19:46:57-05:00",
+  "updated_at_utc": "2026-12-26T00:46:57+00:00",
+  "updatedAt": "2026-12-25T19:46:57-05:00",
+  "updatedAtLabel": "Dec 25, 2026 7:46 PM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 6000.0,
-    "equity": 5997.05,
-    "mtm_pnl": -2.95,
-    "mtm_roi_pct": -0.05,
+    "equity": 6000.23,
+    "mtm_pnl": 0.23,
+    "mtm_roi_pct": 0.0,
     "cash": 5937.86,
-    "open_cost": 380.1,
+    "open_cost": 84.99,
     "realized": 13.44,
     "open_count": 4,
-    "resting_count": 17,
+    "resting_count": 1,
     "settled": 34,
     "wins": 17,
     "losses": 17,
@@ -25,11 +25,11 @@
     "bots_running": 6,
     "bots_total": 6,
     "startingCapital": 6000.0,
-    "mtmPnl": -2.95,
-    "mtmRoiPct": -0.05,
-    "openCost": 380.1,
+    "mtmPnl": 0.23,
+    "mtmRoiPct": 0.0,
+    "openCost": 84.99,
     "openCount": 4,
-    "pendingCount": 17
+    "pendingCount": 1
   },
   "accounts": [
     {
@@ -53,9 +53,9 @@
       "settled": 6,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 25 06:13:05 PM ET",
-      "cycle_duration_s": 3.96,
-      "run_gap_s": 208.2,
+      "last_cycle_et": "Dec 25 07:46:50 PM ET",
+      "cycle_duration_s": 8.55,
+      "run_gap_s": 5616.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
@@ -506,12 +506,16 @@
         {
           "t": "Dec 25 6:13 PM ET",
           "v": 993.6
+        },
+        {
+          "t": "Dec 25 7:46 PM ET",
+          "v": 993.6
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 25 06:13:05 PM ET"
+      "lastCycle": "Dec 25 07:46:50 PM ET"
     },
     {
       "key": "v3_weather",
@@ -534,9 +538,9 @@
       "settled": 8,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 25 06:13:10 PM ET",
-      "cycle_duration_s": 9.73,
-      "run_gap_s": 167.2,
+      "last_cycle_et": "Dec 25 07:46:57 PM ET",
+      "cycle_duration_s": 16.0,
+      "run_gap_s": 5611.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
@@ -1049,12 +1053,16 @@
         {
           "t": "Dec 25 6:13 PM ET",
           "v": 907.0
+        },
+        {
+          "t": "Dec 25 7:46 PM ET",
+          "v": 907.0
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 25 06:13:10 PM ET"
+      "lastCycle": "Dec 25 07:46:57 PM ET"
     },
     {
       "key": "v3_favorites",
@@ -1077,9 +1085,9 @@
       "settled": 4,
       "open_count": 0,
       "resting_count": 1,
-      "last_cycle_et": "Dec 25 06:13:03 PM ET",
-      "cycle_duration_s": 2.34,
-      "run_gap_s": 211.2,
+      "last_cycle_et": "Dec 25 07:46:44 PM ET",
+      "cycle_duration_s": 2.48,
+      "run_gap_s": 5618.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
@@ -1095,7 +1103,7 @@
           "limit_price": 0.78,
           "tier_pct": 0.01,
           "cost_est": 9.4,
-          "queue_ahead": 19754.35,
+          "queue_ahead": 17734.43,
           "placed_et": "Dec 25 6:09 PM ET"
         }
       ],
@@ -1111,7 +1119,7 @@
           "limit_price": 0.78,
           "tier_pct": 0.01,
           "cost_est": 9.4,
-          "queue_ahead": 19754.35,
+          "queue_ahead": 17734.43,
           "placed_et": "Dec 25 6:09 PM ET"
         }
       ],
@@ -1498,12 +1506,16 @@
         {
           "t": "Dec 25 6:13 PM ET",
           "v": 1009.51
+        },
+        {
+          "t": "Dec 25 7:46 PM ET",
+          "v": 1009.51
         }
       ],
       "openCost": 9.4,
       "openCount": 0,
       "pendingCount": 1,
-      "lastCycle": "Dec 25 06:13:03 PM ET"
+      "lastCycle": "Dec 25 07:46:44 PM ET"
     },
     {
       "key": "v3_underdog_weather",
@@ -1526,9 +1538,9 @@
       "settled": 5,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 25 06:13:07 PM ET",
-      "cycle_duration_s": 5.88,
-      "run_gap_s": 167.2,
+      "last_cycle_et": "Dec 25 07:46:53 PM ET",
+      "cycle_duration_s": 12.36,
+      "run_gap_s": 5614.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
@@ -2022,37 +2034,41 @@
         {
           "t": "Dec 25 6:13 PM ET",
           "v": 1058.92
+        },
+        {
+          "t": "Dec 25 7:46 PM ET",
+          "v": 1058.92
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 25 06:13:07 PM ET"
+      "lastCycle": "Dec 25 07:46:53 PM ET"
     },
     {
       "key": "computer_one",
       "name": "Computer One — NBA Player Props",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1035.08,
-      "mtm_pnl": 35.08,
-      "mtm_roi_pct": 3.51,
-      "peak_equity": 1035.08,
+      "equity": 1038.26,
+      "mtm_pnl": 38.26,
+      "mtm_roi_pct": 3.83,
+      "peak_equity": 1038.26,
       "drawdown_pct": 0.0,
       "cash": 1032.32,
-      "open_cost": 299.93,
+      "open_cost": 4.82,
       "positions_cost": 4.82,
-      "positions_mark_value": 2.76,
+      "positions_mark_value": 5.94,
       "realized": 37.13,
       "wins": 5,
       "losses": 1,
       "win_rate_pct": 83.33,
       "settled": 6,
       "open_count": 1,
-      "resting_count": 16,
-      "last_cycle_et": "Dec 25 06:13:05 PM ET",
-      "cycle_duration_s": 4.37,
-      "run_gap_s": 209.2,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 25 07:46:45 PM ET",
+      "cycle_duration_s": 3.42,
+      "run_gap_s": 5616.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [
@@ -2066,10 +2082,10 @@
           "entry_price": 0.8,
           "tier_pct": 0.025,
           "cost": 4.82,
-          "mark_bid": 0.46,
-          "peak_bid": 0.82,
-          "mark_value": 2.76,
-          "unrealized": -2.06,
+          "mark_bid": 0.99,
+          "peak_bid": 0.99,
+          "mark_value": 5.94,
+          "unrealized": 1.12,
           "clv_kalshi_c": -35.5,
           "entry_price_logged": 0.8,
           "partial_exit_price": null,
@@ -2080,458 +2096,8 @@
           "opened_et": "Dec 25 5:50 AM ET"
         }
       ],
-      "resting_orders": [
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172072-NJOKIC15-8",
-          "ticker": "KXNBAREB-26DEC25DENGSW-DENNJOKIC15-8",
-          "title": "Nikola Jokić: 8+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "NO",
-          "contracts": 150,
-          "limit_price": 0.17,
-          "tier_pct": 0.025,
-          "cost_est": 25.87,
-          "queue_ahead": 0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172128-ZIEMSKI2-6",
-          "ticker": "KXNBAAST-26DEC25DENGSW-GSWBPODZIEMSKI2-6",
-          "title": "Brandin Podziemski: 6+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec25dengsw",
-          "side": "YES",
-          "contracts": 110,
-          "limit_price": 0.23,
-          "tier_pct": 0.025,
-          "cost_est": 25.64,
-          "queue_ahead": 3.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172184-CAMARA15-2",
-          "ticker": "KXNBAAST-26DEC25OKCMIN-OKCAMARA15-2",
-          "title": "Aday Mara: 2+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec25okcmin",
-          "side": "YES",
-          "contracts": 40,
-          "limit_price": 0.64,
-          "tier_pct": 0.025,
-          "cost_est": 25.76,
-          "queue_ahead": 1001.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172214-JOKIC15-12",
-          "ticker": "KXNBAREB-26DEC25DENGSW-DENNJOKIC15-12",
-          "title": "Nikola Jokić: 12+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "NO",
-          "contracts": 9,
-          "limit_price": 0.57,
-          "tier_pct": 0.025,
-          "cost_est": 5.17,
-          "queue_ahead": 252.99,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172241-DANIELS3-6",
-          "ticker": "KXNBAREB-26DEC25OKCMIN-MINJMCDANIELS3-6",
-          "title": "Jaden McDaniels: 6+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25okcmin",
-          "side": "YES",
-          "contracts": 46,
-          "limit_price": 0.55,
-          "tier_pct": 0.025,
-          "cost_est": 25.5,
-          "queue_ahead": 31.04,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172322-ANIELS3-10",
-          "ticker": "KXNBAREB-26DEC25OKCMIN-MINJMCDANIELS3-10",
-          "title": "Jaden McDaniels: 10+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25okcmin",
-          "side": "YES",
-          "contracts": 54,
-          "limit_price": 0.1,
-          "tier_pct": 0.025,
-          "cost_est": 5.49,
-          "queue_ahead": 9.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172379-ZIEMSKI2-8",
-          "ticker": "KXNBAAST-26DEC25DENGSW-GSWBPODZIEMSKI2-8",
-          "title": "Brandin Podziemski: 8+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec25dengsw",
-          "side": "YES",
-          "contracts": 88,
-          "limit_price": 0.06,
-          "tier_pct": 0.025,
-          "cost_est": 5.37,
-          "queue_ahead": 42.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172403-SCURRY30-4",
-          "ticker": "KXNBAREB-26DEC25DENGSW-GSWSCURRY30-4",
-          "title": "Stephen Curry: 4+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "YES",
-          "contracts": 51,
-          "limit_price": 0.5,
-          "tier_pct": 0.025,
-          "cost_est": 25.72,
-          "queue_ahead": 12.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172456-SANTOS15-4",
-          "ticker": "KXNBAREB-26DEC25DENGSW-GSWGSANTOS15-4",
-          "title": "Gui Santos: 4+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "NO",
-          "contracts": 56,
-          "limit_price": 0.45,
-          "tier_pct": 0.025,
-          "cost_est": 25.44,
-          "queue_ahead": 291.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172483-CAMARA15-6",
-          "ticker": "KXNBAAST-26DEC25OKCMIN-OKCAMARA15-6",
-          "title": "Aday Mara: 6+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec25okcmin",
-          "side": "YES",
-          "contracts": 86,
-          "limit_price": 0.06,
-          "tier_pct": 0.025,
-          "cost_est": 5.24,
-          "queue_ahead": 2257.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172568-NDJONES5-4",
-          "ticker": "KXNBAREB-26DEC25DENGSW-DENDJONES5-4",
-          "title": "Derrick Jones Jr.: 4+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "YES",
-          "contracts": 38,
-          "limit_price": 0.67,
-          "tier_pct": 0.025,
-          "cost_est": 25.61,
-          "queue_ahead": 51.65,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172598-STEIN55-10",
-          "ticker": "KXNBAREB-26DEC25OKCMIN-OKCIHARTENSTEIN55-10",
-          "title": "Isaiah Hartenstein: 10+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25okcmin",
-          "side": "YES",
-          "contracts": 38,
-          "limit_price": 0.67,
-          "tier_pct": 0.025,
-          "cost_est": 25.61,
-          "queue_ahead": 0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172621-STEIN55-12",
-          "ticker": "KXNBAREB-26DEC25OKCMIN-OKCIHARTENSTEIN55-12",
-          "title": "Isaiah Hartenstein: 12+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25okcmin",
-          "side": "YES",
-          "contracts": 11,
-          "limit_price": 0.47,
-          "tier_pct": 0.025,
-          "cost_est": 5.22,
-          "queue_ahead": 599.52,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172686-NDEBORG1-6",
-          "ticker": "KXNBAREB-26DEC25DENGSW-GSWYLENDEBORG1-6",
-          "title": "Yaxel Lendeborg: 6+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "YES",
-          "contracts": 38,
-          "limit_price": 0.67,
-          "tier_pct": 0.025,
-          "cost_est": 25.61,
-          "queue_ahead": 96.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172711-TLYLES41-8",
-          "ticker": "KXNBAREB-26DEC25OKCMIN-MINTLYLES41-8",
-          "title": "Trey Lyles: 8+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25okcmin",
-          "side": "NO",
-          "contracts": 38,
-          "limit_price": 0.66,
-          "tier_pct": 0.025,
-          "cost_est": 25.23,
-          "queue_ahead": 57.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172767-MURRAY27-6",
-          "ticker": "KXNBAREB-26DEC25DENGSW-DENJMURRAY27-6",
-          "title": "Jamal Murray: 6+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "YES",
-          "contracts": 48,
-          "limit_price": 0.26,
-          "tier_pct": 0.025,
-          "cost_est": 12.64,
-          "queue_ahead": 0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        }
-      ],
-      "pending_orders": [
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172072-NJOKIC15-8",
-          "ticker": "KXNBAREB-26DEC25DENGSW-DENNJOKIC15-8",
-          "title": "Nikola Jokić: 8+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "NO",
-          "contracts": 150,
-          "limit_price": 0.17,
-          "tier_pct": 0.025,
-          "cost_est": 25.87,
-          "queue_ahead": 0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172128-ZIEMSKI2-6",
-          "ticker": "KXNBAAST-26DEC25DENGSW-GSWBPODZIEMSKI2-6",
-          "title": "Brandin Podziemski: 6+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec25dengsw",
-          "side": "YES",
-          "contracts": 110,
-          "limit_price": 0.23,
-          "tier_pct": 0.025,
-          "cost_est": 25.64,
-          "queue_ahead": 3.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172184-CAMARA15-2",
-          "ticker": "KXNBAAST-26DEC25OKCMIN-OKCAMARA15-2",
-          "title": "Aday Mara: 2+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec25okcmin",
-          "side": "YES",
-          "contracts": 40,
-          "limit_price": 0.64,
-          "tier_pct": 0.025,
-          "cost_est": 25.76,
-          "queue_ahead": 1001.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172214-JOKIC15-12",
-          "ticker": "KXNBAREB-26DEC25DENGSW-DENNJOKIC15-12",
-          "title": "Nikola Jokić: 12+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "NO",
-          "contracts": 9,
-          "limit_price": 0.57,
-          "tier_pct": 0.025,
-          "cost_est": 5.17,
-          "queue_ahead": 252.99,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172241-DANIELS3-6",
-          "ticker": "KXNBAREB-26DEC25OKCMIN-MINJMCDANIELS3-6",
-          "title": "Jaden McDaniels: 6+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25okcmin",
-          "side": "YES",
-          "contracts": 46,
-          "limit_price": 0.55,
-          "tier_pct": 0.025,
-          "cost_est": 25.5,
-          "queue_ahead": 31.04,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172322-ANIELS3-10",
-          "ticker": "KXNBAREB-26DEC25OKCMIN-MINJMCDANIELS3-10",
-          "title": "Jaden McDaniels: 10+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25okcmin",
-          "side": "YES",
-          "contracts": 54,
-          "limit_price": 0.1,
-          "tier_pct": 0.025,
-          "cost_est": 5.49,
-          "queue_ahead": 9.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172379-ZIEMSKI2-8",
-          "ticker": "KXNBAAST-26DEC25DENGSW-GSWBPODZIEMSKI2-8",
-          "title": "Brandin Podziemski: 8+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec25dengsw",
-          "side": "YES",
-          "contracts": 88,
-          "limit_price": 0.06,
-          "tier_pct": 0.025,
-          "cost_est": 5.37,
-          "queue_ahead": 42.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172403-SCURRY30-4",
-          "ticker": "KXNBAREB-26DEC25DENGSW-GSWSCURRY30-4",
-          "title": "Stephen Curry: 4+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "YES",
-          "contracts": 51,
-          "limit_price": 0.5,
-          "tier_pct": 0.025,
-          "cost_est": 25.72,
-          "queue_ahead": 12.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172456-SANTOS15-4",
-          "ticker": "KXNBAREB-26DEC25DENGSW-GSWGSANTOS15-4",
-          "title": "Gui Santos: 4+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "NO",
-          "contracts": 56,
-          "limit_price": 0.45,
-          "tier_pct": 0.025,
-          "cost_est": 25.44,
-          "queue_ahead": 291.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172483-CAMARA15-6",
-          "ticker": "KXNBAAST-26DEC25OKCMIN-OKCAMARA15-6",
-          "title": "Aday Mara: 6+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec25okcmin",
-          "side": "YES",
-          "contracts": 86,
-          "limit_price": 0.06,
-          "tier_pct": 0.025,
-          "cost_est": 5.24,
-          "queue_ahead": 2257.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172568-NDJONES5-4",
-          "ticker": "KXNBAREB-26DEC25DENGSW-DENDJONES5-4",
-          "title": "Derrick Jones Jr.: 4+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "YES",
-          "contracts": 38,
-          "limit_price": 0.67,
-          "tier_pct": 0.025,
-          "cost_est": 25.61,
-          "queue_ahead": 51.65,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172598-STEIN55-10",
-          "ticker": "KXNBAREB-26DEC25OKCMIN-OKCIHARTENSTEIN55-10",
-          "title": "Isaiah Hartenstein: 10+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25okcmin",
-          "side": "YES",
-          "contracts": 38,
-          "limit_price": 0.67,
-          "tier_pct": 0.025,
-          "cost_est": 25.61,
-          "queue_ahead": 0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172621-STEIN55-12",
-          "ticker": "KXNBAREB-26DEC25OKCMIN-OKCIHARTENSTEIN55-12",
-          "title": "Isaiah Hartenstein: 12+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25okcmin",
-          "side": "YES",
-          "contracts": 11,
-          "limit_price": 0.47,
-          "tier_pct": 0.025,
-          "cost_est": 5.22,
-          "queue_ahead": 599.52,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172686-NDEBORG1-6",
-          "ticker": "KXNBAREB-26DEC25DENGSW-GSWYLENDEBORG1-6",
-          "title": "Yaxel Lendeborg: 6+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "YES",
-          "contracts": 38,
-          "limit_price": 0.67,
-          "tier_pct": 0.025,
-          "cost_est": 25.61,
-          "queue_ahead": 96.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172711-TLYLES41-8",
-          "ticker": "KXNBAREB-26DEC25OKCMIN-MINTLYLES41-8",
-          "title": "Trey Lyles: 8+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25okcmin",
-          "side": "NO",
-          "contracts": 38,
-          "limit_price": 0.66,
-          "tier_pct": 0.025,
-          "cost_est": 25.23,
-          "queue_ahead": 57.0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798240172767-MURRAY27-6",
-          "ticker": "KXNBAREB-26DEC25DENGSW-DENJMURRAY27-6",
-          "title": "Jamal Murray: 6+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25dengsw",
-          "side": "YES",
-          "contracts": 48,
-          "limit_price": 0.26,
-          "tier_pct": 0.025,
-          "cost_est": 12.64,
-          "queue_ahead": 0,
-          "placed_et": "Dec 25 6:09 PM ET"
-        }
-      ],
+      "resting_orders": [],
+      "pending_orders": [],
       "recent_settled": [
         {
           "clv_books_c": null,
@@ -2961,12 +2527,16 @@
         {
           "t": "Dec 25 6:13 PM ET",
           "v": 1035.08
+        },
+        {
+          "t": "Dec 25 7:46 PM ET",
+          "v": 1038.26
         }
       ],
-      "openCost": 299.93,
+      "openCost": 4.82,
       "openCount": 1,
-      "pendingCount": 16,
-      "lastCycle": "Dec 25 06:13:05 PM ET"
+      "pendingCount": 0,
+      "lastCycle": "Dec 25 07:46:45 PM ET"
     },
     {
       "key": "computer_two",
@@ -2989,9 +2559,9 @@
       "settled": 5,
       "open_count": 3,
       "resting_count": 0,
-      "last_cycle_et": "Dec 25 06:13:06 PM ET",
-      "cycle_duration_s": 5.65,
-      "run_gap_s": 165.2,
+      "last_cycle_et": "Dec 25 07:46:54 PM ET",
+      "cycle_duration_s": 13.06,
+      "run_gap_s": 5615.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -3461,12 +3031,16 @@
         {
           "t": "Dec 25 6:13 PM ET",
           "v": 992.94
+        },
+        {
+          "t": "Dec 25 7:46 PM ET",
+          "v": 992.94
         }
       ],
       "openCost": 70.77,
       "openCount": 3,
       "pendingCount": 0,
-      "lastCycle": "Dec 25 06:13:06 PM ET"
+      "lastCycle": "Dec 25 07:46:54 PM ET"
     }
   ]
 }
