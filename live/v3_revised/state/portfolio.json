@@ -1,6 +1,6 @@
 {
   "cash": 999.0879,
-  "checksum": "4e574364c5919c1f",
+  "checksum": "9761e04d680aa4e7",
   "closed": [
     {
       "book_count": 6,
@@ -578,15 +578,15 @@
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26nopbkn"
     }
   ],
-  "cycle_duration_s": 11.11,
-  "cycles": 87,
+  "cycle_duration_s": 8.27,
+  "cycles": 88,
   "day": "2026-12-27",
   "day_start_equity": 999.0879,
-  "last_cycle_finished_et": "Dec 27 06:03:25 PM ET",
-  "last_cycle_finished_utc": "2026-12-27T23:03:25+00:00",
-  "last_cycle_started_et": "Dec 27 06:03:14 PM ET",
-  "last_cycle_started_utc": "2026-12-27T23:03:14+00:00",
-  "last_cycle_utc": "2026-12-27T23:03:25+00:00",
+  "last_cycle_finished_et": "Dec 27 06:06:02 PM ET",
+  "last_cycle_finished_utc": "2026-12-27T23:06:02+00:00",
+  "last_cycle_started_et": "Dec 27 06:05:53 PM ET",
+  "last_cycle_started_utc": "2026-12-27T23:05:53+00:00",
+  "last_cycle_utc": "2026-12-27T23:06:02+00:00",
   "open_orders": {
     "ORD-RV3-0029": {
       "book_count": 5,
@@ -633,6 +633,7 @@
       "bucket": "us_pro",
       "contracts": 18,
       "cost_est": 9.9781,
+      "current_edge": 0.0286,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0286,
       "estimate": 0.5829,
@@ -695,6 +696,7 @@
       "bucket": "us_pro",
       "contracts": 18,
       "cost_est": 9.9781,
+      "current_edge": 0.063,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.063,
       "estimate": 0.6173,
@@ -757,6 +759,7 @@
       "bucket": "us_pro",
       "contracts": 17,
       "cost_est": 9.9326,
+      "current_edge": 0.0419,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0419,
       "estimate": 0.6262,
@@ -773,68 +776,6 @@
       "tier_pct": 0.01,
       "title": "Portland wins by over 2.5 points",
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec27pordet"
-    },
-    "ORD-RV3-0032": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.063,
-        "limit_c": 60.0,
-        "limit_queue_qty": 15683.03,
-        "opp_top3_qty": 86448.03,
-        "opp_top_levels": [
-          [
-            39.0,
-            2056.0
-          ],
-          [
-            38.0,
-            58491.03
-          ],
-          [
-            37.0,
-            25901.0
-          ]
-        ],
-        "opp_within2c_qty": 86448.03,
-        "side": "no",
-        "side_top3_qty": 97975.15,
-        "side_top_levels": [
-          [
-            60.0,
-            15683.03
-          ],
-          [
-            59.0,
-            19610.12
-          ],
-          [
-            58.0,
-            62682.0
-          ]
-        ],
-        "side_within2c_qty": 97975.15
-      },
-      "book_disagreement": 0.0213,
-      "bucket": "us_pro",
-      "contracts": 16,
-      "cost_est": 9.6672,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0509,
-      "estimate": 0.6551,
-      "game_start_utc": "2026-12-27T23:00:00+00:00",
-      "group_key": "26DEC27UTASAC",
-      "hrs_to_end": 2.95,
-      "last_volume": 602.51,
-      "limit_price": 0.6,
-      "order_id": "ORD-RV3-0032",
-      "placed_utc": "2026-12-27T23:03:14+00:00",
-      "queue_ahead": 15683.03,
-      "side": "no",
-      "ticker": "KXNBASPREAD-26DEC27UTASAC-SAC2",
-      "tier_pct": 0.01,
-      "title": "Sacramento wins by over 1.5 points",
-      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec27utasac"
     },
     "ORD-RV3-0033": {
       "book_count": 5,
@@ -881,6 +822,7 @@
       "bucket": "us_pro",
       "contracts": 16,
       "cost_est": 9.5078,
+      "current_edge": 0.0501,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0501,
       "estimate": 0.6443,
@@ -897,16 +839,78 @@
       "tier_pct": 0.01,
       "title": "Golden State wins by over 3.5 points",
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec27mingsw"
+    },
+    "ORD-RV3-0034": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.056,
+        "limit_c": 60.0,
+        "limit_queue_qty": 15683.03,
+        "opp_top3_qty": 87041.16,
+        "opp_top_levels": [
+          [
+            39.0,
+            2056.0
+          ],
+          [
+            38.0,
+            58079.0
+          ],
+          [
+            37.0,
+            26906.16
+          ]
+        ],
+        "opp_within2c_qty": 87041.16,
+        "side": "no",
+        "side_top3_qty": 97332.18,
+        "side_top_levels": [
+          [
+            60.0,
+            15683.03
+          ],
+          [
+            59.0,
+            20110.15
+          ],
+          [
+            58.0,
+            61539.0
+          ]
+        ],
+        "side_within2c_qty": 97332.18
+      },
+      "book_disagreement": 0.0213,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost_est": 9.6672,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0509,
+      "estimate": 0.6551,
+      "game_start_utc": "2026-12-27T23:00:00+00:00",
+      "group_key": "26DEC27UTASAC",
+      "hrs_to_end": 2.9,
+      "last_volume": 602.51,
+      "limit_price": 0.6,
+      "order_id": "ORD-RV3-0034",
+      "placed_utc": "2026-12-27T23:05:54+00:00",
+      "queue_ahead": 15683.03,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC27UTASAC-SAC2",
+      "tier_pct": 0.01,
+      "title": "Sacramento wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec27utasac"
     }
   },
   "peak_equity": 1009.4948,
   "positions": {},
-  "run_gap_s": 12444.7,
+  "run_gap_s": 148.9,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 33,
+  "trade_seq": 34,
   "traded_games": [
     "26DEC23CHAORL",
     "26DEC23ORSTSCU",
