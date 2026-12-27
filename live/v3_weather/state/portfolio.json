@@ -1,6 +1,6 @@
 {
-  "cash": 889.2872,
-  "checksum": "8c23145aadf63f07",
+  "cash": 889.6783,
+  "checksum": "f13b62fbb37d5f68",
   "closed": [
     {
       "book_depth": {
@@ -620,17 +620,96 @@
       "unit": "F",
       "unrealized_pnl": -9.8748,
       "url": "https://kalshi.com/markets/kxhightsfo/kxhightsfo-26dec24"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.136,
+        "limit_c": 42.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 134.02,
+        "opp_top_levels": [
+          [
+            54.0,
+            104.0
+          ],
+          [
+            53.0,
+            0.02
+          ],
+          [
+            52.0,
+            30.0
+          ]
+        ],
+        "opp_within2c_qty": 134.02,
+        "side": "no",
+        "side_top3_qty": 102.0,
+        "side_top_levels": [
+          [
+            41.0,
+            53.0
+          ],
+          [
+            40.0,
+            16.0
+          ],
+          [
+            39.0,
+            33.0
+          ]
+        ],
+        "side_within2c_qty": 102.0
+      },
+      "clv_kalshi_c": -38.5,
+      "clv_kalshi_mid": 0.035,
+      "clv_locked": true,
+      "clv_ref": "local_1400",
+      "clv_ts_utc": "2026-12-27T23:03:43+00:00",
+      "contracts": 21,
+      "cost": 8.9096,
+      "early_exit": true,
+      "entry_edge": 0.1797,
+      "estimate": 0.604,
+      "event_ticker": "KXHIGHTSEA-26DEC27",
+      "exit_price": 0.02,
+      "exit_reason": "salvage_12c",
+      "fee": 0.0896,
+      "fill_trigger": "queue_cleared",
+      "group_key": "KXHIGHTSEA|2026-12-27",
+      "mark_ask": 0.05,
+      "mark_bid": 0.02,
+      "mark_value": 0.42,
+      "min_bid": 0.02,
+      "opened_utc": "2026-12-27T17:32:05+00:00",
+      "partial_exit": false,
+      "payout": 0.3911,
+      "peak_bid": 0.43,
+      "pnl": -8.5185,
+      "price": 0.42,
+      "result": "early_exit_salvage_12c",
+      "settled_utc": "2026-12-27T23:03:43+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261227T173205Z_WV3-0050_KXHIGHTSEA-26DEC27-B51.5.json",
+      "snapshot_sha256": "9f14defc75694b247c301e44b822f0883383bfc8902ed8eefb87becc4b33bb59",
+      "ticker": "KXHIGHTSEA-26DEC27-B51.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 51-52\u00b0 on Dec 27, 2026?",
+      "trade_id": "WV3-0050",
+      "unit": "F",
+      "unrealized_pnl": -8.4896,
+      "url": "https://kalshi.com/markets/kxhightsea/kxhightsea-26dec27"
     }
   ],
-  "cycle_duration_s": 43.29,
-  "cycles": 86,
+  "cycle_duration_s": 29.17,
+  "cycles": 87,
   "day": "2026-12-27",
   "day_start_equity": 907.0049,
-  "last_cycle_finished_et": "Dec 27 02:36:28 PM ET",
-  "last_cycle_finished_utc": "2026-12-27T19:36:28+00:00",
-  "last_cycle_started_et": "Dec 27 02:35:45 PM ET",
-  "last_cycle_started_utc": "2026-12-27T19:35:45+00:00",
-  "last_cycle_utc": "2026-12-27T19:36:28+00:00",
+  "last_cycle_finished_et": "Dec 27 06:03:43 PM ET",
+  "last_cycle_finished_utc": "2026-12-27T23:03:43+00:00",
+  "last_cycle_started_et": "Dec 27 06:03:14 PM ET",
+  "last_cycle_started_utc": "2026-12-27T23:03:14+00:00",
+  "last_cycle_utc": "2026-12-27T23:03:43+00:00",
   "mid_history": {
     "KXHIGHAUS-26DEC23-B59.5": [
       [
@@ -1752,62 +1831,38 @@
     ],
     "KXHIGHDEN-26DEC27-B47.5": [
       [
-        1798399427.5,
-        0.01
-      ],
-      [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
     "KXHIGHDEN-26DEC27-B49.5": [
       [
-        1798399427.5,
-        0.01
-      ],
-      [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
     "KXHIGHDEN-26DEC27-B51.5": [
       [
-        1798399427.5,
-        0.01
-      ],
-      [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
     "KXHIGHDEN-26DEC27-B53.5": [
       [
-        1798399427.5,
-        0.515
-      ],
-      [
-        1798400188.5,
-        0.44
+        1798412623.8,
+        0.995
       ]
     ],
     "KXHIGHDEN-26DEC27-T47": [
       [
-        1798399427.5,
-        0.01
-      ],
-      [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
     "KXHIGHDEN-26DEC27-T54": [
       [
-        1798399427.5,
-        0.475
-      ],
-      [
-        1798400188.5,
-        0.54
+        1798412623.8,
+        0.01
       ]
     ],
     "KXHIGHLAX-26DEC23-B62.5": [
@@ -2100,61 +2155,37 @@
     ],
     "KXHIGHLAX-26DEC27-B71.5": [
       [
-        1798399427.5,
-        0.2
-      ],
-      [
-        1798400188.5,
-        0.23
+        1798412623.8,
+        0.985
       ]
     ],
     "KXHIGHLAX-26DEC27-B73.5": [
       [
-        1798399427.5,
-        0.635
-      ],
-      [
-        1798400188.5,
-        0.63
+        1798412623.8,
+        0.015
       ]
     ],
     "KXHIGHLAX-26DEC27-B75.5": [
       [
-        1798399427.5,
-        0.175
-      ],
-      [
-        1798400188.5,
-        0.155
+        1798412623.8,
+        0.01
       ]
     ],
     "KXHIGHLAX-26DEC27-B77.5": [
       [
-        1798399427.5,
-        0.01
-      ],
-      [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
     "KXHIGHLAX-26DEC27-T71": [
       [
-        1798399427.5,
-        0.01
-      ],
-      [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
     "KXHIGHLAX-26DEC27-T78": [
       [
-        1798399427.5,
-        0.01
-      ],
-      [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
@@ -4284,51 +4315,31 @@
     ],
     "KXHIGHTLV-26DEC27-B57.5": [
       [
-        1798399427.5,
-        0.165
-      ],
-      [
-        1798400188.5,
-        0.135
+        1798412623.8,
+        0.01
       ]
     ],
     "KXHIGHTLV-26DEC27-B59.5": [
       [
-        1798399427.5,
-        0.805
-      ],
-      [
-        1798400188.5,
-        0.85
+        1798412623.8,
+        0.96
       ]
     ],
     "KXHIGHTLV-26DEC27-B61.5": [
       [
-        1798399427.5,
-        0.025
-      ],
-      [
-        1798400188.5,
-        0.01
+        1798412623.8,
+        0.045
       ]
     ],
     "KXHIGHTLV-26DEC27-B63.5": [
       [
-        1798399427.5,
-        0.01
-      ],
-      [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
     "KXHIGHTLV-26DEC27-T57": [
       [
-        1798399427.5,
-        0.01
-      ],
-      [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
@@ -5512,51 +5523,37 @@
     ],
     "KXHIGHTPHX-26DEC27-B67.5": [
       [
-        1798399427.5,
-        0.07
-      ],
-      [
-        1798400188.5,
-        0.06
+        1798412623.8,
+        0.01
       ]
     ],
     "KXHIGHTPHX-26DEC27-B69.5": [
       [
-        1798399427.5,
-        0.735
-      ],
-      [
-        1798400188.5,
-        0.74
+        1798412623.8,
+        0.01
       ]
     ],
     "KXHIGHTPHX-26DEC27-B71.5": [
       [
-        1798399427.5,
-        0.195
-      ],
-      [
-        1798400188.5,
-        0.19
+        1798412623.8,
+        0.995
       ]
     ],
     "KXHIGHTPHX-26DEC27-B73.5": [
       [
-        1798399427.5,
-        0.01
-      ],
-      [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
     "KXHIGHTPHX-26DEC27-T67": [
       [
-        1798399427.5,
+        1798412623.8,
         0.01
-      ],
+      ]
+    ],
+    "KXHIGHTPHX-26DEC27-T74": [
       [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
@@ -5754,42 +5751,26 @@
     ],
     "KXHIGHTSAN-26DEC27-B70.5": [
       [
-        1798399427.5,
-        0.53
-      ],
-      [
-        1798400188.5,
-        0.54
+        1798412623.8,
+        0.995
       ]
     ],
     "KXHIGHTSAN-26DEC27-B72.5": [
       [
-        1798399427.5,
-        0.24
-      ],
-      [
-        1798400188.5,
-        0.255
+        1798412623.8,
+        0.01
       ]
     ],
     "KXHIGHTSAN-26DEC27-B74.5": [
       [
-        1798399427.5,
-        0.01
-      ],
-      [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
     "KXHIGHTSAN-26DEC27-T70": [
       [
-        1798399427.5,
-        0.175
-      ],
-      [
-        1798400188.5,
-        0.175
+        1798412623.8,
+        0.01
       ]
     ],
     "KXHIGHTSATX-26DEC23-B60.5": [
@@ -6434,38 +6415,38 @@
     ],
     "KXHIGHTSEA-26DEC27-B47.5": [
       [
-        1798399427.5,
-        0.025
-      ],
-      [
-        1798400188.5,
-        0.015
+        1798412623.8,
+        0.01
       ]
     ],
     "KXHIGHTSEA-26DEC27-B49.5": [
       [
-        1798399427.5,
-        0.36
-      ],
-      [
-        1798400188.5,
-        0.375
+        1798412623.8,
+        0.01
       ]
     ],
     "KXHIGHTSEA-26DEC27-B51.5": [
       [
-        1798392552.9,
-        0.565
+        1798412623.8,
+        0.965
       ]
     ],
     "KXHIGHTSEA-26DEC27-B53.5": [
       [
-        1798399427.5,
-        0.1
-      ],
+        1798412623.8,
+        0.035
+      ]
+    ],
+    "KXHIGHTSEA-26DEC27-T47": [
       [
-        1798400188.5,
-        0.095
+        1798412623.8,
+        0.01
+      ]
+    ],
+    "KXHIGHTSEA-26DEC27-T54": [
+      [
+        1798412623.8,
+        0.01
       ]
     ],
     "KXHIGHTSFO-26DEC23-B52.5": [
@@ -6744,61 +6725,37 @@
     ],
     "KXHIGHTSFO-26DEC27-B56.5": [
       [
-        1798399427.5,
-        0.435
-      ],
-      [
-        1798400188.5,
-        0.495
+        1798412623.8,
+        0.475
       ]
     ],
     "KXHIGHTSFO-26DEC27-B58.5": [
       [
-        1798399427.5,
-        0.16
-      ],
-      [
-        1798400188.5,
-        0.185
+        1798412623.8,
+        0.035
       ]
     ],
     "KXHIGHTSFO-26DEC27-B60.5": [
       [
-        1798399427.5,
-        0.015
-      ],
-      [
-        1798400188.5,
-        0.015
+        1798412623.8,
+        0.01
       ]
     ],
     "KXHIGHTSFO-26DEC27-B62.5": [
       [
-        1798399427.5,
-        0.01
-      ],
-      [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
     "KXHIGHTSFO-26DEC27-T56": [
       [
-        1798399427.5,
-        0.41
-      ],
-      [
-        1798400188.5,
-        0.305
+        1798412623.8,
+        0.525
       ]
     ],
     "KXHIGHTSFO-26DEC27-T63": [
       [
-        1798399427.5,
-        0.01
-      ],
-      [
-        1798400188.5,
+        1798412623.8,
         0.01
       ]
     ],
@@ -6979,9 +6936,9 @@
       "fee": 0.1081,
       "fill_trigger": "queue_cleared",
       "group_key": "KXHIGHTSDF|2026-12-27",
-      "mark_ask": 0.15,
-      "mark_bid": 0.14,
-      "mark_value": 4.2,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
       "min_bid": 0.13,
       "opened_utc": "2026-12-27T17:32:05+00:00",
       "peak_bid": 0.29,
@@ -6994,77 +6951,11 @@
       "title": "Will the maximum temperature be 49-50\u00b0 on Dec 27, 2026?",
       "trade_id": "WV3-0051",
       "unit": "F",
-      "unrealized_pnl": -4.6081,
+      "unrealized_pnl": -8.8081,
       "url": "https://kalshi.com/markets/kxhightsdf/kxhightsdf-26dec27"
-    },
-    "KXHIGHTSEA-26DEC27-B51.5": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.136,
-        "limit_c": 42.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 134.02,
-        "opp_top_levels": [
-          [
-            54.0,
-            104.0
-          ],
-          [
-            53.0,
-            0.02
-          ],
-          [
-            52.0,
-            30.0
-          ]
-        ],
-        "opp_within2c_qty": 134.02,
-        "side": "no",
-        "side_top3_qty": 102.0,
-        "side_top_levels": [
-          [
-            41.0,
-            53.0
-          ],
-          [
-            40.0,
-            16.0
-          ],
-          [
-            39.0,
-            33.0
-          ]
-        ],
-        "side_within2c_qty": 102.0
-      },
-      "contracts": 21,
-      "cost": 8.9096,
-      "entry_edge": 0.1797,
-      "estimate": 0.604,
-      "event_ticker": "KXHIGHTSEA-26DEC27",
-      "fee": 0.0896,
-      "fill_trigger": "queue_cleared",
-      "group_key": "KXHIGHTSEA|2026-12-27",
-      "mark_ask": 0.47,
-      "mark_bid": 0.41,
-      "mark_value": 8.61,
-      "min_bid": 0.41,
-      "opened_utc": "2026-12-27T17:32:05+00:00",
-      "peak_bid": 0.43,
-      "price": 0.42,
-      "side": "no",
-      "snapshot_file": "proof/trades/20261227T173205Z_WV3-0050_KXHIGHTSEA-26DEC27-B51.5.json",
-      "snapshot_sha256": "9f14defc75694b247c301e44b822f0883383bfc8902ed8eefb87becc4b33bb59",
-      "ticker": "KXHIGHTSEA-26DEC27-B51.5",
-      "tier_pct": 0.01,
-      "title": "Will the maximum temperature be 51-52\u00b0 on Dec 27, 2026?",
-      "trade_id": "WV3-0050",
-      "unit": "F",
-      "unrealized_pnl": -0.2996,
-      "url": "https://kalshi.com/markets/kxhightsea/kxhightsea-26dec27"
     }
   },
-  "run_gap_s": 718.2,
+  "run_gap_s": 12406.7,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
