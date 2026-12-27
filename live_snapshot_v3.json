@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 27, 2026 4:44:51 AM ET",
-  "updated_at_iso": "2026-12-27T04:44:51-05:00",
-  "updated_at_utc": "2026-12-27T09:44:51+00:00",
-  "updatedAt": "2026-12-27T04:44:51-05:00",
-  "updatedAtLabel": "Dec 27, 2026 4:44 AM ET",
+  "updated_at_et": "Dec 27, 2026 9:53:44 AM ET",
+  "updated_at_iso": "2026-12-27T09:53:44-05:00",
+  "updated_at_utc": "2026-12-27T14:53:44+00:00",
+  "updatedAt": "2026-12-27T09:53:44-05:00",
+  "updatedAtLabel": "Dec 27, 2026 9:53 AM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 6000.0,
-    "equity": 6037.31,
-    "mtm_pnl": 37.31,
+    "equity": 6037.16,
+    "mtm_pnl": 37.16,
     "mtm_roi_pct": 0.62,
     "cash": 6027.86,
-    "open_cost": 63.54,
+    "open_cost": 493.1,
     "realized": 62.24,
     "open_count": 2,
-    "resting_count": 3,
+    "resting_count": 26,
     "settled": 42,
     "wins": 23,
     "losses": 19,
@@ -25,11 +25,11 @@
     "bots_running": 6,
     "bots_total": 6,
     "startingCapital": 6000.0,
-    "mtmPnl": 37.31,
+    "mtmPnl": 37.16,
     "mtmRoiPct": 0.62,
-    "openCost": 63.54,
+    "openCost": 493.1,
     "openCount": 2,
-    "pendingCount": 3
+    "pendingCount": 26
   },
   "accounts": [
     {
@@ -53,9 +53,9 @@
       "settled": 7,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 27 04:44:47 AM ET",
-      "cycle_duration_s": 4.81,
-      "run_gap_s": 6889.6,
+      "last_cycle_et": "Dec 27 09:53:36 AM ET",
+      "cycle_duration_s": 5.47,
+      "run_gap_s": 18524.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
@@ -601,12 +601,16 @@
         {
           "t": "Dec 27 4:44 AM ET",
           "v": 999.09
+        },
+        {
+          "t": "Dec 27 9:53 AM ET",
+          "v": 999.09
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 27 04:44:47 AM ET"
+      "lastCycle": "Dec 27 09:53:36 AM ET"
     },
     {
       "key": "v3_weather",
@@ -619,7 +623,7 @@
       "peak_equity": 1019.28,
       "drawdown_pct": 11.01,
       "cash": 907.0,
-      "open_cost": 0.0,
+      "open_cost": 8.63,
       "positions_cost": 0.0,
       "positions_mark_value": 0.0,
       "realized": -93.0,
@@ -628,15 +632,45 @@
       "win_rate_pct": 0.0,
       "settled": 8,
       "open_count": 0,
-      "resting_count": 0,
-      "last_cycle_et": "Dec 27 04:44:50 AM ET",
-      "cycle_duration_s": 8.22,
-      "run_gap_s": 6847.6,
+      "resting_count": 1,
+      "last_cycle_et": "Dec 27 09:53:44 AM ET",
+      "cycle_duration_s": 12.88,
+      "run_gap_s": 18521.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
-      "resting_orders": [],
-      "pending_orders": [],
+      "resting_orders": [
+        {
+          "kind": "entry",
+          "order_id": "ORD-WV3-0042",
+          "ticker": "KXHIGHTBOS-26DEC27-B47.5",
+          "title": "Will the maximum temperature be 47-48° on Dec 27, 2026?",
+          "url": "https://kalshi.com/markets/kxhightbos/kxhightbos-26dec27",
+          "side": "NO",
+          "contracts": 19,
+          "limit_price": 0.45,
+          "tier_pct": 0.01,
+          "cost_est": 8.63,
+          "queue_ahead": 0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        }
+      ],
+      "pending_orders": [
+        {
+          "kind": "entry",
+          "order_id": "ORD-WV3-0042",
+          "ticker": "KXHIGHTBOS-26DEC27-B47.5",
+          "title": "Will the maximum temperature be 47-48° on Dec 27, 2026?",
+          "url": "https://kalshi.com/markets/kxhightbos/kxhightbos-26dec27",
+          "side": "NO",
+          "contracts": 19,
+          "limit_price": 0.45,
+          "tier_pct": 0.01,
+          "cost_est": 8.63,
+          "queue_ahead": 0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        }
+      ],
       "recent_settled": [
         {
           "clv_books_c": null,
@@ -1208,37 +1242,41 @@
         {
           "t": "Dec 27 4:44 AM ET",
           "v": 907.0
+        },
+        {
+          "t": "Dec 27 9:53 AM ET",
+          "v": 907.0
         }
       ],
-      "openCost": 0.0,
+      "openCost": 8.63,
       "openCount": 0,
-      "pendingCount": 0,
-      "lastCycle": "Dec 27 04:44:50 AM ET"
+      "pendingCount": 1,
+      "lastCycle": "Dec 27 09:53:44 AM ET"
     },
     {
       "key": "v3_favorites",
       "name": "Favorites V3 (NBA/NCAAB/NFL 60-82c · 1-3%)",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 999.36,
-      "mtm_pnl": -0.64,
-      "mtm_roi_pct": -0.06,
+      "equity": 999.21,
+      "mtm_pnl": -0.79,
+      "mtm_roi_pct": -0.08,
       "peak_equity": 1009.86,
-      "drawdown_pct": 1.04,
+      "drawdown_pct": 1.05,
       "cash": 989.91,
-      "open_cost": 38.97,
+      "open_cost": 106.16,
       "positions_cost": 9.81,
-      "positions_mark_value": 9.45,
+      "positions_mark_value": 9.3,
       "realized": -0.28,
       "wins": 4,
       "losses": 1,
       "win_rate_pct": 80.0,
       "settled": 5,
       "open_count": 1,
-      "resting_count": 3,
-      "last_cycle_et": "Dec 27 04:44:46 AM ET",
-      "cycle_duration_s": 3.79,
-      "run_gap_s": 6886.5,
+      "resting_count": 9,
+      "last_cycle_et": "Dec 27 09:53:35 AM ET",
+      "cycle_duration_s": 4.43,
+      "run_gap_s": 18525.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [
@@ -1252,10 +1290,10 @@
           "entry_price": 0.65,
           "tier_pct": 0.01,
           "cost": 9.81,
-          "mark_bid": 0.63,
+          "mark_bid": 0.62,
           "peak_bid": 0.65,
-          "mark_value": 9.45,
-          "unrealized": -0.36,
+          "mark_value": 9.3,
+          "unrealized": -0.51,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.65,
           "partial_exit_price": null,
@@ -1292,7 +1330,7 @@
           "limit_price": 0.66,
           "tier_pct": 0.01,
           "cost_est": 9.96,
-          "queue_ahead": 368126.63,
+          "queue_ahead": 359516.55,
           "placed_et": "Dec 26 1:29 PM ET"
         },
         {
@@ -1308,6 +1346,90 @@
           "cost_est": 9.53,
           "queue_ahead": 206082.9,
           "placed_et": "Dec 27 1:38 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0025",
+          "ticker": "KXNBAGAME-26DEC27INDDEN-DEN",
+          "title": "Denver wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27indden",
+          "side": "YES",
+          "contracts": 12,
+          "limit_price": 0.78,
+          "tier_pct": 0.01,
+          "cost_est": 9.4,
+          "queue_ahead": 198.9,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0026",
+          "ticker": "KXNBAGAME-26DEC27CHAMIA-MIA",
+          "title": "Miami wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27chamia",
+          "side": "YES",
+          "contracts": 12,
+          "limit_price": 0.77,
+          "tier_pct": 0.01,
+          "cost_est": 9.28,
+          "queue_ahead": 1779.56,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0027",
+          "ticker": "KXNBAGAME-26DEC27ATLSAS-SAS",
+          "title": "San Antonio wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27atlsas",
+          "side": "YES",
+          "contracts": 15,
+          "limit_price": 0.66,
+          "tier_pct": 0.01,
+          "cost_est": 9.96,
+          "queue_ahead": 74.13,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0028",
+          "ticker": "KXNBAGAME-26DEC27BKNNYK-NYK",
+          "title": "New York wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27bknnyk",
+          "side": "YES",
+          "contracts": 12,
+          "limit_price": 0.81,
+          "tier_pct": 0.01,
+          "cost_est": 9.75,
+          "queue_ahead": 6113.5,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0029",
+          "ticker": "KXNBAGAME-26DEC27MILORL-ORL",
+          "title": "Orlando wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27milorl",
+          "side": "YES",
+          "contracts": 13,
+          "limit_price": 0.73,
+          "tier_pct": 0.01,
+          "cost_est": 9.53,
+          "queue_ahead": 5089.44,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0030",
+          "ticker": "KXNBAGAME-26DEC27WASCLE-CLE",
+          "title": "Cleveland wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27wascle",
+          "side": "YES",
+          "contracts": 24,
+          "limit_price": 0.8,
+          "tier_pct": 0.02,
+          "cost_est": 19.27,
+          "queue_ahead": 23987.67,
+          "placed_et": "Dec 27 9:53 AM ET"
         }
       ],
       "pending_orders": [
@@ -1336,7 +1458,7 @@
           "limit_price": 0.66,
           "tier_pct": 0.01,
           "cost_est": 9.96,
-          "queue_ahead": 368126.63,
+          "queue_ahead": 359516.55,
           "placed_et": "Dec 26 1:29 PM ET"
         },
         {
@@ -1352,6 +1474,90 @@
           "cost_est": 9.53,
           "queue_ahead": 206082.9,
           "placed_et": "Dec 27 1:38 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0025",
+          "ticker": "KXNBAGAME-26DEC27INDDEN-DEN",
+          "title": "Denver wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27indden",
+          "side": "YES",
+          "contracts": 12,
+          "limit_price": 0.78,
+          "tier_pct": 0.01,
+          "cost_est": 9.4,
+          "queue_ahead": 198.9,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0026",
+          "ticker": "KXNBAGAME-26DEC27CHAMIA-MIA",
+          "title": "Miami wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27chamia",
+          "side": "YES",
+          "contracts": 12,
+          "limit_price": 0.77,
+          "tier_pct": 0.01,
+          "cost_est": 9.28,
+          "queue_ahead": 1779.56,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0027",
+          "ticker": "KXNBAGAME-26DEC27ATLSAS-SAS",
+          "title": "San Antonio wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27atlsas",
+          "side": "YES",
+          "contracts": 15,
+          "limit_price": 0.66,
+          "tier_pct": 0.01,
+          "cost_est": 9.96,
+          "queue_ahead": 74.13,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0028",
+          "ticker": "KXNBAGAME-26DEC27BKNNYK-NYK",
+          "title": "New York wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27bknnyk",
+          "side": "YES",
+          "contracts": 12,
+          "limit_price": 0.81,
+          "tier_pct": 0.01,
+          "cost_est": 9.75,
+          "queue_ahead": 6113.5,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0029",
+          "ticker": "KXNBAGAME-26DEC27MILORL-ORL",
+          "title": "Orlando wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27milorl",
+          "side": "YES",
+          "contracts": 13,
+          "limit_price": 0.73,
+          "tier_pct": 0.01,
+          "cost_est": 9.53,
+          "queue_ahead": 5089.44,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FV3-0030",
+          "ticker": "KXNBAGAME-26DEC27WASCLE-CLE",
+          "title": "Cleveland wins",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27wascle",
+          "side": "YES",
+          "contracts": 24,
+          "limit_price": 0.8,
+          "tier_pct": 0.02,
+          "cost_est": 19.27,
+          "queue_ahead": 23987.67,
+          "placed_et": "Dec 27 9:53 AM ET"
         }
       ],
       "recent_settled": [
@@ -1832,12 +2038,16 @@
         {
           "t": "Dec 27 4:44 AM ET",
           "v": 999.36
+        },
+        {
+          "t": "Dec 27 9:53 AM ET",
+          "v": 999.21
         }
       ],
-      "openCost": 38.97,
+      "openCost": 106.16,
       "openCount": 1,
-      "pendingCount": 3,
-      "lastCycle": "Dec 27 04:44:46 AM ET"
+      "pendingCount": 9,
+      "lastCycle": "Dec 27 09:53:35 AM ET"
     },
     {
       "key": "v3_underdog_weather",
@@ -1850,7 +2060,7 @@
       "peak_equity": 1085.14,
       "drawdown_pct": 2.42,
       "cash": 1058.92,
-      "open_cost": 0.0,
+      "open_cost": 5.26,
       "positions_cost": 0.0,
       "positions_mark_value": 0.0,
       "realized": 58.92,
@@ -1859,15 +2069,45 @@
       "win_rate_pct": 60.0,
       "settled": 5,
       "open_count": 0,
-      "resting_count": 0,
-      "last_cycle_et": "Dec 27 04:44:51 AM ET",
-      "cycle_duration_s": 8.76,
-      "run_gap_s": 6870.6,
+      "resting_count": 1,
+      "last_cycle_et": "Dec 27 09:53:44 AM ET",
+      "cycle_duration_s": 13.44,
+      "run_gap_s": 18520.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
-      "resting_orders": [],
-      "pending_orders": [],
+      "resting_orders": [
+        {
+          "kind": "entry",
+          "order_id": "ORD-UW3-0019",
+          "ticker": "KXHIGHMIA-26DEC27-B76.5",
+          "title": "Will the maximum temperature be 76-77° on Dec 27, 2026?",
+          "url": "https://kalshi.com/markets/kxhighmia/kxhighmia-26dec27",
+          "side": "YES",
+          "contracts": 37,
+          "limit_price": 0.14,
+          "tier_pct": 0.005,
+          "cost_est": 5.26,
+          "queue_ahead": 1.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        }
+      ],
+      "pending_orders": [
+        {
+          "kind": "entry",
+          "order_id": "ORD-UW3-0019",
+          "ticker": "KXHIGHMIA-26DEC27-B76.5",
+          "title": "Will the maximum temperature be 76-77° on Dec 27, 2026?",
+          "url": "https://kalshi.com/markets/kxhighmia/kxhighmia-26dec27",
+          "side": "YES",
+          "contracts": 37,
+          "limit_price": 0.14,
+          "tier_pct": 0.005,
+          "cost_est": 5.26,
+          "queue_ahead": 1.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        }
+      ],
       "recent_settled": [
         {
           "clv_books_c": null,
@@ -2420,12 +2660,16 @@
         {
           "t": "Dec 27 4:44 AM ET",
           "v": 1058.92
+        },
+        {
+          "t": "Dec 27 9:53 AM ET",
+          "v": 1058.92
         }
       ],
-      "openCost": 0.0,
+      "openCost": 5.26,
       "openCount": 0,
-      "pendingCount": 0,
-      "lastCycle": "Dec 27 04:44:51 AM ET"
+      "pendingCount": 1,
+      "lastCycle": "Dec 27 09:53:44 AM ET"
     },
     {
       "key": "computer_one",
@@ -2438,7 +2682,7 @@
       "peak_equity": 1079.68,
       "drawdown_pct": 0.02,
       "cash": 1079.43,
-      "open_cost": 0.0,
+      "open_cost": 299.95,
       "positions_cost": 0.0,
       "positions_mark_value": 0.0,
       "realized": 79.43,
@@ -2447,15 +2691,381 @@
       "win_rate_pct": 80.0,
       "settled": 10,
       "open_count": 0,
-      "resting_count": 0,
-      "last_cycle_et": "Dec 27 04:44:45 AM ET",
-      "cycle_duration_s": 2.9,
-      "run_gap_s": 6891.6,
+      "resting_count": 13,
+      "last_cycle_et": "Dec 27 09:53:38 AM ET",
+      "cycle_duration_s": 7.51,
+      "run_gap_s": 18526.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [],
-      "resting_orders": [],
-      "pending_orders": [],
+      "resting_orders": [
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218364-SEXTON10-4",
+          "ticker": "KXNBAAST-26DEC27MEMLAL-LALCSEXTON10-4",
+          "title": "Collin Sexton: 4+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27memlal",
+          "side": "NO",
+          "contracts": 41,
+          "limit_price": 0.65,
+          "tier_pct": 0.025,
+          "cost_est": 26.81,
+          "queue_ahead": 225.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218406-TLLDORT0-2",
+          "ticker": "KXNBAAST-26DEC27ATLSAS-ATLLDORT0-2",
+          "title": "Luguentz Dort: 2+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27atlsas",
+          "side": "NO",
+          "contracts": 58,
+          "limit_price": 0.46,
+          "tier_pct": 0.025,
+          "cost_est": 26.93,
+          "queue_ahead": 0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218448-HRODERPG-4",
+          "ticker": "KXNBAAST-26DEC27CHAMIA-CHADSCHRODERPG-4",
+          "title": "Dennis Schröder: 4+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27chamia",
+          "side": "NO",
+          "contracts": 98,
+          "limit_price": 0.27,
+          "tier_pct": 0.025,
+          "cost_est": 26.8,
+          "queue_ahead": 0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218470-ZIEMSKI2-6",
+          "ticker": "KXNBAAST-26DEC27MINGSW-GSWBPODZIEMSKI2-6",
+          "title": "Brandin Podziemski: 6+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27mingsw",
+          "side": "YES",
+          "contracts": 147,
+          "limit_price": 0.18,
+          "tier_pct": 0.025,
+          "cost_est": 26.84,
+          "queue_ahead": 0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218510-QGRIMES5-4",
+          "ticker": "KXNBAAST-26DEC27MEMLAL-LALQGRIMES5-4",
+          "title": "Quentin Grimes: 4+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27memlal",
+          "side": "NO",
+          "contracts": 58,
+          "limit_price": 0.46,
+          "tier_pct": 0.025,
+          "cost_est": 26.93,
+          "queue_ahead": 2728.13,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218533-BOOZER27-6",
+          "ticker": "KXNBAAST-26DEC27MEMLAL-MEMCBOOZER27-6",
+          "title": "Cameron Boozer: 6+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27memlal",
+          "side": "YES",
+          "contracts": 156,
+          "limit_price": 0.17,
+          "tier_pct": 0.025,
+          "cost_est": 26.91,
+          "queue_ahead": 0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218574-HRODERPG-4",
+          "ticker": "KXNBAREB-26DEC27CHAMIA-CHADSCHRODERPG-4",
+          "title": "Dennis Schröder: 4+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec27chamia",
+          "side": "NO",
+          "contracts": 9,
+          "limit_price": 0.59,
+          "tier_pct": 0.025,
+          "cost_est": 5.35,
+          "queue_ahead": 22.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218654-QGRIMES5-4",
+          "ticker": "KXNBAREB-26DEC27MEMLAL-LALQGRIMES5-4",
+          "title": "Quentin Grimes: 4+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec27memlal",
+          "side": "NO",
+          "contracts": 10,
+          "limit_price": 0.51,
+          "tier_pct": 0.025,
+          "cost_est": 5.14,
+          "queue_ahead": 273.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218677-AVDIJA8-10",
+          "ticker": "KXNBAREB-26DEC27PORDET-PORDAVDIJA8-10",
+          "title": "Deni Avdija: 10+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec27pordet",
+          "side": "YES",
+          "contracts": 106,
+          "limit_price": 0.25,
+          "tier_pct": 0.025,
+          "cost_est": 26.85,
+          "queue_ahead": 10.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218718-EMBHARD2-4",
+          "ticker": "KXNBAREB-26DEC27INDDEN-INDANEMBHARD2-4",
+          "title": "Andrew Nembhard: 4+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec27indden",
+          "side": "YES",
+          "contracts": 86,
+          "limit_price": 0.31,
+          "tier_pct": 0.025,
+          "cost_est": 26.98,
+          "queue_ahead": 30.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218754-VUCEVIC9-2",
+          "ticker": "KXNBAAST-26DEC27MILORL-ORLNVUCEVIC9-2",
+          "title": "Nikola Vučević: 2+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27milorl",
+          "side": "NO",
+          "contracts": 115,
+          "limit_price": 0.23,
+          "tier_pct": 0.025,
+          "cost_est": 26.81,
+          "queue_ahead": 10.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218774-ETIJOESF-4",
+          "ticker": "KXNBAREB-26DEC27PORDET-DETIJOESF-4",
+          "title": "Isaiah Joe: 4+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec27pordet",
+          "side": "NO",
+          "contracts": 41,
+          "limit_price": 0.64,
+          "tier_pct": 0.025,
+          "cost_est": 26.41,
+          "queue_ahead": 5.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218797-STIRTZ14-2",
+          "ticker": "KXNBAAST-26DEC27OKCHOU-OKCBSTIRTZ14-2",
+          "title": "Bennett Stirtz: 2+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27okchou",
+          "side": "NO",
+          "contracts": 110,
+          "limit_price": 0.19,
+          "tier_pct": 0.025,
+          "cost_est": 21.2,
+          "queue_ahead": 22.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        }
+      ],
+      "pending_orders": [
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218364-SEXTON10-4",
+          "ticker": "KXNBAAST-26DEC27MEMLAL-LALCSEXTON10-4",
+          "title": "Collin Sexton: 4+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27memlal",
+          "side": "NO",
+          "contracts": 41,
+          "limit_price": 0.65,
+          "tier_pct": 0.025,
+          "cost_est": 26.81,
+          "queue_ahead": 225.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218406-TLLDORT0-2",
+          "ticker": "KXNBAAST-26DEC27ATLSAS-ATLLDORT0-2",
+          "title": "Luguentz Dort: 2+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27atlsas",
+          "side": "NO",
+          "contracts": 58,
+          "limit_price": 0.46,
+          "tier_pct": 0.025,
+          "cost_est": 26.93,
+          "queue_ahead": 0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218448-HRODERPG-4",
+          "ticker": "KXNBAAST-26DEC27CHAMIA-CHADSCHRODERPG-4",
+          "title": "Dennis Schröder: 4+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27chamia",
+          "side": "NO",
+          "contracts": 98,
+          "limit_price": 0.27,
+          "tier_pct": 0.025,
+          "cost_est": 26.8,
+          "queue_ahead": 0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218470-ZIEMSKI2-6",
+          "ticker": "KXNBAAST-26DEC27MINGSW-GSWBPODZIEMSKI2-6",
+          "title": "Brandin Podziemski: 6+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27mingsw",
+          "side": "YES",
+          "contracts": 147,
+          "limit_price": 0.18,
+          "tier_pct": 0.025,
+          "cost_est": 26.84,
+          "queue_ahead": 0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218510-QGRIMES5-4",
+          "ticker": "KXNBAAST-26DEC27MEMLAL-LALQGRIMES5-4",
+          "title": "Quentin Grimes: 4+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27memlal",
+          "side": "NO",
+          "contracts": 58,
+          "limit_price": 0.46,
+          "tier_pct": 0.025,
+          "cost_est": 26.93,
+          "queue_ahead": 2728.13,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218533-BOOZER27-6",
+          "ticker": "KXNBAAST-26DEC27MEMLAL-MEMCBOOZER27-6",
+          "title": "Cameron Boozer: 6+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27memlal",
+          "side": "YES",
+          "contracts": 156,
+          "limit_price": 0.17,
+          "tier_pct": 0.025,
+          "cost_est": 26.91,
+          "queue_ahead": 0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218574-HRODERPG-4",
+          "ticker": "KXNBAREB-26DEC27CHAMIA-CHADSCHRODERPG-4",
+          "title": "Dennis Schröder: 4+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec27chamia",
+          "side": "NO",
+          "contracts": 9,
+          "limit_price": 0.59,
+          "tier_pct": 0.025,
+          "cost_est": 5.35,
+          "queue_ahead": 22.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218654-QGRIMES5-4",
+          "ticker": "KXNBAREB-26DEC27MEMLAL-LALQGRIMES5-4",
+          "title": "Quentin Grimes: 4+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec27memlal",
+          "side": "NO",
+          "contracts": 10,
+          "limit_price": 0.51,
+          "tier_pct": 0.025,
+          "cost_est": 5.14,
+          "queue_ahead": 273.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218677-AVDIJA8-10",
+          "ticker": "KXNBAREB-26DEC27PORDET-PORDAVDIJA8-10",
+          "title": "Deni Avdija: 10+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec27pordet",
+          "side": "YES",
+          "contracts": 106,
+          "limit_price": 0.25,
+          "tier_pct": 0.025,
+          "cost_est": 26.85,
+          "queue_ahead": 10.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218718-EMBHARD2-4",
+          "ticker": "KXNBAREB-26DEC27INDDEN-INDANEMBHARD2-4",
+          "title": "Andrew Nembhard: 4+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec27indden",
+          "side": "YES",
+          "contracts": 86,
+          "limit_price": 0.31,
+          "tier_pct": 0.025,
+          "cost_est": 26.98,
+          "queue_ahead": 30.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218754-VUCEVIC9-2",
+          "ticker": "KXNBAAST-26DEC27MILORL-ORLNVUCEVIC9-2",
+          "title": "Nikola Vučević: 2+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27milorl",
+          "side": "NO",
+          "contracts": 115,
+          "limit_price": 0.23,
+          "tier_pct": 0.025,
+          "cost_est": 26.81,
+          "queue_ahead": 10.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218774-ETIJOESF-4",
+          "ticker": "KXNBAREB-26DEC27PORDET-DETIJOESF-4",
+          "title": "Isaiah Joe: 4+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec27pordet",
+          "side": "NO",
+          "contracts": 41,
+          "limit_price": 0.64,
+          "tier_pct": 0.025,
+          "cost_est": 26.41,
+          "queue_ahead": 5.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798383218797-STIRTZ14-2",
+          "ticker": "KXNBAAST-26DEC27OKCHOU-OKCBSTIRTZ14-2",
+          "title": "Bennett Stirtz: 2+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec27okchou",
+          "side": "NO",
+          "contracts": 110,
+          "limit_price": 0.19,
+          "tier_pct": 0.025,
+          "cost_est": 21.2,
+          "queue_ahead": 22.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        }
+      ],
       "recent_settled": [
         {
           "clv_books_c": null,
@@ -3073,12 +3683,16 @@
         {
           "t": "Dec 27 4:44 AM ET",
           "v": 1079.43
+        },
+        {
+          "t": "Dec 27 9:53 AM ET",
+          "v": 1079.43
         }
       ],
-      "openCost": 0.0,
+      "openCost": 299.95,
       "openCount": 0,
-      "pendingCount": 0,
-      "lastCycle": "Dec 27 04:44:45 AM ET"
+      "pendingCount": 13,
+      "lastCycle": "Dec 27 09:53:38 AM ET"
     },
     {
       "key": "computer_two",
@@ -3091,7 +3705,7 @@
       "peak_equity": 1020.85,
       "drawdown_pct": 2.68,
       "cash": 993.51,
-      "open_cost": 24.57,
+      "open_cost": 73.1,
       "positions_cost": 24.57,
       "positions_mark_value": 0.0,
       "realized": 18.08,
@@ -3100,10 +3714,10 @@
       "win_rate_pct": 57.14,
       "settled": 7,
       "open_count": 1,
-      "resting_count": 0,
-      "last_cycle_et": "Dec 27 04:44:49 AM ET",
-      "cycle_duration_s": 6.75,
-      "run_gap_s": 6877.6,
+      "resting_count": 2,
+      "last_cycle_et": "Dec 27 09:53:44 AM ET",
+      "cycle_duration_s": 12.96,
+      "run_gap_s": 18522.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -3131,8 +3745,66 @@
           "opened_et": "Dec 24 1:01 PM ET"
         }
       ],
-      "resting_orders": [],
-      "pending_orders": [],
+      "resting_orders": [
+        {
+          "kind": "entry",
+          "order_id": "C2O-1798383224211-EC27-B65.5",
+          "ticker": "KXHIGHAUS-26DEC27-B65.5",
+          "title": "Will the maximum temperature be 65-66° on Dec 27, 2026?",
+          "url": "https://kalshi.com/markets/kxhighaus/kxhighaus-26dec27",
+          "side": "NO",
+          "contracts": 29,
+          "limit_price": 0.83,
+          "tier_pct": 0.025,
+          "cost_est": 24.14,
+          "queue_ahead": 6.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C2O-1798383224246-EC27-B46.5",
+          "ticker": "KXHIGHTDC-26DEC27-B46.5",
+          "title": "Will the maximum temperature be 46-47° on Dec 27, 2026?",
+          "url": "https://kalshi.com/markets/kxhightdc/kxhightdc-26dec27",
+          "side": "NO",
+          "contracts": 44,
+          "limit_price": 0.55,
+          "tier_pct": 0.025,
+          "cost_est": 24.39,
+          "queue_ahead": 0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        }
+      ],
+      "pending_orders": [
+        {
+          "kind": "entry",
+          "order_id": "C2O-1798383224211-EC27-B65.5",
+          "ticker": "KXHIGHAUS-26DEC27-B65.5",
+          "title": "Will the maximum temperature be 65-66° on Dec 27, 2026?",
+          "url": "https://kalshi.com/markets/kxhighaus/kxhighaus-26dec27",
+          "side": "NO",
+          "contracts": 29,
+          "limit_price": 0.83,
+          "tier_pct": 0.025,
+          "cost_est": 24.14,
+          "queue_ahead": 6.0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C2O-1798383224246-EC27-B46.5",
+          "ticker": "KXHIGHTDC-26DEC27-B46.5",
+          "title": "Will the maximum temperature be 46-47° on Dec 27, 2026?",
+          "url": "https://kalshi.com/markets/kxhightdc/kxhightdc-26dec27",
+          "side": "NO",
+          "contracts": 44,
+          "limit_price": 0.55,
+          "tier_pct": 0.025,
+          "cost_est": 24.39,
+          "queue_ahead": 0,
+          "placed_et": "Dec 27 9:53 AM ET"
+        }
+      ],
       "recent_settled": [
         {
           "clv_books_c": null,
@@ -3653,12 +4325,16 @@
         {
           "t": "Dec 27 4:44 AM ET",
           "v": 993.51
+        },
+        {
+          "t": "Dec 27 9:53 AM ET",
+          "v": 993.51
         }
       ],
-      "openCost": 24.57,
+      "openCost": 73.1,
       "openCount": 1,
-      "pendingCount": 0,
-      "lastCycle": "Dec 27 04:44:49 AM ET"
+      "pendingCount": 2,
+      "lastCycle": "Dec 27 09:53:44 AM ET"
     }
   ]
 }
