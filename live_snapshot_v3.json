@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 28, 2026 4:52:14 PM ET",
-  "updated_at_iso": "2026-12-28T16:52:14-05:00",
-  "updated_at_utc": "2026-12-28T21:52:14+00:00",
-  "updatedAt": "2026-12-28T16:52:14-05:00",
-  "updatedAtLabel": "Dec 28, 2026 4:52 PM ET",
+  "updated_at_et": "Dec 28, 2026 4:57:39 PM ET",
+  "updated_at_iso": "2026-12-28T16:57:39-05:00",
+  "updated_at_utc": "2026-12-28T21:57:39+00:00",
+  "updatedAt": "2026-12-28T16:57:39-05:00",
+  "updatedAtLabel": "Dec 28, 2026 4:57 PM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 6000.0,
-    "equity": 6014.86,
-    "mtm_pnl": 14.86,
-    "mtm_roi_pct": 0.25,
-    "cash": 5891.22,
+    "equity": 6018.58,
+    "mtm_pnl": 18.58,
+    "mtm_roi_pct": 0.31,
+    "cash": 5864.29,
     "open_cost": 444.78,
     "realized": 35.4,
-    "open_count": 9,
-    "resting_count": 16,
+    "open_count": 10,
+    "resting_count": 15,
     "settled": 54,
     "wins": 29,
     "losses": 25,
@@ -25,11 +25,11 @@
     "bots_running": 6,
     "bots_total": 6,
     "startingCapital": 6000.0,
-    "mtmPnl": 14.86,
-    "mtmRoiPct": 0.25,
+    "mtmPnl": 18.58,
+    "mtmRoiPct": 0.31,
     "openCost": 444.78,
-    "openCount": 9,
-    "pendingCount": 16
+    "openCount": 10,
+    "pendingCount": 15
   },
   "accounts": [
     {
@@ -53,9 +53,9 @@
       "settled": 7,
       "open_count": 0,
       "resting_count": 2,
-      "last_cycle_et": "Dec 28 04:52:07 PM ET",
-      "cycle_duration_s": 7.23,
-      "run_gap_s": 705.0,
+      "last_cycle_et": "Dec 28 04:57:14 PM ET",
+      "cycle_duration_s": 12.47,
+      "run_gap_s": 294.5,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
@@ -735,12 +735,16 @@
         {
           "t": "Dec 28 4:52 PM ET",
           "v": 999.09
+        },
+        {
+          "t": "Dec 28 4:57 PM ET",
+          "v": 999.09
         }
       ],
       "openCost": 19.49,
       "openCount": 0,
       "pendingCount": 2,
-      "lastCycle": "Dec 28 04:52:07 PM ET"
+      "lastCycle": "Dec 28 04:57:14 PM ET"
     },
     {
       "key": "v3_weather",
@@ -763,9 +767,9 @@
       "settled": 10,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 28 04:52:14 PM ET",
-      "cycle_duration_s": 14.4,
-      "run_gap_s": 700.0,
+      "last_cycle_et": "Dec 28 04:57:18 PM ET",
+      "cycle_duration_s": 17.26,
+      "run_gap_s": 287.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [],
@@ -1480,12 +1484,16 @@
         {
           "t": "Dec 28 4:52 PM ET",
           "v": 889.68
+        },
+        {
+          "t": "Dec 28 4:57 PM ET",
+          "v": 889.68
         }
       ],
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 28 04:52:14 PM ET"
+      "lastCycle": "Dec 28 04:57:18 PM ET"
     },
     {
       "key": "v3_favorites",
@@ -1508,9 +1516,9 @@
       "settled": 11,
       "open_count": 4,
       "resting_count": 2,
-      "last_cycle_et": "Dec 28 04:52:03 PM ET",
-      "cycle_duration_s": 3.66,
-      "run_gap_s": 717.0,
+      "last_cycle_et": "Dec 28 04:57:06 PM ET",
+      "cycle_duration_s": 4.77,
+      "run_gap_s": 298.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [
@@ -2407,27 +2415,31 @@
         {
           "t": "Dec 28 4:52 PM ET",
           "v": 1021.34
+        },
+        {
+          "t": "Dec 28 4:57 PM ET",
+          "v": 1021.34
         }
       ],
       "openCost": 90.93,
       "openCount": 4,
       "pendingCount": 2,
-      "lastCycle": "Dec 28 04:52:03 PM ET"
+      "lastCycle": "Dec 28 04:57:06 PM ET"
     },
     {
       "key": "v3_underdog_weather",
       "name": "Underdog Weather (brackets <=15c, <=20c if disagreement >=8c · 0.5-1%)",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1027.36,
-      "mtm_pnl": 27.36,
-      "mtm_roi_pct": 2.74,
+      "equity": 1031.91,
+      "mtm_pnl": 31.91,
+      "mtm_roi_pct": 3.19,
       "peak_equity": 1085.14,
-      "drawdown_pct": 5.32,
+      "drawdown_pct": 4.9,
       "cash": 1017.35,
       "open_cost": 10.17,
       "positions_cost": 10.17,
-      "positions_mark_value": 10.01,
+      "positions_mark_value": 14.56,
       "realized": 27.52,
       "wins": 3,
       "losses": 6,
@@ -2435,9 +2447,9 @@
       "settled": 9,
       "open_count": 1,
       "resting_count": 0,
-      "last_cycle_et": "Dec 28 04:52:08 PM ET",
-      "cycle_duration_s": 8.21,
-      "run_gap_s": 699.0,
+      "last_cycle_et": "Dec 28 04:57:18 PM ET",
+      "cycle_duration_s": 17.28,
+      "run_gap_s": 293.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 5:08 PM ET",
       "open_positions": [
@@ -2451,10 +2463,10 @@
           "entry_price": 0.11,
           "tier_pct": 0.01,
           "cost": 10.17,
-          "mark_bid": 0.11,
-          "peak_bid": 0.11,
-          "mark_value": 10.01,
-          "unrealized": -0.16,
+          "mark_bid": 0.16,
+          "peak_bid": 0.16,
+          "mark_value": 14.56,
+          "unrealized": 4.39,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.11,
           "partial_exit_price": null,
@@ -2911,7 +2923,7 @@
           "ticker": "KXHIGHTPHX-26DEC28-B72.5",
           "side": "yes",
           "entry_price": 0.11,
-          "peak_bid": 0.11,
+          "peak_bid": 0.16,
           "partial_exit_price": null,
           "partial_exit_contracts": 0,
           "orig_contracts": 91,
@@ -3319,37 +3331,41 @@
         {
           "t": "Dec 28 4:52 PM ET",
           "v": 1027.36
+        },
+        {
+          "t": "Dec 28 4:57 PM ET",
+          "v": 1031.91
         }
       ],
       "openCost": 10.17,
       "openCount": 1,
       "pendingCount": 0,
-      "lastCycle": "Dec 28 04:52:08 PM ET"
+      "lastCycle": "Dec 28 04:57:18 PM ET"
     },
     {
       "key": "computer_one",
       "name": "Computer One — NBA Player Props",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1083.88,
-      "mtm_pnl": 83.88,
-      "mtm_roi_pct": 8.39,
+      "equity": 1083.05,
+      "mtm_pnl": 83.05,
+      "mtm_roi_pct": 8.3,
       "peak_equity": 1083.88,
-      "drawdown_pct": 0.0,
-      "cash": 1020.33,
+      "drawdown_pct": 0.08,
+      "cash": 993.4,
       "open_cost": 299.62,
-      "positions_cost": 59.11,
-      "positions_mark_value": 63.55,
+      "positions_cost": 86.04,
+      "positions_mark_value": 89.65,
       "realized": 79.43,
       "wins": 8,
       "losses": 2,
       "win_rate_pct": 80.0,
       "settled": 10,
-      "open_count": 3,
-      "resting_count": 12,
-      "last_cycle_et": "Dec 28 04:52:03 PM ET",
-      "cycle_duration_s": 3.64,
-      "run_gap_s": 715.0,
+      "open_count": 4,
+      "resting_count": 11,
+      "last_cycle_et": "Dec 28 04:57:06 PM ET",
+      "cycle_duration_s": 4.48,
+      "run_gap_s": 298.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [
@@ -3421,6 +3437,29 @@
           "orig_contracts": null,
           "clv_books_c": null,
           "opened_et": "Dec 28 4:40 PM ET"
+        },
+        {
+          "trade_id": "C1-0014",
+          "ticker": "KXNBAREB-26DEC28NOPTOR-TORJPOELTL19-8",
+          "title": "Jakob Poeltl: 8+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec28noptor",
+          "side": "YES",
+          "contracts": 58,
+          "entry_price": 0.46,
+          "tier_pct": 0.025,
+          "cost": 26.93,
+          "mark_bid": 0.45,
+          "peak_bid": 0.46,
+          "mark_value": 26.1,
+          "unrealized": -0.83,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.46,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 28 4:57 PM ET"
         }
       ],
       "resting_orders": [
@@ -3464,20 +3503,6 @@
           "tier_pct": 0.025,
           "cost_est": 27.02,
           "queue_ahead": 20.0,
-          "placed_et": "Dec 28 4:52 PM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798494723021-POELTL19-8",
-          "ticker": "KXNBAREB-26DEC28NOPTOR-TORJPOELTL19-8",
-          "title": "Jakob Poeltl: 8+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec28noptor",
-          "side": "YES",
-          "contracts": 58,
-          "limit_price": 0.46,
-          "tier_pct": 0.025,
-          "cost_est": 26.93,
-          "queue_ahead": 0,
           "placed_et": "Dec 28 4:52 PM ET"
         },
         {
@@ -3547,7 +3572,7 @@
           "limit_price": 0.61,
           "tier_pct": 0.025,
           "cost_est": 5.53,
-          "queue_ahead": 167.0,
+          "queue_ahead": 161.0,
           "placed_et": "Dec 28 4:52 PM ET"
         },
         {
@@ -3589,7 +3614,7 @@
           "limit_price": 0.56,
           "tier_pct": 0.025,
           "cost_est": 9.03,
-          "queue_ahead": 197.46,
+          "queue_ahead": 131.87,
           "placed_et": "Dec 28 4:52 PM ET"
         }
       ],
@@ -3638,20 +3663,6 @@
         },
         {
           "kind": "entry",
-          "order_id": "C1O-1798494723021-POELTL19-8",
-          "ticker": "KXNBAREB-26DEC28NOPTOR-TORJPOELTL19-8",
-          "title": "Jakob Poeltl: 8+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec28noptor",
-          "side": "YES",
-          "contracts": 58,
-          "limit_price": 0.46,
-          "tier_pct": 0.025,
-          "cost_est": 26.93,
-          "queue_ahead": 0,
-          "placed_et": "Dec 28 4:52 PM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798494723163-OPSBEY41-6",
           "ticker": "KXNBAREB-26DEC28NOPTOR-NOPSBEY41-6",
           "title": "Saddiq Bey: 6+ rebounds",
@@ -3717,7 +3728,7 @@
           "limit_price": 0.61,
           "tier_pct": 0.025,
           "cost_est": 5.53,
-          "queue_ahead": 167.0,
+          "queue_ahead": 161.0,
           "placed_et": "Dec 28 4:52 PM ET"
         },
         {
@@ -3759,7 +3770,7 @@
           "limit_price": 0.56,
           "tier_pct": 0.025,
           "cost_est": 9.03,
-          "queue_ahead": 197.46,
+          "queue_ahead": 131.87,
           "placed_et": "Dec 28 4:52 PM ET"
         }
       ],
@@ -4456,12 +4467,16 @@
         {
           "t": "Dec 28 4:52 PM ET",
           "v": 1083.88
+        },
+        {
+          "t": "Dec 28 4:57 PM ET",
+          "v": 1083.05
         }
       ],
       "openCost": 299.62,
-      "openCount": 3,
-      "pendingCount": 12,
-      "lastCycle": "Dec 28 04:52:03 PM ET"
+      "openCount": 4,
+      "pendingCount": 11,
+      "lastCycle": "Dec 28 04:57:06 PM ET"
     },
     {
       "key": "computer_two",
@@ -4484,9 +4499,9 @@
       "settled": 7,
       "open_count": 1,
       "resting_count": 0,
-      "last_cycle_et": "Dec 28 04:52:11 PM ET",
-      "cycle_duration_s": 11.23,
-      "run_gap_s": 704.0,
+      "last_cycle_et": "Dec 28 04:57:39 PM ET",
+      "cycle_duration_s": 38.02,
+      "run_gap_s": 290.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -5112,12 +5127,16 @@
         {
           "t": "Dec 28 4:52 PM ET",
           "v": 993.51
+        },
+        {
+          "t": "Dec 28 4:57 PM ET",
+          "v": 993.51
         }
       ],
       "openCost": 24.57,
       "openCount": 1,
       "pendingCount": 0,
-      "lastCycle": "Dec 28 04:52:11 PM ET"
+      "lastCycle": "Dec 28 04:57:39 PM ET"
     }
   ]
 }
