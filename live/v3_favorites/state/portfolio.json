@@ -1,6 +1,6 @@
 {
-  "cash": 932.4926,
-  "checksum": "3926c488a21864d5",
+  "cash": 994.5979,
+  "checksum": "fd48cd6a2b336470",
   "closed": [
     {
       "book_count": 5,
@@ -387,21 +387,8 @@
       "trade_id": "FV3-0020",
       "unrealized_pnl": 0.3473,
       "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec26wasmin"
-    }
-  ],
-  "cycle_duration_s": 2.97,
-  "cycles": 88,
-  "day": "2026-12-27",
-  "day_start_equity": 1009.8568,
-  "last_cycle_finished_et": "Dec 27 06:05:56 PM ET",
-  "last_cycle_finished_utc": "2026-12-27T23:05:56+00:00",
-  "last_cycle_started_et": "Dec 27 06:05:53 PM ET",
-  "last_cycle_started_utc": "2026-12-27T23:05:53+00:00",
-  "last_cycle_utc": "2026-12-27T23:05:56+00:00",
-  "open_orders": {},
-  "peak_equity": 1009.8568,
-  "positions": {
-    "KXNBAGAME-26DEC27ATLSAS-SAS": {
+    },
+    {
       "book_count": 5,
       "book_depth": {
         "book_seen": true,
@@ -445,9 +432,11 @@
       "book_disagreement": 0.0111,
       "contracts": 15,
       "cost": 9.959,
+      "early_exit": false,
       "entry_edge": 0.0054,
       "estimate": 0.6693,
       "event_ticker": "KXNBAGAME-26DEC27ATLSAS",
+      "exit_reason": "settlement",
       "fee": 0.059,
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-28T00:00:00.000Z",
@@ -457,8 +446,12 @@
       "mark_value": 9.45,
       "min_bid": 0.63,
       "opened_utc": "2026-12-27T15:55:34+00:00",
+      "payout": 15.0,
       "peak_bid": 0.66,
+      "pnl": 5.041,
       "price": 0.66,
+      "result": "yes",
+      "settled_utc": "2026-12-28T02:49:00+00:00",
       "side": "yes",
       "snapshot_file": "proof/trades/20261227T155534Z_FV3-0032_KXNBAGAME-26DEC27ATLSAS-SAS.json",
       "snapshot_sha256": "95c33bcea839d94af108e71ab8b6558678cad2dd7bd23e606470191c62642709",
@@ -469,7 +462,7 @@
       "unrealized_pnl": -0.509,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27atlsas"
     },
-    "KXNBAGAME-26DEC27BKNNYK-NYK": {
+    {
       "book_count": 5,
       "book_depth": {
         "book_seen": true,
@@ -513,9 +506,11 @@
       "book_disagreement": 0.0301,
       "contracts": 12,
       "cost": 9.5149,
+      "early_exit": false,
       "entry_edge": 0.0057,
       "estimate": 0.7986,
       "event_ticker": "KXNBAGAME-26DEC27BKNNYK",
+      "exit_reason": "settlement",
       "fee": 0.0349,
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-27T23:00:00.000Z",
@@ -525,8 +520,12 @@
       "mark_value": 9.36,
       "min_bid": 0.78,
       "opened_utc": "2026-12-27T19:35:46+00:00",
+      "payout": 12.0,
       "peak_bid": 0.79,
+      "pnl": 2.4851,
       "price": 0.79,
+      "result": "yes",
+      "settled_utc": "2026-12-28T02:49:00+00:00",
       "side": "yes",
       "snapshot_file": "proof/trades/20261227T193546Z_FV3-0036_KXNBAGAME-26DEC27BKNNYK-NYK.json",
       "snapshot_sha256": "0c76b34e85aed7ef67d2f49db42b2ed0c0b4d5bfe5f78ebbb6e5a4cd4d758d2f",
@@ -537,7 +536,81 @@
       "unrealized_pnl": -0.1549,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27bknnyk"
     },
-    "KXNBAGAME-26DEC27INDDEN-DEN": {
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.357,
+        "limit_c": 80.0,
+        "limit_queue_qty": 23987.67,
+        "opp_top3_qty": 111092.66,
+        "opp_top_levels": [
+          [
+            19.0,
+            6493.7
+          ],
+          [
+            18.0,
+            52855.05
+          ],
+          [
+            17.0,
+            51743.91
+          ]
+        ],
+        "opp_within2c_qty": 111092.66,
+        "side": "yes",
+        "side_top3_qty": 52640.87,
+        "side_top_levels": [
+          [
+            80.0,
+            23987.67
+          ],
+          [
+            79.0,
+            19657.65
+          ],
+          [
+            78.0,
+            8995.55
+          ]
+        ],
+        "side_within2c_qty": 52640.87
+      },
+      "book_disagreement": 0.0357,
+      "contracts": 24,
+      "cost": 19.2672,
+      "early_exit": false,
+      "entry_edge": 0.0201,
+      "estimate": 0.8229,
+      "event_ticker": "KXNBAGAME-26DEC27WASCLE",
+      "exit_reason": "settlement",
+      "fee": 0.0672,
+      "fill_trigger": "ask_crossed",
+      "game_start_utc": "2026-12-27T23:00:00.000Z",
+      "group_key": "26DEC27WASCLE",
+      "mark_ask": 0.78,
+      "mark_bid": 0.77,
+      "mark_value": 18.48,
+      "min_bid": 0.76,
+      "opened_utc": "2026-12-27T17:29:00+00:00",
+      "payout": 24.0,
+      "peak_bid": 0.8,
+      "pnl": 4.7328,
+      "price": 0.8,
+      "result": "yes",
+      "settled_utc": "2026-12-28T02:49:00+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261227T172900Z_FV3-0034_KXNBAGAME-26DEC27WASCLE-CLE.json",
+      "snapshot_sha256": "5871edabbbf5b3590e2148414f67fcfcc36dd52363ce6cd8db682966f2a0c22a",
+      "ticker": "KXNBAGAME-26DEC27WASCLE-CLE",
+      "tier_pct": 0.02,
+      "title": "Cleveland wins",
+      "trade_id": "FV3-0034",
+      "unrealized_pnl": -0.7872,
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27wascle"
+    },
+    {
       "book_count": 5,
       "book_depth": {
         "book_seen": true,
@@ -581,20 +654,28 @@
       "book_disagreement": 0.0083,
       "contracts": 12,
       "cost": 9.3961,
+      "early_exit": true,
       "entry_edge": 0.0112,
       "estimate": 0.7942,
       "event_ticker": "KXNBAGAME-26DEC27INDDEN",
+      "exit_price": 0.93,
+      "exit_reason": "tp_12c",
       "fee": 0.0361,
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-28T01:00:00.000Z",
       "group_key": "26DEC27INDDEN",
-      "mark_ask": 0.83,
-      "mark_bid": 0.82,
-      "mark_value": 9.84,
+      "mark_ask": 0.94,
+      "mark_bid": 0.93,
+      "mark_value": 11.16,
       "min_bid": 0.78,
       "opened_utc": "2026-12-27T15:55:34+00:00",
-      "peak_bid": 0.82,
+      "partial_exit": false,
+      "payout": 11.1053,
+      "peak_bid": 0.93,
+      "pnl": 1.7092,
       "price": 0.78,
+      "result": "early_exit_tp_12c",
+      "settled_utc": "2026-12-28T02:49:00+00:00",
       "side": "yes",
       "snapshot_file": "proof/trades/20261227T155534Z_FV3-0031_KXNBAGAME-26DEC27INDDEN-DEN.json",
       "snapshot_sha256": "745b4dd8257cf1bbc3f50f39ef8739b8b7b313350c42f4cc2ba3130b4bafd478",
@@ -602,9 +683,82 @@
       "tier_pct": 0.01,
       "title": "Denver wins",
       "trade_id": "FV3-0031",
-      "unrealized_pnl": 0.4439,
+      "unrealized_pnl": 1.7639,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27indden"
-    },
+    }
+  ],
+  "cycle_duration_s": 6.36,
+  "cycles": 89,
+  "day": "2026-12-27",
+  "day_start_equity": 1009.8568,
+  "last_cycle_finished_et": "Dec 27 09:49:06 PM ET",
+  "last_cycle_finished_utc": "2026-12-28T02:49:06+00:00",
+  "last_cycle_started_et": "Dec 27 09:49:00 PM ET",
+  "last_cycle_started_utc": "2026-12-28T02:49:00+00:00",
+  "last_cycle_utc": "2026-12-28T02:49:06+00:00",
+  "open_orders": {
+    "ORD-FV3-0038": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.482,
+        "limit_c": 72.0,
+        "limit_queue_qty": 427725.96,
+        "opp_top3_qty": 1764574.11,
+        "opp_top_levels": [
+          [
+            27.0,
+            7346.12
+          ],
+          [
+            26.0,
+            720785.4
+          ],
+          [
+            25.0,
+            1036442.59
+          ]
+        ],
+        "opp_within2c_qty": 1764574.11,
+        "side": "yes",
+        "side_top3_qty": 617053.82,
+        "side_top_levels": [
+          [
+            72.0,
+            427725.96
+          ],
+          [
+            71.0,
+            80109.11
+          ],
+          [
+            70.0,
+            109218.75
+          ]
+        ],
+        "side_within2c_qty": 617053.82
+      },
+      "book_disagreement": 0.0114,
+      "contracts": 28,
+      "cost_est": 20.2588,
+      "entry_edge": 0.016,
+      "estimate": 0.7395,
+      "game_start_utc": "2026-12-29T01:15:00.000Z",
+      "group_key": "26DEC28NYGDET",
+      "last_volume": 233546.32,
+      "limit_price": 0.72,
+      "order_id": "ORD-FV3-0038",
+      "placed_utc": "2026-12-28T02:49:00+00:00",
+      "queue_ahead": 427725.96,
+      "side": "yes",
+      "ticker": "KXNFLGAME-26DEC28NYGDET-DET",
+      "tier_pct": 0.02,
+      "title": "Detroit wins",
+      "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec28nygdet"
+    }
+  },
+  "peak_equity": 1014.3079,
+  "positions": {
     "KXNBAGAME-26DEC27PHILAC-PHI": {
       "book_count": 5,
       "book_depth": {
@@ -656,12 +810,12 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-28T02:00:00.000Z",
       "group_key": "26DEC27PHILAC",
-      "mark_ask": 0.78,
-      "mark_bid": 0.77,
-      "mark_value": 9.24,
+      "mark_ask": 0.79,
+      "mark_bid": 0.78,
+      "mark_value": 9.36,
       "min_bid": 0.77,
       "opened_utc": "2026-12-27T23:03:16+00:00",
-      "peak_bid": 0.77,
+      "peak_bid": 0.78,
       "price": 0.77,
       "side": "yes",
       "snapshot_file": "proof/trades/20261227T230316Z_FV3-0037_KXNBAGAME-26DEC27PHILAC-PHI.json",
@@ -670,76 +824,8 @@
       "tier_pct": 0.01,
       "title": "Philadelphia wins",
       "trade_id": "FV3-0037",
-      "unrealized_pnl": -0.0372,
+      "unrealized_pnl": 0.0828,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27philac"
-    },
-    "KXNBAGAME-26DEC27WASCLE-CLE": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.357,
-        "limit_c": 80.0,
-        "limit_queue_qty": 23987.67,
-        "opp_top3_qty": 111092.66,
-        "opp_top_levels": [
-          [
-            19.0,
-            6493.7
-          ],
-          [
-            18.0,
-            52855.05
-          ],
-          [
-            17.0,
-            51743.91
-          ]
-        ],
-        "opp_within2c_qty": 111092.66,
-        "side": "yes",
-        "side_top3_qty": 52640.87,
-        "side_top_levels": [
-          [
-            80.0,
-            23987.67
-          ],
-          [
-            79.0,
-            19657.65
-          ],
-          [
-            78.0,
-            8995.55
-          ]
-        ],
-        "side_within2c_qty": 52640.87
-      },
-      "book_disagreement": 0.0357,
-      "contracts": 24,
-      "cost": 19.2672,
-      "entry_edge": 0.0201,
-      "estimate": 0.8229,
-      "event_ticker": "KXNBAGAME-26DEC27WASCLE",
-      "fee": 0.0672,
-      "fill_trigger": "ask_crossed",
-      "game_start_utc": "2026-12-27T23:00:00.000Z",
-      "group_key": "26DEC27WASCLE",
-      "mark_ask": 0.78,
-      "mark_bid": 0.77,
-      "mark_value": 18.48,
-      "min_bid": 0.76,
-      "opened_utc": "2026-12-27T17:29:00+00:00",
-      "peak_bid": 0.8,
-      "price": 0.8,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20261227T172900Z_FV3-0034_KXNBAGAME-26DEC27WASCLE-CLE.json",
-      "snapshot_sha256": "5871edabbbf5b3590e2148414f67fcfcc36dd52363ce6cd8db682966f2a0c22a",
-      "ticker": "KXNBAGAME-26DEC27WASCLE-CLE",
-      "tier_pct": 0.02,
-      "title": "Cleveland wins",
-      "trade_id": "FV3-0034",
-      "unrealized_pnl": -0.7872,
-      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27wascle"
     },
     "KXNFLGAME-26DEC27JACDAL-JAC": {
       "book_count": 6,
@@ -792,12 +878,12 @@
       "fill_trigger": "ask_crossed",
       "game_start_utc": "2026-12-28T01:20:00.000Z",
       "group_key": "26DEC27JACDAL",
-      "mark_ask": 0.63,
-      "mark_bid": 0.62,
-      "mark_value": 9.3,
+      "mark_ask": 0.7,
+      "mark_bid": 0.69,
+      "mark_value": 10.35,
       "min_bid": 0.62,
       "opened_utc": "2026-12-27T06:38:57+00:00",
-      "peak_bid": 0.65,
+      "peak_bid": 0.69,
       "price": 0.65,
       "side": "yes",
       "snapshot_file": "proof/trades/20261227T063857Z_FV3-0023_KXNFLGAME-26DEC27JACDAL-JAC.json",
@@ -806,16 +892,16 @@
       "tier_pct": 0.01,
       "title": "Jacksonville wins",
       "trade_id": "FV3-0023",
-      "unrealized_pnl": -0.5098,
+      "unrealized_pnl": 0.5402,
       "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec27jacdal"
     }
   },
-  "run_gap_s": 154.9,
+  "run_gap_s": 13384.2,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_favorites",
-  "trade_seq": 37,
+  "trade_seq": 38,
   "traded_games": [
     "26DEC23PORBOS",
     "26DEC23SASBKN",
