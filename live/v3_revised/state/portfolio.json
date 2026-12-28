@@ -1,6 +1,6 @@
 {
   "cash": 999.0879,
-  "checksum": "5474d7b96fd7ba49",
+  "checksum": "4f587889e67302b1",
   "closed": [
     {
       "book_count": 6,
@@ -578,15 +578,15 @@
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26nopbkn"
     }
   ],
-  "cycle_duration_s": 15.93,
-  "cycles": 98,
+  "cycle_duration_s": 7.23,
+  "cycles": 99,
   "day": "2026-12-28",
   "day_start_equity": 999.0879,
-  "last_cycle_finished_et": "Dec 28 04:40:15 PM ET",
-  "last_cycle_finished_utc": "2026-12-28T21:40:15+00:00",
-  "last_cycle_started_et": "Dec 28 04:39:59 PM ET",
-  "last_cycle_started_utc": "2026-12-28T21:39:59+00:00",
-  "last_cycle_utc": "2026-12-28T21:40:15+00:00",
+  "last_cycle_finished_et": "Dec 28 04:52:07 PM ET",
+  "last_cycle_finished_utc": "2026-12-28T21:52:07+00:00",
+  "last_cycle_started_et": "Dec 28 04:51:59 PM ET",
+  "last_cycle_started_utc": "2026-12-28T21:51:59+00:00",
+  "last_cycle_utc": "2026-12-28T21:52:07+00:00",
   "open_orders": {
     "ORD-RV3-0035": {
       "book_count": 6,
@@ -640,26 +640,88 @@
       "game_start_utc": "2026-12-29T00:00:00+00:00",
       "group_key": "26DEC28WEBBUK",
       "hrs_to_end": 5.93,
-      "last_volume": 2406.77,
+      "last_volume": 2455.27,
       "limit_price": 0.55,
       "order_id": "ORD-RV3-0035",
       "placed_utc": "2026-12-28T21:04:22+00:00",
-      "queue_ahead": 4944.49,
+      "queue_ahead": 4920.24,
       "side": "yes",
       "ticker": "KXNCAAMBSPREAD-26DEC28WEBBUK-UK29",
       "tier_pct": 0.01,
       "title": "Kentucky wins by over 28.5 points",
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28webbuk"
+    },
+    "ORD-RV3-0036": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.392,
+        "limit_c": 63.0,
+        "limit_queue_qty": 1296.0,
+        "opp_top3_qty": 2662.49,
+        "opp_top_levels": [
+          [
+            36.0,
+            12.0
+          ],
+          [
+            35.0,
+            132.45
+          ],
+          [
+            34.0,
+            2518.04
+          ]
+        ],
+        "opp_within2c_qty": 2662.49,
+        "side": "yes",
+        "side_top3_qty": 6095.59,
+        "side_top_levels": [
+          [
+            63.0,
+            1296.0
+          ],
+          [
+            62.0,
+            2289.59
+          ],
+          [
+            61.0,
+            2510.0
+          ]
+        ],
+        "side_within2c_qty": 6095.59
+      },
+      "book_disagreement": 0.0228,
+      "bucket": "college",
+      "contracts": 15,
+      "cost_est": 9.5112,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0164,
+      "estimate": 0.6505,
+      "game_start_utc": "2026-12-29T00:30:00+00:00",
+      "group_key": "26DEC28MVSUTTU",
+      "hrs_to_end": 5.63,
+      "last_volume": 244.01,
+      "limit_price": 0.63,
+      "order_id": "ORD-RV3-0036",
+      "placed_utc": "2026-12-28T21:52:02+00:00",
+      "queue_ahead": 1296.0,
+      "side": "yes",
+      "ticker": "KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU34",
+      "tier_pct": 0.01,
+      "title": "Texas Tech wins by over 33.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28mvsuttu"
     }
   },
   "peak_equity": 1009.4948,
   "positions": {},
-  "run_gap_s": 2130.7,
+  "run_gap_s": 705.0,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 35,
+  "trade_seq": 36,
   "traded_games": [
     "26DEC23CHAORL",
     "26DEC23ORSTSCU",
