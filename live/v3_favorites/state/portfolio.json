@@ -1,6 +1,6 @@
 {
   "cash": 1021.5979,
-  "checksum": "52aeb679b159ba0b",
+  "checksum": "c2c16c74b45d99da",
   "closed": [
     {
       "book_count": 5,
@@ -835,15 +835,15 @@
       "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec27jacdal"
     }
   ],
-  "cycle_duration_s": 2.79,
-  "cycles": 94,
+  "cycle_duration_s": 4.62,
+  "cycles": 95,
   "day": "2026-12-28",
   "day_start_equity": 1012.0579,
-  "last_cycle_finished_et": "Dec 28 05:28:36 AM ET",
-  "last_cycle_finished_utc": "2026-12-28T10:28:36+00:00",
-  "last_cycle_started_et": "Dec 28 05:28:33 AM ET",
-  "last_cycle_started_utc": "2026-12-28T10:28:33+00:00",
-  "last_cycle_utc": "2026-12-28T10:28:36+00:00",
+  "last_cycle_finished_et": "Dec 28 08:48:10 AM ET",
+  "last_cycle_finished_utc": "2026-12-28T13:48:10+00:00",
+  "last_cycle_started_et": "Dec 28 08:48:05 AM ET",
+  "last_cycle_started_utc": "2026-12-28T13:48:05+00:00",
+  "last_cycle_utc": "2026-12-28T13:48:10+00:00",
   "open_orders": {
     "ORD-FV3-0038": {
       "book_count": 6,
@@ -893,7 +893,7 @@
       "estimate": 0.7395,
       "game_start_utc": "2026-12-29T01:15:00.000Z",
       "group_key": "26DEC28NYGDET",
-      "last_volume": 580608.48,
+      "last_volume": 649671.99,
       "limit_price": 0.72,
       "order_id": "ORD-FV3-0038",
       "placed_utc": "2026-12-28T02:49:00+00:00",
@@ -903,16 +903,193 @@
       "tier_pct": 0.02,
       "title": "Detroit wins",
       "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec28nygdet"
+    },
+    "ORD-FV3-0039": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.617,
+        "limit_c": 62.0,
+        "limit_queue_qty": 9198.14,
+        "opp_top3_qty": 83089.46,
+        "opp_top_levels": [
+          [
+            37.0,
+            31316.09
+          ],
+          [
+            36.0,
+            27240.42
+          ],
+          [
+            35.0,
+            24532.95
+          ]
+        ],
+        "opp_within2c_qty": 83089.46,
+        "side": "yes",
+        "side_top3_qty": 19671.04,
+        "side_top_levels": [
+          [
+            62.0,
+            9198.14
+          ],
+          [
+            61.0,
+            4130.24
+          ],
+          [
+            60.0,
+            6342.66
+          ]
+        ],
+        "side_within2c_qty": 19671.04
+      },
+      "book_disagreement": 0.0126,
+      "contracts": 16,
+      "cost_est": 9.9861,
+      "entry_edge": 0.0063,
+      "estimate": 0.6304,
+      "game_start_utc": "2026-12-29T00:30:00.000Z",
+      "group_key": "26DEC28NOPTOR",
+      "last_volume": 20879.87,
+      "limit_price": 0.62,
+      "order_id": "ORD-FV3-0039",
+      "placed_utc": "2026-12-28T13:48:06+00:00",
+      "queue_ahead": 9198.14,
+      "side": "yes",
+      "ticker": "KXNBAGAME-26DEC28NOPTOR-TOR",
+      "tier_pct": 0.01,
+      "title": "Toronto wins",
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec28noptor"
+    },
+    "ORD-FV3-0040": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.709,
+        "limit_c": 77.0,
+        "limit_queue_qty": 12457.82,
+        "opp_top3_qty": 111250.47,
+        "opp_top_levels": [
+          [
+            22.0,
+            40742.42
+          ],
+          [
+            21.0,
+            39094.26
+          ],
+          [
+            20.0,
+            31413.79
+          ]
+        ],
+        "opp_within2c_qty": 111250.47,
+        "side": "yes",
+        "side_top3_qty": 18931.42,
+        "side_top_levels": [
+          [
+            77.0,
+            12457.82
+          ],
+          [
+            76.0,
+            3279.34
+          ],
+          [
+            75.0,
+            3194.26
+          ]
+        ],
+        "side_within2c_qty": 18931.42
+      },
+      "book_disagreement": 0.0292,
+      "contracts": 13,
+      "cost_est": 10.0503,
+      "entry_edge": 0.0146,
+      "estimate": 0.7877,
+      "game_start_utc": "2026-12-29T01:00:00.000Z",
+      "group_key": "26DEC28CLEBOS",
+      "last_volume": 76876.24,
+      "limit_price": 0.77,
+      "order_id": "ORD-FV3-0040",
+      "placed_utc": "2026-12-28T13:48:06+00:00",
+      "queue_ahead": 12457.82,
+      "side": "yes",
+      "ticker": "KXNBAGAME-26DEC28CLEBOS-BOS",
+      "tier_pct": 0.01,
+      "title": "Boston wins",
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec28clebos"
+    },
+    "ORD-FV3-0041": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.132,
+        "limit_c": 75.0,
+        "limit_queue_qty": 742.0,
+        "opp_top3_qty": 11106.43,
+        "opp_top_levels": [
+          [
+            24.0,
+            753.42
+          ],
+          [
+            23.0,
+            9384.7
+          ],
+          [
+            22.0,
+            968.31
+          ]
+        ],
+        "opp_within2c_qty": 11106.43,
+        "side": "yes",
+        "side_top3_qty": 8510.52,
+        "side_top_levels": [
+          [
+            75.0,
+            742.0
+          ],
+          [
+            74.0,
+            4823.0
+          ],
+          [
+            73.0,
+            2945.52
+          ]
+        ],
+        "side_within2c_qty": 8510.52
+      },
+      "book_disagreement": 0.0522,
+      "contracts": 27,
+      "cost_est": 20.3388,
+      "entry_edge": 0.0206,
+      "estimate": 0.7739,
+      "game_start_utc": "2026-12-29T01:00:00.000Z",
+      "group_key": "26DEC28UWFLTARL",
+      "last_volume": 22144.42,
+      "limit_price": 0.75,
+      "order_id": "ORD-FV3-0041",
+      "placed_utc": "2026-12-28T13:48:06+00:00",
+      "queue_ahead": 742.0,
+      "side": "yes",
+      "ticker": "KXNCAAMBGAME-26DEC28UWFLTARL-TARL",
+      "tier_pct": 0.02,
+      "title": "Tarleton St. wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec28uwfltarl"
     }
   },
   "peak_equity": 1021.5979,
   "positions": {},
-  "run_gap_s": 1362.7,
+  "run_gap_s": 11969.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_favorites",
-  "trade_seq": 38,
+  "trade_seq": 41,
   "traded_games": [
     "26DEC23PORBOS",
     "26DEC23SASBKN",
