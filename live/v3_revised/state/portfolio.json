@@ -1,6 +1,6 @@
 {
   "cash": 999.0879,
-  "checksum": "5fc9e443b6f10bcd",
+  "checksum": "1260f1a17ea2ac99",
   "closed": [
     {
       "book_count": 6,
@@ -578,24 +578,87 @@
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26nopbkn"
     }
   ],
-  "cycle_duration_s": 7.37,
-  "cycles": 96,
+  "cycle_duration_s": 6.36,
+  "cycles": 97,
   "day": "2026-12-28",
   "day_start_equity": 999.0879,
-  "last_cycle_finished_et": "Dec 28 10:29:47 AM ET",
-  "last_cycle_finished_utc": "2026-12-28T15:29:47+00:00",
-  "last_cycle_started_et": "Dec 28 10:29:40 AM ET",
-  "last_cycle_started_utc": "2026-12-28T15:29:40+00:00",
-  "last_cycle_utc": "2026-12-28T15:29:47+00:00",
-  "open_orders": {},
+  "last_cycle_finished_et": "Dec 28 04:04:29 PM ET",
+  "last_cycle_finished_utc": "2026-12-28T21:04:29+00:00",
+  "last_cycle_started_et": "Dec 28 04:04:22 PM ET",
+  "last_cycle_started_utc": "2026-12-28T21:04:22+00:00",
+  "last_cycle_utc": "2026-12-28T21:04:29+00:00",
+  "open_orders": {
+    "ORD-RV3-0035": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.115,
+        "limit_c": 55.0,
+        "limit_queue_qty": 5540.0,
+        "opp_top3_qty": 24316.7,
+        "opp_top_levels": [
+          [
+            44.0,
+            3698.19
+          ],
+          [
+            43.0,
+            17310.59
+          ],
+          [
+            42.0,
+            3307.92
+          ]
+        ],
+        "opp_within2c_qty": 24316.7,
+        "side": "yes",
+        "side_top3_qty": 19315.75,
+        "side_top_levels": [
+          [
+            55.0,
+            5540.0
+          ],
+          [
+            54.0,
+            11423.95
+          ],
+          [
+            53.0,
+            2351.8
+          ]
+        ],
+        "side_within2c_qty": 19315.75
+      },
+      "book_disagreement": 0.021,
+      "bucket": "college",
+      "contracts": 18,
+      "cost_est": 9.9781,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0167,
+      "estimate": 0.571,
+      "game_start_utc": "2026-12-29T00:00:00+00:00",
+      "group_key": "26DEC28WEBBUK",
+      "hrs_to_end": 5.93,
+      "last_volume": 1215.76,
+      "limit_price": 0.55,
+      "order_id": "ORD-RV3-0035",
+      "placed_utc": "2026-12-28T21:04:22+00:00",
+      "queue_ahead": 5540.0,
+      "side": "yes",
+      "ticker": "KXNCAAMBSPREAD-26DEC28WEBBUK-UK29",
+      "tier_pct": 0.01,
+      "title": "Kentucky wins by over 28.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28webbuk"
+    }
+  },
   "peak_equity": 1009.4948,
   "positions": {},
-  "run_gap_s": 6085.2,
+  "run_gap_s": 20076.0,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
   "strategy": "v3_revised",
-  "trade_seq": 34,
+  "trade_seq": 35,
   "traded_games": [
     "26DEC23CHAORL",
     "26DEC23ORSTSCU",
