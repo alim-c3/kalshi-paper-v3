@@ -1,6 +1,6 @@
 {
   "cash": 1017.3503,
-  "checksum": "649cdc0c81c0b844",
+  "checksum": "f2aaae75df69c070",
   "closed": [
     {
       "book_depth": {
@@ -779,17 +779,103 @@
       "unit": "F",
       "unrealized_pnl": -10.4288,
       "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-26dec27"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.314,
+        "limit_c": 11.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 84.21,
+        "opp_top_levels": [
+          [
+            87.0,
+            19.88
+          ],
+          [
+            86.0,
+            22.33
+          ],
+          [
+            85.0,
+            42.0
+          ]
+        ],
+        "opp_within2c_qty": 84.21,
+        "side": "yes",
+        "side_top3_qty": 44.0,
+        "side_top_levels": [
+          [
+            10.0,
+            26.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            6.0,
+            15.0
+          ]
+        ],
+        "side_within2c_qty": 26.0
+      },
+      "clv_kalshi_c": 8.5,
+      "clv_kalshi_mid": 0.195,
+      "clv_locked": true,
+      "clv_ref": "post_entry_30m",
+      "clv_ts_utc": "2026-12-28T23:05:47+00:00",
+      "contracts": 91,
+      "cost": 10.166,
+      "early_exit": false,
+      "entry_edge": 0.0872,
+      "entry_price": 0.11,
+      "estimate": 0.1989,
+      "event_ticker": "KXHIGHTPHX-26DEC28",
+      "exit_reason": "settlement",
+      "fee": 0.156,
+      "fill_trigger": "queue_cleared",
+      "group_key": "KXHIGHTPHX|2026-12-28",
+      "hold_settle_per_contract": 0.0,
+      "hold_to_settlement_pnl": -10.166,
+      "mark_ask": 1.0,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.09,
+      "opened_utc": "2026-12-28T21:40:21+00:00",
+      "orig_contracts": 91,
+      "orig_cost": 10.166,
+      "partial_armed": false,
+      "partial_done": false,
+      "partial_exit_contracts": 0,
+      "partial_exit_price": null,
+      "payout": 0.0,
+      "peak_bid": 0.18,
+      "pnl": -10.166,
+      "price": 0.11,
+      "result": "no",
+      "settled_utc": "2026-12-29T16:16:35+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261228T214021Z_UW3-0032_KXHIGHTPHX-26DEC28-B72.5.json",
+      "snapshot_sha256": "eb5ef2de36eb10f90eb9c74e51079a83cb3696ed79fbb23a9496ebc42c02e78e",
+      "ticker": "KXHIGHTPHX-26DEC28-B72.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 72-73\u00b0 on Dec 28, 2026?",
+      "trade_id": "UW3-0032",
+      "unit": "F",
+      "unrealized_pnl": -10.166,
+      "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-26dec28"
     }
   ],
-  "cycle_duration_s": 14.34,
-  "cycles": 114,
+  "cycle_duration_s": 10.82,
+  "cycles": 115,
   "day": "2026-12-29",
   "day_start_equity": 1017.3503,
-  "last_cycle_finished_et": "Dec 29 07:27:47 AM ET",
-  "last_cycle_finished_utc": "2026-12-29T12:27:47+00:00",
-  "last_cycle_started_et": "Dec 29 07:27:33 AM ET",
-  "last_cycle_started_utc": "2026-12-29T12:27:33+00:00",
-  "last_cycle_utc": "2026-12-29T12:27:47+00:00",
+  "last_cycle_finished_et": "Dec 29 11:16:35 AM ET",
+  "last_cycle_finished_utc": "2026-12-29T16:16:35+00:00",
+  "last_cycle_started_et": "Dec 29 11:16:24 AM ET",
+  "last_cycle_started_utc": "2026-12-29T16:16:24+00:00",
+  "last_cycle_utc": "2026-12-29T16:16:35+00:00",
   "mid_history": {
     "KXHIGHAUS-26DEC23-B59.5": [
       [
@@ -8504,88 +8590,8 @@
   },
   "open_orders": {},
   "peak_equity": 1085.1354,
-  "positions": {
-    "KXHIGHTPHX-26DEC28-B72.5": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.314,
-        "limit_c": 11.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 84.21,
-        "opp_top_levels": [
-          [
-            87.0,
-            19.88
-          ],
-          [
-            86.0,
-            22.33
-          ],
-          [
-            85.0,
-            42.0
-          ]
-        ],
-        "opp_within2c_qty": 84.21,
-        "side": "yes",
-        "side_top3_qty": 44.0,
-        "side_top_levels": [
-          [
-            10.0,
-            26.0
-          ],
-          [
-            7.0,
-            3.0
-          ],
-          [
-            6.0,
-            15.0
-          ]
-        ],
-        "side_within2c_qty": 26.0
-      },
-      "clv_kalshi_c": 8.5,
-      "clv_kalshi_mid": 0.195,
-      "clv_locked": true,
-      "clv_ref": "post_entry_30m",
-      "clv_ts_utc": "2026-12-28T23:05:47+00:00",
-      "contracts": 91,
-      "cost": 10.166,
-      "entry_edge": 0.0872,
-      "entry_price": 0.11,
-      "estimate": 0.1989,
-      "event_ticker": "KXHIGHTPHX-26DEC28",
-      "fee": 0.156,
-      "fill_trigger": "queue_cleared",
-      "group_key": "KXHIGHTPHX|2026-12-28",
-      "hold_to_settlement_pnl": null,
-      "mark_ask": 1.0,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.09,
-      "opened_utc": "2026-12-28T21:40:21+00:00",
-      "orig_contracts": 91,
-      "orig_cost": 10.166,
-      "partial_armed": false,
-      "partial_done": false,
-      "partial_exit_contracts": 0,
-      "partial_exit_price": null,
-      "peak_bid": 0.18,
-      "price": 0.11,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20261228T214021Z_UW3-0032_KXHIGHTPHX-26DEC28-B72.5.json",
-      "snapshot_sha256": "eb5ef2de36eb10f90eb9c74e51079a83cb3696ed79fbb23a9496ebc42c02e78e",
-      "ticker": "KXHIGHTPHX-26DEC28-B72.5",
-      "tier_pct": 0.01,
-      "title": "Will the maximum temperature be 72-73\u00b0 on Dec 28, 2026?",
-      "trade_id": "UW3-0032",
-      "unit": "F",
-      "unrealized_pnl": -10.166,
-      "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-26dec28"
-    }
-  },
-  "run_gap_s": 2748.5,
+  "positions": {},
+  "run_gap_s": 13717.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
@@ -8713,10 +8719,10 @@
       "trade_id": "UW3-0030"
     },
     "UW3-0032": {
-      "done": false,
+      "done": true,
       "entry_price": 0.11,
-      "hold_settle_per_contract": null,
-      "hold_to_settlement_pnl": null,
+      "hold_settle_per_contract": 0.0,
+      "hold_to_settlement_pnl": -10.166,
       "model_disagreement_c": null,
       "opened_utc": "2026-12-28T21:40:21+00:00",
       "orig_contracts": 91,
@@ -8724,6 +8730,7 @@
       "partial_exit_contracts": 0,
       "partial_exit_price": null,
       "peak_bid": 0.18,
+      "resolved_utc": "2026-12-29T16:16:35+00:00",
       "side": "yes",
       "ticker": "KXHIGHTPHX-26DEC28-B72.5",
       "trade_id": "UW3-0032"
