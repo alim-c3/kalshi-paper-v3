@@ -1,6 +1,6 @@
 {
-  "cash": 985.7508,
-  "checksum": "a926bc22d47e16b7",
+  "cash": 1016.7508,
+  "checksum": "6d894d4afcd1f592",
   "closed": [
     {
       "book_count": 6,
@@ -656,21 +656,8 @@
       "trade_id": "RV3-0040",
       "unrealized_pnl": 6.3866,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28mvsuttu"
-    }
-  ],
-  "cycle_duration_s": 7.92,
-  "cycles": 108,
-  "day": "2026-12-28",
-  "day_start_equity": 999.0879,
-  "last_cycle_finished_et": "Dec 28 10:38:47 PM ET",
-  "last_cycle_finished_utc": "2026-12-29T03:38:47+00:00",
-  "last_cycle_started_et": "Dec 28 10:38:39 PM ET",
-  "last_cycle_started_utc": "2026-12-29T03:38:39+00:00",
-  "last_cycle_utc": "2026-12-29T03:38:47+00:00",
-  "open_orders": {},
-  "peak_equity": 1009.4948,
-  "positions": {
-    "KXNCAAMBSPREAD-26DEC28IWARIZ-ARIZ42": {
+    },
+    {
       "book_count": 6,
       "book_depth": {
         "book_seen": true,
@@ -721,10 +708,12 @@
       "clv_ts_utc": "2026-12-29T01:40:40+00:00",
       "contracts": 31,
       "cost": 19.6565,
+      "early_exit": false,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0286,
       "estimate": 0.6627,
       "event_ticker": "KXNCAAMBSPREAD-26DEC28IWARIZ",
+      "exit_reason": "settlement",
       "fee": 0.1265,
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-29T02:00:00+00:00",
@@ -736,8 +725,12 @@
       "mark_value": 18.6,
       "min_bid": 0.31,
       "opened_utc": "2026-12-28T23:41:04+00:00",
+      "payout": 31.0,
       "peak_bid": 0.64,
+      "pnl": 11.3435,
       "price": 0.63,
+      "result": "no",
+      "settled_utc": "2026-12-29T08:05:10+00:00",
       "side": "no",
       "snapshot_file": "proof/trades/20261228T234104Z_RV3-0041_KXNCAAMBSPREAD-26DEC28IWARIZ-ARIZ42.json",
       "snapshot_sha256": "c6f58d9bda9db8c5dbe8236c9bc24f84a0a1c6431beb779c6e8ede7b083c2215",
@@ -748,8 +741,20 @@
       "unrealized_pnl": -1.0565,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28iwariz"
     }
-  },
-  "run_gap_s": 5206.6,
+  ],
+  "cycle_duration_s": 6.21,
+  "cycles": 109,
+  "day": "2026-12-29",
+  "day_start_equity": 1004.3508,
+  "last_cycle_finished_et": "Dec 29 03:05:16 AM ET",
+  "last_cycle_finished_utc": "2026-12-29T08:05:16+00:00",
+  "last_cycle_started_et": "Dec 29 03:05:10 AM ET",
+  "last_cycle_started_utc": "2026-12-29T08:05:10+00:00",
+  "last_cycle_utc": "2026-12-29T08:05:16+00:00",
+  "open_orders": {},
+  "peak_equity": 1016.7508,
+  "positions": {},
+  "run_gap_s": 15983.7,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
@@ -766,5 +771,5 @@
     "26DEC28MVSUTTU",
     "26DEC28IWARIZ"
   ],
-  "trades_today": 2
+  "trades_today": 0
 }
