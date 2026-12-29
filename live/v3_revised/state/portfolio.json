@@ -1,6 +1,6 @@
 {
-  "cash": 969.838,
-  "checksum": "d4b51092f167f6e6",
+  "cash": 985.7508,
+  "checksum": "2a59ab19bf1107a1",
   "closed": [
     {
       "book_count": 6,
@@ -576,17 +576,97 @@
       "trade_id": "RV3-0027",
       "unrealized_pnl": -0.0612,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26nopbkn"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.562,
+        "limit_c": 56.0,
+        "limit_queue_qty": 45.0,
+        "opp_top3_qty": 19362.0,
+        "opp_top_levels": [
+          [
+            43.0,
+            15193.21
+          ],
+          [
+            42.0,
+            2502.22
+          ],
+          [
+            41.0,
+            1666.57
+          ]
+        ],
+        "opp_within2c_qty": 19362.0,
+        "side": "no",
+        "side_top3_qty": 5426.67,
+        "side_top_levels": [
+          [
+            56.0,
+            45.0
+          ],
+          [
+            55.0,
+            5144.35
+          ],
+          [
+            54.0,
+            237.32
+          ]
+        ],
+        "side_within2c_qty": 5426.67
+      },
+      "book_disagreement": 0.0443,
+      "bucket": "college",
+      "contracts": 17,
+      "cost": 9.5934,
+      "early_exit": true,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0192,
+      "estimate": 0.5835,
+      "event_ticker": "KXNCAAMBSPREAD-26DEC28MVSUTTU",
+      "exit_price": 0.94,
+      "exit_reason": "tp_cap_92c",
+      "fee": 0.0734,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-29T00:30:00+00:00",
+      "group_key": "26DEC28MVSUTTU",
+      "hrs_to_end": 4.41,
+      "maker": true,
+      "mark_ask": 0.95,
+      "mark_bid": 0.94,
+      "mark_value": 15.98,
+      "min_bid": 0.56,
+      "opened_utc": "2026-12-28T23:41:04+00:00",
+      "partial_exit": false,
+      "payout": 15.9128,
+      "peak_bid": 0.94,
+      "pnl": 6.3194,
+      "price": 0.56,
+      "result": "early_exit_tp_cap_92c",
+      "settled_utc": "2026-12-29T02:11:45+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261228T234104Z_RV3-0040_KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU40.json",
+      "snapshot_sha256": "5caebbfea409b0632aff8b4553e41cbbb39ba8b49c0297d73ce24e2646bc9c2c",
+      "ticker": "KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU40",
+      "tier_pct": 0.01,
+      "title": "Texas Tech wins by over 39.5 points",
+      "trade_id": "RV3-0040",
+      "unrealized_pnl": 6.3866,
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28mvsuttu"
     }
   ],
-  "cycle_duration_s": 10.77,
-  "cycles": 106,
+  "cycle_duration_s": 7.48,
+  "cycles": 107,
   "day": "2026-12-28",
   "day_start_equity": 999.0879,
-  "last_cycle_finished_et": "Dec 28 09:05:36 PM ET",
-  "last_cycle_finished_utc": "2026-12-29T02:05:36+00:00",
-  "last_cycle_started_et": "Dec 28 09:05:25 PM ET",
-  "last_cycle_started_utc": "2026-12-29T02:05:25+00:00",
-  "last_cycle_utc": "2026-12-29T02:05:36+00:00",
+  "last_cycle_finished_et": "Dec 28 09:11:53 PM ET",
+  "last_cycle_finished_utc": "2026-12-29T02:11:53+00:00",
+  "last_cycle_started_et": "Dec 28 09:11:45 PM ET",
+  "last_cycle_started_utc": "2026-12-29T02:11:45+00:00",
+  "last_cycle_utc": "2026-12-29T02:11:53+00:00",
   "open_orders": {},
   "peak_equity": 1009.4948,
   "positions": {
@@ -651,10 +731,10 @@
       "group_key": "26DEC28IWARIZ",
       "hrs_to_end": 5.91,
       "maker": true,
-      "mark_ask": 0.61,
-      "mark_bid": 0.56,
-      "mark_value": 17.36,
-      "min_bid": 0.56,
+      "mark_ask": 0.35,
+      "mark_bid": 0.31,
+      "mark_value": 9.61,
+      "min_bid": 0.31,
       "opened_utc": "2026-12-28T23:41:04+00:00",
       "peak_bid": 0.64,
       "price": 0.63,
@@ -665,83 +745,11 @@
       "tier_pct": 0.02,
       "title": "Arizona wins by over 41.5 points",
       "trade_id": "RV3-0041",
-      "unrealized_pnl": -2.2965,
+      "unrealized_pnl": -10.0465,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28iwariz"
-    },
-    "KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU40": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.562,
-        "limit_c": 56.0,
-        "limit_queue_qty": 45.0,
-        "opp_top3_qty": 19362.0,
-        "opp_top_levels": [
-          [
-            43.0,
-            15193.21
-          ],
-          [
-            42.0,
-            2502.22
-          ],
-          [
-            41.0,
-            1666.57
-          ]
-        ],
-        "opp_within2c_qty": 19362.0,
-        "side": "no",
-        "side_top3_qty": 5426.67,
-        "side_top_levels": [
-          [
-            56.0,
-            45.0
-          ],
-          [
-            55.0,
-            5144.35
-          ],
-          [
-            54.0,
-            237.32
-          ]
-        ],
-        "side_within2c_qty": 5426.67
-      },
-      "book_disagreement": 0.0443,
-      "bucket": "college",
-      "contracts": 17,
-      "cost": 9.5934,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0192,
-      "estimate": 0.5835,
-      "event_ticker": "KXNCAAMBSPREAD-26DEC28MVSUTTU",
-      "fee": 0.0734,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2026-12-29T00:30:00+00:00",
-      "group_key": "26DEC28MVSUTTU",
-      "hrs_to_end": 4.41,
-      "maker": true,
-      "mark_ask": 0.94,
-      "mark_bid": 0.91,
-      "mark_value": 15.47,
-      "min_bid": 0.56,
-      "opened_utc": "2026-12-28T23:41:04+00:00",
-      "peak_bid": 0.91,
-      "price": 0.56,
-      "side": "no",
-      "snapshot_file": "proof/trades/20261228T234104Z_RV3-0040_KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU40.json",
-      "snapshot_sha256": "5caebbfea409b0632aff8b4553e41cbbb39ba8b49c0297d73ce24e2646bc9c2c",
-      "ticker": "KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU40",
-      "tier_pct": 0.01,
-      "title": "Texas Tech wins by over 39.5 points",
-      "trade_id": "RV3-0040",
-      "unrealized_pnl": 5.8766,
-      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28mvsuttu"
     }
   },
-  "run_gap_s": 173.8,
+  "run_gap_s": 369.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
