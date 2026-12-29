@@ -1,6 +1,6 @@
 {
   "cash": 969.838,
-  "checksum": "ebd11710770c5973",
+  "checksum": "61affdbe3adf6dd0",
   "closed": [
     {
       "book_count": 6,
@@ -578,80 +578,16 @@
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26nopbkn"
     }
   ],
-  "cycle_duration_s": 13.09,
-  "cycles": 103,
+  "cycle_duration_s": 9.73,
+  "cycles": 104,
   "day": "2026-12-28",
   "day_start_equity": 999.0879,
-  "last_cycle_finished_et": "Dec 28 06:41:14 PM ET",
-  "last_cycle_finished_utc": "2026-12-28T23:41:14+00:00",
-  "last_cycle_started_et": "Dec 28 06:41:01 PM ET",
-  "last_cycle_started_utc": "2026-12-28T23:41:01+00:00",
-  "last_cycle_utc": "2026-12-28T23:41:14+00:00",
-  "open_orders": {
-    "ORD-RV3-0037": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.119,
-        "limit_c": 59.0,
-        "limit_queue_qty": 8930.45,
-        "opp_top3_qty": 19178.89,
-        "opp_top_levels": [
-          [
-            40.0,
-            335.0
-          ],
-          [
-            39.0,
-            17678.76
-          ],
-          [
-            38.0,
-            1165.13
-          ]
-        ],
-        "opp_within2c_qty": 19178.89,
-        "side": "yes",
-        "side_top3_qty": 24383.83,
-        "side_top_levels": [
-          [
-            59.0,
-            8930.45
-          ],
-          [
-            58.0,
-            2521.38
-          ],
-          [
-            57.0,
-            12932.0
-          ]
-        ],
-        "side_within2c_qty": 24383.83
-      },
-      "book_disagreement": 0.0196,
-      "bucket": "college",
-      "contracts": 16,
-      "cost_est": 9.5078,
-      "current_edge": 0.0133,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.015,
-      "estimate": 0.6092,
-      "game_start_utc": "2026-12-29T01:00:00+00:00",
-      "group_key": "26DEC28WSULSU",
-      "hrs_to_end": 5.97,
-      "last_volume": 16756.75,
-      "limit_price": 0.59,
-      "order_id": "ORD-RV3-0037",
-      "placed_utc": "2026-12-28T22:02:03+00:00",
-      "queue_ahead": 8257.88,
-      "side": "yes",
-      "ticker": "KXNCAAMBSPREAD-26DEC28WSULSU-LSU17",
-      "tier_pct": 0.01,
-      "title": "LSU wins by over 16.5 points",
-      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28wsulsu"
-    }
-  },
+  "last_cycle_finished_et": "Dec 28 08:40:49 PM ET",
+  "last_cycle_finished_utc": "2026-12-29T01:40:49+00:00",
+  "last_cycle_started_et": "Dec 28 08:40:40 PM ET",
+  "last_cycle_started_utc": "2026-12-29T01:40:40+00:00",
+  "last_cycle_utc": "2026-12-29T01:40:49+00:00",
+  "open_orders": {},
   "peak_equity": 1009.4948,
   "positions": {
     "KXNCAAMBSPREAD-26DEC28IWARIZ-ARIZ42": {
@@ -697,6 +633,12 @@
       },
       "book_disagreement": 0.0163,
       "bucket": "college",
+      "clv_books_c": 5.1,
+      "clv_books_fair": 0.681,
+      "clv_kalshi_c": 1.5,
+      "clv_kalshi_mid": 0.645,
+      "clv_mins_to_start": 19.3,
+      "clv_ts_utc": "2026-12-29T01:40:40+00:00",
       "contracts": 31,
       "cost": 19.6565,
       "edge_source": "sportsbook_alt",
@@ -709,12 +651,12 @@
       "group_key": "26DEC28IWARIZ",
       "hrs_to_end": 5.91,
       "maker": true,
-      "mark_ask": 0.64,
-      "mark_bid": 0.62,
-      "mark_value": 19.22,
+      "mark_ask": 0.65,
+      "mark_bid": 0.64,
+      "mark_value": 19.84,
       "min_bid": 0.62,
       "opened_utc": "2026-12-28T23:41:04+00:00",
-      "peak_bid": 0.63,
+      "peak_bid": 0.64,
       "price": 0.63,
       "side": "no",
       "snapshot_file": "proof/trades/20261228T234104Z_RV3-0041_KXNCAAMBSPREAD-26DEC28IWARIZ-ARIZ42.json",
@@ -723,6 +665,7 @@
       "tier_pct": 0.02,
       "title": "Arizona wins by over 41.5 points",
       "trade_id": "RV3-0041",
+      "unrealized_pnl": 0.1835,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28iwariz"
     },
     "KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU40": {
@@ -780,12 +723,12 @@
       "group_key": "26DEC28MVSUTTU",
       "hrs_to_end": 4.41,
       "maker": true,
-      "mark_ask": 0.57,
-      "mark_bid": 0.56,
-      "mark_value": 9.52,
+      "mark_ask": 0.88,
+      "mark_bid": 0.81,
+      "mark_value": 13.77,
       "min_bid": 0.56,
       "opened_utc": "2026-12-28T23:41:04+00:00",
-      "peak_bid": 0.56,
+      "peak_bid": 0.81,
       "price": 0.56,
       "side": "no",
       "snapshot_file": "proof/trades/20261228T234104Z_RV3-0040_KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU40.json",
@@ -794,10 +737,11 @@
       "tier_pct": 0.01,
       "title": "Texas Tech wins by over 39.5 points",
       "trade_id": "RV3-0040",
+      "unrealized_pnl": 4.1766,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28mvsuttu"
     }
   },
-  "run_gap_s": 2128.9,
+  "run_gap_s": 7166.2,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T22:08:15+00:00",
   "state_version": 3,
