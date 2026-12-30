@@ -1,16 +1,16 @@
 {
-  "cash": 960.5819,
-  "checksum": "ef48f06c075b9902",
+  "cash": 941.0466,
+  "checksum": "86ebb06d08cd7dc8",
   "closed": [],
-  "cycle_duration_s": 6.11,
-  "cycles": 57,
+  "cycle_duration_s": 7.16,
+  "cycles": 58,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 07:40:07 AM ET",
-  "last_cycle_finished_utc": "2026-12-30T12:40:07+00:00",
-  "last_cycle_started_et": "Dec 30 07:40:01 AM ET",
-  "last_cycle_started_utc": "2026-12-30T12:40:01+00:00",
-  "last_cycle_utc": "2026-12-30T12:40:07+00:00",
+  "last_cycle_finished_et": "Dec 30 07:45:08 AM ET",
+  "last_cycle_finished_utc": "2026-12-30T12:45:08+00:00",
+  "last_cycle_started_et": "Dec 30 07:45:01 AM ET",
+  "last_cycle_started_utc": "2026-12-30T12:45:01+00:00",
+  "last_cycle_utc": "2026-12-30T12:45:08+00:00",
   "open_orders": {
     "ORD-FBB-0001": {
       "book_count": 6,
@@ -129,7 +129,7 @@
       "estimate": 0.6838,
       "game_start_utc": "2026-12-30T21:00:00.000Z",
       "group_key": "26DEC30CALUNC",
-      "last_volume": 1595.74,
+      "last_volume": 1611.93,
       "limit_price": 0.67,
       "order_id": "ORD-FBB-0002",
       "placed_utc": "2026-12-30T11:35:23+00:00",
@@ -357,75 +357,6 @@
       "title": "UNC Greensboro wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30cituncg"
     },
-    "ORD-FBB-0009": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.726,
-        "limit_c": 72.0,
-        "limit_queue_qty": 13.1,
-        "opp_top3_qty": 91230.47,
-        "opp_top_levels": [
-          [
-            27.0,
-            34747.1
-          ],
-          [
-            26.0,
-            22699.37
-          ],
-          [
-            25.0,
-            33784.0
-          ]
-        ],
-        "opp_within2c_qty": 91230.47,
-        "side": "yes",
-        "side_top3_qty": 14510.58,
-        "side_top_levels": [
-          [
-            72.0,
-            13.1
-          ],
-          [
-            71.0,
-            5169.55
-          ],
-          [
-            70.0,
-            9327.93
-          ]
-        ],
-        "side_within2c_qty": 14510.58
-      },
-      "book_disagreement": 0.0132,
-      "contracts": 27,
-      "cost_est": 19.5353,
-      "entry_edge": 0.0076,
-      "estimate": 0.7311,
-      "game_start_utc": "2026-12-31T00:30:00.000Z",
-      "group_key": "26DEC30WASTOR",
-      "last_volume": 11665.16,
-      "limit_price": 0.72,
-      "order_id": "ORD-FBB-0009",
-      "placed_utc": "2026-12-30T12:30:05+00:00",
-      "queue_ahead": 9.74,
-      "side": "yes",
-      "sizing": {
-        "drawdown_pct": 0.01,
-        "kelly_full": 0.0274,
-        "kelly_raw_frac": 0.017,
-        "q_agree": 0.78,
-        "q_books": 1.05,
-        "q_fav": 1.009,
-        "rem_game_cap": 100.0,
-        "rem_open": 232.69
-      },
-      "ticker": "KXNBAGAME-26DEC30WASTOR-TOR",
-      "tier_pct": 0.02,
-      "title": "Toronto wins",
-      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30wastor"
-    },
     "ORD-FBB-0010": {
       "book_count": 6,
       "book_depth": {
@@ -566,6 +497,73 @@
       "unrealized_pnl": -0.083,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30nopdet"
     },
+    "KXNBAGAME-26DEC30WASTOR-TOR": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.726,
+        "limit_c": 72.0,
+        "limit_queue_qty": 13.1,
+        "opp_top3_qty": 91230.47,
+        "opp_top_levels": [
+          [
+            27.0,
+            34747.1
+          ],
+          [
+            26.0,
+            22699.37
+          ],
+          [
+            25.0,
+            33784.0
+          ]
+        ],
+        "opp_within2c_qty": 91230.47,
+        "side": "yes",
+        "side_top3_qty": 14510.58,
+        "side_top_levels": [
+          [
+            72.0,
+            13.1
+          ],
+          [
+            71.0,
+            5169.55
+          ],
+          [
+            70.0,
+            9327.93
+          ]
+        ],
+        "side_within2c_qty": 14510.58
+      },
+      "book_disagreement": 0.0132,
+      "contracts": 27,
+      "cost": 19.5353,
+      "entry_edge": 0.0076,
+      "estimate": 0.7311,
+      "event_ticker": "KXNBAGAME-26DEC30WASTOR",
+      "fee": 0.0953,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-31T00:30:00.000Z",
+      "group_key": "26DEC30WASTOR",
+      "mark_ask": 0.73,
+      "mark_bid": 0.72,
+      "mark_value": 19.44,
+      "min_bid": 0.72,
+      "opened_utc": "2026-12-30T12:45:07+00:00",
+      "peak_bid": 0.72,
+      "price": 0.72,
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261230T124507Z_FBB-0012_KXNBAGAME-26DEC30WASTOR-TOR.json",
+      "snapshot_sha256": "b2bb8f7d7e90660deb5da2533bd05e9b27550329a25dc509b13e143233745480",
+      "ticker": "KXNBAGAME-26DEC30WASTOR-TOR",
+      "tier_pct": 0.02,
+      "title": "Toronto wins",
+      "trade_id": "FBB-0012",
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30wastor"
+    },
     "KXNCAAMBGAME-26DEC30RICHGMU-GMU": {
       "book_count": 6,
       "book_depth": {
@@ -635,15 +633,16 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30richgmu"
     }
   },
-  "run_gap_s": 294.5,
+  "run_gap_s": 294.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 11,
+  "trade_seq": 12,
   "traded_games": [
     "26DEC30NOPDET",
-    "26DEC30RICHGMU"
+    "26DEC30RICHGMU",
+    "26DEC30WASTOR"
   ],
-  "trades_today": 2
+  "trades_today": 3
 }
