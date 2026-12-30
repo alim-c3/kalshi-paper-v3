@@ -1,16 +1,16 @@
 {
   "cash": 962.5574,
-  "checksum": "3ea4e137c7f3f726",
+  "checksum": "79143a609a502e91",
   "closed": [],
-  "cycle_duration_s": 6.38,
-  "cycles": 126,
+  "cycle_duration_s": 6.81,
+  "cycles": 127,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 01:25:34 PM ET",
-  "last_cycle_finished_utc": "2026-12-30T18:25:34+00:00",
-  "last_cycle_started_et": "Dec 30 01:25:27 PM ET",
-  "last_cycle_started_utc": "2026-12-30T18:25:27+00:00",
-  "last_cycle_utc": "2026-12-30T18:25:34+00:00",
+  "last_cycle_finished_et": "Dec 30 01:30:34 PM ET",
+  "last_cycle_finished_utc": "2026-12-30T18:30:34+00:00",
+  "last_cycle_started_et": "Dec 30 01:30:27 PM ET",
+  "last_cycle_started_utc": "2026-12-30T18:30:27+00:00",
+  "last_cycle_utc": "2026-12-30T18:30:34+00:00",
   "open_orders": {
     "ORD-V5SH-0012": {
       "book_count": 6,
@@ -64,7 +64,7 @@
       "game_start_utc": "2026-12-30T20:00:00+00:00",
       "group_key": "26DEC30PSUUK",
       "hrs_to_end": 5.99,
-      "last_volume": 8900.04,
+      "last_volume": 9153.32,
       "limit_price": 0.58,
       "order_id": "ORD-V5SH-0012",
       "placed_utc": "2026-12-30T17:00:29+00:00",
@@ -89,6 +89,160 @@
       "tier_pct": 0.01134,
       "title": "Penn St. wins by over 2.5 points",
       "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec30psuuk"
+    },
+    "ORD-V5SH-0016": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.038,
+        "limit_c": 56.0,
+        "limit_queue_qty": 1.01,
+        "opp_top3_qty": 18138.19,
+        "opp_top_levels": [
+          [
+            43.0,
+            363.01
+          ],
+          [
+            42.0,
+            9606.17
+          ],
+          [
+            41.0,
+            8169.01
+          ]
+        ],
+        "opp_within2c_qty": 18138.19,
+        "side": "no",
+        "side_top3_qty": 16812.0,
+        "side_top_levels": [
+          [
+            56.0,
+            1.01
+          ],
+          [
+            55.0,
+            11801.33
+          ],
+          [
+            54.0,
+            5009.66
+          ]
+        ],
+        "side_within2c_qty": 16812.0
+      },
+      "book_disagreement": 0.0113,
+      "bucket": "college",
+      "contracts": 21,
+      "cost_est": 11.8506,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0415,
+      "estimate": 0.6058,
+      "game_start_utc": "2026-12-30T19:00:00+00:00",
+      "group_key": "26DEC30TEMRICE",
+      "hrs_to_end": 3.49,
+      "last_volume": 276.61,
+      "limit_price": 0.56,
+      "order_id": "ORD-V5SH-0016",
+      "placed_utc": "2026-12-30T18:30:29+00:00",
+      "queue_ahead": 1.01,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": null,
+        "clv_n_settled": 0,
+        "dd_halved": false,
+        "edge": 0.0415,
+        "fair_shrunk": 0.5851,
+        "frac": 0.0119,
+        "kelly_full_shrunk": 0.0476,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.0119,
+        "rem_game_cap": 100.0,
+        "rem_open": 241.74,
+        "stake": 11.8991
+      },
+      "ticker": "KXNCAAMBSPREAD-26DEC30TEMRICE-RICE2",
+      "tier_pct": 0.0119,
+      "title": "Rice wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30temrice"
+    },
+    "ORD-V5SH-0017": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.175,
+        "limit_c": 60.0,
+        "limit_queue_qty": 364.0,
+        "opp_top3_qty": 12501.82,
+        "opp_top_levels": [
+          [
+            39.0,
+            1947.0
+          ],
+          [
+            38.0,
+            4430.0
+          ],
+          [
+            37.0,
+            6124.82
+          ]
+        ],
+        "opp_within2c_qty": 12501.82,
+        "side": "no",
+        "side_top3_qty": 17800.37,
+        "side_top_levels": [
+          [
+            60.0,
+            364.0
+          ],
+          [
+            59.0,
+            15226.0
+          ],
+          [
+            58.0,
+            2210.37
+          ]
+        ],
+        "side_within2c_qty": 17800.37
+      },
+      "book_disagreement": 0.0421,
+      "bucket": "college",
+      "contracts": 21,
+      "cost_est": 12.6882,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.041,
+      "estimate": 0.6452,
+      "game_start_utc": "2026-12-30T21:30:00+00:00",
+      "group_key": "26DEC30AMERLEH",
+      "hrs_to_end": 5.99,
+      "last_volume": 135.0,
+      "limit_price": 0.6,
+      "order_id": "ORD-V5SH-0017",
+      "placed_utc": "2026-12-30T18:30:29+00:00",
+      "queue_ahead": 364.0,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": null,
+        "clv_n_settled": 0,
+        "dd_halved": false,
+        "edge": 0.041,
+        "fair_shrunk": 0.6247,
+        "frac": 0.01295,
+        "kelly_full_shrunk": 0.0518,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.01295,
+        "rem_game_cap": 100.0,
+        "rem_open": 239.56,
+        "stake": 12.9465
+      },
+      "ticker": "KXNCAAMBSPREAD-26DEC30AMERLEH-LEH3",
+      "tier_pct": 0.01295,
+      "title": "Lehigh wins by over 2.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30amerleh"
     }
   },
   "peak_equity": 1000.3634,
@@ -148,7 +302,7 @@
       "group_key": "26DEC30ARMYHC",
       "hrs_to_end": 5.99,
       "maker": true,
-      "mark_ask": 0.56,
+      "mark_ask": 0.57,
       "mark_bid": 0.55,
       "mark_value": 13.75,
       "min_bid": 0.55,
@@ -227,9 +381,9 @@
       "group_key": "26DEC30CHATWCU",
       "hrs_to_end": 5.99,
       "maker": true,
-      "mark_ask": 0.64,
-      "mark_bid": 0.63,
-      "mark_value": 14.49,
+      "mark_ask": 0.63,
+      "mark_bid": 0.62,
+      "mark_value": 14.26,
       "min_bid": 0.48,
       "opened_utc": "2026-12-30T15:05:12+00:00",
       "peak_bid": 0.64,
@@ -241,7 +395,7 @@
       "tier_pct": 0.01396,
       "title": "Chattanooga wins by over 1.5 points",
       "trade_id": "V5SH-0008",
-      "unrealized_pnl": 0.5934,
+      "unrealized_pnl": 0.3634,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30chatwcu"
     },
     "KXNCAAMBSPREAD-26DEC30NHCNEB-NEB41": {
@@ -317,12 +471,12 @@
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30nhcneb"
     }
   },
-  "run_gap_s": 295.7,
+  "run_gap_s": 293.7,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
   "strategy": "v5_spreads_hold",
-  "trade_seq": 15,
+  "trade_seq": 17,
   "traded_games": [
     "26DEC30CHATWCU",
     "26DEC30ARMYHC",
