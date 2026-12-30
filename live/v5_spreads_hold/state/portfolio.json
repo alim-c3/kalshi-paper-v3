@@ -1,16 +1,16 @@
 {
   "cash": 986.1034,
-  "checksum": "4b75266c0c0eeb66",
+  "checksum": "83b43c306dee8d8f",
   "closed": [],
-  "cycle_duration_s": 9.19,
-  "cycles": 103,
+  "cycle_duration_s": 6.53,
+  "cycles": 104,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 11:30:23 AM ET",
-  "last_cycle_finished_utc": "2026-12-30T16:30:23+00:00",
-  "last_cycle_started_et": "Dec 30 11:30:14 AM ET",
-  "last_cycle_started_utc": "2026-12-30T16:30:14+00:00",
-  "last_cycle_utc": "2026-12-30T16:30:23+00:00",
+  "last_cycle_finished_et": "Dec 30 11:35:22 AM ET",
+  "last_cycle_finished_utc": "2026-12-30T16:35:22+00:00",
+  "last_cycle_started_et": "Dec 30 11:35:16 AM ET",
+  "last_cycle_started_utc": "2026-12-30T16:35:16+00:00",
+  "last_cycle_utc": "2026-12-30T16:35:22+00:00",
   "open_orders": {
     "ORD-V5SH-0006": {
       "book_count": 6,
@@ -57,14 +57,14 @@
       "bucket": "college",
       "contracts": 14,
       "cost_est": 8.5983,
-      "current_edge": 0.0501,
+      "current_edge": 0.0444,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0267,
       "estimate": 0.6409,
       "game_start_utc": "2026-12-30T17:00:00+00:00",
       "group_key": "26DEC30TOLMICH",
       "hrs_to_end": 6.0,
-      "last_volume": 2644.61,
+      "last_volume": 2912.35,
       "limit_price": 0.61,
       "order_id": "ORD-V5SH-0006",
       "placed_utc": "2026-12-30T14:00:05+00:00",
@@ -167,9 +167,86 @@
       "tier_pct": 0.01448,
       "title": "Holy Cross wins by over 1.5 points",
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30armyhc"
+    },
+    "ORD-V5SH-0010": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.682,
+        "limit_c": 57.0,
+        "limit_queue_qty": 143.0,
+        "opp_top3_qty": 16230.67,
+        "opp_top_levels": [
+          [
+            41.0,
+            12135.54
+          ],
+          [
+            40.0,
+            2060.01
+          ],
+          [
+            39.0,
+            2035.12
+          ]
+        ],
+        "opp_within2c_qty": 16230.67,
+        "side": "no",
+        "side_top3_qty": 3065.57,
+        "side_top_levels": [
+          [
+            57.0,
+            143.0
+          ],
+          [
+            56.0,
+            2321.56
+          ],
+          [
+            55.0,
+            601.01
+          ]
+        ],
+        "side_within2c_qty": 3065.57
+      },
+      "book_disagreement": 0.0375,
+      "bucket": "college",
+      "contracts": 16,
+      "cost_est": 9.1887,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0321,
+      "estimate": 0.6064,
+      "game_start_utc": "2026-12-30T19:00:00+00:00",
+      "group_key": "26DEC30NHCNEB",
+      "hrs_to_end": 5.41,
+      "last_volume": 1235.15,
+      "limit_price": 0.57,
+      "order_id": "ORD-V5SH-0010",
+      "placed_utc": "2026-12-30T16:35:16+00:00",
+      "queue_ahead": 143.0,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": null,
+        "clv_n_settled": 0,
+        "dd_halved": false,
+        "edge": 0.0321,
+        "fair_shrunk": 0.5903,
+        "frac": 0.00943,
+        "kelly_full_shrunk": 0.0377,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.00943,
+        "rem_game_cap": 100.0,
+        "rem_open": 263.26,
+        "stake": 9.4318
+      },
+      "ticker": "KXNCAAMBSPREAD-26DEC30NHCNEB-NEB41",
+      "tier_pct": 0.00943,
+      "title": "Nebraska wins by over 40.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30nhcneb"
     }
   },
-  "peak_equity": 1000.1334,
+  "peak_equity": 1000.3634,
   "positions": {
     "KXNCAAMBSPREAD-26DEC30CHATWCU-CHAT2": {
       "book_count": 6,
@@ -226,12 +303,12 @@
       "group_key": "26DEC30CHATWCU",
       "hrs_to_end": 5.99,
       "maker": true,
-      "mark_ask": 0.62,
-      "mark_bid": 0.61,
-      "mark_value": 14.03,
+      "mark_ask": 0.63,
+      "mark_bid": 0.62,
+      "mark_value": 14.26,
       "min_bid": 0.59,
       "opened_utc": "2026-12-30T15:05:12+00:00",
-      "peak_bid": 0.61,
+      "peak_bid": 0.62,
       "price": 0.6,
       "side": "no",
       "snapshot_file": "proof/trades/20261230T150512Z_V5SH-0008_KXNCAAMBSPREAD-26DEC30CHATWCU-CHAT2.json",
@@ -240,16 +317,16 @@
       "tier_pct": 0.01396,
       "title": "Chattanooga wins by over 1.5 points",
       "trade_id": "V5SH-0008",
-      "unrealized_pnl": 0.1334,
+      "unrealized_pnl": 0.3634,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30chatwcu"
     }
   },
-  "run_gap_s": 285.5,
+  "run_gap_s": 293.1,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
   "strategy": "v5_spreads_hold",
-  "trade_seq": 9,
+  "trade_seq": 10,
   "traded_games": [
     "26DEC30CHATWCU"
   ],
