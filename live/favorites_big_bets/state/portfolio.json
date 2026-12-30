@@ -1,16 +1,16 @@
 {
-  "cash": 833.1801,
-  "checksum": "9857910b0de7185e",
+  "cash": 809.3509,
+  "checksum": "5b81454b091f7336",
   "closed": [],
-  "cycle_duration_s": 3.83,
-  "cycles": 119,
+  "cycle_duration_s": 5.24,
+  "cycles": 120,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 12:50:27 PM ET",
-  "last_cycle_finished_utc": "2026-12-30T17:50:27+00:00",
-  "last_cycle_started_et": "Dec 30 12:50:23 PM ET",
-  "last_cycle_started_utc": "2026-12-30T17:50:23+00:00",
-  "last_cycle_utc": "2026-12-30T17:50:27+00:00",
+  "last_cycle_finished_et": "Dec 30 12:55:20 PM ET",
+  "last_cycle_finished_utc": "2026-12-30T17:55:20+00:00",
+  "last_cycle_started_et": "Dec 30 12:55:15 PM ET",
+  "last_cycle_started_utc": "2026-12-30T17:55:15+00:00",
+  "last_cycle_utc": "2026-12-30T17:55:20+00:00",
   "open_orders": {
     "ORD-FBB-0002": {
       "book_count": 6,
@@ -60,11 +60,11 @@
       "estimate": 0.6838,
       "game_start_utc": "2026-12-30T21:00:00.000Z",
       "group_key": "26DEC30CALUNC",
-      "last_volume": 3425.69,
+      "last_volume": 3484.66,
       "limit_price": 0.67,
       "order_id": "ORD-FBB-0002",
       "placed_utc": "2026-12-30T11:35:23+00:00",
-      "queue_ahead": 8105.43,
+      "queue_ahead": 8075.95,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -149,75 +149,6 @@
       "tier_pct": 0.02,
       "title": "UNC Greensboro wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30cituncg"
-    },
-    "ORD-FBB-0010": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.216,
-        "limit_c": 64.0,
-        "limit_queue_qty": 4287.0,
-        "opp_top3_qty": 25224.28,
-        "opp_top_levels": [
-          [
-            35.0,
-            6095.55
-          ],
-          [
-            34.0,
-            5921.34
-          ],
-          [
-            33.0,
-            13207.39
-          ]
-        ],
-        "opp_within2c_qty": 25224.28,
-        "side": "yes",
-        "side_top3_qty": 16274.77,
-        "side_top_levels": [
-          [
-            64.0,
-            4287.0
-          ],
-          [
-            63.0,
-            6935.5
-          ],
-          [
-            62.0,
-            5052.27
-          ]
-        ],
-        "side_within2c_qty": 16274.77
-      },
-      "book_disagreement": 0.0091,
-      "contracts": 37,
-      "cost_est": 23.8295,
-      "entry_edge": 0.0138,
-      "estimate": 0.6578,
-      "game_start_utc": "2026-12-31T00:30:00.000Z",
-      "group_key": "26DEC30TULNUAB",
-      "last_volume": 7379.76,
-      "limit_price": 0.64,
-      "order_id": "ORD-FBB-0010",
-      "placed_utc": "2026-12-30T12:30:05+00:00",
-      "queue_ahead": 4249.98,
-      "side": "yes",
-      "sizing": {
-        "drawdown_pct": 0.01,
-        "kelly_full": 0.0387,
-        "kelly_raw_frac": 0.0242,
-        "q_agree": 0.848,
-        "q_books": 1.05,
-        "q_fav": 0.936,
-        "rem_game_cap": 100.0,
-        "rem_open": 213.16
-      },
-      "ticker": "KXNCAAMBGAME-26DEC30TULNUAB-UAB",
-      "tier_pct": 0.0242,
-      "title": "UAB wins",
-      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30tulnuab"
     },
     "ORD-FBB-0013": {
       "book_count": 6,
@@ -474,7 +405,7 @@
       "estimate": 0.654,
       "game_start_utc": "2026-12-31T02:00:00.000Z",
       "group_key": "26DEC30NYKUTA",
-      "last_volume": 42049.89,
+      "last_volume": 43199.62,
       "limit_price": 0.64,
       "order_id": "ORD-FBB-0021",
       "placed_utc": "2026-12-30T16:10:17+00:00",
@@ -618,7 +549,7 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-31T03:00:00.000Z",
       "group_key": "26DEC30HOUGSW",
-      "mark_ask": 0.74,
+      "mark_ask": 0.75,
       "mark_bid": 0.73,
       "mark_value": 19.71,
       "min_bid": 0.71,
@@ -1042,14 +973,81 @@
       "trade_id": "FBB-0020",
       "unrealized_pnl": -0.6905,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30slufor"
+    },
+    "KXNCAAMBGAME-26DEC30TULNUAB-UAB": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.216,
+        "limit_c": 64.0,
+        "limit_queue_qty": 4287.0,
+        "opp_top3_qty": 25224.28,
+        "opp_top_levels": [
+          [
+            35.0,
+            6095.55
+          ],
+          [
+            34.0,
+            5921.34
+          ],
+          [
+            33.0,
+            13207.39
+          ]
+        ],
+        "opp_within2c_qty": 25224.28,
+        "side": "yes",
+        "side_top3_qty": 16274.77,
+        "side_top_levels": [
+          [
+            64.0,
+            4287.0
+          ],
+          [
+            63.0,
+            6935.5
+          ],
+          [
+            62.0,
+            5052.27
+          ]
+        ],
+        "side_within2c_qty": 16274.77
+      },
+      "book_disagreement": 0.0091,
+      "contracts": 37,
+      "cost": 23.8292,
+      "entry_edge": 0.0138,
+      "estimate": 0.6578,
+      "event_ticker": "KXNCAAMBGAME-26DEC30TULNUAB",
+      "fee": 0.1492,
+      "fill_trigger": "ask_crossed",
+      "game_start_utc": "2026-12-31T00:30:00.000Z",
+      "group_key": "26DEC30TULNUAB",
+      "mark_ask": 0.64,
+      "mark_bid": 0.63,
+      "mark_value": 23.31,
+      "min_bid": 0.63,
+      "opened_utc": "2026-12-30T17:55:17+00:00",
+      "peak_bid": 0.64,
+      "price": 0.64,
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261230T175517Z_FBB-0023_KXNCAAMBGAME-26DEC30TULNUAB-UAB.json",
+      "snapshot_sha256": "9090a7485f8b609f5e4edfc6ceeb8772b9b63d079fc650298e10061b46fbc6ad",
+      "ticker": "KXNCAAMBGAME-26DEC30TULNUAB-UAB",
+      "tier_pct": 0.0242,
+      "title": "UAB wins",
+      "trade_id": "FBB-0023",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30tulnuab"
     }
   },
-  "run_gap_s": 296.7,
+  "run_gap_s": 288.2,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 22,
+  "trade_seq": 23,
   "traded_games": [
     "26DEC30NOPDET",
     "26DEC30RICHGMU",
@@ -1057,7 +1055,8 @@
     "26DEC30MILWDET",
     "26DEC30FURVMI",
     "26DEC30HOUGSW",
-    "26DEC30SLUFOR"
+    "26DEC30SLUFOR",
+    "26DEC30TULNUAB"
   ],
-  "trades_today": 7
+  "trades_today": 8
 }
