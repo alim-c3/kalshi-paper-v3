@@ -26,7 +26,6 @@ DEFAULT_GIST_ID = "ff3e5f7bcbb392cc39b25a2c74dac305"
 RUN_UNTIL = "Dec 29, 2026 at 9:00 AM ET"
 BOTS = [
     ("v3_revised", "Revised V3 (Spreads 55-64c · 1-3%)"),
-    ("v3_weather", "Weather V3 — ARCHIVED Dec 30 (killed; 0-10)"),
     ("v3_favorites", "Favorites V3 (NBA/NCAAB/NFL 60-82c · 1-3%)"),
     ("v3_underdog_weather", "Underdog Weather (brackets <=15c, <=20c if disagreement >=8c · 0.5-1%)"),
     ("computer_one", "Computer One — NBA Player Props"),
@@ -37,7 +36,7 @@ BOTS = [
     ("v5_spreads_hold", "V5 Spreads Hold — spreads 55–80c · flat 2% · hold to settlement"),
     ("v5_favorites_hold", "V5 Favorites Hold — Favorites signals · flat 2% · hold to settlement"),
 ]
-ARCHIVED = {"v3_weather"}
+ARCHIVED: set = set()  # v3_weather removed from snapshot Dec 30 (archive: reports/v3_weather_archive_dec30)
 EXIT_TYPES = {"SETTLE", "SELL"}
 
 
