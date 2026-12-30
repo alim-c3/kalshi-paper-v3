@@ -1,8 +1,8 @@
 """v5_favorites_hold (upgraded Dec 30, 2026): v3_favorites signals, upgraded with replay evidence.
 
 Replay of 40 v3_favorites entries (pre-reset Dec 22-23 archive + Dec 23-30 ledger, 1-min Kalshi candles):
-  - Entry band 75-82c: 20 trades, 18 won, hold-to-settlement +$36.57 (+16.4% ROI). Below 75c: 20 trades,
-    13 won, -$17.30 (-8.5%). So min_price raised from 60c to 75c.
+  - Entry band stays 60-82c (Logan, Dec 30: the 75-82c split was 20 trades and too small to narrow on).
+    Price bands are tracked as reporting segments instead (v5_common.band_report).
   - Take-profit (+12c / 92c cap) and trailing stops cut winners: TP+salvage -$19.84 vs hold +$19.26 on all
     entries. No take-profit, no trailing stop.
   - Salvage at bid <= 22c immediately sold the Boston comeback (PORBOS dipped to 7c and won). Requiring the
@@ -27,8 +27,9 @@ from paper.favorites_big_bets import FavoritesBigBetsDesk  # noqa: E402
 from paper.v3_common import run_cli  # noqa: E402
 from paper import v5_common as v5  # noqa: E402
 
-MIN_PRICE = 0.75
+MIN_PRICE = 0.60
 MAX_PRICE = 0.82
+MIN_EDGE = 0.02  # structural: >= 2c net price edge after fees
 SALVAGE_BID = 0.22
 SALVAGE_PERSIST_S = 600.0
 
@@ -51,6 +52,7 @@ class V5FavoritesHoldDesk(FavoritesBigBetsDesk):
         # Band from replay: 75-82c. Enforced in code because the state branch restores paper.yaml.
         self.sc["min_price"] = MIN_PRICE
         self.sc["max_price"] = MAX_PRICE
+        self.sc["min_edge"] = MIN_EDGE
         return super().scan()
 
     def manage_exits(self) -> dict:
@@ -78,6 +80,12 @@ class V5FavoritesHoldDesk(FavoritesBigBetsDesk):
             if v5.update_persistence(p, bid, thr, now_ts, persist):
                 self.sell_position(tk, p, m, bid, "salvage_22c_persist10m", is_taker=True)
                 out["salvage_exits"] += 1
+        return out
+
+    def _cycle_impl(self) -> dict:
+        out = super()._cycle_impl()
+        out["band_report"] = v5.band_report(self.root, v5.SPORTS_BANDS)
+        out["settled_clv"] = v5.settled_clv_stats(self.root)
         return out
 
 

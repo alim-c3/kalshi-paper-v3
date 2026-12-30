@@ -2,14 +2,13 @@
 upgraded with replay evidence. v3_revised is not modified.
 
 Replay of 20 v3_revised entries (pre-reset archive + Dec 23-30 ledger, 1-min Kalshi candles):
-  - Band: entries 55-59c went 6-2, hold +$33.35 (+38.0%); entries 60-63c went 6-6, hold -$27.90 (-20.2%).
-    Band set to 55-59c (was 55-80c).
+  - Band stays 55-80c (Logan, Dec 30: the 55-59c split was 8 trades and too small to narrow on).
   - Take-profit / 92c cap / trailing stops: simulated on 1-min paths they lost vs holding
     (cap+trail+salvage -$25.79, TP+12c -$17.99, vs hold +$5.45). Removed (no tp_delta).
   - Salvage at bid <= 18c immediately sold spread winners that dipped (Arizona 31c bid, won): -$48.56.
     Bid <= 18c persisting 10 minutes, only >= 60 min after start: +$16.21 vs hold +$5.45, 6 salvages,
     none later won.
-  - Edge: entries with net edge >= 3c went 7-3 (+22.1%); 1-3c went 5-5 (-15%). Floor raised to 3c.
+  - Edge floor 2c net after fees (structural; the 3c split was too small a sample).
   - Timing: entries < 1h before start went 2-3 (-45.7%); 1-2h before start 6-2 (+35.2%). The scan window is
     hours to expected END, so no clean mapping; window unchanged (2-6h before expected end).
 Sizing: edge-proportional fractional Kelly on a shrunk edge, $100/game cap, 30% max open exposure,
@@ -33,8 +32,8 @@ from paper.v3_revised import V3RevisedDesk  # noqa: E402
 from paper import v5_common as v5  # noqa: E402
 
 LO = 0.55
-HI = 0.59
-MIN_EDGE = 0.03
+HI = 0.80
+MIN_EDGE = 0.02
 SALVAGE_BID = 0.18
 SALVAGE_PERSIST_S = 600.0
 SALVAGE_MIN_AFTER_START_MIN = 60.0
@@ -167,6 +166,7 @@ class V5SpreadsHoldDesk(V3RevisedDesk):
         out["monitor_gap_s"] = gap
         out.update(v5.clv_summary(self.root))
         out["settled_clv"] = v5.settled_clv_stats(self.root)
+        out["band_report"] = v5.band_report(self.root, v5.SPORTS_BANDS)
         return out
 
 

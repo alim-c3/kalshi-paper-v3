@@ -273,3 +273,52 @@ def update_persistence(p: dict, bid: float, threshold: float, now_ts: float, per
         return (now_ts - float(since)) >= persist_s - 1e-9
     p.pop("salvage_below_since_ts", None)
     return False
+
+
+def band_report(home: Path, bands: list[tuple[float, float]]) -> dict:
+    """REPORTING ONLY (never blocks entries): settled trades grouped by entry-price band, with ROI and avg CLV."""
+    home = Path(home)
+    buys: dict[str, dict] = {}
+    closes: dict[str, dict] = {}
+    led = home / "ledger" / "trades.jsonl"
+    if led.exists():
+        for line in led.read_text(encoding="utf-8").splitlines():
+            try:
+                t = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            tid = t.get("trade_id") or t.get("ticker")
+            if t.get("type") == "BUY":
+                buys[tid] = t
+            else:
+                c = closes.setdefault(tid, {"pnl": 0.0, "clv": None})
+                c["pnl"] += float(t.get("pnl") or 0.0)
+                if t.get("clv_kalshi_c") is not None:
+                    c["clv"] = float(t["clv_kalshi_c"])
+    out: dict[str, dict] = {}
+    for lo, hi in bands:
+        label = f"{int(round(lo*100))}-{int(round(hi*100))}c"
+        n = w = 0
+        pnl = cost = 0.0
+        clvs: list[float] = []
+        for tid, c in closes.items():
+            b = buys.get(tid)
+            if not b:
+                continue
+            px = float(b.get("price") or 0.0)
+            if not (lo - 1e-9 <= px < hi - 1e-9 or (hi >= 0.999 and px <= hi)):
+                continue
+            n += 1
+            w += 1 if c["pnl"] > 0 else 0
+            pnl += c["pnl"]
+            cost += float(b.get("cost_or_payout") or 0.0)
+            if c["clv"] is not None:
+                clvs.append(c["clv"])
+        out[label] = {"n": n, "wins": w, "pnl": round(pnl, 2), "roi_pct": round(100 * pnl / cost, 1) if cost else None,
+                      "avg_clv_c": round(sum(clvs) / len(clvs), 2) if clvs else None, "clv_n": len(clvs)}
+    return out
+
+
+SPORTS_BANDS = [(0.55, 0.60), (0.60, 0.65), (0.65, 0.70), (0.70, 0.75), (0.75, 0.80), (0.80, 0.83)]
+WEATHER_NO_BANDS = [(0.40, 0.60), (0.60, 0.75), (0.75, 0.85), (0.85, 0.91)]
+WEATHER_LOCKED_BANDS = [(0.70, 0.80), (0.80, 0.90), (0.90, 0.951), (0.951, 0.98)]

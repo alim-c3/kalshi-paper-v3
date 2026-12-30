@@ -108,17 +108,17 @@ class RuleTests(unittest.TestCase):
     def test_edge_gate_and_20c_cap(self):
         self.assertEqual(v5.SANITY_EDGE_CAP, 0.20)
         from paper.v5_spreads_hold import MIN_EDGE, LO, HI
-        self.assertEqual(MIN_EDGE, 0.03)
-        self.assertEqual((LO, HI), (0.55, 0.59))
+        self.assertEqual(MIN_EDGE, 0.02)
+        self.assertEqual((LO, HI), (0.55, 0.80))
         from paper.v5_weather import load_whitelist
         wl = load_whitelist()
         self.assertEqual(wl["no_sleeve"]["min_edge"], 0.02)
         self.assertEqual(wl["no_sleeve"]["max_model_pyes"], 0.20)
-        self.assertEqual(wl["no_sleeve"]["yes_mid_bands"], [[0.15, 0.40]])
+        self.assertEqual(wl["no_sleeve"]["yes_mid_bands"], [[0.10, 0.60]])
 
     def test_favorites_band(self):
         from paper.v5_favorites_hold import MIN_PRICE, MAX_PRICE
-        self.assertEqual((MIN_PRICE, MAX_PRICE), (0.75, 0.82))
+        self.assertEqual((MIN_PRICE, MAX_PRICE), (0.60, 0.82))
 
     def test_no_take_profit_on_winners(self):
         import inspect
@@ -150,3 +150,27 @@ class RuleTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CorrectionTests(unittest.TestCase):
+    def test_favorites_edge_floor_2c(self):
+        from paper.v5_favorites_hold import MIN_EDGE
+        self.assertEqual(MIN_EDGE, 0.02)
+
+    def test_locked_wide_range(self):
+        from paper.v5_weather import load_whitelist
+        l = load_whitelist()["locked_sleeve"]
+        self.assertEqual((l["min_side_price"], l["max_side_price"]), (0.70, 0.97))
+
+    def test_band_report_is_reporting_only(self):
+        with tempfile.TemporaryDirectory() as d:
+            led = Path(d) / "ledger"
+            led.mkdir()
+            rows = [{"type": "BUY", "trade_id": "A", "price": 0.62, "cost_or_payout": 10.0},
+                    {"type": "SETTLE", "trade_id": "A", "pnl": 5.0, "clv_kalshi_c": 1.0},
+                    {"type": "BUY", "trade_id": "B", "price": 0.77, "cost_or_payout": 10.0},
+                    {"type": "SETTLE", "trade_id": "B", "pnl": -10.0, "clv_kalshi_c": -2.0}]
+            (led / "trades.jsonl").write_text("\n".join(json.dumps(r) for r in rows))
+            rep = v5.band_report(Path(d), v5.SPORTS_BANDS)
+            self.assertEqual(rep["60-65c"]["n"], 1)
+            self.assertEqual(rep["75-80c"]["pnl"], -10.0)

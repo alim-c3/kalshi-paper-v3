@@ -40,10 +40,10 @@ WHITELIST = CODE / "research" / "v5_calibration" / "whitelist.json"
 
 # Final calibration (Dec 30, 2026). Enforced in code because the v3-state branch restores whitelist.json.
 CALIBRATED = {
-    "no_sleeve": {"cities": "ALL", "yes_mid_bands": [[0.15, 0.40]], "min_yes_mid": 0.15,
+    "no_sleeve": {"cities": "ALL", "yes_mid_bands": [[0.10, 0.60]], "min_yes_mid": 0.10,
                   "max_model_pyes": 0.20, "min_edge": 0.02},
     "locked_sleeve": {"cities": "ALL", "allowed_reasons": ["topped_by_obs", "greater_cleared_by_obs"],
-                      "min_side_price": 0.80, "max_side_price": 0.95},
+                      "min_side_price": 0.70, "max_side_price": 0.97},
 }
 DEFAULT_WHITELIST = {"source": "calibrated_code_default", **CALIBRATED}
 
@@ -154,13 +154,12 @@ class V5WeatherDesk(ComputerTwoDesk):
                     if not (18.0 <= hr < 22.0):
                         continue
                     if not _city_ok(evening.get("cities", "ALL"), series):
-                        continue
+                        pass  # log-only, never blocks
                     sleeve = "no_evening_next_day"
                 else:
                     continue
                 if not _city_ok(cities, series):
-                    c["whitelist_skips"] += 1
-                    continue
+                    c["whitelist_flags"] = c.get("whitelist_flags", 0) + 1  # log-only, never blocks
                 yb, ya = self.side_bid_ask(m, "yes")
                 if yb <= 0 or ya <= 0 or (ya - yb) > 0.10 + 1e-9:
                     continue
@@ -220,8 +219,7 @@ class V5WeatherDesk(ComputerTwoDesk):
                 if obs_max is None:
                     continue
                 if not _city_ok(cities, series):
-                    c["whitelist_skips"] += 1
-                    continue
+                    c["whitelist_flags"] = c.get("whitelist_flags", 0) + 1  # log-only, never blocks
                 r_obs = _round_settle(obs_max, unit)
                 st = m.get("strike_type")
                 top = bracket_top_value(m, unit)
@@ -324,7 +322,8 @@ class V5WeatherDesk(ComputerTwoDesk):
         v5.sync_claims(self.name, active)
         return {"settled": len(settled), "fills": poll.get("fills", 0), "cancels": poll.get("cancels", 0),
                 "active_city_days": len(targets), "monitor_gap_s": gap, **exits, **scan,
-                **v5.clv_summary(self.root)}
+                **v5.clv_summary(self.root),
+                "band_report": v5.band_report(self.root, v5.WEATHER_LOCKED_BANDS if self.mode == "locked" else v5.WEATHER_NO_BANDS)}
 
 
 class V5WeatherNoDesk(V5WeatherDesk):
