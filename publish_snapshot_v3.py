@@ -36,7 +36,9 @@ BOTS = [
     ("v5_spreads_hold", "V5 Spreads Hold — spreads 55–80c · flat 2% · hold to settlement"),
     ("v5_favorites_hold", "V5 Favorites Hold — Favorites signals · flat 2% · hold to settlement"),
 ]
-ARCHIVED: set = set()  # v3_weather removed from snapshot Dec 30 (archive: reports/v3_weather_archive_dec30)
+ARCHIVED: set = set(json.loads((ROOT / "paper" / "portfolio_archive.json").read_text())["archived"])
+# v3_weather removed entirely from snapshot Dec 30 (archive: reports/v3_weather_archive_dec30)
+from paper import portfolio_archive  # noqa: E402
 EXIT_TYPES = {"SETTLE", "SELL"}
 
 
@@ -218,11 +220,22 @@ def build_snapshot() -> dict:
     accounts, errors = [], []
     for key, name in BOTS:
         try:
-            accounts.append(build_bot(key, name))
+            if key in ARCHIVED and portfolio_archive.is_archived(key):
+                frozen = json.loads((ROOT / "archives_static" / "dec30_accounts.json").read_text(encoding="utf-8"))
+                item = next(a for a in frozen if a["key"] == key)
+                item.update(archived=True, status="archived", can_take_new_bets=False)
+                accounts.append(item)
+            else:
+                item = build_bot(key, name)
+                item["archived"] = False
+                reopened = portfolio_archive.config().get("reopened", {}).get(key)
+                if reopened:
+                    item["run_until"] = reopened["until"]
+                accounts.append(item)
         except Exception as e:
             errors.append(f"{key}: {type(e).__name__}: {e}")
             accounts.append({"key": key, "name": name, "status": "read_error", "error": str(e)})
-    good = [a for a in accounts if a.get("status") != "read_error"]
+    good = [a for a in accounts if a.get("status") != "read_error" and not a.get("archived")]
     start = sum(a["start_bankroll"] for a in good)
     equity = sum(a["equity"] for a in good)
     wins = sum(a["wins"] for a in good)
@@ -237,7 +250,7 @@ def build_snapshot() -> dict:
         "settled": sum(a["settled"] for a in good), "wins": wins, "losses": losses,
         "win_rate_pct": r2(wins / (wins + losses) * 100.0) if (wins + losses) else None,
         "bots_running": sum(1 for a in good if a["status"] in ("running", "cron_active")),
-        "bots_total": len(BOTS),
+        "bots_total": sum(1 for a in accounts if not a.get("archived")),
     }
     totals.update({
         "startingCapital": totals["starting_capital"], "mtmPnl": totals["mtm_pnl"],

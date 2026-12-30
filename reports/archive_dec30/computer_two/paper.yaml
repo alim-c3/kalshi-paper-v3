@@ -1,0 +1,94 @@
+base_url: https://api.elections.kalshi.com/trade-api/v2
+start_bankroll: 1000
+interval_seconds: 90
+strategy: computer_two
+expect:
+  order_style: maker
+  fee_rounding: centicent
+  taker_rate: 0.07
+risk:
+  max_open_exposure: 300
+  max_open_exposure_frac: 0.30
+  max_group_frac: 0.03
+  drawdown_throttle_pct: 0.10
+paths:
+  kill_switch: STOP
+weather:
+  maker_rate: 0.0175
+  max_disagreement: 0.12
+  max_spread: 0.10
+  min_open_interest: 50
+  min_order_dollars: 4.0
+  main_min_price: 0.15
+  main_max_price: 0.85
+  main_min_edge: 0.05
+  main_kelly_mult: 0.35
+  main_min_size_frac: 0.005
+  main_max_size_frac: 0.025
+  entry_start_hour_local: 8.0
+  entry_end_hour_local: 17.5
+  max_order_age_hours: 0.75
+  cancel_adverse_bid_drift: 0.03
+  cancel_fair_prob_drop: 0.03
+  cancel_before_close_minutes: 30
+  min_minutes_to_close: 60
+  micro_min_imbalance: -0.35
+  micro_min_within2c: 25
+  micro_depth_order_mult: 2.0
+  exit_fair_floor: 0.01
+  min_salvage_bid: 0.02
+  apply_station_bias: true
+  sigma_floor_same_day_f: 1.6
+  sigma_floor_next_day_f: 2.6
+  sigma_floor_same_day_c: 0.9
+  sigma_floor_next_day_c: 1.45
+  obs_rounding_margin_f: 0.5
+  obs_rounding_margin_c: 0.2
+  min_forecast_sources: 2
+  forecast_cache_seconds: 900
+  ensemble_cache_seconds: 1200
+  nws_cache_seconds: 1800
+  series:
+    # 24 US Fahrenheit cities
+    - KXHIGHNY
+    - KXHIGHCHI
+    - KXHIGHMIA
+    - KXHIGHAUS
+    - KXHIGHDEN
+    - KXHIGHLAX
+    - KXHIGHPHIL
+    - KXHIGHTATL
+    - KXHIGHTBOS
+    - KXHIGHTDAL
+    - KXHIGHTDC
+    - KXHIGHTEWR
+    - KXHIGHTHOU
+    - KXHIGHTLV
+    - KXHIGHTMIN
+    - KXHIGHTNOLA
+    - KXHIGHTOKC
+    - KXHIGHTPHX
+    - KXHIGHTSAN
+    - KXHIGHTSATX
+    - KXHIGHTSDF
+    - KXHIGHTSEA
+    - KXHIGHTSFO
+    - KXHIGHTTTN
+    # 5 verified live European Celsius cities
+    - KXHIGHCEBBR
+    - KXHIGHCLSGG
+    - KXHIGHCEDDB
+    - KXHIGHCEHAM
+    - KXHIGHCEGLL
+underdog:
+  min_entry_price: 0.02
+  max_entry_price: 0.15
+  extended_max_entry_price: 0.20
+  extended_min_disagreement: 0.08
+  min_edge: 0.04
+  kelly_mult: 0.25
+  min_size_frac: 0.005
+  max_size_frac: 0.015
+  max_total_exposure_frac: 0.15
+  max_brackets_per_city_day: 2
+  implied_temp_cap_f: 1.5

@@ -1,0 +1,43 @@
+base_url: https://api.elections.kalshi.com/trade-api/v2
+start_bankroll: 1000
+interval_seconds: 90
+strategy: computer_one
+expect:
+  order_style: maker
+  fee_rounding: centicent
+  taker_rate: 0.07
+risk:
+  max_open_exposure: 300
+  max_open_exposure_frac: 0.30
+  max_group_frac: 0.03
+  drawdown_throttle_pct: 0.10
+paths:
+  kill_switch: STOP
+computer_one:
+  maker_rate: 0.0175
+  min_edge: 0.04
+  max_disagreement: 0.18
+  min_price: 0.05
+  max_price: 0.92
+  max_spread: 0.12
+  min_order_dollars: 4.0
+  kelly_mult_min: 0.25
+  kelly_mult_max: 0.45
+  min_size_frac: 0.005
+  max_size_frac: 0.025
+  min_games: 4
+  min_hours_to_tipoff: 0.25
+  max_hours_to_tipoff: 12.0
+  cancel_before_tipoff_minutes: 10.0
+  max_order_age_hours: 0.75
+  cancel_adverse_bid_drift: 0.03
+  cancel_fair_prob_drop: 0.03
+  micro_min_imbalance: -0.35
+  micro_min_within2c: 25
+  micro_depth_order_mult: 2.0
+  exit_fair_collapse: 0.05
+  min_salvage_bid: 0.02
+  series:
+    - KXNBAPTS
+    - KXNBAAST
+    - KXNBAREB

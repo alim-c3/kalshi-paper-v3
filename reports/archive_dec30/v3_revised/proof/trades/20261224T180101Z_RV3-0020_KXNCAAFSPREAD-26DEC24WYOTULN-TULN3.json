@@ -1,0 +1,178 @@
+{
+  "contracts": 35,
+  "cost": 19.4016,
+  "extra": {
+    "order": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.344,
+        "limit_c": 55.0,
+        "limit_queue_qty": 3704.1,
+        "opp_top3_qty": 193073.91,
+        "opp_top_levels": [
+          [
+            44.0,
+            20703.74
+          ],
+          [
+            43.0,
+            62074.61
+          ],
+          [
+            42.0,
+            110295.56
+          ]
+        ],
+        "opp_within2c_qty": 193073.91,
+        "side": "no",
+        "side_top3_qty": 94221.04,
+        "side_top_levels": [
+          [
+            55.0,
+            3704.1
+          ],
+          [
+            54.0,
+            27285.62
+          ],
+          [
+            53.0,
+            63231.32
+          ]
+        ],
+        "side_within2c_qty": 94221.04
+      },
+      "book_disagreement": 0.0516,
+      "bucket": "college",
+      "contracts": 35,
+      "cost_est": 19.4019,
+      "current_edge": 0.0365,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0332,
+      "estimate": 0.5875,
+      "game_start_utc": "2026-12-24T19:30:00+00:00",
+      "group_key": "26DEC24WYOTULN",
+      "hrs_to_end": 5.55,
+      "last_volume": 41632.71,
+      "limit_price": 0.55,
+      "order_id": "ORD-RV3-0019",
+      "placed_utc": "2026-12-24T16:56:57+00:00",
+      "queue_ahead": 0.0,
+      "side": "no",
+      "ticker": "KXNCAAFSPREAD-26DEC24WYOTULN-TULN3",
+      "tier_pct": 0.02,
+      "title": "Tulane wins by over 2.5 points",
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec24wyotuln"
+    }
+  },
+  "fee": 0.1516,
+  "fetched_utc": "2026-12-24T18:01:01+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-26T19:30:00Z",
+    "created_time": "2026-12-17T20:01:31.460861Z",
+    "custom_strike": {
+      "football_team": "677805e1-9feb-41c6-b810-9b9f4997fb9a"
+    },
+    "early_close_condition": "This market will close and expire after the event occurs.",
+    "event_ticker": "KXNCAAFSPREAD-26DEC24WYOTULN",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-24T22:30:00Z",
+    "expiration_value": "",
+    "floor_strike": 2.5,
+    "last_price_dollars": "0.4400",
+    "latest_expiration_time": "2026-12-26T19:30:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5600",
+    "no_bid_dollars": "0.5500",
+    "no_sub_title": "Tulane wins by over 2.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-24T22:30:00Z",
+    "open_interest_fp": "33120.50",
+    "open_time": "2026-12-17T20:06:00Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.4300",
+    "previous_yes_bid_dollars": "0.4200",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Tulane wins by more than 2.5 points in the Wyoming vs Tulane college football game originally scheduled for Dec 24, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 180,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNCAAFSPREAD-26DEC24WYOTULN-TULN3",
+    "title": "Tulane wins by over 2.5 points",
+    "updated_time": "2026-12-17T20:06:00.809199Z",
+    "volume_24h_fp": "41632.71",
+    "volume_fp": "41632.71",
+    "yes_ask_dollars": "0.4500",
+    "yes_ask_size_fp": "5216.70",
+    "yes_bid_dollars": "0.4400",
+    "yes_bid_size_fp": "23675.12",
+    "yes_sub_title": "Tulane wins by over 2.5 points"
+  },
+  "meta": {
+    "book_count": 6,
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.344,
+      "limit_c": 55.0,
+      "limit_queue_qty": 3704.1,
+      "opp_top3_qty": 193073.91,
+      "opp_top_levels": [
+        [
+          44.0,
+          20703.74
+        ],
+        [
+          43.0,
+          62074.61
+        ],
+        [
+          42.0,
+          110295.56
+        ]
+      ],
+      "opp_within2c_qty": 193073.91,
+      "side": "no",
+      "side_top3_qty": 94221.04,
+      "side_top_levels": [
+        [
+          55.0,
+          3704.1
+        ],
+        [
+          54.0,
+          27285.62
+        ],
+        [
+          53.0,
+          63231.32
+        ]
+      ],
+      "side_within2c_qty": 94221.04
+    },
+    "book_disagreement": 0.0516,
+    "bucket": "college",
+    "edge_source": "sportsbook_alt",
+    "entry_edge": 0.0332,
+    "estimate": 0.5875,
+    "fill_trigger": "queue_cleared",
+    "game_start_utc": "2026-12-24T19:30:00+00:00",
+    "group_key": "26DEC24WYOTULN",
+    "hrs_to_end": 5.55,
+    "maker": true,
+    "tier_pct": 0.02
+  },
+  "price": 0.55,
+  "side": "no"
+}

@@ -1,0 +1,3037 @@
+{
+  "account": "v3_revised",
+  "closed": [
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.511,
+        "limit_c": 62.0,
+        "limit_queue_qty": 11.05,
+        "opp_top3_qty": 13848.94,
+        "opp_top_levels": [
+          [
+            37.0,
+            8431.42
+          ],
+          [
+            36.0,
+            1864.02
+          ],
+          [
+            35.0,
+            3553.5
+          ]
+        ],
+        "opp_within2c_qty": 13848.94,
+        "side": "no",
+        "side_top3_qty": 4480.31,
+        "side_top_levels": [
+          [
+            62.0,
+            11.05
+          ],
+          [
+            61.0,
+            2370.01
+          ],
+          [
+            60.0,
+            2099.25
+          ]
+        ],
+        "side_within2c_qty": 4480.31
+      },
+      "book_disagreement": 0.0098,
+      "bucket": "college",
+      "clv_books_c": 4.08,
+      "clv_books_fair": 0.6608,
+      "clv_kalshi_c": 0.5,
+      "clv_kalshi_mid": 0.625,
+      "clv_locked": true,
+      "clv_mins_to_start": 7.5,
+      "clv_ts_utc": "2026-12-23T22:52:30+00:00",
+      "contracts": 32,
+      "cost": 19.972,
+      "early_exit": true,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0276,
+      "estimate": 0.6517,
+      "event_ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU",
+      "exit_price": 0.76,
+      "exit_reason": "trailing_stop",
+      "fee": 0.132,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-23T23:00:00+00:00",
+      "group_key": "26DEC23ORSTSCU",
+      "hrs_to_end": 3.71,
+      "maker": true,
+      "mark_ask": 0.77,
+      "mark_bid": 0.76,
+      "mark_value": 24.32,
+      "min_bid": 0.62,
+      "opened_utc": "2026-12-23T22:48:35+00:00",
+      "partial_exit": false,
+      "payout": 23.9114,
+      "peak_bid": 0.88,
+      "pnl": 3.9394,
+      "price": 0.62,
+      "result": "early_exit_trailing_stop",
+      "settled_utc": "2026-12-24T00:38:00+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261223T224835Z_RV3-0008_KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2.json",
+      "snapshot_sha256": "a0c8f22c61f23113ec5f4a7757b285fc7e3bc042f8d3eedbae0805e688b10e55",
+      "ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2",
+      "tier_pct": 0.02,
+      "title": "Santa Clara wins by over 1.5 points",
+      "trade_id": "RV3-0008",
+      "unrealized_pnl": 4.348,
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23orstscu"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.031,
+        "limit_c": 60.0,
+        "limit_queue_qty": 6082.0,
+        "opp_top3_qty": 12640.58,
+        "opp_top_levels": [
+          [
+            39.0,
+            2836.0
+          ],
+          [
+            38.0,
+            2135.0
+          ],
+          [
+            37.0,
+            7669.58
+          ]
+        ],
+        "opp_within2c_qty": 12640.58,
+        "side": "no",
+        "side_top3_qty": 11880.35,
+        "side_top_levels": [
+          [
+            60.0,
+            6082.0
+          ],
+          [
+            59.0,
+            3799.35
+          ],
+          [
+            58.0,
+            1999.0
+          ]
+        ],
+        "side_within2c_qty": 11880.35
+      },
+      "book_disagreement": 0.0182,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost": 9.6672,
+      "early_exit": true,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0488,
+      "estimate": 0.653,
+      "event_ticker": "KXNBASPREAD-26DEC23DETATL",
+      "exit_price": 0.92,
+      "exit_reason": "tp_cap_92c",
+      "fee": 0.0672,
+      "fill_trigger": "ask_crossed",
+      "game_start_utc": "2026-12-24T00:00:00+00:00",
+      "group_key": "26DEC23DETATL",
+      "hrs_to_end": 4.71,
+      "maker": true,
+      "mark_ask": 0.93,
+      "mark_bid": 0.92,
+      "mark_value": 14.72,
+      "min_bid": 0.59,
+      "opened_utc": "2026-12-23T22:52:33+00:00",
+      "partial_exit": false,
+      "payout": 14.6375,
+      "peak_bid": 0.92,
+      "pnl": 4.9703,
+      "price": 0.6,
+      "result": "early_exit_tp_cap_92c",
+      "settled_utc": "2026-12-24T01:24:39+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261223T225233Z_RV3-0009_KXNBASPREAD-26DEC23DETATL-DET3.json",
+      "snapshot_sha256": "94a4a51036c4c7bbfa883e08d0f8d917e2245d5607258b6c22e372488edf030d",
+      "ticker": "KXNBASPREAD-26DEC23DETATL-DET3",
+      "tier_pct": 0.01,
+      "title": "Detroit wins by over 2.5 points",
+      "trade_id": "RV3-0009",
+      "unrealized_pnl": 5.0528,
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23detatl"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.387,
+        "limit_c": 62.0,
+        "limit_queue_qty": 3069.68,
+        "opp_top3_qty": 27491.6,
+        "opp_top_levels": [
+          [
+            37.0,
+            4343.0
+          ],
+          [
+            36.0,
+            11335.73
+          ],
+          [
+            35.0,
+            11812.87
+          ]
+        ],
+        "opp_within2c_qty": 27491.6,
+        "side": "no",
+        "side_top3_qty": 12164.35,
+        "side_top_levels": [
+          [
+            62.0,
+            3069.68
+          ],
+          [
+            61.0,
+            698.87
+          ],
+          [
+            60.0,
+            8395.8
+          ]
+        ],
+        "side_within2c_qty": 12164.35
+      },
+      "book_disagreement": 0.0116,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost": 9.986,
+      "early_exit": true,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0459,
+      "estimate": 0.67,
+      "event_ticker": "KXNBASPREAD-26DEC23CHAORL",
+      "exit_price": 0.1,
+      "exit_reason": "salvage_18c",
+      "fee": 0.066,
+      "fill_trigger": "ask_crossed",
+      "game_start_utc": "2026-12-24T00:00:00+00:00",
+      "group_key": "26DEC23CHAORL",
+      "hrs_to_end": 4.71,
+      "maker": true,
+      "mark_ask": 0.11,
+      "mark_bid": 0.1,
+      "mark_value": 1.6,
+      "min_bid": 0.1,
+      "opened_utc": "2026-12-23T22:29:26+00:00",
+      "partial_exit": false,
+      "payout": 1.4992,
+      "peak_bid": 0.66,
+      "pnl": -8.4868,
+      "price": 0.62,
+      "result": "early_exit_salvage_18c",
+      "settled_utc": "2026-12-24T01:54:01+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261223T222926Z_RV3-0007_KXNBASPREAD-26DEC23CHAORL-CHA2.json",
+      "snapshot_sha256": "05aa84d020306a09e6e8446aec378ee93ee1fab5a2525bbbdbf8ba23904e96fd",
+      "ticker": "KXNBASPREAD-26DEC23CHAORL-CHA2",
+      "tier_pct": 0.01,
+      "title": "Charlotte wins by over 1.5 points",
+      "trade_id": "RV3-0007",
+      "unrealized_pnl": -8.386,
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23chaorl"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.153,
+        "limit_c": 61.0,
+        "limit_queue_qty": 3169.6,
+        "opp_top3_qty": 14585.21,
+        "opp_top_levels": [
+          [
+            38.0,
+            3556.0
+          ],
+          [
+            37.0,
+            5359.37
+          ],
+          [
+            36.0,
+            5669.84
+          ]
+        ],
+        "opp_within2c_qty": 14585.21,
+        "side": "no",
+        "side_top3_qty": 10721.22,
+        "side_top_levels": [
+          [
+            61.0,
+            3169.6
+          ],
+          [
+            60.0,
+            5350.82
+          ],
+          [
+            59.0,
+            2200.8
+          ]
+        ],
+        "side_within2c_qty": 10721.22
+      },
+      "book_disagreement": 0.031,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost": 9.8267,
+      "early_exit": false,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0388,
+      "estimate": 0.653,
+      "event_ticker": "KXNBASPREAD-26DEC23DENLAL",
+      "exit_reason": "settlement",
+      "fee": 0.0667,
+      "fill_trigger": "ask_crossed",
+      "game_start_utc": "2026-12-24T03:00:00+00:00",
+      "group_key": "26DEC23DENLAL",
+      "hrs_to_end": 5.96,
+      "maker": true,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.6,
+      "opened_utc": "2026-12-24T02:12:05+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.61,
+      "pnl": -9.8267,
+      "price": 0.61,
+      "result": "yes",
+      "settled_utc": "2026-12-24T06:46:17+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261224T021205Z_RV3-0018_KXNBASPREAD-26DEC23DENLAL-DEN2.json",
+      "snapshot_sha256": "31835bc91c09c695dabbd0c8be960972266ca72837ad89d47348d35dec8b8000",
+      "ticker": "KXNBASPREAD-26DEC23DENLAL-DEN2",
+      "tier_pct": 0.01,
+      "title": "Denver wins by over 1.5 points",
+      "trade_id": "RV3-0018",
+      "unrealized_pnl": -9.8267,
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23denlal"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.189,
+        "limit_c": 62.0,
+        "limit_queue_qty": 11690.6,
+        "opp_top3_qty": 63490.39,
+        "opp_top_levels": [
+          [
+            37.0,
+            9317.39
+          ],
+          [
+            36.0,
+            9422.0
+          ],
+          [
+            35.0,
+            44751.0
+          ]
+        ],
+        "opp_within2c_qty": 63490.39,
+        "side": "no",
+        "side_top3_qty": 93170.08,
+        "side_top_levels": [
+          [
+            62.0,
+            11690.6
+          ],
+          [
+            61.0,
+            36532.48
+          ],
+          [
+            60.0,
+            44947.0
+          ]
+        ],
+        "side_within2c_qty": 93170.08
+      },
+      "book_disagreement": 0.0431,
+      "bucket": "college",
+      "clv_books_c": 0.07,
+      "clv_books_fair": 0.6207,
+      "clv_kalshi_c": -3.5,
+      "clv_kalshi_mid": 0.585,
+      "clv_locked": true,
+      "clv_mins_to_start": 6.0,
+      "clv_ts_utc": "2026-12-24T01:53:58+00:00",
+      "contracts": 16,
+      "cost": 9.986,
+      "early_exit": false,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0182,
+      "estimate": 0.6423,
+      "event_ticker": "KXNCAAFSPREAD-26DEC23LIBUNM",
+      "exit_reason": "settlement",
+      "fee": 0.066,
+      "fill_trigger": "ask_crossed",
+      "game_start_utc": "2026-12-24T02:00:00+00:00",
+      "group_key": "26DEC23LIBUNM",
+      "hrs_to_end": 4.96,
+      "maker": true,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.53,
+      "opened_utc": "2026-12-24T01:33:55+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.62,
+      "pnl": -9.986,
+      "price": 0.62,
+      "result": "yes",
+      "settled_utc": "2026-12-24T06:46:17+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261224T013355Z_RV3-0017_KXNCAAFSPREAD-26DEC23LIBUNM-UNM3.json",
+      "snapshot_sha256": "0779840f8d987c21a8fe43514de38e7cc14c14e4cc0e65a4ee68d85c5390dca4",
+      "ticker": "KXNCAAFSPREAD-26DEC23LIBUNM-UNM3",
+      "tier_pct": 0.01,
+      "title": "New Mexico wins by over 2.5 points",
+      "trade_id": "RV3-0017",
+      "unrealized_pnl": -9.986,
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23libunm"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.344,
+        "limit_c": 55.0,
+        "limit_queue_qty": 3704.1,
+        "opp_top3_qty": 193073.91,
+        "opp_top_levels": [
+          [
+            44.0,
+            20703.74
+          ],
+          [
+            43.0,
+            62074.61
+          ],
+          [
+            42.0,
+            110295.56
+          ]
+        ],
+        "opp_within2c_qty": 193073.91,
+        "side": "no",
+        "side_top3_qty": 94221.04,
+        "side_top_levels": [
+          [
+            55.0,
+            3704.1
+          ],
+          [
+            54.0,
+            27285.62
+          ],
+          [
+            53.0,
+            63231.32
+          ]
+        ],
+        "side_within2c_qty": 94221.04
+      },
+      "book_disagreement": 0.0516,
+      "bucket": "college",
+      "clv_books_c": 5.87,
+      "clv_books_fair": 0.6087,
+      "clv_kalshi_c": 1.5,
+      "clv_kalshi_mid": 0.565,
+      "clv_locked": true,
+      "clv_mins_to_start": 13.8,
+      "clv_ts_utc": "2026-12-24T19:16:14+00:00",
+      "contracts": 35,
+      "cost": 19.4016,
+      "early_exit": true,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0332,
+      "estimate": 0.5875,
+      "event_ticker": "KXNCAAFSPREAD-26DEC24WYOTULN",
+      "exit_price": 0.93,
+      "exit_reason": "tp_cap_92c",
+      "fee": 0.1516,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-24T19:30:00+00:00",
+      "group_key": "26DEC24WYOTULN",
+      "hrs_to_end": 5.55,
+      "maker": true,
+      "mark_ask": 0.94,
+      "mark_bid": 0.93,
+      "mark_value": 32.55,
+      "min_bid": 0.55,
+      "opened_utc": "2026-12-24T18:01:01+00:00",
+      "partial_exit": false,
+      "payout": 32.3905,
+      "peak_bid": 0.93,
+      "pnl": 12.9889,
+      "price": 0.55,
+      "result": "early_exit_tp_cap_92c",
+      "settled_utc": "2026-12-24T21:18:21+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261224T180101Z_RV3-0020_KXNCAAFSPREAD-26DEC24WYOTULN-TULN3.json",
+      "snapshot_sha256": "74e4589b4531c0ae02ed26fd8d395da5d51f7adce6d765c9d8cc50039fcd740c",
+      "ticker": "KXNCAAFSPREAD-26DEC24WYOTULN-TULN3",
+      "tier_pct": 0.02,
+      "title": "Tulane wins by over 2.5 points",
+      "trade_id": "RV3-0020",
+      "unrealized_pnl": 13.1484,
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec24wyotuln"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.24,
+        "limit_c": 63.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 39537.35,
+        "opp_top_levels": [
+          [
+            36.0,
+            3776.0
+          ],
+          [
+            35.0,
+            16503.02
+          ],
+          [
+            34.0,
+            19258.33
+          ]
+        ],
+        "opp_within2c_qty": 39537.35,
+        "side": "no",
+        "side_top3_qty": 24223.99,
+        "side_top_levels": [
+          [
+            62.0,
+            7111.22
+          ],
+          [
+            61.0,
+            10356.92
+          ],
+          [
+            60.0,
+            6755.85
+          ]
+        ],
+        "side_within2c_qty": 24223.99
+      },
+      "book_disagreement": 0.0148,
+      "bucket": "us_pro",
+      "contracts": 15,
+      "cost": 9.5112,
+      "early_exit": false,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0338,
+      "estimate": 0.6679,
+      "event_ticker": "KXNBASPREAD-26DEC26NOPBKN",
+      "exit_reason": "settlement",
+      "fee": 0.0612,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-26T23:00:00+00:00",
+      "group_key": "26DEC26NOPBKN",
+      "hrs_to_end": 3.77,
+      "maker": true,
+      "mark_ask": 0.64,
+      "mark_bid": 0.63,
+      "mark_value": 9.45,
+      "min_bid": 0.63,
+      "opened_utc": "2026-12-26T22:20:31+00:00",
+      "payout": 15.0,
+      "peak_bid": 0.63,
+      "pnl": 5.4888,
+      "price": 0.63,
+      "result": "no",
+      "settled_utc": "2026-12-27T01:43:46+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261226T222031Z_RV3-0027_KXNBASPREAD-26DEC26NOPBKN-NOP4.json",
+      "snapshot_sha256": "5efa3b18f40cb615ae671d5a405c188ce73678ad278eec85d839f413103fd8e9",
+      "ticker": "KXNBASPREAD-26DEC26NOPBKN-NOP4",
+      "tier_pct": 0.01,
+      "title": "New Orleans wins by over 3.5 points",
+      "trade_id": "RV3-0027",
+      "unrealized_pnl": -0.0612,
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26nopbkn"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.562,
+        "limit_c": 56.0,
+        "limit_queue_qty": 45.0,
+        "opp_top3_qty": 19362.0,
+        "opp_top_levels": [
+          [
+            43.0,
+            15193.21
+          ],
+          [
+            42.0,
+            2502.22
+          ],
+          [
+            41.0,
+            1666.57
+          ]
+        ],
+        "opp_within2c_qty": 19362.0,
+        "side": "no",
+        "side_top3_qty": 5426.67,
+        "side_top_levels": [
+          [
+            56.0,
+            45.0
+          ],
+          [
+            55.0,
+            5144.35
+          ],
+          [
+            54.0,
+            237.32
+          ]
+        ],
+        "side_within2c_qty": 5426.67
+      },
+      "book_disagreement": 0.0443,
+      "bucket": "college",
+      "contracts": 17,
+      "cost": 9.5934,
+      "early_exit": true,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0192,
+      "estimate": 0.5835,
+      "event_ticker": "KXNCAAMBSPREAD-26DEC28MVSUTTU",
+      "exit_price": 0.94,
+      "exit_reason": "tp_cap_92c",
+      "fee": 0.0734,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-29T00:30:00+00:00",
+      "group_key": "26DEC28MVSUTTU",
+      "hrs_to_end": 4.41,
+      "maker": true,
+      "mark_ask": 0.95,
+      "mark_bid": 0.94,
+      "mark_value": 15.98,
+      "min_bid": 0.56,
+      "opened_utc": "2026-12-28T23:41:04+00:00",
+      "partial_exit": false,
+      "payout": 15.9128,
+      "peak_bid": 0.94,
+      "pnl": 6.3194,
+      "price": 0.56,
+      "result": "early_exit_tp_cap_92c",
+      "settled_utc": "2026-12-29T02:11:45+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261228T234104Z_RV3-0040_KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU40.json",
+      "snapshot_sha256": "5caebbfea409b0632aff8b4553e41cbbb39ba8b49c0297d73ce24e2646bc9c2c",
+      "ticker": "KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU40",
+      "tier_pct": 0.01,
+      "title": "Texas Tech wins by over 39.5 points",
+      "trade_id": "RV3-0040",
+      "unrealized_pnl": 6.3866,
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28mvsuttu"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.525,
+        "limit_c": 63.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 4466.16,
+        "opp_top_levels": [
+          [
+            36.0,
+            2000.13
+          ],
+          [
+            35.0,
+            2151.0
+          ],
+          [
+            34.0,
+            315.03
+          ]
+        ],
+        "opp_within2c_qty": 4466.16,
+        "side": "no",
+        "side_top3_qty": 1390.84,
+        "side_top_levels": [
+          [
+            62.0,
+            22.0
+          ],
+          [
+            61.0,
+            1174.84
+          ],
+          [
+            60.0,
+            194.0
+          ]
+        ],
+        "side_within2c_qty": 1390.84
+      },
+      "book_disagreement": 0.0163,
+      "bucket": "college",
+      "clv_books_c": 5.1,
+      "clv_books_fair": 0.681,
+      "clv_kalshi_c": 1.5,
+      "clv_kalshi_mid": 0.645,
+      "clv_mins_to_start": 19.3,
+      "clv_ts_utc": "2026-12-29T01:40:40+00:00",
+      "contracts": 31,
+      "cost": 19.6565,
+      "early_exit": false,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0286,
+      "estimate": 0.6627,
+      "event_ticker": "KXNCAAMBSPREAD-26DEC28IWARIZ",
+      "exit_reason": "settlement",
+      "fee": 0.1265,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-29T02:00:00+00:00",
+      "group_key": "26DEC28IWARIZ",
+      "hrs_to_end": 5.91,
+      "maker": true,
+      "mark_ask": 0.61,
+      "mark_bid": 0.6,
+      "mark_value": 18.6,
+      "min_bid": 0.31,
+      "opened_utc": "2026-12-28T23:41:04+00:00",
+      "payout": 31.0,
+      "peak_bid": 0.64,
+      "pnl": 11.3435,
+      "price": 0.63,
+      "result": "no",
+      "settled_utc": "2026-12-29T08:05:10+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261228T234104Z_RV3-0041_KXNCAAMBSPREAD-26DEC28IWARIZ-ARIZ42.json",
+      "snapshot_sha256": "c6f58d9bda9db8c5dbe8236c9bc24f84a0a1c6431beb779c6e8ede7b083c2215",
+      "ticker": "KXNCAAMBSPREAD-26DEC28IWARIZ-ARIZ42",
+      "tier_pct": 0.02,
+      "title": "Arizona wins by over 41.5 points",
+      "trade_id": "RV3-0041",
+      "unrealized_pnl": -1.0565,
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28iwariz"
+    }
+  ],
+  "underdog_journal": {},
+  "orders": [
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.311,
+        "limit_c": 55.0,
+        "limit_queue_qty": 11777.2,
+        "opp_top3_qty": 156021.97,
+        "opp_top_levels": [
+          [
+            44.0,
+            29202.01
+          ],
+          [
+            43.0,
+            82003.05
+          ],
+          [
+            42.0,
+            44816.91
+          ]
+        ],
+        "opp_within2c_qty": 156021.97,
+        "side": "no",
+        "side_top3_qty": 81937.22,
+        "side_top_levels": [
+          [
+            55.0,
+            11777.2
+          ],
+          [
+            54.0,
+            4736.0
+          ],
+          [
+            53.0,
+            65424.02
+          ]
+        ],
+        "side_within2c_qty": 81937.22
+      },
+      "book_disagreement": 0.0192,
+      "bucket": "college",
+      "contracts": 18,
+      "cost_est": 9.9781,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0243,
+      "estimate": 0.5786,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-24T00:30:00+00:00",
+      "group_key": "26DEC23STANORST",
+      "hrs_to_end": 5.21,
+      "last_volume": 2399.01,
+      "limit_price": 0.55,
+      "order_id": "ORD-RV3-0001",
+      "placed_utc": "2026-12-23T22:17:40+00:00",
+      "queue_ahead": 11777.2,
+      "side": "no",
+      "ticker": "KXNCAAFSPREAD-26DEC23STANORST-STAN2",
+      "tier_pct": 0.01,
+      "title": "Stanford wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23stanorst",
+      "utc": "2026-12-23T22:17:40+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.042,
+        "limit_c": 62.0,
+        "limit_queue_qty": 4580.74,
+        "opp_top3_qty": 6238.97,
+        "opp_top_levels": [
+          [
+            37.0,
+            172.8
+          ],
+          [
+            36.0,
+            443.0
+          ],
+          [
+            35.0,
+            5623.17
+          ]
+        ],
+        "opp_within2c_qty": 6238.97,
+        "side": "yes",
+        "side_top3_qty": 5732.42,
+        "side_top_levels": [
+          [
+            62.0,
+            4580.74
+          ],
+          [
+            61.0,
+            644.68
+          ],
+          [
+            60.0,
+            507.0
+          ]
+        ],
+        "side_within2c_qty": 5732.42
+      },
+      "book_disagreement": 0.0087,
+      "bucket": "college",
+      "contracts": 16,
+      "cost_est": 9.9861,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0168,
+      "estimate": 0.6409,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-24T01:00:00+00:00",
+      "group_key": "26DEC23IDHOASU",
+      "hrs_to_end": 5.71,
+      "last_volume": 1842.88,
+      "limit_price": 0.62,
+      "order_id": "ORD-RV3-0002",
+      "placed_utc": "2026-12-23T22:17:40+00:00",
+      "queue_ahead": 4580.74,
+      "side": "yes",
+      "ticker": "KXNCAAMBSPREAD-26DEC23IDHOASU-ASU18",
+      "tier_pct": 0.01,
+      "title": "Arizona St. wins by over 17.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23idhoasu",
+      "utc": "2026-12-23T22:17:40+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.511,
+        "limit_c": 62.0,
+        "limit_queue_qty": 11.05,
+        "opp_top3_qty": 13848.94,
+        "opp_top_levels": [
+          [
+            37.0,
+            8431.42
+          ],
+          [
+            36.0,
+            1864.02
+          ],
+          [
+            35.0,
+            3553.5
+          ]
+        ],
+        "opp_within2c_qty": 13848.94,
+        "side": "no",
+        "side_top3_qty": 4480.31,
+        "side_top_levels": [
+          [
+            62.0,
+            11.05
+          ],
+          [
+            61.0,
+            2370.01
+          ],
+          [
+            60.0,
+            2099.25
+          ]
+        ],
+        "side_within2c_qty": 4480.31
+      },
+      "book_disagreement": 0.0098,
+      "bucket": "college",
+      "contracts": 32,
+      "cost_est": 19.9722,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0276,
+      "estimate": 0.6517,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-23T23:00:00+00:00",
+      "group_key": "26DEC23ORSTSCU",
+      "hrs_to_end": 3.71,
+      "last_volume": 626.86,
+      "limit_price": 0.62,
+      "order_id": "ORD-RV3-0003",
+      "placed_utc": "2026-12-23T22:17:40+00:00",
+      "queue_ahead": 11.05,
+      "side": "no",
+      "ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2",
+      "tier_pct": 0.02,
+      "title": "Santa Clara wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23orstscu",
+      "utc": "2026-12-23T22:17:40+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.042,
+        "limit_c": 58.0,
+        "limit_queue_qty": 8602.0,
+        "opp_top3_qty": 83561.88,
+        "opp_top_levels": [
+          [
+            41.0,
+            6747.8
+          ],
+          [
+            40.0,
+            63571.15
+          ],
+          [
+            39.0,
+            13242.93
+          ]
+        ],
+        "opp_within2c_qty": 83561.88,
+        "side": "no",
+        "side_top3_qty": 90806.1,
+        "side_top_levels": [
+          [
+            58.0,
+            8602.0
+          ],
+          [
+            57.0,
+            47783.78
+          ],
+          [
+            56.0,
+            34420.32
+          ]
+        ],
+        "side_within2c_qty": 90806.1
+      },
+      "book_disagreement": 0.0141,
+      "bucket": "us_pro",
+      "contracts": 17,
+      "cost_est": 9.9326,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0397,
+      "estimate": 0.624,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-24T01:00:00+00:00",
+      "group_key": "26DEC23OKCNOP",
+      "hrs_to_end": 5.71,
+      "last_volume": 51297.06,
+      "limit_price": 0.58,
+      "order_id": "ORD-RV3-0004",
+      "placed_utc": "2026-12-23T22:17:40+00:00",
+      "queue_ahead": 8602.0,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC23OKCNOP-NOP2",
+      "tier_pct": 0.01,
+      "title": "New Orleans wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23okcnop",
+      "utc": "2026-12-23T22:17:40+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.031,
+        "limit_c": 60.0,
+        "limit_queue_qty": 6082.0,
+        "opp_top3_qty": 12640.58,
+        "opp_top_levels": [
+          [
+            39.0,
+            2836.0
+          ],
+          [
+            38.0,
+            2135.0
+          ],
+          [
+            37.0,
+            7669.58
+          ]
+        ],
+        "opp_within2c_qty": 12640.58,
+        "side": "no",
+        "side_top3_qty": 11880.35,
+        "side_top_levels": [
+          [
+            60.0,
+            6082.0
+          ],
+          [
+            59.0,
+            3799.35
+          ],
+          [
+            58.0,
+            1999.0
+          ]
+        ],
+        "side_within2c_qty": 11880.35
+      },
+      "book_disagreement": 0.0182,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost_est": 9.6672,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0488,
+      "estimate": 0.653,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-24T00:00:00+00:00",
+      "group_key": "26DEC23DETATL",
+      "hrs_to_end": 4.71,
+      "last_volume": 612.38,
+      "limit_price": 0.6,
+      "order_id": "ORD-RV3-0005",
+      "placed_utc": "2026-12-23T22:17:40+00:00",
+      "queue_ahead": 6082.0,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC23DETATL-DET3",
+      "tier_pct": 0.01,
+      "title": "Detroit wins by over 2.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23detatl",
+      "utc": "2026-12-23T22:17:40+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.387,
+        "limit_c": 62.0,
+        "limit_queue_qty": 3069.68,
+        "opp_top3_qty": 27491.6,
+        "opp_top_levels": [
+          [
+            37.0,
+            4343.0
+          ],
+          [
+            36.0,
+            11335.73
+          ],
+          [
+            35.0,
+            11812.87
+          ]
+        ],
+        "opp_within2c_qty": 27491.6,
+        "side": "no",
+        "side_top3_qty": 12164.35,
+        "side_top_levels": [
+          [
+            62.0,
+            3069.68
+          ],
+          [
+            61.0,
+            698.87
+          ],
+          [
+            60.0,
+            8395.8
+          ]
+        ],
+        "side_within2c_qty": 12164.35
+      },
+      "book_disagreement": 0.0116,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost_est": 9.9861,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0459,
+      "estimate": 0.67,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-24T00:00:00+00:00",
+      "group_key": "26DEC23CHAORL",
+      "hrs_to_end": 4.71,
+      "last_volume": 163.32,
+      "limit_price": 0.62,
+      "order_id": "ORD-RV3-0006",
+      "placed_utc": "2026-12-23T22:17:40+00:00",
+      "queue_ahead": 3069.68,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC23CHAORL-CHA2",
+      "tier_pct": 0.01,
+      "title": "Charlotte wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23chaorl",
+      "utc": "2026-12-23T22:17:40+00:00"
+    },
+    {
+      "contracts": 16,
+      "event": "FILL",
+      "limit_price": 0.62,
+      "order_id": "ORD-RV3-0006",
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC23CHAORL-CHA2",
+      "utc": "2026-12-23T22:29:24+00:00"
+    },
+    {
+      "contracts": 32,
+      "event": "FILL",
+      "limit_price": 0.62,
+      "order_id": "ORD-RV3-0003",
+      "side": "no",
+      "ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2",
+      "utc": "2026-12-23T22:48:33+00:00"
+    },
+    {
+      "contracts": 16,
+      "event": "FILL",
+      "limit_price": 0.6,
+      "order_id": "ORD-RV3-0005",
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC23DETATL-DET3",
+      "utc": "2026-12-23T22:52:31+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.585,
+        "limit_c": 53.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1835.63,
+        "opp_top_levels": [
+          [
+            46.0,
+            0.01
+          ],
+          [
+            45.0,
+            574.01
+          ],
+          [
+            44.0,
+            1261.61
+          ]
+        ],
+        "opp_within2c_qty": 1835.63,
+        "side": "yes",
+        "side_top3_qty": 7001.49,
+        "side_top_levels": [
+          [
+            51.0,
+            1915.69
+          ],
+          [
+            50.0,
+            4000.02
+          ],
+          [
+            49.0,
+            1085.78
+          ]
+        ],
+        "side_within2c_qty": 7001.49
+      },
+      "book_disagreement": 0.0359,
+      "bucket": "college",
+      "contracts": 18,
+      "cost_est": 9.6185,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0176,
+      "estimate": 0.552,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-24T00:00:00+00:00",
+      "group_key": "26DEC23SELADAY",
+      "hrs_to_end": 2.96,
+      "last_volume": 30016.51,
+      "limit_price": 0.53,
+      "order_id": "ORD-RV3-0010",
+      "placed_utc": "2026-12-24T00:02:17+00:00",
+      "queue_ahead": 0,
+      "side": "yes",
+      "ticker": "KXNCAAMBSPREAD-26DEC23SELADAY-DAY15",
+      "tier_pct": 0.01,
+      "title": "Dayton wins by over 14.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23seladay",
+      "utc": "2026-12-24T00:02:17+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.189,
+        "limit_c": 62.0,
+        "limit_queue_qty": 11690.6,
+        "opp_top3_qty": 63490.39,
+        "opp_top_levels": [
+          [
+            37.0,
+            9317.39
+          ],
+          [
+            36.0,
+            9422.0
+          ],
+          [
+            35.0,
+            44751.0
+          ]
+        ],
+        "opp_within2c_qty": 63490.39,
+        "side": "no",
+        "side_top3_qty": 93170.08,
+        "side_top_levels": [
+          [
+            62.0,
+            11690.6
+          ],
+          [
+            61.0,
+            36532.48
+          ],
+          [
+            60.0,
+            44947.0
+          ]
+        ],
+        "side_within2c_qty": 93170.08
+      },
+      "book_disagreement": 0.0431,
+      "bucket": "college",
+      "contracts": 16,
+      "cost_est": 9.9861,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0182,
+      "estimate": 0.6423,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-24T02:00:00+00:00",
+      "group_key": "26DEC23LIBUNM",
+      "hrs_to_end": 4.96,
+      "last_volume": 9419.96,
+      "limit_price": 0.62,
+      "order_id": "ORD-RV3-0011",
+      "placed_utc": "2026-12-24T00:02:17+00:00",
+      "queue_ahead": 11690.6,
+      "side": "no",
+      "ticker": "KXNCAAFSPREAD-26DEC23LIBUNM-UNM3",
+      "tier_pct": 0.01,
+      "title": "New Mexico wins by over 2.5 points",
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23libunm",
+      "utc": "2026-12-24T00:02:17+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.172,
+        "limit_c": 55.0,
+        "limit_queue_qty": 22602.26,
+        "opp_top3_qty": 49325.98,
+        "opp_top_levels": [
+          [
+            44.0,
+            2182.0
+          ],
+          [
+            43.0,
+            12140.38
+          ],
+          [
+            42.0,
+            35003.6
+          ]
+        ],
+        "opp_within2c_qty": 49325.98,
+        "side": "no",
+        "side_top3_qty": 69752.44,
+        "side_top_levels": [
+          [
+            55.0,
+            22602.26
+          ],
+          [
+            54.0,
+            24393.35
+          ],
+          [
+            53.0,
+            22756.83
+          ]
+        ],
+        "side_within2c_qty": 69752.44
+      },
+      "book_disagreement": 0.0165,
+      "bucket": "us_pro",
+      "contracts": 18,
+      "cost_est": 9.9781,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0489,
+      "estimate": 0.6032,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-24T02:00:00+00:00",
+      "group_key": "26DEC23INDPHX",
+      "hrs_to_end": 4.96,
+      "last_volume": 1673.4,
+      "limit_price": 0.55,
+      "order_id": "ORD-RV3-0012",
+      "placed_utc": "2026-12-24T00:02:17+00:00",
+      "queue_ahead": 22602.26,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC23INDPHX-IND2",
+      "tier_pct": 0.01,
+      "title": "Indiana wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23indphx",
+      "utc": "2026-12-24T00:02:17+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.153,
+        "limit_c": 61.0,
+        "limit_queue_qty": 3169.6,
+        "opp_top3_qty": 14585.21,
+        "opp_top_levels": [
+          [
+            38.0,
+            3556.0
+          ],
+          [
+            37.0,
+            5359.37
+          ],
+          [
+            36.0,
+            5669.84
+          ]
+        ],
+        "opp_within2c_qty": 14585.21,
+        "side": "no",
+        "side_top3_qty": 10721.22,
+        "side_top_levels": [
+          [
+            61.0,
+            3169.6
+          ],
+          [
+            60.0,
+            5350.82
+          ],
+          [
+            59.0,
+            2200.8
+          ]
+        ],
+        "side_within2c_qty": 10721.22
+      },
+      "book_disagreement": 0.031,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost_est": 9.8267,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0388,
+      "estimate": 0.653,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-24T03:00:00+00:00",
+      "group_key": "26DEC23DENLAL",
+      "hrs_to_end": 5.96,
+      "last_volume": 488.57,
+      "limit_price": 0.61,
+      "order_id": "ORD-RV3-0013",
+      "placed_utc": "2026-12-24T00:02:17+00:00",
+      "queue_ahead": 3169.6,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC23DENLAL-DEN2",
+      "tier_pct": 0.01,
+      "title": "Denver wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23denlal",
+      "utc": "2026-12-24T00:02:17+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0010",
+      "reason": "cancel_before_start",
+      "ticker": "KXNCAAMBSPREAD-26DEC23SELADAY-DAY15",
+      "utc": "2026-12-24T00:05:03+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0001",
+      "reason": "cancel_before_start",
+      "ticker": "KXNCAAFSPREAD-26DEC23STANORST-STAN2",
+      "utc": "2026-12-24T00:31:06+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.091,
+        "limit_c": 54.0,
+        "limit_queue_qty": 21361.98,
+        "opp_top3_qty": 72751.4,
+        "opp_top_levels": [
+          [
+            45.0,
+            10852.28
+          ],
+          [
+            44.0,
+            20023.0
+          ],
+          [
+            43.0,
+            41876.12
+          ]
+        ],
+        "opp_within2c_qty": 72751.4,
+        "side": "no",
+        "side_top3_qty": 87387.78,
+        "side_top_levels": [
+          [
+            54.0,
+            21361.98
+          ],
+          [
+            53.0,
+            42681.1
+          ],
+          [
+            52.0,
+            23344.7
+          ]
+        ],
+        "side_within2c_qty": 87387.78
+      },
+      "book_disagreement": 0.0113,
+      "bucket": "college",
+      "contracts": 37,
+      "cost_est": 20.141,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0302,
+      "estimate": 0.5746,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-24T00:30:00+00:00",
+      "group_key": "26DEC23STANORST",
+      "hrs_to_end": 2.98,
+      "last_volume": 34022.68,
+      "limit_price": 0.54,
+      "order_id": "ORD-RV3-0014",
+      "placed_utc": "2026-12-24T00:31:10+00:00",
+      "queue_ahead": 21361.98,
+      "side": "no",
+      "ticker": "KXNCAAFSPREAD-26DEC23STANORST-STAN2",
+      "tier_pct": 0.02,
+      "title": "Stanford wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23stanorst",
+      "utc": "2026-12-24T00:31:10+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0014",
+      "reason": "cancel_before_start",
+      "ticker": "KXNCAAFSPREAD-26DEC23STANORST-STAN2",
+      "utc": "2026-12-24T00:38:00+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.051,
+        "limit_c": 54.0,
+        "limit_queue_qty": 20156.02,
+        "opp_top3_qty": 97762.61,
+        "opp_top_levels": [
+          [
+            44.0,
+            35550.61
+          ],
+          [
+            43.0,
+            51575.0
+          ],
+          [
+            42.0,
+            10637.0
+          ]
+        ],
+        "opp_within2c_qty": 97762.61,
+        "side": "no",
+        "side_top3_qty": 88196.29,
+        "side_top_levels": [
+          [
+            54.0,
+            20156.02
+          ],
+          [
+            53.0,
+            54147.83
+          ],
+          [
+            52.0,
+            13892.44
+          ]
+        ],
+        "side_within2c_qty": 88196.29
+      },
+      "book_disagreement": 0.0113,
+      "bucket": "college",
+      "contracts": 36,
+      "cost_est": 19.5966,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.032,
+      "estimate": 0.5763,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-24T00:30:00+00:00",
+      "group_key": "26DEC23STANORST",
+      "hrs_to_end": 2.86,
+      "last_volume": 34271.69,
+      "limit_price": 0.54,
+      "order_id": "ORD-RV3-0015",
+      "placed_utc": "2026-12-24T00:38:06+00:00",
+      "queue_ahead": 20156.02,
+      "side": "no",
+      "ticker": "KXNCAAFSPREAD-26DEC23STANORST-STAN2",
+      "tier_pct": 0.02,
+      "title": "Stanford wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23stanorst",
+      "utc": "2026-12-24T00:38:06+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0015",
+      "reason": "cancel_before_start",
+      "ticker": "KXNCAAFSPREAD-26DEC23STANORST-STAN2",
+      "utc": "2026-12-24T00:53:13+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0002",
+      "reason": "cancel_before_start",
+      "ticker": "KXNCAAMBSPREAD-26DEC23IDHOASU-ASU18",
+      "utc": "2026-12-24T01:08:51+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0004",
+      "reason": "cancel_before_start",
+      "ticker": "KXNBASPREAD-26DEC23OKCNOP-NOP2",
+      "utc": "2026-12-24T01:08:51+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.027,
+        "limit_c": 58.0,
+        "limit_queue_qty": 11409.78,
+        "opp_top3_qty": 83904.06,
+        "opp_top_levels": [
+          [
+            41.0,
+            3645.0
+          ],
+          [
+            40.0,
+            33768.96
+          ],
+          [
+            39.0,
+            46490.1
+          ]
+        ],
+        "opp_within2c_qty": 83904.06,
+        "side": "no",
+        "side_top3_qty": 79443.64,
+        "side_top_levels": [
+          [
+            58.0,
+            11409.78
+          ],
+          [
+            57.0,
+            42617.85
+          ],
+          [
+            56.0,
+            25416.01
+          ]
+        ],
+        "side_within2c_qty": 79443.64
+      },
+      "book_disagreement": 0.0111,
+      "bucket": "us_pro",
+      "contracts": 17,
+      "cost_est": 9.9326,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0397,
+      "estimate": 0.624,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-24T01:00:00+00:00",
+      "group_key": "26DEC23OKCNOP",
+      "hrs_to_end": 2.85,
+      "last_volume": 53539.88,
+      "limit_price": 0.58,
+      "order_id": "ORD-RV3-0016",
+      "placed_utc": "2026-12-24T01:08:54+00:00",
+      "queue_ahead": 11409.78,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC23OKCNOP-NOP2",
+      "tier_pct": 0.01,
+      "title": "New Orleans wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23okcnop",
+      "utc": "2026-12-24T01:08:54+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0016",
+      "reason": "cancel_before_start",
+      "ticker": "KXNBASPREAD-26DEC23OKCNOP-NOP2",
+      "utc": "2026-12-24T01:24:39+00:00"
+    },
+    {
+      "contracts": 16,
+      "event": "FILL",
+      "limit_price": 0.62,
+      "order_id": "ORD-RV3-0011",
+      "side": "no",
+      "ticker": "KXNCAAFSPREAD-26DEC23LIBUNM-UNM3",
+      "utc": "2026-12-24T01:33:52+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0012",
+      "reason": "cancel_before_start",
+      "ticker": "KXNBASPREAD-26DEC23INDPHX-IND2",
+      "utc": "2026-12-24T02:12:03+00:00"
+    },
+    {
+      "contracts": 16,
+      "event": "FILL",
+      "limit_price": 0.61,
+      "order_id": "ORD-RV3-0013",
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC23DENLAL-DEN2",
+      "utc": "2026-12-24T02:12:03+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.344,
+        "limit_c": 55.0,
+        "limit_queue_qty": 3704.1,
+        "opp_top3_qty": 193073.91,
+        "opp_top_levels": [
+          [
+            44.0,
+            20703.74
+          ],
+          [
+            43.0,
+            62074.61
+          ],
+          [
+            42.0,
+            110295.56
+          ]
+        ],
+        "opp_within2c_qty": 193073.91,
+        "side": "no",
+        "side_top3_qty": 94221.04,
+        "side_top_levels": [
+          [
+            55.0,
+            3704.1
+          ],
+          [
+            54.0,
+            27285.62
+          ],
+          [
+            53.0,
+            63231.32
+          ]
+        ],
+        "side_within2c_qty": 94221.04
+      },
+      "book_disagreement": 0.0516,
+      "bucket": "college",
+      "contracts": 35,
+      "cost_est": 19.4019,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0332,
+      "estimate": 0.5875,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-24T19:30:00+00:00",
+      "group_key": "26DEC24WYOTULN",
+      "hrs_to_end": 5.55,
+      "last_volume": 33393.78,
+      "limit_price": 0.55,
+      "order_id": "ORD-RV3-0019",
+      "placed_utc": "2026-12-24T16:56:57+00:00",
+      "queue_ahead": 3704.1,
+      "side": "no",
+      "ticker": "KXNCAAFSPREAD-26DEC24WYOTULN-TULN3",
+      "tier_pct": 0.02,
+      "title": "Tulane wins by over 2.5 points",
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec24wyotuln",
+      "utc": "2026-12-24T16:56:57+00:00"
+    },
+    {
+      "contracts": 35,
+      "event": "FILL",
+      "limit_price": 0.55,
+      "order_id": "ORD-RV3-0019",
+      "side": "no",
+      "ticker": "KXNCAAFSPREAD-26DEC24WYOTULN-TULN3",
+      "utc": "2026-12-24T18:01:00+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.098,
+        "limit_c": 55.0,
+        "limit_queue_qty": 20161.61,
+        "opp_top3_qty": 121158.07,
+        "opp_top_levels": [
+          [
+            44.0,
+            17104.0
+          ],
+          [
+            43.0,
+            78144.94
+          ],
+          [
+            42.0,
+            25909.13
+          ]
+        ],
+        "opp_within2c_qty": 121158.07,
+        "side": "no",
+        "side_top3_qty": 147381.41,
+        "side_top_levels": [
+          [
+            55.0,
+            20161.61
+          ],
+          [
+            54.0,
+            84900.45
+          ],
+          [
+            53.0,
+            42319.35
+          ]
+        ],
+        "side_within2c_qty": 147381.41
+      },
+      "book_disagreement": 0.0133,
+      "bucket": "us_pro",
+      "contracts": 17,
+      "cost_est": 9.4238,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0376,
+      "estimate": 0.5919,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-25T22:00:00+00:00",
+      "group_key": "26DEC25PHILAL",
+      "hrs_to_end": 4.13,
+      "last_volume": 55781.18,
+      "limit_price": 0.55,
+      "order_id": "ORD-RV3-0021",
+      "placed_utc": "2026-12-25T20:52:21+00:00",
+      "queue_ahead": 20161.61,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC25PHILAL-PHI2",
+      "tier_pct": 0.01,
+      "title": "Philadelphia wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec25philal",
+      "utc": "2026-12-25T20:52:21+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0021",
+      "reason": "cancel_before_start",
+      "ticker": "KXNBASPREAD-26DEC25PHILAL-PHI2",
+      "utc": "2026-12-25T23:09:28+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.173,
+        "limit_c": 55.0,
+        "limit_queue_qty": 5455.18,
+        "opp_top3_qty": 84011.98,
+        "opp_top_levels": [
+          [
+            44.0,
+            3709.02
+          ],
+          [
+            43.0,
+            31009.01
+          ],
+          [
+            42.0,
+            49293.95
+          ]
+        ],
+        "opp_within2c_qty": 84011.98,
+        "side": "no",
+        "side_top3_qty": 59176.19,
+        "side_top_levels": [
+          [
+            55.0,
+            5455.18
+          ],
+          [
+            54.0,
+            6437.01
+          ],
+          [
+            53.0,
+            47284.0
+          ]
+        ],
+        "side_within2c_qty": 59176.19
+      },
+      "book_disagreement": 0.0117,
+      "bucket": "college",
+      "contracts": 35,
+      "cost_est": 19.4019,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0361,
+      "estimate": 0.5904,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-26T19:00:00+00:00",
+      "group_key": "26DEC26JMUPITT",
+      "hrs_to_end": 3.51,
+      "last_volume": 21287.42,
+      "limit_price": 0.55,
+      "order_id": "ORD-RV3-0022",
+      "placed_utc": "2026-12-26T18:29:29+00:00",
+      "queue_ahead": 5455.18,
+      "side": "no",
+      "ticker": "KXNCAAFSPREAD-26DEC26JMUPITT-JMU14",
+      "tier_pct": 0.02,
+      "title": "James Madison wins by over 13.5 points",
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec26jmupitt",
+      "utc": "2026-12-26T18:29:29+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.352,
+        "limit_c": 58.0,
+        "limit_queue_qty": 31634.09,
+        "opp_top3_qty": 46103.26,
+        "opp_top_levels": [
+          [
+            41.0,
+            65.0
+          ],
+          [
+            40.0,
+            18495.08
+          ],
+          [
+            39.0,
+            27543.18
+          ]
+        ],
+        "opp_within2c_qty": 46103.26,
+        "side": "no",
+        "side_top3_qty": 96237.83,
+        "side_top_levels": [
+          [
+            58.0,
+            31634.09
+          ],
+          [
+            57.0,
+            19781.2
+          ],
+          [
+            56.0,
+            44822.54
+          ]
+        ],
+        "side_within2c_qty": 96237.83
+      },
+      "book_disagreement": 0.0198,
+      "bucket": "college",
+      "contracts": 17,
+      "cost_est": 9.9326,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0233,
+      "estimate": 0.6076,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-26T20:30:00+00:00",
+      "group_key": "26DEC26ILLUNC",
+      "hrs_to_end": 5.01,
+      "last_volume": 636.48,
+      "limit_price": 0.58,
+      "order_id": "ORD-RV3-0023",
+      "placed_utc": "2026-12-26T18:29:29+00:00",
+      "queue_ahead": 31634.09,
+      "side": "no",
+      "ticker": "KXNCAAFSPREAD-26DEC26ILLUNC-UNC12",
+      "tier_pct": 0.01,
+      "title": "North Carolina wins by over 11.5 points",
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec26illunc",
+      "utc": "2026-12-26T18:29:29+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0022",
+      "reason": "cancel_before_start",
+      "ticker": "KXNCAAFSPREAD-26DEC26JMUPITT-JMU14",
+      "utc": "2026-12-26T19:40:08+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0023",
+      "reason": "cancel_before_start",
+      "ticker": "KXNCAAFSPREAD-26DEC26ILLUNC-UNC12",
+      "utc": "2026-12-26T21:11:32+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.025,
+        "limit_c": 59.0,
+        "limit_queue_qty": 199.66,
+        "opp_top3_qty": 35732.21,
+        "opp_top_levels": [
+          [
+            40.0,
+            44.0
+          ],
+          [
+            39.0,
+            32820.87
+          ],
+          [
+            38.0,
+            2867.34
+          ]
+        ],
+        "opp_within2c_qty": 35732.21,
+        "side": "no",
+        "side_top3_qty": 37576.63,
+        "side_top_levels": [
+          [
+            59.0,
+            199.66
+          ],
+          [
+            58.0,
+            34670.97
+          ],
+          [
+            57.0,
+            2706.0
+          ]
+        ],
+        "side_within2c_qty": 37576.63
+      },
+      "book_disagreement": 0.0262,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost_est": 9.5078,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0342,
+      "estimate": 0.6284,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-27T01:00:00+00:00",
+      "group_key": "26DEC26PHXDAL",
+      "hrs_to_end": 5.77,
+      "last_volume": 751.7,
+      "limit_price": 0.59,
+      "order_id": "ORD-RV3-0024",
+      "placed_utc": "2026-12-26T22:13:46+00:00",
+      "queue_ahead": 199.66,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC26PHXDAL-PHX2",
+      "tier_pct": 0.01,
+      "title": "Phoenix wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26phxdal",
+      "utc": "2026-12-26T22:13:46+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.24,
+        "limit_c": 63.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 39537.35,
+        "opp_top_levels": [
+          [
+            36.0,
+            3776.0
+          ],
+          [
+            35.0,
+            16503.02
+          ],
+          [
+            34.0,
+            19258.33
+          ]
+        ],
+        "opp_within2c_qty": 39537.35,
+        "side": "no",
+        "side_top3_qty": 24223.99,
+        "side_top_levels": [
+          [
+            62.0,
+            7111.22
+          ],
+          [
+            61.0,
+            10356.92
+          ],
+          [
+            60.0,
+            6755.85
+          ]
+        ],
+        "side_within2c_qty": 24223.99
+      },
+      "book_disagreement": 0.0148,
+      "bucket": "us_pro",
+      "contracts": 15,
+      "cost_est": 9.5112,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0338,
+      "estimate": 0.6679,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-26T23:00:00+00:00",
+      "group_key": "26DEC26NOPBKN",
+      "hrs_to_end": 3.77,
+      "last_volume": 311.21,
+      "limit_price": 0.63,
+      "order_id": "ORD-RV3-0025",
+      "placed_utc": "2026-12-26T22:13:46+00:00",
+      "queue_ahead": 0,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC26NOPBKN-NOP4",
+      "tier_pct": 0.01,
+      "title": "New Orleans wins by over 3.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26nopbkn",
+      "utc": "2026-12-26T22:13:46+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.563,
+        "limit_c": 61.0,
+        "limit_queue_qty": 5262.78,
+        "opp_top3_qty": 5667.5,
+        "opp_top_levels": [
+          [
+            38.0,
+            3.0
+          ],
+          [
+            37.0,
+            654.0
+          ],
+          [
+            36.0,
+            5010.5
+          ]
+        ],
+        "opp_within2c_qty": 5667.5,
+        "side": "no",
+        "side_top3_qty": 20293.58,
+        "side_top_levels": [
+          [
+            61.0,
+            5262.78
+          ],
+          [
+            60.0,
+            8179.8
+          ],
+          [
+            59.0,
+            6851.0
+          ]
+        ],
+        "side_within2c_qty": 20293.58
+      },
+      "book_disagreement": 0.0169,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost_est": 9.8267,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0484,
+      "estimate": 0.6626,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-27T00:00:00+00:00",
+      "group_key": "26DEC26TORORL",
+      "hrs_to_end": 4.77,
+      "last_volume": 103.01,
+      "limit_price": 0.61,
+      "order_id": "ORD-RV3-0026",
+      "placed_utc": "2026-12-26T22:13:46+00:00",
+      "queue_ahead": 5262.78,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC26TORORL-TOR2",
+      "tier_pct": 0.01,
+      "title": "Toronto wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26tororl",
+      "utc": "2026-12-26T22:13:46+00:00"
+    },
+    {
+      "contracts": 15,
+      "event": "FILL",
+      "limit_price": 0.63,
+      "order_id": "ORD-RV3-0025",
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC26NOPBKN-NOP4",
+      "utc": "2026-12-26T22:20:29+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0024",
+      "reason": "cancel_before_start",
+      "ticker": "KXNBASPREAD-26DEC26PHXDAL-PHX2",
+      "utc": "2026-12-27T01:43:46+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0026",
+      "reason": "cancel_before_start",
+      "ticker": "KXNBASPREAD-26DEC26TORORL-TOR2",
+      "utc": "2026-12-27T01:43:46+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.51,
+        "limit_c": 60.0,
+        "limit_queue_qty": 69380.19,
+        "opp_top3_qty": 111002.73,
+        "opp_top_levels": [
+          [
+            39.0,
+            1220.0
+          ],
+          [
+            38.0,
+            47153.52
+          ],
+          [
+            37.0,
+            62629.21
+          ]
+        ],
+        "opp_within2c_qty": 111002.73,
+        "side": "no",
+        "side_top3_qty": 342282.81,
+        "side_top_levels": [
+          [
+            60.0,
+            69380.19
+          ],
+          [
+            59.0,
+            120272.43
+          ],
+          [
+            58.0,
+            152630.19
+          ]
+        ],
+        "side_within2c_qty": 342282.81
+      },
+      "book_disagreement": 0.0235,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost_est": 9.6672,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0462,
+      "estimate": 0.6504,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-27T18:00:00+00:00",
+      "group_key": "26DEC27NENYJ",
+      "hrs_to_end": 5.07,
+      "last_volume": 32434.97,
+      "limit_price": 0.6,
+      "order_id": "ORD-RV3-0028",
+      "placed_utc": "2026-12-27T15:55:31+00:00",
+      "queue_ahead": 69380.19,
+      "side": "no",
+      "ticker": "KXNFLSPREAD-26DEC27NENYJ-NE3",
+      "tier_pct": 0.01,
+      "title": "New England wins by over 2.5 points?",
+      "url": "https://kalshi.com/markets/kxnflspread/kxnflspread-26dec27nenyj",
+      "utc": "2026-12-27T15:55:31+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0028",
+      "reason": "cancel_before_start",
+      "ticker": "KXNFLSPREAD-26DEC27NENYJ-NE3",
+      "utc": "2026-12-27T19:23:35+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.263,
+        "limit_c": 55.0,
+        "limit_queue_qty": 1306.78,
+        "opp_top3_qty": 65436.3,
+        "opp_top_levels": [
+          [
+            44.0,
+            28079.0
+          ],
+          [
+            43.0,
+            18080.22
+          ],
+          [
+            42.0,
+            19277.08
+          ]
+        ],
+        "opp_within2c_qty": 65436.3,
+        "side": "no",
+        "side_top3_qty": 38212.73,
+        "side_top_levels": [
+          [
+            55.0,
+            1306.78
+          ],
+          [
+            54.0,
+            15673.8
+          ],
+          [
+            53.0,
+            21232.15
+          ]
+        ],
+        "side_within2c_qty": 38212.73
+      },
+      "book_disagreement": 0.0079,
+      "bucket": "us_pro",
+      "contracts": 18,
+      "cost_est": 9.9781,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0286,
+      "estimate": 0.5829,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-28T00:00:00+00:00",
+      "group_key": "26DEC27ATLSAS",
+      "hrs_to_end": 3.95,
+      "last_volume": 6709.92,
+      "limit_price": 0.55,
+      "order_id": "ORD-RV3-0029",
+      "placed_utc": "2026-12-27T23:03:14+00:00",
+      "queue_ahead": 1306.78,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC27ATLSAS-SAS7",
+      "tier_pct": 0.01,
+      "title": "San Antonio wins by over 6.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec27atlsas",
+      "utc": "2026-12-27T23:03:14+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.048,
+        "limit_c": 55.0,
+        "limit_queue_qty": 20597.01,
+        "opp_top3_qty": 29122.73,
+        "opp_top_levels": [
+          [
+            44.0,
+            301.0
+          ],
+          [
+            43.0,
+            18473.44
+          ],
+          [
+            42.0,
+            10348.29
+          ]
+        ],
+        "opp_within2c_qty": 29122.73,
+        "side": "no",
+        "side_top3_qty": 26459.69,
+        "side_top_levels": [
+          [
+            55.0,
+            20597.01
+          ],
+          [
+            54.0,
+            5499.68
+          ],
+          [
+            53.0,
+            363.0
+          ]
+        ],
+        "side_within2c_qty": 26459.69
+      },
+      "book_disagreement": 0.0185,
+      "bucket": "us_pro",
+      "contracts": 18,
+      "cost_est": 9.9781,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.063,
+      "estimate": 0.6173,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-28T02:00:00+00:00",
+      "group_key": "26DEC27MEMLAL",
+      "hrs_to_end": 5.95,
+      "last_volume": 1362.47,
+      "limit_price": 0.55,
+      "order_id": "ORD-RV3-0030",
+      "placed_utc": "2026-12-27T23:03:14+00:00",
+      "queue_ahead": 20597.01,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC27MEMLAL-MEM2",
+      "tier_pct": 0.01,
+      "title": "Memphis wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec27memlal",
+      "utc": "2026-12-27T23:03:14+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.124,
+        "limit_c": 58.0,
+        "limit_queue_qty": 21284.0,
+        "opp_top3_qty": 56753.12,
+        "opp_top_levels": [
+          [
+            41.0,
+            2023.06
+          ],
+          [
+            40.0,
+            28434.02
+          ],
+          [
+            39.0,
+            26296.04
+          ]
+        ],
+        "opp_within2c_qty": 56753.12,
+        "side": "no",
+        "side_top3_qty": 72769.37,
+        "side_top_levels": [
+          [
+            58.0,
+            21284.0
+          ],
+          [
+            57.0,
+            41503.78
+          ],
+          [
+            56.0,
+            9981.59
+          ]
+        ],
+        "side_within2c_qty": 72769.37
+      },
+      "book_disagreement": 0.0141,
+      "bucket": "us_pro",
+      "contracts": 17,
+      "cost_est": 9.9326,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0419,
+      "estimate": 0.6262,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-28T00:00:00+00:00",
+      "group_key": "26DEC27PORDET",
+      "hrs_to_end": 3.95,
+      "last_volume": 778.63,
+      "limit_price": 0.58,
+      "order_id": "ORD-RV3-0031",
+      "placed_utc": "2026-12-27T23:03:14+00:00",
+      "queue_ahead": 21284.0,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC27PORDET-POR3",
+      "tier_pct": 0.01,
+      "title": "Portland wins by over 2.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec27pordet",
+      "utc": "2026-12-27T23:03:14+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.063,
+        "limit_c": 60.0,
+        "limit_queue_qty": 15683.03,
+        "opp_top3_qty": 86448.03,
+        "opp_top_levels": [
+          [
+            39.0,
+            2056.0
+          ],
+          [
+            38.0,
+            58491.03
+          ],
+          [
+            37.0,
+            25901.0
+          ]
+        ],
+        "opp_within2c_qty": 86448.03,
+        "side": "no",
+        "side_top3_qty": 97975.15,
+        "side_top_levels": [
+          [
+            60.0,
+            15683.03
+          ],
+          [
+            59.0,
+            19610.12
+          ],
+          [
+            58.0,
+            62682.0
+          ]
+        ],
+        "side_within2c_qty": 97975.15
+      },
+      "book_disagreement": 0.0213,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost_est": 9.6672,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0509,
+      "estimate": 0.6551,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-27T23:00:00+00:00",
+      "group_key": "26DEC27UTASAC",
+      "hrs_to_end": 2.95,
+      "last_volume": 602.51,
+      "limit_price": 0.6,
+      "order_id": "ORD-RV3-0032",
+      "placed_utc": "2026-12-27T23:03:14+00:00",
+      "queue_ahead": 15683.03,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC27UTASAC-SAC2",
+      "tier_pct": 0.01,
+      "title": "Sacramento wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec27utasac",
+      "utc": "2026-12-27T23:03:14+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.086,
+        "limit_c": 59.0,
+        "limit_queue_qty": 3.0,
+        "opp_top3_qty": 28539.86,
+        "opp_top_levels": [
+          [
+            40.0,
+            828.29
+          ],
+          [
+            39.0,
+            14964.7
+          ],
+          [
+            38.0,
+            12746.87
+          ]
+        ],
+        "opp_within2c_qty": 28539.86,
+        "side": "no",
+        "side_top3_qty": 33927.22,
+        "side_top_levels": [
+          [
+            59.0,
+            3.0
+          ],
+          [
+            58.0,
+            11780.03
+          ],
+          [
+            57.0,
+            22144.19
+          ]
+        ],
+        "side_within2c_qty": 33927.22
+      },
+      "book_disagreement": 0.0064,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost_est": 9.5078,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0501,
+      "estimate": 0.6443,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-28T01:30:00+00:00",
+      "group_key": "26DEC27MINGSW",
+      "hrs_to_end": 5.45,
+      "last_volume": 188.13,
+      "limit_price": 0.59,
+      "order_id": "ORD-RV3-0033",
+      "placed_utc": "2026-12-27T23:03:14+00:00",
+      "queue_ahead": 3.0,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC27MINGSW-GSW4",
+      "tier_pct": 0.01,
+      "title": "Golden State wins by over 3.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec27mingsw",
+      "utc": "2026-12-27T23:03:14+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0032",
+      "reason": "cancel_before_start",
+      "ticker": "KXNBASPREAD-26DEC27UTASAC-SAC2",
+      "utc": "2026-12-27T23:05:53+00:00"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.056,
+        "limit_c": 60.0,
+        "limit_queue_qty": 15683.03,
+        "opp_top3_qty": 87041.16,
+        "opp_top_levels": [
+          [
+            39.0,
+            2056.0
+          ],
+          [
+            38.0,
+            58079.0
+          ],
+          [
+            37.0,
+            26906.16
+          ]
+        ],
+        "opp_within2c_qty": 87041.16,
+        "side": "no",
+        "side_top3_qty": 97332.18,
+        "side_top_levels": [
+          [
+            60.0,
+            15683.03
+          ],
+          [
+            59.0,
+            20110.15
+          ],
+          [
+            58.0,
+            61539.0
+          ]
+        ],
+        "side_within2c_qty": 97332.18
+      },
+      "book_disagreement": 0.0213,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost_est": 9.6672,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0509,
+      "estimate": 0.6551,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-27T23:00:00+00:00",
+      "group_key": "26DEC27UTASAC",
+      "hrs_to_end": 2.9,
+      "last_volume": 602.51,
+      "limit_price": 0.6,
+      "order_id": "ORD-RV3-0034",
+      "placed_utc": "2026-12-27T23:05:54+00:00",
+      "queue_ahead": 15683.03,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC27UTASAC-SAC2",
+      "tier_pct": 0.01,
+      "title": "Sacramento wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec27utasac",
+      "utc": "2026-12-27T23:05:54+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0029",
+      "reason": "market_not_open",
+      "ticker": "KXNBASPREAD-26DEC27ATLSAS-SAS7",
+      "utc": "2026-12-28T02:49:00+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0030",
+      "reason": "cancel_before_start",
+      "ticker": "KXNBASPREAD-26DEC27MEMLAL-MEM2",
+      "utc": "2026-12-28T02:49:00+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0031",
+      "reason": "market_not_open",
+      "ticker": "KXNBASPREAD-26DEC27PORDET-POR3",
+      "utc": "2026-12-28T02:49:00+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0033",
+      "reason": "cancel_before_start",
+      "ticker": "KXNBASPREAD-26DEC27MINGSW-GSW4",
+      "utc": "2026-12-28T02:49:00+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0034",
+      "reason": "market_not_open",
+      "ticker": "KXNBASPREAD-26DEC27UTASAC-SAC2",
+      "utc": "2026-12-28T02:49:00+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.115,
+        "limit_c": 55.0,
+        "limit_queue_qty": 5540.0,
+        "opp_top3_qty": 24316.7,
+        "opp_top_levels": [
+          [
+            44.0,
+            3698.19
+          ],
+          [
+            43.0,
+            17310.59
+          ],
+          [
+            42.0,
+            3307.92
+          ]
+        ],
+        "opp_within2c_qty": 24316.7,
+        "side": "yes",
+        "side_top3_qty": 19315.75,
+        "side_top_levels": [
+          [
+            55.0,
+            5540.0
+          ],
+          [
+            54.0,
+            11423.95
+          ],
+          [
+            53.0,
+            2351.8
+          ]
+        ],
+        "side_within2c_qty": 19315.75
+      },
+      "book_disagreement": 0.021,
+      "bucket": "college",
+      "contracts": 18,
+      "cost_est": 9.9781,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0167,
+      "estimate": 0.571,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-29T00:00:00+00:00",
+      "group_key": "26DEC28WEBBUK",
+      "hrs_to_end": 5.93,
+      "last_volume": 1215.76,
+      "limit_price": 0.55,
+      "order_id": "ORD-RV3-0035",
+      "placed_utc": "2026-12-28T21:04:22+00:00",
+      "queue_ahead": 5540.0,
+      "side": "yes",
+      "ticker": "KXNCAAMBSPREAD-26DEC28WEBBUK-UK29",
+      "tier_pct": 0.01,
+      "title": "Kentucky wins by over 28.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28webbuk",
+      "utc": "2026-12-28T21:04:22+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.392,
+        "limit_c": 63.0,
+        "limit_queue_qty": 1296.0,
+        "opp_top3_qty": 2662.49,
+        "opp_top_levels": [
+          [
+            36.0,
+            12.0
+          ],
+          [
+            35.0,
+            132.45
+          ],
+          [
+            34.0,
+            2518.04
+          ]
+        ],
+        "opp_within2c_qty": 2662.49,
+        "side": "yes",
+        "side_top3_qty": 6095.59,
+        "side_top_levels": [
+          [
+            63.0,
+            1296.0
+          ],
+          [
+            62.0,
+            2289.59
+          ],
+          [
+            61.0,
+            2510.0
+          ]
+        ],
+        "side_within2c_qty": 6095.59
+      },
+      "book_disagreement": 0.0228,
+      "bucket": "college",
+      "contracts": 15,
+      "cost_est": 9.5112,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0164,
+      "estimate": 0.6505,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-29T00:30:00+00:00",
+      "group_key": "26DEC28MVSUTTU",
+      "hrs_to_end": 5.63,
+      "last_volume": 244.01,
+      "limit_price": 0.63,
+      "order_id": "ORD-RV3-0036",
+      "placed_utc": "2026-12-28T21:52:02+00:00",
+      "queue_ahead": 1296.0,
+      "side": "yes",
+      "ticker": "KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU34",
+      "tier_pct": 0.01,
+      "title": "Texas Tech wins by over 33.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28mvsuttu",
+      "utc": "2026-12-28T21:52:02+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.119,
+        "limit_c": 59.0,
+        "limit_queue_qty": 8930.45,
+        "opp_top3_qty": 19178.89,
+        "opp_top_levels": [
+          [
+            40.0,
+            335.0
+          ],
+          [
+            39.0,
+            17678.76
+          ],
+          [
+            38.0,
+            1165.13
+          ]
+        ],
+        "opp_within2c_qty": 19178.89,
+        "side": "yes",
+        "side_top3_qty": 24383.83,
+        "side_top_levels": [
+          [
+            59.0,
+            8930.45
+          ],
+          [
+            58.0,
+            2521.38
+          ],
+          [
+            57.0,
+            12932.0
+          ]
+        ],
+        "side_within2c_qty": 24383.83
+      },
+      "book_disagreement": 0.0196,
+      "bucket": "college",
+      "contracts": 16,
+      "cost_est": 9.5078,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.015,
+      "estimate": 0.6092,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-29T01:00:00+00:00",
+      "group_key": "26DEC28WSULSU",
+      "hrs_to_end": 5.97,
+      "last_volume": 15411.61,
+      "limit_price": 0.59,
+      "order_id": "ORD-RV3-0037",
+      "placed_utc": "2026-12-28T22:02:03+00:00",
+      "queue_ahead": 8930.45,
+      "side": "yes",
+      "ticker": "KXNCAAMBSPREAD-26DEC28WSULSU-LSU17",
+      "tier_pct": 0.01,
+      "title": "LSU wins by over 16.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28wsulsu",
+      "utc": "2026-12-28T22:02:03+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0036",
+      "reason": "edge_negative",
+      "ticker": "KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU34",
+      "utc": "2026-12-28T23:05:24+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.562,
+        "limit_c": 56.0,
+        "limit_queue_qty": 45.0,
+        "opp_top3_qty": 19362.0,
+        "opp_top_levels": [
+          [
+            43.0,
+            15193.21
+          ],
+          [
+            42.0,
+            2502.22
+          ],
+          [
+            41.0,
+            1666.57
+          ]
+        ],
+        "opp_within2c_qty": 19362.0,
+        "side": "no",
+        "side_top3_qty": 5426.67,
+        "side_top_levels": [
+          [
+            56.0,
+            45.0
+          ],
+          [
+            55.0,
+            5144.35
+          ],
+          [
+            54.0,
+            237.32
+          ]
+        ],
+        "side_within2c_qty": 5426.67
+      },
+      "book_disagreement": 0.0443,
+      "bucket": "college",
+      "contracts": 17,
+      "cost_est": 9.5934,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0192,
+      "estimate": 0.5835,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-29T00:30:00+00:00",
+      "group_key": "26DEC28MVSUTTU",
+      "hrs_to_end": 4.41,
+      "last_volume": 616.07,
+      "limit_price": 0.56,
+      "order_id": "ORD-RV3-0038",
+      "placed_utc": "2026-12-28T23:05:25+00:00",
+      "queue_ahead": 45.0,
+      "side": "no",
+      "ticker": "KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU40",
+      "tier_pct": 0.01,
+      "title": "Texas Tech wins by over 39.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28mvsuttu",
+      "utc": "2026-12-28T23:05:25+00:00"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.525,
+        "limit_c": 63.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 4466.16,
+        "opp_top_levels": [
+          [
+            36.0,
+            2000.13
+          ],
+          [
+            35.0,
+            2151.0
+          ],
+          [
+            34.0,
+            315.03
+          ]
+        ],
+        "opp_within2c_qty": 4466.16,
+        "side": "no",
+        "side_top3_qty": 1390.84,
+        "side_top_levels": [
+          [
+            62.0,
+            22.0
+          ],
+          [
+            61.0,
+            1174.84
+          ],
+          [
+            60.0,
+            194.0
+          ]
+        ],
+        "side_within2c_qty": 1390.84
+      },
+      "book_disagreement": 0.0163,
+      "bucket": "college",
+      "contracts": 31,
+      "cost_est": 19.6565,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0286,
+      "estimate": 0.6627,
+      "event": "PLACE",
+      "game_start_utc": "2026-12-29T02:00:00+00:00",
+      "group_key": "26DEC28IWARIZ",
+      "hrs_to_end": 5.91,
+      "last_volume": 582.92,
+      "limit_price": 0.63,
+      "order_id": "ORD-RV3-0039",
+      "placed_utc": "2026-12-28T23:05:25+00:00",
+      "queue_ahead": 0,
+      "side": "no",
+      "ticker": "KXNCAAMBSPREAD-26DEC28IWARIZ-ARIZ42",
+      "tier_pct": 0.02,
+      "title": "Arizona wins by over 41.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28iwariz",
+      "utc": "2026-12-28T23:05:25+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0035",
+      "reason": "edge_negative",
+      "ticker": "KXNCAAMBSPREAD-26DEC28WEBBUK-UK29",
+      "utc": "2026-12-28T23:41:01+00:00"
+    },
+    {
+      "contracts": 17,
+      "event": "FILL",
+      "limit_price": 0.56,
+      "order_id": "ORD-RV3-0038",
+      "side": "no",
+      "ticker": "KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU40",
+      "utc": "2026-12-28T23:41:01+00:00"
+    },
+    {
+      "contracts": 31,
+      "event": "FILL",
+      "limit_price": 0.63,
+      "order_id": "ORD-RV3-0039",
+      "side": "no",
+      "ticker": "KXNCAAMBSPREAD-26DEC28IWARIZ-ARIZ42",
+      "utc": "2026-12-28T23:41:01+00:00"
+    },
+    {
+      "event": "CANCEL",
+      "order_id": "ORD-RV3-0037",
+      "reason": "cancel_before_start",
+      "ticker": "KXNCAAMBSPREAD-26DEC28WSULSU-LSU17",
+      "utc": "2026-12-29T01:40:42+00:00"
+    }
+  ]
+}

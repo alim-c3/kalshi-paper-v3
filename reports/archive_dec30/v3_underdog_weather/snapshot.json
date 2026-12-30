@@ -1,0 +1,884 @@
+{
+  "key": "v3_underdog_weather",
+  "name": "Underdog Weather (brackets <=15c, <=20c if disagreement >=8c · 0.5-1%)",
+  "status": "archived",
+  "start_bankroll": 1000.0,
+  "equity": 1017.35,
+  "mtm_pnl": 17.35,
+  "mtm_roi_pct": 1.74,
+  "peak_equity": 1085.14,
+  "drawdown_pct": 6.25,
+  "cash": 1017.35,
+  "open_cost": 0.0,
+  "positions_cost": 0.0,
+  "positions_mark_value": 0.0,
+  "realized": 17.35,
+  "wins": 3,
+  "losses": 7,
+  "win_rate_pct": 30.0,
+  "settled": 10,
+  "open_count": 0,
+  "resting_count": 0,
+  "last_cycle_et": "Dec 30 06:45:26 AM ET",
+  "cycle_duration_s": 25.12,
+  "run_gap_s": 285.5,
+  "last_cycle_status": "ok",
+  "started_et": "Dec 23 5:08 PM ET",
+  "open_positions": [],
+  "resting_orders": [],
+  "pending_orders": [],
+  "recent_settled": [
+    {
+      "clv_books_c": null,
+      "clv_kalshi_c": 8.5,
+      "clv_ts_utc": "2026-12-28T23:05:47+00:00",
+      "contracts": 91,
+      "cost_or_payout": 0.0,
+      "eastern": "2026-12-29T11:16:35-05:00",
+      "entry_cost": 10.166,
+      "entry_price": 0.11,
+      "fee": 0.0,
+      "group_key": "KXHIGHTPHX|2026-12-28",
+      "min_bid": 0.09,
+      "peak_bid": 0.18,
+      "pnl": -10.166,
+      "price": 0.0,
+      "result": "no",
+      "settlement_value_dollars": "0.0000",
+      "side": "yes",
+      "snapshot_file": "proof/settlements/20261229T161635Z_KXHIGHTPHX-26DEC28-B72.5.json",
+      "snapshot_sha256": "d6ec0d74adf481e3d928304a08ce058d8e91c9822aa085f581fb4d5574218c2d",
+      "ticker": "KXHIGHTPHX-26DEC28-B72.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 72-73° on Dec 28, 2026?",
+      "trade_id": "UW3-0032",
+      "type": "SETTLE",
+      "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-26dec28",
+      "utc": "2026-12-29T16:16:35+00:00",
+      "entry_utc": "2026-12-28T21:40:21+00:00",
+      "entry_eastern": "2026-12-28T16:40:21-05:00",
+      "entry_et": "Dec 28 4:40 PM ET",
+      "partial_exit_price": null,
+      "partial_exit_contracts": 0,
+      "hold_to_settlement_pnl": -10.166,
+      "hold_settle_per_contract": 0.0,
+      "orig_contracts": 91
+    },
+    {
+      "clv_books_c": null,
+      "clv_kalshi_c": -5.0,
+      "clv_ts_utc": "2026-12-27T23:03:59+00:00",
+      "contracts": 171,
+      "cost_or_payout": 0.0,
+      "eastern": "2026-12-28T10:29:44-05:00",
+      "entry_cost": 10.4288,
+      "entry_price": 0.06,
+      "fee": 0.0,
+      "group_key": "KXHIGHTPHX|2026-12-27",
+      "min_bid": 0.05,
+      "peak_bid": 0.05,
+      "pnl": -10.4288,
+      "price": 0.0,
+      "result": "no",
+      "settlement_value_dollars": "0.0000",
+      "side": "yes",
+      "snapshot_file": "proof/settlements/20261228T152944Z_KXHIGHTPHX-26DEC27-B67.5.json",
+      "snapshot_sha256": "53e6abb76cf6f7fbe307a8f1084b5810d11a6a3ce56dc97f8cd2985c33120599",
+      "ticker": "KXHIGHTPHX-26DEC27-B67.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 67-68° on Dec 27, 2026?",
+      "trade_id": "UW3-0029",
+      "type": "SETTLE",
+      "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-26dec27",
+      "utc": "2026-12-28T15:29:44+00:00",
+      "entry_utc": "2026-12-27T19:36:05+00:00",
+      "entry_eastern": "2026-12-27T14:36:05-05:00",
+      "entry_et": "Dec 27 2:36 PM ET",
+      "partial_exit_price": null,
+      "partial_exit_contracts": 0,
+      "hold_to_settlement_pnl": -10.4288,
+      "hold_settle_per_contract": 0.0,
+      "orig_contracts": 171
+    },
+    {
+      "clv_books_c": null,
+      "clv_kalshi_c": -12.0,
+      "clv_ts_utc": "2026-12-27T23:03:59+00:00",
+      "contracts": 40,
+      "cost_or_payout": 0.0,
+      "eastern": "2026-12-28T08:48:22-05:00",
+      "entry_cost": 5.2792,
+      "entry_price": 0.13,
+      "fee": 0.0,
+      "group_key": "KXHIGHTMIN|2026-12-27",
+      "min_bid": 0.12,
+      "peak_bid": 0.12,
+      "pnl": -5.2792,
+      "price": 0.0,
+      "result": "no",
+      "settlement_value_dollars": "0.0000",
+      "side": "yes",
+      "snapshot_file": "proof/settlements/20261228T134822Z_KXHIGHTMIN-26DEC27-B33.5.json",
+      "snapshot_sha256": "67c8bf30d08860c8ad78412fb87d18c84c47192b97a76d7b43cb35ed69c750dd",
+      "ticker": "KXHIGHTMIN-26DEC27-B33.5",
+      "tier_pct": 0.005,
+      "title": "Will the maximum temperature be 33-34° on Dec 27, 2026?",
+      "trade_id": "UW3-0024",
+      "type": "SETTLE",
+      "url": "https://kalshi.com/markets/kxhightmin/kxhightmin-26dec27",
+      "utc": "2026-12-28T13:48:22+00:00",
+      "entry_utc": "2026-12-27T17:32:05+00:00",
+      "entry_eastern": "2026-12-27T12:32:05-05:00",
+      "entry_et": "Dec 27 12:32 PM ET",
+      "partial_exit_price": null,
+      "partial_exit_contracts": 0,
+      "hold_to_settlement_pnl": -5.2792,
+      "hold_settle_per_contract": 0.0,
+      "orig_contracts": 40
+    },
+    {
+      "clv_books_c": null,
+      "clv_kalshi_c": -8.0,
+      "clv_ts_utc": "2026-12-27T19:23:43+00:00",
+      "contracts": 115,
+      "cost_or_payout": 0.0,
+      "eastern": "2026-12-28T08:48:22-05:00",
+      "entry_cost": 10.5149,
+      "entry_price": 0.09,
+      "fee": 0.0,
+      "group_key": "KXHIGHPHIL|2026-12-27",
+      "min_bid": 0.08,
+      "peak_bid": 0.08,
+      "pnl": -10.5149,
+      "price": 0.0,
+      "result": "no",
+      "settlement_value_dollars": "0.0000",
+      "side": "yes",
+      "snapshot_file": "proof/settlements/20261228T134822Z_KXHIGHPHIL-26DEC27-T46.json",
+      "snapshot_sha256": "eebbbe2c572cb12a74b32bb74d6c25b3520eba968169415490a63a19456d5ba4",
+      "ticker": "KXHIGHPHIL-26DEC27-T46",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be <46° on Dec 27, 2026?",
+      "trade_id": "UW3-0023",
+      "type": "SETTLE",
+      "url": "https://kalshi.com/markets/kxhighphil/kxhighphil-26dec27",
+      "utc": "2026-12-28T13:48:22+00:00",
+      "entry_utc": "2026-12-27T17:32:05+00:00",
+      "entry_eastern": "2026-12-27T12:32:05-05:00",
+      "entry_et": "Dec 27 12:32 PM ET",
+      "partial_exit_price": null,
+      "partial_exit_contracts": 0,
+      "hold_to_settlement_pnl": -10.5149,
+      "hold_settle_per_contract": 0.0,
+      "orig_contracts": 115
+    },
+    {
+      "clv_books_c": null,
+      "clv_kalshi_c": -4.0,
+      "clv_ts_utc": "2026-12-27T23:03:59+00:00",
+      "contracts": 102,
+      "cost_or_payout": 0.0,
+      "eastern": "2026-12-28T08:48:22-05:00",
+      "entry_cost": 5.1848,
+      "entry_price": 0.05,
+      "fee": 0.0,
+      "group_key": "KXHIGHAUS|2026-12-27",
+      "min_bid": 0.04,
+      "peak_bid": 0.04,
+      "pnl": -5.1848,
+      "price": 0.0,
+      "result": "no",
+      "settlement_value_dollars": "0.0000",
+      "side": "yes",
+      "snapshot_file": "proof/settlements/20261228T134822Z_KXHIGHAUS-26DEC27-B65.5.json",
+      "snapshot_sha256": "ac7d351620cb42dbe143ae2534f6f1ec8c8a06756f3dc112c06bbe8f2976db6d",
+      "ticker": "KXHIGHAUS-26DEC27-B65.5",
+      "tier_pct": 0.005,
+      "title": "Will the maximum temperature be 65-66° on Dec 27, 2026?",
+      "trade_id": "UW3-0030",
+      "type": "SETTLE",
+      "url": "https://kalshi.com/markets/kxhighaus/kxhighaus-26dec27",
+      "utc": "2026-12-28T13:48:22+00:00",
+      "entry_utc": "2026-12-27T19:36:05+00:00",
+      "entry_eastern": "2026-12-27T14:36:05-05:00",
+      "entry_et": "Dec 27 2:36 PM ET",
+      "partial_exit_price": null,
+      "partial_exit_contracts": 0,
+      "hold_to_settlement_pnl": -5.1848,
+      "hold_settle_per_contract": 0.0,
+      "orig_contracts": 102
+    },
+    {
+      "clv_books_c": null,
+      "clv_kalshi_c": 20.0,
+      "clv_ts_utc": "2026-12-24T18:32:55+00:00",
+      "contracts": 44,
+      "cost_or_payout": 0.0,
+      "eastern": "2026-12-25T09:08:04-05:00",
+      "entry_cost": 5.3613,
+      "entry_price": 0.12,
+      "fee": 0.0,
+      "group_key": "KXHIGHTBOS|2026-12-24",
+      "min_bid": 0.05,
+      "peak_bid": 0.35,
+      "pnl": -5.3613,
+      "price": 0.0,
+      "result": "no",
+      "settlement_value_dollars": "0.0000",
+      "side": "yes",
+      "snapshot_file": "proof/settlements/20261225T140804Z_KXHIGHTBOS-26DEC24-B60.5.json",
+      "snapshot_sha256": "62fec44638c743ab1337408ae166f91b6b409784fe90a75ce698d1efb3c26ade",
+      "ticker": "KXHIGHTBOS-26DEC24-B60.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 60-61° on Dec 24, 2026?",
+      "trade_id": "UW3-0009",
+      "type": "SETTLE",
+      "url": "https://kalshi.com/markets/kxhightbos/kxhightbos-26dec24",
+      "utc": "2026-12-25T14:08:04+00:00",
+      "entry_utc": "2026-12-24T17:29:13+00:00",
+      "entry_eastern": "2026-12-24T12:29:13-05:00",
+      "entry_et": "Dec 24 12:29 PM ET",
+      "partial_exit_price": 0.31,
+      "partial_exit_contracts": 43,
+      "hold_to_settlement_pnl": -10.6008,
+      "hold_settle_per_contract": 0.0,
+      "orig_contracts": 87
+    },
+    {
+      "clv_books_c": null,
+      "clv_kalshi_c": -0.5,
+      "clv_ts_utc": "2026-12-24T21:18:36+00:00",
+      "contracts": 133,
+      "cost_or_payout": 0.0,
+      "eastern": "2026-12-25T09:08:04-05:00",
+      "entry_cost": 10.8114,
+      "entry_price": 0.08,
+      "fee": 0.0,
+      "group_key": "KXHIGHDEN|2026-12-24",
+      "min_bid": 0.01,
+      "peak_bid": 0.07,
+      "pnl": -10.8114,
+      "price": 0.0,
+      "result": "no",
+      "settlement_value_dollars": "0.0000",
+      "side": "yes",
+      "snapshot_file": "proof/settlements/20261225T140804Z_KXHIGHDEN-26DEC24-B46.5.json",
+      "snapshot_sha256": "6277ed2004006f49855895700eec073660eee3fa774f503d79d7fc4d1bf822d1",
+      "ticker": "KXHIGHDEN-26DEC24-B46.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 46-47° on Dec 24, 2026?",
+      "trade_id": "UW3-0011",
+      "type": "SETTLE",
+      "url": "https://kalshi.com/markets/kxhighden/kxhighden-26dec24",
+      "utc": "2026-12-25T14:08:04+00:00",
+      "entry_utc": "2026-12-24T20:18:03+00:00",
+      "entry_eastern": "2026-12-24T15:18:03-05:00",
+      "entry_et": "Dec 24 3:18 PM ET",
+      "partial_exit_price": null,
+      "partial_exit_contracts": 0,
+      "hold_to_settlement_pnl": -10.8114,
+      "hold_settle_per_contract": 0.0,
+      "orig_contracts": 133
+    },
+    {
+      "clv_books_c": null,
+      "clv_kalshi_c": 20.0,
+      "clv_ts_utc": "2026-12-24T18:32:55+00:00",
+      "contracts": 43,
+      "cost_or_payout": 12.6861,
+      "eastern": "2026-12-24T13:32:55-05:00",
+      "entry_cost": 5.2395,
+      "entry_price": 0.12,
+      "exit_reason": "partial_exit_2_5x",
+      "fee": 0.6439,
+      "group_key": "KXHIGHTBOS|2026-12-24",
+      "min_bid": 0.21,
+      "partial_exit": true,
+      "peak_bid": 0.35,
+      "pnl": 7.4466,
+      "price": 0.31,
+      "side": "yes",
+      "snapshot_file": "proof/exits/20261224T183255Z_UW3-0009_partial_exit_2_5x.json",
+      "snapshot_sha256": "c5db806b4c07b200b3064fb840a72ac997bd0da314f96c7277aa7d71cb73aa99",
+      "ticker": "KXHIGHTBOS-26DEC24-B60.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 60-61° on Dec 24, 2026?",
+      "trade_id": "UW3-0009",
+      "type": "SELL",
+      "url": "https://kalshi.com/markets/kxhightbos/kxhightbos-26dec24",
+      "utc": "2026-12-24T18:32:55+00:00",
+      "entry_utc": "2026-12-24T17:29:13+00:00",
+      "entry_eastern": "2026-12-24T12:29:13-05:00",
+      "entry_et": "Dec 24 12:29 PM ET",
+      "partial_exit_price": 0.31,
+      "partial_exit_contracts": 43,
+      "hold_to_settlement_pnl": -10.6008,
+      "hold_settle_per_contract": 0.0,
+      "orig_contracts": 87
+    },
+    {
+      "clv_books_c": null,
+      "clv_kalshi_c": -0.5,
+      "clv_ts_utc": "2026-12-23T22:48:41+00:00",
+      "contracts": 41,
+      "cost_or_payout": 41.0,
+      "eastern": "2026-12-24T11:09:02-05:00",
+      "entry_cost": 4.9958,
+      "entry_price": 0.12,
+      "fee": 0.0,
+      "group_key": "KXHIGHTSEA|2026-12-23",
+      "min_bid": 0.09,
+      "peak_bid": 0.99,
+      "pnl": 36.0042,
+      "price": 1.0,
+      "result": "yes",
+      "settlement_value_dollars": "1.0000",
+      "side": "yes",
+      "snapshot_file": "proof/settlements/20261224T160902Z_KXHIGHTSEA-26DEC23-B46.5.json",
+      "snapshot_sha256": "18a68ebe87fc91a1393bf892fa4fbe37723d03ab892d058872978bcec9c20ea4",
+      "ticker": "KXHIGHTSEA-26DEC23-B46.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 46-47° on Dec 23, 2026?",
+      "trade_id": "UW3-0003",
+      "type": "SETTLE",
+      "url": "https://kalshi.com/markets/kxhightsea/kxhightsea-26dec23",
+      "utc": "2026-12-24T16:09:02+00:00",
+      "entry_utc": "2026-12-23T22:17:48+00:00",
+      "entry_eastern": "2026-12-23T17:17:48-05:00",
+      "entry_et": "Dec 23 5:17 PM ET",
+      "partial_exit_price": 0.9,
+      "partial_exit_contracts": 41,
+      "hold_to_settlement_pnl": -0.1516,
+      "hold_settle_per_contract": 0.12,
+      "orig_contracts": 82
+    },
+    {
+      "clv_books_c": null,
+      "clv_kalshi_c": -0.5,
+      "clv_ts_utc": "2026-12-23T22:48:41+00:00",
+      "contracts": 41,
+      "cost_or_payout": 36.6417,
+      "eastern": "2026-12-23T19:02:57-05:00",
+      "entry_cost": 4.9958,
+      "entry_price": 0.12,
+      "exit_reason": "partial_exit_2_5x",
+      "fee": 0.2583,
+      "group_key": "KXHIGHTSEA|2026-12-23",
+      "min_bid": 0.09,
+      "partial_exit": true,
+      "peak_bid": 0.99,
+      "pnl": 31.6459,
+      "price": 0.9,
+      "side": "yes",
+      "snapshot_file": "proof/exits/20261224T000257Z_UW3-0003_partial_exit_2_5x.json",
+      "snapshot_sha256": "5ac2e158989b277b567ce69fcc3102f3734a869f41ca3488d055d063c59dfdbc",
+      "ticker": "KXHIGHTSEA-26DEC23-B46.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 46-47° on Dec 23, 2026?",
+      "trade_id": "UW3-0003",
+      "type": "SELL",
+      "url": "https://kalshi.com/markets/kxhightsea/kxhightsea-26dec23",
+      "utc": "2026-12-24T00:02:57+00:00",
+      "entry_utc": "2026-12-23T22:17:48+00:00",
+      "entry_eastern": "2026-12-23T17:17:48-05:00",
+      "entry_et": "Dec 23 5:17 PM ET",
+      "partial_exit_price": 0.9,
+      "partial_exit_contracts": 41,
+      "hold_to_settlement_pnl": -0.1516,
+      "hold_settle_per_contract": 0.12,
+      "orig_contracts": 82
+    }
+  ],
+  "underdog_journal": [
+    {
+      "trade_id": "UW3-0003",
+      "ticker": "KXHIGHTSEA-26DEC23-B46.5",
+      "side": "yes",
+      "entry_price": 0.12,
+      "peak_bid": 0.99,
+      "partial_exit_price": 0.9,
+      "partial_exit_contracts": 41,
+      "orig_contracts": 82,
+      "orig_cost": 9.9916,
+      "hold_to_settlement_pnl": -0.1516,
+      "hold_settle_per_contract": 0.12,
+      "model_disagreement_c": null,
+      "opened_utc": "2026-12-23T22:17:48+00:00",
+      "done": true
+    },
+    {
+      "trade_id": "UW3-0009",
+      "ticker": "KXHIGHTBOS-26DEC24-B60.5",
+      "side": "yes",
+      "entry_price": 0.12,
+      "peak_bid": 0.35,
+      "partial_exit_price": 0.31,
+      "partial_exit_contracts": 43,
+      "orig_contracts": 87,
+      "orig_cost": 10.6008,
+      "hold_to_settlement_pnl": -10.6008,
+      "hold_settle_per_contract": 0.0,
+      "model_disagreement_c": null,
+      "opened_utc": "2026-12-24T17:29:13+00:00",
+      "done": true
+    },
+    {
+      "trade_id": "UW3-0011",
+      "ticker": "KXHIGHDEN-26DEC24-B46.5",
+      "side": "yes",
+      "entry_price": 0.08,
+      "peak_bid": 0.07,
+      "partial_exit_price": null,
+      "partial_exit_contracts": 0,
+      "orig_contracts": 133,
+      "orig_cost": 10.8114,
+      "hold_to_settlement_pnl": -10.8114,
+      "hold_settle_per_contract": 0.0,
+      "model_disagreement_c": null,
+      "opened_utc": "2026-12-24T20:18:03+00:00",
+      "done": true
+    },
+    {
+      "trade_id": "UW3-0023",
+      "ticker": "KXHIGHPHIL-26DEC27-T46",
+      "side": "yes",
+      "entry_price": 0.09,
+      "peak_bid": 0.08,
+      "partial_exit_price": null,
+      "partial_exit_contracts": 0,
+      "orig_contracts": 115,
+      "orig_cost": 10.5149,
+      "hold_to_settlement_pnl": -10.5149,
+      "hold_settle_per_contract": 0.0,
+      "model_disagreement_c": null,
+      "opened_utc": "2026-12-27T17:32:05+00:00",
+      "done": true
+    },
+    {
+      "trade_id": "UW3-0024",
+      "ticker": "KXHIGHTMIN-26DEC27-B33.5",
+      "side": "yes",
+      "entry_price": 0.13,
+      "peak_bid": 0.12,
+      "partial_exit_price": null,
+      "partial_exit_contracts": 0,
+      "orig_contracts": 40,
+      "orig_cost": 5.2792,
+      "hold_to_settlement_pnl": -5.2792,
+      "hold_settle_per_contract": 0.0,
+      "model_disagreement_c": null,
+      "opened_utc": "2026-12-27T17:32:05+00:00",
+      "done": true
+    },
+    {
+      "trade_id": "UW3-0029",
+      "ticker": "KXHIGHTPHX-26DEC27-B67.5",
+      "side": "yes",
+      "entry_price": 0.06,
+      "peak_bid": 0.05,
+      "partial_exit_price": null,
+      "partial_exit_contracts": 0,
+      "orig_contracts": 171,
+      "orig_cost": 10.4288,
+      "hold_to_settlement_pnl": -10.4288,
+      "hold_settle_per_contract": 0.0,
+      "model_disagreement_c": null,
+      "opened_utc": "2026-12-27T19:36:05+00:00",
+      "done": true
+    },
+    {
+      "trade_id": "UW3-0030",
+      "ticker": "KXHIGHAUS-26DEC27-B65.5",
+      "side": "yes",
+      "entry_price": 0.05,
+      "peak_bid": 0.04,
+      "partial_exit_price": null,
+      "partial_exit_contracts": 0,
+      "orig_contracts": 102,
+      "orig_cost": 5.1848,
+      "hold_to_settlement_pnl": -5.1848,
+      "hold_settle_per_contract": 0.0,
+      "model_disagreement_c": null,
+      "opened_utc": "2026-12-27T19:36:05+00:00",
+      "done": true
+    },
+    {
+      "trade_id": "UW3-0032",
+      "ticker": "KXHIGHTPHX-26DEC28-B72.5",
+      "side": "yes",
+      "entry_price": 0.11,
+      "peak_bid": 0.18,
+      "partial_exit_price": null,
+      "partial_exit_contracts": 0,
+      "orig_contracts": 91,
+      "orig_cost": 10.166,
+      "hold_to_settlement_pnl": -10.166,
+      "hold_settle_per_contract": 0.0,
+      "model_disagreement_c": null,
+      "opened_utc": "2026-12-28T21:40:21+00:00",
+      "done": true
+    }
+  ],
+  "equity_curve": [
+    {
+      "t": "Dec 23 5:08 PM ET",
+      "v": 1000.0
+    },
+    {
+      "t": "Dec 23 5:25 PM ET",
+      "v": 999.03
+    },
+    {
+      "t": "Dec 23 5:30 PM ET",
+      "v": 999.03
+    },
+    {
+      "t": "Dec 23 5:52 PM ET",
+      "v": 997.39
+    },
+    {
+      "t": "Dec 23 7:02 PM ET",
+      "v": 1063.55
+    },
+    {
+      "t": "Dec 23 7:31 PM ET",
+      "v": 1066.01
+    },
+    {
+      "t": "Dec 23 7:53 PM ET",
+      "v": 1066.01
+    },
+    {
+      "t": "Dec 23 8:24 PM ET",
+      "v": 1066.42
+    },
+    {
+      "t": "Dec 23 8:34 PM ET",
+      "v": 1066.42
+    },
+    {
+      "t": "Dec 23 9:12 PM ET",
+      "v": 1066.42
+    },
+    {
+      "t": "Dec 24 1:47 AM ET",
+      "v": 1066.83
+    },
+    {
+      "t": "Dec 24 5:29 AM ET",
+      "v": 1026.65
+    },
+    {
+      "t": "Dec 24 8:11 AM ET",
+      "v": 1026.65
+    },
+    {
+      "t": "Dec 24 8:39 AM ET",
+      "v": 1026.65
+    },
+    {
+      "t": "Dec 24 8:53 AM ET",
+      "v": 1026.65
+    },
+    {
+      "t": "Dec 24 9:02 AM ET",
+      "v": 1026.65
+    },
+    {
+      "t": "Dec 24 11:09 AM ET",
+      "v": 1067.65
+    },
+    {
+      "t": "Dec 24 11:57 AM ET",
+      "v": 1067.65
+    },
+    {
+      "t": "Dec 24 1:01 PM ET",
+      "v": 1082.28
+    },
+    {
+      "t": "Dec 24 2:16 PM ET",
+      "v": 1083.38
+    },
+    {
+      "t": "Dec 24 3:14 PM ET",
+      "v": 1085.14
+    },
+    {
+      "t": "Dec 24 3:47 PM ET",
+      "v": 1078.32
+    },
+    {
+      "t": "Dec 24 5:23 PM ET",
+      "v": 1063.78
+    },
+    {
+      "t": "Dec 24 6:51 PM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 24 7:02 PM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 24 8:28 PM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 25 3:00 AM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 25 5:50 AM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 25 9:08 AM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 25 9:57 AM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 25 2:25 PM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 25 6:10 PM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 25 7:46 PM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 26 7:17 AM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 26 8:49 AM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 26 1:30 PM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 26 4:11 PM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 26 5:20 PM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 26 8:44 PM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 27 2:50 AM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 27 9:53 AM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 27 12:29 PM ET",
+      "v": 1058.92
+    },
+    {
+      "t": "Dec 27 2:23 PM ET",
+      "v": 1043.13
+    },
+    {
+      "t": "Dec 27 6:03 PM ET",
+      "v": 1027.52
+    },
+    {
+      "t": "Dec 27 9:49 PM ET",
+      "v": 1027.52
+    },
+    {
+      "t": "Dec 28 12:06 AM ET",
+      "v": 1027.52
+    },
+    {
+      "t": "Dec 28 5:06 AM ET",
+      "v": 1027.52
+    },
+    {
+      "t": "Dec 28 8:48 AM ET",
+      "v": 1027.52
+    },
+    {
+      "t": "Dec 28 4:04 PM ET",
+      "v": 1027.52
+    },
+    {
+      "t": "Dec 28 4:52 PM ET",
+      "v": 1027.36
+    },
+    {
+      "t": "Dec 28 5:02 PM ET",
+      "v": 1033.73
+    },
+    {
+      "t": "Dec 28 6:41 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 28 9:02 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 28 9:11 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 3:05 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 5:25 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 6:41 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 11:16 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 6:01 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 7:41 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 9:29 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 9:44 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 9:54 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 10:01 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 10:11 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 10:21 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 10:26 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 10:37 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 10:44 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 29 10:49 PM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 2:21 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 3:16 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 3:34 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 3:40 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 3:50 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 4:00 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 5:22 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 5:24 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 5:28 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 5:33 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 5:36 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 5:45 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 5:55 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 6:05 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 6:15 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 6:25 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 6:35 AM ET",
+      "v": 1017.35
+    },
+    {
+      "t": "Dec 30 6:45 AM ET",
+      "v": 1017.35
+    }
+  ],
+  "openCost": 0.0,
+  "openCount": 0,
+  "pendingCount": 0,
+  "lastCycle": "Dec 30 06:45:26 AM ET",
+  "archived": true,
+  "can_take_new_bets": false,
+  "last_trade_utc": "2026-12-29T16:16:35+00:00",
+  "archived_utc": "2026-12-30T11:47:19+00:00"
+}

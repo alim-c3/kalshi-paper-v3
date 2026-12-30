@@ -1,6 +1,6 @@
 """Stateless combined --once runner for the V3 + V4 paper portfolios (GitHub Actions + local).
 
-Runs v3_revised, v3_favorites, v3_underdog_weather, computer_one, computer_two, favorites_big_bets and the V5 batch concurrently.
+Runs favorites_big_bets and the V5 batch. V3/V4 accounts run only if not archived in paper/portfolio_archive.json.
 v3_weather was KILLED and ARCHIVED on Dec 30, 2026 (reports/v3_weather_archive_dec30) and is no longer run.
 writes atomic state + SHA-256 proofs, and builds live_snapshot_v3.json.
 """
@@ -30,16 +30,20 @@ from paper.v5_spreads_hold import V5SpreadsHoldDesk  # noqa: E402
 from paper.v5_weather import V5WeatherLockedDesk, V5WeatherNoDesk  # noqa: E402
 from paper.v5_common import DEFAULT_UNTIL_V5  # noqa: E402
 import publish_snapshot_v3  # noqa: E402
+from paper import portfolio_archive  # noqa: E402
 
 log = logging.getLogger("paper.v3_runner")
 
-PORTFOLIOS = [
+ALL_PORTFOLIOS = [
     ("v3_revised", V3RevisedDesk),
     ("v3_favorites", V3FavoritesDesk),
     ("v3_underdog_weather", V3UnderdogWeatherDesk),
     ("computer_one", ComputerOneDesk),
     ("computer_two", ComputerTwoDesk),
 ]
+
+ARCHIVED_PORTFOLIOS = [(n, c) for n, c in ALL_PORTFOLIOS if n in portfolio_archive.config()["archived"]]
+PORTFOLIOS = [(n, c) for n, c in ALL_PORTFOLIOS if n not in portfolio_archive.config()["archived"]]
 
 # New Dec 30 batch: own deadline (DEFAULT_UNTIL_V5), independent of the --until passed for V3/V4.
 V5_PORTFOLIOS = [
@@ -81,8 +85,15 @@ def main() -> int:
     t0 = time.time()
     # Existing V3/V4 accounts first (same 6-wide concurrency as before), then the V5 batch,
     # so the new accounts never add Kalshi rate-limit pressure to computer_one's scan.
+    cfg = portfolio_archive.config()
+    # Safety fallback: if an archived account unexpectedly still holds exposure,
+    # keep settling it without placing new bets.
+    retained = [(n, c) for n, c in ARCHIVED_PORTFOLIOS if portfolio_archive.has_exposure(n)]
+    selected = [(n, c, datetime.fromisoformat(cfg["reopened"][n]["until"])
+                 if n in cfg.get("reopened", {}) else until) for n, c in PORTFOLIOS]
+    selected += [(n, c, until) for n, c in retained]
     with ThreadPoolExecutor(max_workers=6) as ex:
-        results = [f.result() for f in [ex.submit(run_one, name, cls, until) for name, cls in PORTFOLIOS]]
+        results = [f.result() for f in [ex.submit(run_one, name, cls, deadline) for name, cls, deadline in selected]]
     v5_until = datetime.fromisoformat(DEFAULT_UNTIL_V5)
     with ThreadPoolExecutor(max_workers=3) as ex:
         results += [f.result() for f in [ex.submit(run_one, name, cls, v5_until) for name, cls in V5_PORTFOLIOS]]

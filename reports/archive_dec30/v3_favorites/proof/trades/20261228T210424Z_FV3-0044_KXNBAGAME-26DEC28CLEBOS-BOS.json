@@ -1,0 +1,169 @@
+{
+  "contracts": 13,
+  "cost": 10.0503,
+  "extra": {
+    "order": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.709,
+        "limit_c": 77.0,
+        "limit_queue_qty": 12457.82,
+        "opp_top3_qty": 111250.47,
+        "opp_top_levels": [
+          [
+            22.0,
+            40742.42
+          ],
+          [
+            21.0,
+            39094.26
+          ],
+          [
+            20.0,
+            31413.79
+          ]
+        ],
+        "opp_within2c_qty": 111250.47,
+        "side": "yes",
+        "side_top3_qty": 18931.42,
+        "side_top_levels": [
+          [
+            77.0,
+            12457.82
+          ],
+          [
+            76.0,
+            3279.34
+          ],
+          [
+            75.0,
+            3194.26
+          ]
+        ],
+        "side_within2c_qty": 18931.42
+      },
+      "book_disagreement": 0.0292,
+      "contracts": 13,
+      "cost_est": 10.0503,
+      "entry_edge": 0.0146,
+      "estimate": 0.7877,
+      "game_start_utc": "2026-12-29T01:00:00.000Z",
+      "group_key": "26DEC28CLEBOS",
+      "last_volume": 133446.39,
+      "limit_price": 0.77,
+      "order_id": "ORD-FV3-0040",
+      "placed_utc": "2026-12-28T13:48:06+00:00",
+      "queue_ahead": 0.0,
+      "side": "yes",
+      "ticker": "KXNBAGAME-26DEC28CLEBOS-BOS",
+      "tier_pct": 0.01,
+      "title": "Boston wins",
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec28clebos"
+    }
+  },
+  "fee": 0.0403,
+  "fetched_utc": "2026-12-28T21:04:24+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-31T01:00:00Z",
+    "created_time": "2026-12-23T19:31:29.634792Z",
+    "custom_strike": {
+      "basketball_team": "6dd427f5-fa02-40ef-aa90-cfa73e0c539e"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNBAGAME-26DEC28CLEBOS",
+    "exchange_index": 3,
+    "expected_expiration_time": "2026-12-29T04:00:00Z",
+    "expiration_value": "",
+    "last_price_dollars": "0.7800",
+    "latest_expiration_time": "2026-12-31T01:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.2300",
+    "no_bid_dollars": "0.2200",
+    "no_sub_title": "Boston",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-29T04:00:00Z",
+    "open_interest_fp": "114764.07",
+    "open_time": "2026-12-23T19:35:52.321899Z",
+    "previous_price_dollars": "0.8200",
+    "previous_yes_ask_dollars": "0.8300",
+    "previous_yes_bid_dollars": "0.8200",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Boston wins the Cleveland vs Boston Pro Basketball game originally scheduled for Dec 28, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the Cleveland vs Boston game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "status": "active",
+    "strike_type": "structured",
+    "ticker": "KXNBAGAME-26DEC28CLEBOS-BOS",
+    "title": "Boston wins",
+    "updated_time": "2026-12-23T19:35:52.803Z",
+    "volume_24h_fp": "107821.76",
+    "volume_fp": "133446.39",
+    "yes_ask_dollars": "0.7800",
+    "yes_ask_size_fp": "180457.96",
+    "yes_bid_dollars": "0.7700",
+    "yes_bid_size_fp": "20492.67",
+    "yes_sub_title": "Boston"
+  },
+  "meta": {
+    "book_count": 5,
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.709,
+      "limit_c": 77.0,
+      "limit_queue_qty": 12457.82,
+      "opp_top3_qty": 111250.47,
+      "opp_top_levels": [
+        [
+          22.0,
+          40742.42
+        ],
+        [
+          21.0,
+          39094.26
+        ],
+        [
+          20.0,
+          31413.79
+        ]
+      ],
+      "opp_within2c_qty": 111250.47,
+      "side": "yes",
+      "side_top3_qty": 18931.42,
+      "side_top_levels": [
+        [
+          77.0,
+          12457.82
+        ],
+        [
+          76.0,
+          3279.34
+        ],
+        [
+          75.0,
+          3194.26
+        ]
+      ],
+      "side_within2c_qty": 18931.42
+    },
+    "book_disagreement": 0.0292,
+    "entry_edge": 0.0146,
+    "estimate": 0.7877,
+    "fill_trigger": "queue_cleared",
+    "game_start_utc": "2026-12-29T01:00:00.000Z",
+    "group_key": "26DEC28CLEBOS",
+    "tier_pct": 0.01
+  },
+  "price": 0.77,
+  "side": "yes"
+}

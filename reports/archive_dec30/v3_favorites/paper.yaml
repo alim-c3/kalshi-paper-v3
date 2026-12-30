@@ -1,0 +1,42 @@
+base_url: https://api.elections.kalshi.com/trade-api/v2
+start_bankroll: 1000
+interval_seconds: 90
+calibration: state/calibration_live.json
+strategy: v3_favorites
+expect:
+  order_style: maker
+  fee_rounding: centicent
+  taker_rate: 0.07
+  reference_contracts: 10
+risk:
+  max_open_exposure: 300
+  max_open_exposure_frac: 0.30
+  max_group_frac: 0.03
+  drawdown_throttle_pct: 0.10
+  max_trades_per_day: 20
+paths:
+  kill_switch: STOP
+v3_favorites:
+  series:
+    - KXNBAGAME
+    - KXNCAAMBGAME
+    - KXNFLGAME
+  min_price: 0.60
+  max_price: 0.82
+  min_edge: 0.005
+  min_books: 3
+  max_book_disagreement: 0.06
+  sportsbook_cache_ttl_s: 180
+  maker_rate: 0.0175
+  max_spread: 0.05
+  min_open_interest: 150
+  min_hours_to_start: 2.0
+  max_hours_to_start: 12.0
+  nfl_max_hours_to_start: 24.0
+  cancel_before_start_minutes: 5.0
+  tp_delta: 0.12
+  tp_cap: 0.92
+  trail_arm_delta: 0.08
+  trail_drop: 0.15
+  salvage_bid: 0.22
+  min_salvage_bid: 0.02

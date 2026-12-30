@@ -1,0 +1,178 @@
+{
+  "contracts": 16,
+  "cost": 9.8267,
+  "extra": {
+    "order": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.153,
+        "limit_c": 61.0,
+        "limit_queue_qty": 3169.6,
+        "opp_top3_qty": 14585.21,
+        "opp_top_levels": [
+          [
+            38.0,
+            3556.0
+          ],
+          [
+            37.0,
+            5359.37
+          ],
+          [
+            36.0,
+            5669.84
+          ]
+        ],
+        "opp_within2c_qty": 14585.21,
+        "side": "no",
+        "side_top3_qty": 10721.22,
+        "side_top_levels": [
+          [
+            61.0,
+            3169.6
+          ],
+          [
+            60.0,
+            5350.82
+          ],
+          [
+            59.0,
+            2200.8
+          ]
+        ],
+        "side_within2c_qty": 10721.22
+      },
+      "book_disagreement": 0.031,
+      "bucket": "us_pro",
+      "contracts": 16,
+      "cost_est": 9.8267,
+      "current_edge": 0.0366,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0388,
+      "estimate": 0.653,
+      "game_start_utc": "2026-12-24T03:00:00+00:00",
+      "group_key": "26DEC23DENLAL",
+      "hrs_to_end": 5.96,
+      "last_volume": 532.34,
+      "limit_price": 0.61,
+      "order_id": "ORD-RV3-0013",
+      "placed_utc": "2026-12-24T00:02:17+00:00",
+      "queue_ahead": 3147.72,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC23DENLAL-DEN2",
+      "tier_pct": 0.01,
+      "title": "Denver wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23denlal"
+    }
+  },
+  "fee": 0.0667,
+  "fetched_utc": "2026-12-24T02:12:05+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-26T03:00:00Z",
+    "created_time": "2026-12-22T22:38:57.595963Z",
+    "custom_strike": {
+      "basketball_team": "ba2cb6be-9827-46a8-8e6f-d8661307ba77"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNBASPREAD-26DEC23DENLAL",
+    "exchange_index": 3,
+    "expected_expiration_time": "2026-12-24T06:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 1.5,
+    "last_price_dollars": "0.3800",
+    "latest_expiration_time": "2026-12-26T03:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.6100",
+    "no_bid_dollars": "0.6000",
+    "no_sub_title": "Denver wins by over 1.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-24T06:00:00Z",
+    "open_interest_fp": "526.71",
+    "open_time": "2026-12-22T22:43:37.387345Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.3600",
+    "previous_yes_bid_dollars": "0.3100",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Denver wins by more than 1.5 points in the Denver vs Los Angeles L Pro Basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBASPREAD-26DEC23DENLAL-DEN2",
+    "title": "Denver wins by over 1.5 points",
+    "updated_time": "2026-12-22T22:43:37.804826Z",
+    "volume_24h_fp": "532.34",
+    "volume_fp": "532.34",
+    "yes_ask_dollars": "0.4000",
+    "yes_ask_size_fp": "3497.39",
+    "yes_bid_dollars": "0.3900",
+    "yes_bid_size_fp": "4009.00",
+    "yes_sub_title": "Denver wins by over 1.5 points"
+  },
+  "meta": {
+    "book_count": 5,
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.153,
+      "limit_c": 61.0,
+      "limit_queue_qty": 3169.6,
+      "opp_top3_qty": 14585.21,
+      "opp_top_levels": [
+        [
+          38.0,
+          3556.0
+        ],
+        [
+          37.0,
+          5359.37
+        ],
+        [
+          36.0,
+          5669.84
+        ]
+      ],
+      "opp_within2c_qty": 14585.21,
+      "side": "no",
+      "side_top3_qty": 10721.22,
+      "side_top_levels": [
+        [
+          61.0,
+          3169.6
+        ],
+        [
+          60.0,
+          5350.82
+        ],
+        [
+          59.0,
+          2200.8
+        ]
+      ],
+      "side_within2c_qty": 10721.22
+    },
+    "book_disagreement": 0.031,
+    "bucket": "us_pro",
+    "edge_source": "sportsbook_alt",
+    "entry_edge": 0.0388,
+    "estimate": 0.653,
+    "fill_trigger": "ask_crossed",
+    "game_start_utc": "2026-12-24T03:00:00+00:00",
+    "group_key": "26DEC23DENLAL",
+    "hrs_to_end": 5.96,
+    "maker": true,
+    "tier_pct": 0.01
+  },
+  "price": 0.61,
+  "side": "no"
+}

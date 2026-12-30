@@ -22,9 +22,10 @@ ACTIVE = ("in_progress", "queued", "pending", "waiting", "requested")
 INTERVAL = 300
 CYCLE_TIMEOUT = 420
 DEFAULT_MINUTES = 340
-ACCOUNTS = [
-    "v3_revised", "v3_favorites", "v3_underdog_weather", "computer_one",
-    "computer_two", "favorites_big_bets", "v5_weather_no", "v5_weather_locked",
+ARCHIVE_CONFIG = json.loads((ROOT / "paper" / "portfolio_archive.json").read_text())
+LEGACY_ACCOUNTS = ["v3_revised", "v3_favorites", "v3_underdog_weather", "computer_one", "computer_two"]
+ACCOUNTS = [a for a in LEGACY_ACCOUNTS if a not in ARCHIVE_CONFIG["archived"]] + [
+    "favorites_big_bets", "v5_weather_no", "v5_weather_locked",
     "v5_spreads_hold", "v5_favorites_hold",
 ]
 PERSIST = ACCOUNTS + ["v5_cross"]
@@ -197,9 +198,25 @@ def restore():
         archive.unlink(missing_ok=True)
 
 
+RETAINED = []
+
+
+def active_accounts():
+    accounts = list(ACCOUNTS) + [a for a in RETAINED if a not in ACCOUNTS]
+    for name in LEGACY_ACCOUNTS:
+        if name not in ARCHIVE_CONFIG["archived"]:
+            continue
+        path = ROOT / "live" / name / "state" / "portfolio.json"
+        if path.exists():
+            st = json.loads(path.read_text())
+            if st["positions"] or st["open_orders"]:
+                accounts.append(name)
+    return accounts
+
+
 def persist(number, started, requests, verification, locked):
     (STAGE / "live").mkdir(parents=True)
-    for d in PERSIST:
+    for d in active_accounts() + ["v5_cross"]:
         src = ROOT / "live" / d
         if src.is_dir():
             dst = STAGE / "live" / d
@@ -275,12 +292,18 @@ def cycle(number, requests, hard_end):
     log(f"CYCLE {number} START run={RUN_ID} manual_requests={','.join(requests) or '-'}")
     try:
         restore()
+        run([sys.executable, "-c", "from paper.portfolio_archive import restore_reopened; restore_reopened()"])
+        RETAINED.clear()
+        retained = [a for a in active_accounts() if a in ARCHIVE_CONFIG["archived"]]
+        RETAINED.extend(retained)
         # Check the lock before trading as well as before persisting.
         run([sys.executable, "scripts/check_computer_one_lock.py"], capture=False)
         run([sys.executable, "-m", "paper.v3_runner", "--once",
              "--until", "2026-12-29T09:00:00-05:00",
              "--gist-id", "ff3e5f7bcbb392cc39b25a2c74dac305"], limit=CYCLE_TIMEOUT)
-        _, out = run([sys.executable, "verify.py", *ACCOUNTS], capture=True)
+        # Include fallback settle-only accounts even if they finished settling this cycle.
+        check_accounts = ACCOUNTS + [a for a in retained if a not in ACCOUNTS]
+        _, out = run([sys.executable, "verify.py", *check_accounts], capture=True)
         print(out, flush=True)
         verification = json.loads(out.splitlines()[-1])
         if verification.get("mismatch") != 0 or verification.get("missing") != 0:
@@ -295,6 +318,7 @@ def cycle(number, requests, hard_end):
         return False
     finally:
         deadline = None
+        RETAINED.clear()
         try:
             cleanup()
         except Exception as e:
