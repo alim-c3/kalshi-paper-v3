@@ -1,16 +1,16 @@
 {
   "cash": 921.108,
-  "checksum": "62875de5931ff525",
+  "checksum": "a83397e11e560ed9",
   "closed": [],
-  "cycle_duration_s": 7.1,
-  "cycles": 74,
+  "cycle_duration_s": 8.52,
+  "cycles": 75,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 09:05:08 AM ET",
-  "last_cycle_finished_utc": "2026-12-30T14:05:08+00:00",
-  "last_cycle_started_et": "Dec 30 09:05:01 AM ET",
-  "last_cycle_started_utc": "2026-12-30T14:05:01+00:00",
-  "last_cycle_utc": "2026-12-30T14:05:08+00:00",
+  "last_cycle_finished_et": "Dec 30 09:10:09 AM ET",
+  "last_cycle_finished_utc": "2026-12-30T14:10:09+00:00",
+  "last_cycle_started_et": "Dec 30 09:10:01 AM ET",
+  "last_cycle_started_utc": "2026-12-30T14:10:01+00:00",
+  "last_cycle_utc": "2026-12-30T14:10:09+00:00",
   "open_orders": {
     "ORD-FBB-0001": {
       "book_count": 6,
@@ -60,7 +60,7 @@
       "estimate": 0.7261,
       "game_start_utc": "2026-12-30T23:00:00.000Z",
       "group_key": "26DEC30FURVMI",
-      "last_volume": 9957.07,
+      "last_volume": 9959.83,
       "limit_price": 0.69,
       "order_id": "ORD-FBB-0001",
       "placed_utc": "2026-12-30T11:00:21+00:00",
@@ -129,11 +129,11 @@
       "estimate": 0.6838,
       "game_start_utc": "2026-12-30T21:00:00.000Z",
       "group_key": "26DEC30CALUNC",
-      "last_volume": 1778.41,
+      "last_volume": 1875.41,
       "limit_price": 0.67,
       "order_id": "ORD-FBB-0002",
       "placed_utc": "2026-12-30T11:35:23+00:00",
-      "queue_ahead": 8929.06,
+      "queue_ahead": 8880.56,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -494,6 +494,75 @@
       "tier_pct": 0.032,
       "title": "Ohio St. wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30oreosu"
+    },
+    "ORD-FBB-0016": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.055,
+        "limit_c": 73.0,
+        "limit_queue_qty": 5344.4,
+        "opp_top3_qty": 16896.33,
+        "opp_top_levels": [
+          [
+            26.0,
+            8.0
+          ],
+          [
+            25.0,
+            7449.33
+          ],
+          [
+            24.0,
+            9439.0
+          ]
+        ],
+        "opp_within2c_qty": 16896.33,
+        "side": "yes",
+        "side_top3_qty": 15137.66,
+        "side_top_levels": [
+          [
+            73.0,
+            5344.4
+          ],
+          [
+            72.0,
+            6643.26
+          ],
+          [
+            71.0,
+            3150.0
+          ]
+        ],
+        "side_within2c_qty": 15137.66
+      },
+      "book_disagreement": 0.0289,
+      "contracts": 27,
+      "cost_est": 19.8031,
+      "entry_edge": 0.0089,
+      "estimate": 0.7423,
+      "game_start_utc": "2026-12-31T01:00:00.000Z",
+      "group_key": "26DEC30STETUALR",
+      "last_volume": 367.01,
+      "limit_price": 0.73,
+      "order_id": "ORD-FBB-0016",
+      "placed_utc": "2026-12-30T14:10:03+00:00",
+      "queue_ahead": 5344.4,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 0.16,
+        "kelly_full": 0.0332,
+        "kelly_raw_frac": 0.016,
+        "q_agree": 0.6,
+        "q_books": 1.05,
+        "q_fav": 1.018,
+        "rem_game_cap": 100.0,
+        "rem_open": 137.05
+      },
+      "ticker": "KXNCAAMBGAME-26DEC30STETUALR-UALR",
+      "tier_pct": 0.02,
+      "title": "Little Rock wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30stetualr"
     }
   },
   "peak_equity": 1000.0,
@@ -771,12 +840,12 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30richgmu"
     }
   },
-  "run_gap_s": 296.6,
+  "run_gap_s": 293.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 15,
+  "trade_seq": 16,
   "traded_games": [
     "26DEC30NOPDET",
     "26DEC30RICHGMU",
