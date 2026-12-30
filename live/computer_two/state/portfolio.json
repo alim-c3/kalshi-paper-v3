@@ -1,6 +1,6 @@
 {
   "cash": 815.1091,
-  "checksum": "b9fcfddf313474ee",
+  "checksum": "9c464a7d639ad9e9",
   "closed": [
     {
       "book_depth": {
@@ -682,16 +682,84 @@
       "url": "https://kalshi.com/markets/kxhightsan/kxhightsan-26dec24"
     }
   ],
-  "cycle_duration_s": 22.1,
-  "cycles": 220,
+  "cycle_duration_s": 19.58,
+  "cycles": 221,
   "day": "2026-12-30",
   "day_start_equity": 1033.5089,
-  "last_cycle_finished_et": "Dec 30 02:00:23 PM ET",
-  "last_cycle_finished_utc": "2026-12-30T19:00:23+00:00",
-  "last_cycle_started_et": "Dec 30 02:00:01 PM ET",
-  "last_cycle_started_utc": "2026-12-30T19:00:01+00:00",
-  "last_cycle_utc": "2026-12-30T19:00:23+00:00",
-  "open_orders": {},
+  "last_cycle_finished_et": "Dec 30 02:05:20 PM ET",
+  "last_cycle_finished_utc": "2026-12-30T19:05:20+00:00",
+  "last_cycle_started_et": "Dec 30 02:05:01 PM ET",
+  "last_cycle_started_utc": "2026-12-30T19:05:01+00:00",
+  "last_cycle_utc": "2026-12-30T19:05:20+00:00",
+  "open_orders": {
+    "C2O-1798657520956-EC30-B69.5": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.362,
+        "limit_c": 81.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 120.0,
+        "opp_top_levels": [
+          [
+            18.0,
+            36.0
+          ],
+          [
+            17.0,
+            20.0
+          ],
+          [
+            16.0,
+            64.0
+          ]
+        ],
+        "opp_within2c_qty": 120.0,
+        "side": "no",
+        "side_top3_qty": 255.92,
+        "side_top_levels": [
+          [
+            77.0,
+            24.0
+          ],
+          [
+            76.0,
+            131.92
+          ],
+          [
+            75.0,
+            100.0
+          ]
+        ],
+        "side_within2c_qty": 255.92
+      },
+      "contracts": 30,
+      "cost_est": 24.3808,
+      "entry_edge": 0.104,
+      "estimate": 0.9167,
+      "event_ticker": "KXHIGHAUS-26DEC30",
+      "fee_est": 0.0808,
+      "full_kelly": 0.555427,
+      "group_key": "KXHIGHAUS|2026-12-30",
+      "implied_temp": 67.86,
+      "last_bid": 0.8,
+      "last_volume": 4591.66,
+      "limit_price": 0.81,
+      "order_id": "C2O-1798657520956-EC30-B69.5",
+      "placed_utc": "2026-12-30T19:05:20+00:00",
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sigma": 1.6,
+      "sigma_penalty": 1.0,
+      "sleeve": "main",
+      "t_peak_local": 15.0,
+      "ticker": "KXHIGHAUS-26DEC30-B69.5",
+      "tier_pct": 0.025,
+      "title": "Will the maximum temperature be 69-70\u00b0 on Dec 30, 2026?",
+      "unit": "F",
+      "url": "https://kalshi.com/markets/kxhighaus/kxhighaus-26dec30"
+    }
+  },
   "peak_equity": 1036.4784,
   "positions": {
     "KXHIGHCHI-26DEC30-B41.5": {
@@ -744,9 +812,9 @@
       "full_kelly": 0.20601,
       "group_key": "KXHIGHCHI|2026-12-30",
       "implied_temp": 42.38,
-      "mark_ask": 0.52,
-      "mark_bid": 0.43,
-      "mark_value": 4.3,
+      "mark_ask": 0.42,
+      "mark_bid": 0.38,
+      "mark_value": 3.8,
       "min_bid": 0.37,
       "opened_utc": "2026-12-30T17:05:08+00:00",
       "peak_bid": 0.47,
@@ -764,7 +832,7 @@
       "title": "Will the maximum temperature be 41-42\u00b0 on Dec 30, 2026?",
       "trade_id": "C2-0017",
       "unit": "F",
-      "unrealized_pnl": -0.1432,
+      "unrealized_pnl": -0.6432,
       "url": "https://kalshi.com/markets/kxhighchi/kxhighchi-26dec30"
     },
     "KXHIGHCHI-26DEC30-B43.5": {
@@ -817,9 +885,9 @@
       "full_kelly": 0.266291,
       "group_key": "KXHIGHCHI|2026-12-30",
       "implied_temp": 41.92,
-      "mark_ask": 0.6,
-      "mark_bid": 0.59,
-      "mark_value": 21.24,
+      "mark_ask": 0.62,
+      "mark_bid": 0.61,
+      "mark_value": 21.96,
       "min_bid": 0.52,
       "opened_utc": "2026-12-30T15:00:16+00:00",
       "peak_bid": 0.73,
@@ -837,7 +905,7 @@
       "title": "Will the maximum temperature be 43-44\u00b0 on Dec 30, 2026?",
       "trade_id": "C2-0010",
       "unit": "F",
-      "unrealized_pnl": -4.4498,
+      "unrealized_pnl": -3.7298,
       "url": "https://kalshi.com/markets/kxhighchi/kxhighchi-26dec30"
     },
     "KXHIGHDEN-26DEC30-B55.5": {
@@ -890,9 +958,9 @@
       "full_kelly": 0.135445,
       "group_key": "KXHIGHDEN|2026-12-30",
       "implied_temp": 56.58,
-      "mark_ask": 0.67,
-      "mark_bid": 0.61,
-      "mark_value": 27.45,
+      "mark_ask": 0.7,
+      "mark_bid": 0.65,
+      "mark_value": 29.25,
       "min_bid": 0.51,
       "opened_utc": "2026-12-30T15:20:32+00:00",
       "peak_bid": 0.68,
@@ -910,7 +978,7 @@
       "title": "Will the maximum temperature be 55-56\u00b0 on Dec 30, 2026?",
       "trade_id": "C2-0011",
       "unit": "F",
-      "unrealized_pnl": 1.6069,
+      "unrealized_pnl": 3.4069,
       "url": "https://kalshi.com/markets/kxhighden/kxhighden-26dec30"
     },
     "KXHIGHDEN-26DEC30-T58": {
@@ -963,9 +1031,9 @@
       "full_kelly": 0.680893,
       "group_key": "KXHIGHDEN|2026-12-30",
       "implied_temp": 56.82,
-      "mark_ask": 0.94,
-      "mark_bid": 0.92,
-      "mark_value": 4.6,
+      "mark_ask": 0.91,
+      "mark_bid": 0.9,
+      "mark_value": 4.5,
       "min_bid": 0.79,
       "opened_utc": "2026-12-30T16:35:12+00:00",
       "peak_bid": 0.94,
@@ -983,7 +1051,7 @@
       "title": "Will the maximum temperature be >58\u00b0 on Dec 30, 2026?",
       "trade_id": "C2-0016",
       "unit": "F",
-      "unrealized_pnl": 0.4376,
+      "unrealized_pnl": 0.3376,
       "url": "https://kalshi.com/markets/kxhighden/kxhighden-26dec30"
     },
     "KXHIGHNY-26DEC30-B42.5": {
@@ -1114,7 +1182,7 @@
       "full_kelly": 0.195229,
       "group_key": "KXHIGHTDAL|2026-12-30",
       "implied_temp": 62.43,
-      "mark_ask": 0.39,
+      "mark_ask": 0.36,
       "mark_bid": 0.32,
       "mark_value": 3.84,
       "min_bid": 0.32,
@@ -1187,9 +1255,9 @@
       "full_kelly": 0.134694,
       "group_key": "KXHIGHTDAL|2026-12-30",
       "implied_temp": 62.31,
-      "mark_ask": 0.65,
-      "mark_bid": 0.61,
-      "mark_value": 25.62,
+      "mark_ask": 0.67,
+      "mark_bid": 0.65,
+      "mark_value": 27.3,
       "min_bid": 0.42,
       "opened_utc": "2026-12-30T15:40:15+00:00",
       "peak_bid": 0.65,
@@ -1207,7 +1275,7 @@
       "title": "Will the maximum temperature be 63-64\u00b0 on Dec 30, 2026?",
       "trade_id": "C2-0013",
       "unit": "F",
-      "unrealized_pnl": 0.2436,
+      "unrealized_pnl": 1.9236,
       "url": "https://kalshi.com/markets/kxhightdal/kxhightdal-26dec30"
     },
     "KXHIGHTHOU-26DEC30-B65.5": {
@@ -1261,8 +1329,8 @@
       "group_key": "KXHIGHTHOU|2026-12-30",
       "implied_temp": 64.35,
       "mark_ask": 0.74,
-      "mark_bid": 0.71,
-      "mark_value": 29.11,
+      "mark_bid": 0.73,
+      "mark_value": 29.93,
       "min_bid": 0.55,
       "opened_utc": "2026-12-30T15:00:16+00:00",
       "peak_bid": 0.74,
@@ -1280,7 +1348,7 @@
       "title": "Will the maximum temperature be 65-66\u00b0 on Dec 30, 2026?",
       "trade_id": "C2-0009",
       "unit": "F",
-      "unrealized_pnl": 3.5209,
+      "unrealized_pnl": 4.3409,
       "url": "https://kalshi.com/markets/kxhighthou/kxhighthou-26dec30"
     },
     "KXHIGHTOKC-26DEC30-B56.5": {
@@ -1333,9 +1401,9 @@
       "full_kelly": 0.105297,
       "group_key": "KXHIGHTOKC|2026-12-30",
       "implied_temp": 57.89,
-      "mark_ask": 0.15,
-      "mark_bid": 0.08,
-      "mark_value": 6.4,
+      "mark_ask": 0.17,
+      "mark_bid": 0.12,
+      "mark_value": 9.6,
       "min_bid": 0.08,
       "opened_utc": "2026-12-30T15:45:10+00:00",
       "peak_bid": 0.41,
@@ -1353,7 +1421,7 @@
       "title": "Will the maximum temperature be 56-57\u00b0 on Dec 30, 2026?",
       "trade_id": "C2-0015",
       "unit": "F",
-      "unrealized_pnl": -19.5047,
+      "unrealized_pnl": -16.3047,
       "url": "https://kalshi.com/markets/kxhightokc/kxhightokc-26dec30"
     },
     "KXHIGHTPHX-26DEC30-B69.5": {
@@ -1480,11 +1548,11 @@
       "group_key": "KXHIGHTSEA|2026-12-30",
       "implied_temp": 47.71,
       "mark_ask": 0.93,
-      "mark_bid": 0.88,
-      "mark_value": 26.4,
+      "mark_bid": 0.91,
+      "mark_value": 27.3,
       "min_bid": 0.82,
       "opened_utc": "2026-12-30T17:30:22+00:00",
-      "peak_bid": 0.88,
+      "peak_bid": 0.91,
       "price": 0.82,
       "queue_init": 0,
       "side": "no",
@@ -1499,11 +1567,11 @@
       "title": "Will the maximum temperature be 45-46\u00b0 on Dec 30, 2026?",
       "trade_id": "C2-0018",
       "unit": "F",
-      "unrealized_pnl": 1.7225,
+      "unrealized_pnl": 2.6225,
       "url": "https://kalshi.com/markets/kxhightsea/kxhightsea-26dec30"
     }
   },
-  "run_gap_s": 276.3,
+  "run_gap_s": 278.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:23:49+00:00",
   "state_version": 3,
