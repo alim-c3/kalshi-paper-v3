@@ -79,11 +79,13 @@ def main() -> int:
     until = datetime.fromisoformat(args.until)
 
     t0 = time.time()
-    with ThreadPoolExecutor(max_workers=5) as ex:
-        v5_until = datetime.fromisoformat(DEFAULT_UNTIL_V5)
-        futs = [ex.submit(run_one, name, cls, until) for name, cls in PORTFOLIOS]
-        futs += [ex.submit(run_one, name, cls, v5_until) for name, cls in V5_PORTFOLIOS]
-        results = [f.result() for f in futs]
+    # Existing V3/V4 accounts first (same 6-wide concurrency as before), then the V5 batch,
+    # so the new accounts never add Kalshi rate-limit pressure to computer_one's scan.
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        results = [f.result() for f in [ex.submit(run_one, name, cls, until) for name, cls in PORTFOLIOS]]
+    v5_until = datetime.fromisoformat(DEFAULT_UNTIL_V5)
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        results += [f.result() for f in [ex.submit(run_one, name, cls, v5_until) for name, cls in V5_PORTFOLIOS]]
 
     total_s = round(time.time() - t0, 2)
     publish_snapshot_v3.sync_once(args.gist_id)
