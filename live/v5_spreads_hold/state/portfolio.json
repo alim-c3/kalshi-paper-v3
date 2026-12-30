@@ -1,73 +1,73 @@
 {
   "cash": 1000.0,
-  "checksum": "92aa6bf83ffe8fea",
+  "checksum": "63306f08baa84fdd",
   "closed": [],
-  "cycle_duration_s": 8.85,
-  "cycles": 2,
+  "cycle_duration_s": 4.6,
+  "cycles": 3,
   "day": "2026-12-29",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 29 10:27:03 PM ET",
-  "last_cycle_finished_utc": "2026-12-30T03:27:03+00:00",
-  "last_cycle_started_et": "Dec 29 10:26:54 PM ET",
-  "last_cycle_started_utc": "2026-12-30T03:26:54+00:00",
-  "last_cycle_utc": "2026-12-30T03:27:03+00:00",
+  "last_cycle_finished_et": "Dec 29 10:31:40 PM ET",
+  "last_cycle_finished_utc": "2026-12-30T03:31:40+00:00",
+  "last_cycle_started_et": "Dec 29 10:31:36 PM ET",
+  "last_cycle_started_utc": "2026-12-30T03:31:36+00:00",
+  "last_cycle_utc": "2026-12-30T03:31:40+00:00",
   "open_orders": {
-    "ORD-V5SH-0002": {
+    "ORD-V5SH-0003": {
       "book_count": 5,
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": -0.41,
-        "limit_c": 62.0,
-        "limit_queue_qty": 378.72,
-        "opp_top3_qty": 125712.81,
+        "imbalance_top3": 0.478,
+        "limit_c": 63.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 22713.23,
         "opp_top_levels": [
           [
-            37.0,
-            1036.0
-          ],
-          [
             36.0,
-            22317.01
+            2823.37
           ],
           [
             35.0,
-            102359.8
+            19237.86
+          ],
+          [
+            34.0,
+            652.0
           ]
         ],
-        "opp_within2c_qty": 125712.81,
+        "opp_within2c_qty": 22713.23,
         "side": "no",
-        "side_top3_qty": 52593.15,
+        "side_top3_qty": 64367.36,
         "side_top_levels": [
           [
             62.0,
-            378.72
+            4826.84
           ],
           [
             61.0,
-            1459.79
+            2595.52
           ],
           [
             60.0,
-            50754.64
+            56945.0
           ]
         ],
-        "side_within2c_qty": 52593.15
+        "side_within2c_qty": 64367.36
       },
-      "book_disagreement": 0.016,
+      "book_disagreement": 0.0181,
       "bucket": "us_pro",
-      "contracts": 32,
-      "cost_est": 19.9722,
+      "contracts": 31,
+      "cost_est": 19.6565,
       "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0332,
-      "estimate": 0.6573,
+      "entry_edge": 0.0296,
+      "estimate": 0.6637,
       "game_start_utc": "2026-12-30T03:30:00+00:00",
       "group_key": "26DEC29HOULAL",
-      "hrs_to_end": 3.05,
-      "last_volume": 100071.8,
-      "limit_price": 0.62,
-      "order_id": "ORD-V5SH-0002",
-      "placed_utc": "2026-12-30T03:26:54+00:00",
-      "queue_ahead": 378.72,
+      "hrs_to_end": 2.97,
+      "last_volume": 103662.79,
+      "limit_price": 0.63,
+      "order_id": "ORD-V5SH-0003",
+      "placed_utc": "2026-12-30T03:31:36+00:00",
+      "queue_ahead": 0,
       "side": "no",
       "ticker": "KXNBASPREAD-26DEC29HOULAL-LAL4",
       "tier_pct": 0.02,
@@ -77,12 +77,12 @@
   },
   "peak_equity": 1000.0,
   "positions": {},
-  "run_gap_s": 189.7,
+  "run_gap_s": 273.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
   "strategy": "v5_spreads_hold",
-  "trade_seq": 2,
+  "trade_seq": 3,
   "traded_games": [],
   "trades_today": 0
 }
