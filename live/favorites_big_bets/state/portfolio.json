@@ -1,16 +1,16 @@
 {
   "cash": 1000.0,
-  "checksum": "2c97437b34ed9d09",
+  "checksum": "282208a402c6f9e0",
   "closed": [],
-  "cycle_duration_s": 4.04,
-  "cycles": 47,
+  "cycle_duration_s": 6.84,
+  "cycles": 48,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 06:55:05 AM ET",
-  "last_cycle_finished_utc": "2026-12-30T11:55:05+00:00",
-  "last_cycle_started_et": "Dec 30 06:55:01 AM ET",
-  "last_cycle_started_utc": "2026-12-30T11:55:01+00:00",
-  "last_cycle_utc": "2026-12-30T11:55:05+00:00",
+  "last_cycle_finished_et": "Dec 30 07:00:08 AM ET",
+  "last_cycle_finished_utc": "2026-12-30T12:00:08+00:00",
+  "last_cycle_started_et": "Dec 30 07:00:01 AM ET",
+  "last_cycle_started_utc": "2026-12-30T12:00:01+00:00",
+  "last_cycle_utc": "2026-12-30T12:00:08+00:00",
   "open_orders": {
     "ORD-FBB-0001": {
       "book_count": 6,
@@ -60,11 +60,11 @@
       "estimate": 0.7261,
       "game_start_utc": "2026-12-30T23:00:00.000Z",
       "group_key": "26DEC30FURVMI",
-      "last_volume": 9352.4,
+      "last_volume": 9370.59,
       "limit_price": 0.69,
       "order_id": "ORD-FBB-0001",
       "placed_utc": "2026-12-30T11:00:21+00:00",
-      "queue_ahead": 540.52,
+      "queue_ahead": 531.42,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -129,11 +129,11 @@
       "estimate": 0.6838,
       "game_start_utc": "2026-12-30T21:00:00.000Z",
       "group_key": "26DEC30CALUNC",
-      "last_volume": 1560.62,
+      "last_volume": 1580.05,
       "limit_price": 0.67,
       "order_id": "ORD-FBB-0002",
       "placed_utc": "2026-12-30T11:35:23+00:00",
-      "queue_ahead": 8964.53,
+      "queue_ahead": 8954.82,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -149,16 +149,154 @@
       "tier_pct": 0.02,
       "title": "North Carolina wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30calunc"
+    },
+    "ORD-FBB-0003": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.845,
+        "limit_c": 76.0,
+        "limit_queue_qty": 1056.93,
+        "opp_top3_qty": 45493.07,
+        "opp_top_levels": [
+          [
+            23.0,
+            2155.0
+          ],
+          [
+            22.0,
+            3185.25
+          ],
+          [
+            21.0,
+            40152.82
+          ]
+        ],
+        "opp_within2c_qty": 45493.07,
+        "side": "yes",
+        "side_top3_qty": 3813.99,
+        "side_top_levels": [
+          [
+            76.0,
+            1056.93
+          ],
+          [
+            75.0,
+            988.69
+          ],
+          [
+            74.0,
+            1768.37
+          ]
+        ],
+        "side_within2c_qty": 3813.99
+      },
+      "book_disagreement": 0.0238,
+      "contracts": 26,
+      "cost_est": 19.8432,
+      "entry_edge": 0.0097,
+      "estimate": 0.7729,
+      "game_start_utc": "2026-12-31T00:00:00.000Z",
+      "group_key": "26DEC30NOPDET",
+      "last_volume": 29454.34,
+      "limit_price": 0.76,
+      "order_id": "ORD-FBB-0003",
+      "placed_utc": "2026-12-30T12:00:03+00:00",
+      "queue_ahead": 1056.93,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 0.0,
+        "kelly_full": 0.041,
+        "kelly_raw_frac": 0.0203,
+        "q_agree": 0.603,
+        "q_books": 1.05,
+        "q_fav": 1.045,
+        "rem_game_cap": 100.0,
+        "rem_open": 331.9
+      },
+      "ticker": "KXNBAGAME-26DEC30NOPDET-DET",
+      "tier_pct": 0.0203,
+      "title": "Detroit wins",
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30nopdet"
+    },
+    "ORD-FBB-0004": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.013,
+        "limit_c": 60.0,
+        "limit_queue_qty": 1091.0,
+        "opp_top3_qty": 10980.24,
+        "opp_top_levels": [
+          [
+            39.0,
+            2.0
+          ],
+          [
+            38.0,
+            5151.0
+          ],
+          [
+            37.0,
+            5827.24
+          ]
+        ],
+        "opp_within2c_qty": 10980.24,
+        "side": "yes",
+        "side_top3_qty": 11275.61,
+        "side_top_levels": [
+          [
+            60.0,
+            1091.0
+          ],
+          [
+            59.0,
+            3887.61
+          ],
+          [
+            58.0,
+            6297.0
+          ]
+        ],
+        "side_within2c_qty": 11275.61
+      },
+      "book_disagreement": 0.0283,
+      "contracts": 33,
+      "cost_est": 19.9386,
+      "entry_edge": 0.0135,
+      "estimate": 0.6177,
+      "game_start_utc": "2026-12-31T00:00:00.000Z",
+      "group_key": "26DEC30MILWDET",
+      "last_volume": 909.99,
+      "limit_price": 0.6,
+      "order_id": "ORD-FBB-0004",
+      "placed_utc": "2026-12-30T12:00:03+00:00",
+      "queue_ahead": 1091.0,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 0.0,
+        "kelly_full": 0.0341,
+        "kelly_raw_frac": 0.0145,
+        "q_agree": 0.6,
+        "q_books": 1.05,
+        "q_fav": 0.9,
+        "rem_game_cap": 100.0,
+        "rem_open": 312.05
+      },
+      "ticker": "KXNCAAMBGAME-26DEC30MILWDET-MILW",
+      "tier_pct": 0.02,
+      "title": "Milwaukee wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30milwdet"
     }
   },
   "peak_equity": 1000.0,
   "positions": {},
-  "run_gap_s": 146.4,
+  "run_gap_s": 296.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 2,
+  "trade_seq": 4,
   "traded_games": [],
   "trades_today": 0
 }
