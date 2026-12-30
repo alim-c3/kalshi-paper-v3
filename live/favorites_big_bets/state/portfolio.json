@@ -1,16 +1,16 @@
 {
-  "cash": 872.5459,
-  "checksum": "ad47a9e0e6686816",
+  "cash": 853.0106,
+  "checksum": "fb63858442d06c02",
   "closed": [],
-  "cycle_duration_s": 4.62,
-  "cycles": 85,
+  "cycle_duration_s": 4.71,
+  "cycles": 86,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 10:00:20 AM ET",
-  "last_cycle_finished_utc": "2026-12-30T15:00:20+00:00",
-  "last_cycle_started_et": "Dec 30 10:00:16 AM ET",
-  "last_cycle_started_utc": "2026-12-30T15:00:16+00:00",
-  "last_cycle_utc": "2026-12-30T15:00:20+00:00",
+  "last_cycle_finished_et": "Dec 30 10:05:14 AM ET",
+  "last_cycle_finished_utc": "2026-12-30T15:05:14+00:00",
+  "last_cycle_started_et": "Dec 30 10:05:09 AM ET",
+  "last_cycle_started_utc": "2026-12-30T15:05:09+00:00",
+  "last_cycle_utc": "2026-12-30T15:05:14+00:00",
   "open_orders": {
     "ORD-FBB-0002": {
       "book_count": 6,
@@ -60,11 +60,11 @@
       "estimate": 0.6838,
       "game_start_utc": "2026-12-30T21:00:00.000Z",
       "group_key": "26DEC30CALUNC",
-      "last_volume": 2028.37,
+      "last_volume": 2100.28,
       "limit_price": 0.67,
       "order_id": "ORD-FBB-0002",
       "placed_utc": "2026-12-30T11:35:23+00:00",
-      "queue_ahead": 8804.08,
+      "queue_ahead": 8768.12,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -129,11 +129,11 @@
       "estimate": 0.6915,
       "game_start_utc": "2026-12-31T00:00:00.000Z",
       "group_key": "26DEC30SLUFOR",
-      "last_volume": 247.56,
+      "last_volume": 249.68,
       "limit_price": 0.68,
       "order_id": "ORD-FBB-0005",
       "placed_utc": "2026-12-30T12:25:04+00:00",
-      "queue_ahead": 4915.94,
+      "queue_ahead": 4914.88,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -494,8 +494,11 @@
       "tier_pct": 0.02,
       "title": "Little Rock wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30stetualr"
-    },
-    "ORD-FBB-0018": {
+    }
+  },
+  "peak_equity": 1000.0,
+  "positions": {
+    "KXNBAGAME-26DEC30HOUGSW-HOU": {
       "book_count": 5,
       "book_depth": {
         "book_seen": true,
@@ -538,35 +541,30 @@
       },
       "book_disagreement": 0.0148,
       "contracts": 27,
-      "cost_est": 19.5353,
+      "cost": 19.5353,
       "entry_edge": 0.0076,
       "estimate": 0.7311,
+      "event_ticker": "KXNBAGAME-26DEC30HOUGSW",
+      "fee": 0.0953,
+      "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-31T03:00:00.000Z",
       "group_key": "26DEC30HOUGSW",
-      "last_volume": 41154.1,
-      "limit_price": 0.72,
-      "order_id": "ORD-FBB-0018",
-      "placed_utc": "2026-12-30T15:00:19+00:00",
-      "queue_ahead": 0,
+      "mark_ask": 0.73,
+      "mark_bid": 0.71,
+      "mark_value": 19.17,
+      "min_bid": 0.71,
+      "opened_utc": "2026-12-30T15:05:13+00:00",
+      "peak_bid": 0.72,
+      "price": 0.72,
       "side": "yes",
-      "sizing": {
-        "drawdown_pct": 0.19,
-        "kelly_full": 0.0274,
-        "kelly_raw_frac": 0.0164,
-        "q_agree": 0.753,
-        "q_books": 1.05,
-        "q_fav": 1.009,
-        "rem_game_cap": 100.0,
-        "rem_open": 117.15
-      },
+      "snapshot_file": "proof/trades/20261230T150513Z_FBB-0019_KXNBAGAME-26DEC30HOUGSW-HOU.json",
+      "snapshot_sha256": "105ed8578a2180661c31a1b2b27c138811c3df44dcdb7e04efe47d29a224475f",
       "ticker": "KXNBAGAME-26DEC30HOUGSW-HOU",
       "tier_pct": 0.02,
       "title": "Houston wins",
+      "trade_id": "FBB-0019",
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30hougsw"
-    }
-  },
-  "peak_equity": 1000.0,
-  "positions": {
+    },
     "KXNBAGAME-26DEC30NOPDET-DET": {
       "book_count": 5,
       "book_depth": {
@@ -908,18 +906,19 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30richgmu"
     }
   },
-  "run_gap_s": 299.3,
+  "run_gap_s": 289.9,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 18,
+  "trade_seq": 19,
   "traded_games": [
     "26DEC30NOPDET",
     "26DEC30RICHGMU",
     "26DEC30WASTOR",
     "26DEC30MILWDET",
-    "26DEC30FURVMI"
+    "26DEC30FURVMI",
+    "26DEC30HOUGSW"
   ],
-  "trades_today": 5
+  "trades_today": 6
 }
