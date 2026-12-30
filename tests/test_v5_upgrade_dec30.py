@@ -6,25 +6,44 @@ from paper import v5_common as v5  # noqa: E402
 
 
 class SizingTests(unittest.TestCase):
-    def test_start_near_one_percent_and_edge_proportional(self):
+    def test_fixed_quarter_kelly_and_edge_proportional(self):
         small, d1 = v5.sized_fraction(0.765, 0.755, 0, None, 0.0)
         big, d2 = v5.sized_fraction(0.80, 0.75, 0, None, 0.0)
-        self.assertEqual(d1["ramp_stage"], "start")
+        self.assertEqual(d1["ramp_stage"], "fixed_quarter_kelly")
+        self.assertAlmostEqual(d1["fair_shrunk"], 0.760)
+        self.assertAlmostEqual(small, 0.25 * (0.5 * 0.010) / (1.0 - 0.755))
+        self.assertAlmostEqual(big, 0.025)
         self.assertLess(small, big)
-        self.assertTrue(0.005 <= small <= 0.02)
         self.assertLessEqual(big, 0.05)
 
-    def test_ramp_and_cut(self):
-        base, _ = v5.sized_fraction(0.80, 0.76, 5, 1.0, 0.0)
-        mid, dm = v5.sized_fraction(0.80, 0.76, 12, 1.5, 0.0)
-        proven, dp = v5.sized_fraction(0.80, 0.76, 25, 1.5, 0.0)
-        cut, dc = v5.sized_fraction(0.80, 0.76, 12, -0.5, 0.0)
-        self.assertEqual(dm["ramp_stage"], "ramp_mid")
-        self.assertEqual(dp["ramp_stage"], "quarter_kelly_proven")
-        self.assertEqual(dc["ramp_stage"], "cut_negative_clv")
-        self.assertLess(base, mid)
-        self.assertLess(mid, proven)
-        self.assertLess(cut, base)
+    def test_clv_does_not_change_sizing(self):
+        expected = 0.25 * (0.5 * 0.04) / (1.0 - 0.76)
+        with tempfile.TemporaryDirectory() as d:
+            desk = CapTests.Desk(d)
+            led = Path(d) / "ledger"
+            led.mkdir()
+            for n, clv in ((0, None), (5, 1.0), (10, 1.5), (12, -0.5), (12, 0.0),
+                           (20, 1.5), (25, -1.0), (25, None)):
+                with self.subTest(n=n, clv=clv):
+                    frac, det = v5.sized_fraction(0.80, 0.76, n, clv, 0.0)
+                    self.assertEqual(det["kelly_mult"], 0.25)
+                    self.assertEqual(det["ramp_stage"], "fixed_quarter_kelly")
+                    self.assertAlmostEqual(frac, expected)
+                    self.assertEqual(det["clv_n_settled"], n)
+                    self.assertEqual(det["avg_clv_c"], clv)
+                    dd, dd_det = v5.sized_fraction(0.80, 0.76, n, clv, 0.10)
+                    self.assertAlmostEqual(dd, expected / 2)
+                    self.assertTrue(dd_det["dd_halved"])
+                    rows = [{"type": "SETTLE", "trade_id": str(i), "clv_kalshi_c": clv} for i in range(n)]
+                    (led / "trades.jsonl").write_text("\n".join(json.dumps(r) for r in rows))
+                    stake, _, sd = v5.v5_stake(desk, 0.80, 0.76, "G")
+                    self.assertAlmostEqual(stake, round(1000 * expected, 4))
+                    self.assertEqual(sd["clv_n_settled"], n if clv is not None else 0)
+                    self.assertEqual(sd["avg_clv_c"], clv if n else None)
+
+    def test_minimum_fraction(self):
+        frac, _ = v5.sized_fraction(0.501, 0.500, 0, None, 0.0)
+        self.assertAlmostEqual(frac, 0.005)
 
     def test_clamp_and_drawdown(self):
         hi, _ = v5.sized_fraction(0.99, 0.80, 25, 3.0, 0.0)

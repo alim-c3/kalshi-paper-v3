@@ -183,13 +183,11 @@ def clv_summary(home: Path) -> dict:
 
 
 # =====================================================================================
-# V5 upgrade (Dec 30, 2026): edge-proportional sizing with a shrunk edge and a CLV ramp.
+# V5 upgrade (Dec 30, 2026): edge-proportional sizing with a shrunk edge and fixed quarter Kelly.
+# CLV is still logged and averaged per account, but does not affect sizing.
 # =====================================================================================
 SHRINK = 0.5            # model/consensus edge shrunk halfway toward the price (conservative prior)
-KELLY_START = 0.125     # ~1/8 Kelly until the account has CLV evidence
-KELLY_MID = 0.1875      # >= 10 settled trades with avg CLV > 0
-KELLY_PROVEN = 0.25     # >= 20 settled trades with avg CLV > 0 (quarter-Kelly ceiling)
-KELLY_CUT = 0.0625      # >= 10 settled trades with avg CLV <= 0
+KELLY_FIXED = 0.25      # fixed quarter Kelly from the first trade
 MIN_FRAC = 0.005
 MAX_FRAC = 0.05
 GAME_CAP_DOLLARS = 100.0
@@ -216,13 +214,8 @@ def settled_clv_stats(home: Path) -> dict:
 
 
 def kelly_multiplier(n: int, avg_clv_c: float | None) -> tuple[float, str]:
-    if n >= 10 and avg_clv_c is not None and avg_clv_c <= 0:
-        return KELLY_CUT, "cut_negative_clv"
-    if n >= 20 and avg_clv_c is not None and avg_clv_c > 0:
-        return KELLY_PROVEN, "quarter_kelly_proven"
-    if n >= 10 and avg_clv_c is not None and avg_clv_c > 0:
-        return KELLY_MID, "ramp_mid"
-    return KELLY_START, "start"
+    """Fixed quarter Kelly; n and avg_clv_c are retained for call compatibility only."""
+    return KELLY_FIXED, "fixed_quarter_kelly"
 
 
 def sized_fraction(fair: float, cost_per: float, n_settled: int, avg_clv_c: float | None,
