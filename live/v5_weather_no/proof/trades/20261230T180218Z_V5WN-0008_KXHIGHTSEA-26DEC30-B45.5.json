@@ -1,0 +1,134 @@
+{
+  "contracts": 35,
+  "cost": 30.1738,
+  "extra": {
+    "fill_reason": "ask_crossed_limit",
+    "order_id": "V5WNO-1798653363479-EC30-B45.5",
+    "queue_init": 0
+  },
+  "fee": 0.0738,
+  "fetched_utc": "2026-12-30T18:02:18+00:00",
+  "market": {
+    "can_close_early": true,
+    "cap_strike": 46,
+    "close_time": "2026-12-31T07:59:00Z",
+    "created_time": "2026-12-29T10:31:03.912018Z",
+    "custom_strike": {
+      "City": "Seattle",
+      "structured_city_id": "53924c51-c998-41c0-98fa-17e599486ccf"
+    },
+    "early_close_condition": "The Last Trading Time will be 11:59 PM local time on December 30, 2026 regardless of any data releases or events occurring. Expiration will occur on the sooner of the first 7:00 or 8:00\nAM ET following the release of the data for December 30, 2026, or one week after December 30, 2026.",
+    "event_ticker": "KXHIGHTSEA-26DEC30",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-31T20:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 45,
+    "last_price_dollars": "0.1500",
+    "latest_expiration_time": "2027-01-06T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.8600",
+    "no_bid_dollars": "0.8300",
+    "no_sub_title": "45\u00b0 to 46\u00b0",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-31T15:00:00Z",
+    "open_interest_fp": "604.07",
+    "open_time": "2026-12-29T15:00:00Z",
+    "previous_price_dollars": "0.2500",
+    "previous_yes_ask_dollars": "0.3300",
+    "previous_yes_bid_dollars": "0.2500",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If the maximum temperature recorded at Seattle (CLISEA) for Dec 30, 2026, is between 45-46\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 300,
+    "status": "active",
+    "strike_type": "between",
+    "ticker": "KXHIGHTSEA-26DEC30-B45.5",
+    "title": "Will the maximum temperature be 45-46\u00b0 on Dec 30, 2026?",
+    "updated_time": "2026-12-29T15:00:00.536871Z",
+    "volume_24h_fp": "801.59",
+    "volume_fp": "803.59",
+    "yes_ask_dollars": "0.1700",
+    "yes_ask_size_fp": "1.00",
+    "yes_bid_dollars": "0.1400",
+    "yes_bid_size_fp": "13.00",
+    "yes_sub_title": "45\u00b0 to 46\u00b0"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.394,
+      "limit_c": 86.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 85.05,
+      "opp_top_levels": [
+        [
+          12.0,
+          25.05
+        ],
+        [
+          9.0,
+          56.0
+        ],
+        [
+          8.0,
+          4.0
+        ]
+      ],
+      "opp_within2c_qty": 25.05,
+      "side": "no",
+      "side_top3_qty": 37.0,
+      "side_top_levels": [
+        [
+          83.0,
+          7.0
+        ],
+        [
+          82.0,
+          17.0
+        ],
+        [
+          81.0,
+          13.0
+        ]
+      ],
+      "side_within2c_qty": 37.0
+    },
+    "entry_edge": 0.0542,
+    "estimate": 0.9163,
+    "fill_reason": "ask_crossed_limit",
+    "group_key": "KXHIGHTSEA|2026-12-30",
+    "min_edge": 0.02,
+    "model_p_yes": 0.0837,
+    "queue_init": 0,
+    "sizing": {
+      "avg_clv_c": null,
+      "clv_n_settled": 0,
+      "dd_halved": false,
+      "edge": 0.0542,
+      "fair_shrunk": 0.8892,
+      "frac": 0.0491,
+      "kelly_full_shrunk": 0.1964,
+      "kelly_mult": 0.25,
+      "ramp_stage": "fixed_quarter_kelly",
+      "raw_frac": 0.0491,
+      "rem_game_cap": 100.0,
+      "rem_open": 30.51,
+      "stake": 30.5127
+    },
+    "sleeve": "no_same_day",
+    "t_peak_local": 13.0,
+    "tier_pct": 0.0491,
+    "yes_mid": 0.125
+  },
+  "price": 0.86,
+  "side": "no"
+}
