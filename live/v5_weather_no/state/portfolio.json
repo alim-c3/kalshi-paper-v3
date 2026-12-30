@@ -1,16 +1,16 @@
 {
-  "cash": 1000.0,
-  "checksum": "7da35f079d917987",
+  "cash": 984.5588,
+  "checksum": "3da9d2a3a44df860",
   "closed": [],
-  "cycle_duration_s": 18.29,
-  "cycles": 75,
+  "cycle_duration_s": 29.97,
+  "cycles": 76,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 09:10:19 AM ET",
-  "last_cycle_finished_utc": "2026-12-30T14:10:19+00:00",
-  "last_cycle_started_et": "Dec 30 09:10:01 AM ET",
-  "last_cycle_started_utc": "2026-12-30T14:10:01+00:00",
-  "last_cycle_utc": "2026-12-30T14:10:19+00:00",
+  "last_cycle_finished_et": "Dec 30 09:15:31 AM ET",
+  "last_cycle_finished_utc": "2026-12-30T14:15:31+00:00",
+  "last_cycle_started_et": "Dec 30 09:15:01 AM ET",
+  "last_cycle_started_utc": "2026-12-30T14:15:01+00:00",
+  "last_cycle_utc": "2026-12-30T14:15:31+00:00",
   "open_orders": {
     "V5WNO-1798638322250-EC30-B52.5": {
       "book_depth": {
@@ -219,8 +219,8 @@
       "event_ticker": "KXHIGHCHI-26DEC30",
       "fee_est": 0.3026,
       "group_key": "KXHIGHCHI|2026-12-30",
-      "last_bid": 0.65,
-      "last_volume": 3097.95,
+      "last_bid": 0.67,
+      "last_volume": 3098.98,
       "limit_price": 0.65,
       "min_edge": 0.02,
       "model_p_yes": 0.1686,
@@ -331,8 +331,11 @@
       "title": "Will the maximum temperature be 68-69\u00b0 on Dec 30, 2026?",
       "url": "https://kalshi.com/markets/kxhightsatx/kxhightsatx-26dec30",
       "yes_mid": 0.255
-    },
-    "V5WNO-1798639522626-EC30-B67.5": {
+    }
+  },
+  "peak_equity": 1000.1388,
+  "positions": {
+    "KXHIGHMIA-26DEC30-B67.5": {
       "book_depth": {
         "book_seen": true,
         "imbalance_top3": 0.578,
@@ -373,20 +376,22 @@
         "side_within2c_qty": 192.39
       },
       "contracts": 19,
-      "cost_est": 15.4412,
+      "cost": 15.4412,
       "entry_edge": 0.0238,
       "estimate": 0.8365,
       "event_ticker": "KXHIGHMIA-26DEC30",
-      "fee_est": 0.0512,
+      "fee": 0.0512,
+      "fill_reason": "fifo_queue_cleared",
       "group_key": "KXHIGHMIA|2026-12-30",
-      "last_bid": 0.82,
-      "last_volume": 2870.72,
-      "limit_price": 0.81,
+      "mark_ask": 0.83,
+      "mark_bid": 0.82,
+      "mark_value": 15.58,
+      "min_bid": 0.82,
       "min_edge": 0.02,
       "model_p_yes": 0.1635,
-      "order_id": "V5WNO-1798639522626-EC30-B67.5",
-      "placed_utc": "2026-12-30T14:05:22+00:00",
-      "queue_ahead": 15.0,
+      "opened_utc": "2026-12-30T14:15:31+00:00",
+      "peak_bid": 0.82,
+      "price": 0.81,
       "queue_init": 24.0,
       "side": "no",
       "sizing": {
@@ -405,22 +410,25 @@
         "stake": 15.8578
       },
       "sleeve": "no_same_day",
+      "snapshot_file": "proof/trades/20261230T141531Z_V5WN-0001_KXHIGHMIA-26DEC30-B67.5.json",
+      "snapshot_sha256": "b43d5613e50cfaef68ada8abb2fdc8f9c82ba17d87692df7643b590d2459e878",
       "t_peak_local": 16.5,
       "ticker": "KXHIGHMIA-26DEC30-B67.5",
       "tier_pct": 0.01586,
       "title": "Will the maximum temperature be 67-68\u00b0 on Dec 30, 2026?",
+      "trade_id": "V5WN-0001",
       "url": "https://kalshi.com/markets/kxhighmia/kxhighmia-26dec30",
       "yes_mid": 0.185
     }
   },
-  "peak_equity": 1000.0,
-  "positions": {},
-  "run_gap_s": 279.3,
+  "run_gap_s": 282.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "v5_weather_no",
-  "trade_seq": 0,
-  "traded_city_days": [],
-  "trades_today": 0
+  "trade_seq": 1,
+  "traded_city_days": [
+    "KXHIGHMIA|2026-12-30"
+  ],
+  "trades_today": 1
 }
