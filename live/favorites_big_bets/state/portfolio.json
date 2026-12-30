@@ -1,16 +1,16 @@
 {
   "cash": 1000.0,
-  "checksum": "66da07b646653bb2",
+  "checksum": "fb5ee8a0f7061e59",
   "closed": [],
-  "cycle_duration_s": 5.43,
-  "cycles": 53,
+  "cycle_duration_s": 4.86,
+  "cycles": 54,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 07:20:06 AM ET",
-  "last_cycle_finished_utc": "2026-12-30T12:20:06+00:00",
-  "last_cycle_started_et": "Dec 30 07:20:01 AM ET",
-  "last_cycle_started_utc": "2026-12-30T12:20:01+00:00",
-  "last_cycle_utc": "2026-12-30T12:20:06+00:00",
+  "last_cycle_finished_et": "Dec 30 07:25:06 AM ET",
+  "last_cycle_finished_utc": "2026-12-30T12:25:06+00:00",
+  "last_cycle_started_et": "Dec 30 07:25:01 AM ET",
+  "last_cycle_started_utc": "2026-12-30T12:25:01+00:00",
+  "last_cycle_utc": "2026-12-30T12:25:06+00:00",
   "open_orders": {
     "ORD-FBB-0001": {
       "book_count": 6,
@@ -129,7 +129,7 @@
       "estimate": 0.6838,
       "game_start_utc": "2026-12-30T21:00:00.000Z",
       "group_key": "26DEC30CALUNC",
-      "last_volume": 1592.92,
+      "last_volume": 1595.74,
       "limit_price": 0.67,
       "order_id": "ORD-FBB-0002",
       "placed_utc": "2026-12-30T11:35:23+00:00",
@@ -198,11 +198,11 @@
       "estimate": 0.7729,
       "game_start_utc": "2026-12-31T00:00:00.000Z",
       "group_key": "26DEC30NOPDET",
-      "last_volume": 30873.42,
+      "last_volume": 30971.17,
       "limit_price": 0.76,
       "order_id": "ORD-FBB-0003",
       "placed_utc": "2026-12-30T12:00:03+00:00",
-      "queue_ahead": 347.38,
+      "queue_ahead": 298.5,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -287,16 +287,223 @@
       "tier_pct": 0.02,
       "title": "Milwaukee wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30milwdet"
+    },
+    "ORD-FBB-0005": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.007,
+        "limit_c": 68.0,
+        "limit_queue_qty": 4918.06,
+        "opp_top3_qty": 19457.65,
+        "opp_top_levels": [
+          [
+            31.0,
+            128.59
+          ],
+          [
+            30.0,
+            7614.86
+          ],
+          [
+            29.0,
+            11714.2
+          ]
+        ],
+        "opp_within2c_qty": 19457.65,
+        "side": "yes",
+        "side_top3_qty": 19204.27,
+        "side_top_levels": [
+          [
+            68.0,
+            4918.06
+          ],
+          [
+            67.0,
+            7561.21
+          ],
+          [
+            66.0,
+            6725.0
+          ]
+        ],
+        "side_within2c_qty": 19204.27
+      },
+      "book_disagreement": 0.0265,
+      "contracts": 29,
+      "cost_est": 19.8305,
+      "entry_edge": 0.0077,
+      "estimate": 0.6915,
+      "game_start_utc": "2026-12-31T00:00:00.000Z",
+      "group_key": "26DEC30SLUFOR",
+      "last_volume": 243.32,
+      "limit_price": 0.68,
+      "order_id": "ORD-FBB-0005",
+      "placed_utc": "2026-12-30T12:25:04+00:00",
+      "queue_ahead": 4918.06,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 0.0,
+        "kelly_full": 0.0243,
+        "kelly_raw_frac": 0.0112,
+        "q_agree": 0.6,
+        "q_books": 1.05,
+        "q_fav": 0.973,
+        "rem_game_cap": 100.0,
+        "rem_open": 292.11
+      },
+      "ticker": "KXNCAAMBGAME-26DEC30SLUFOR-SLU",
+      "tier_pct": 0.02,
+      "title": "Saint Louis wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30slufor"
+    },
+    "ORD-FBB-0006": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.646,
+        "limit_c": 78.0,
+        "limit_queue_qty": 2.04,
+        "opp_top3_qty": 42367.18,
+        "opp_top_levels": [
+          [
+            21.0,
+            13367.25
+          ],
+          [
+            20.0,
+            13105.0
+          ],
+          [
+            19.0,
+            15894.93
+          ]
+        ],
+        "opp_within2c_qty": 42367.18,
+        "side": "yes",
+        "side_top3_qty": 9104.14,
+        "side_top_levels": [
+          [
+            78.0,
+            2.04
+          ],
+          [
+            77.0,
+            1552.65
+          ],
+          [
+            76.0,
+            7549.45
+          ]
+        ],
+        "side_within2c_qty": 9104.14
+      },
+      "book_disagreement": 0.0407,
+      "contracts": 25,
+      "cost_est": 19.5753,
+      "entry_edge": 0.0078,
+      "estimate": 0.7908,
+      "game_start_utc": "2026-12-31T00:00:00.000Z",
+      "group_key": "26DEC30RICHGMU",
+      "last_volume": 322.22,
+      "limit_price": 0.78,
+      "order_id": "ORD-FBB-0006",
+      "placed_utc": "2026-12-30T12:25:04+00:00",
+      "queue_ahead": 2.04,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 0.0,
+        "kelly_full": 0.0359,
+        "kelly_raw_frac": 0.018,
+        "q_agree": 0.6,
+        "q_books": 1.05,
+        "q_fav": 1.064,
+        "rem_game_cap": 100.0,
+        "rem_open": 272.28
+      },
+      "ticker": "KXNCAAMBGAME-26DEC30RICHGMU-GMU",
+      "tier_pct": 0.02,
+      "title": "George Mason wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30richgmu"
+    },
+    "ORD-FBB-0007": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.003,
+        "limit_c": 71.0,
+        "limit_queue_qty": 4831.92,
+        "opp_top3_qty": 20379.38,
+        "opp_top_levels": [
+          [
+            28.0,
+            1071.92
+          ],
+          [
+            27.0,
+            7348.0
+          ],
+          [
+            26.0,
+            11959.46
+          ]
+        ],
+        "opp_within2c_qty": 20379.38,
+        "side": "yes",
+        "side_top3_qty": 20261.17,
+        "side_top_levels": [
+          [
+            71.0,
+            4831.92
+          ],
+          [
+            70.0,
+            8361.72
+          ],
+          [
+            69.0,
+            7067.53
+          ]
+        ],
+        "side_within2c_qty": 20261.17
+      },
+      "book_disagreement": 0.017,
+      "contracts": 28,
+      "cost_est": 19.9811,
+      "entry_edge": 0.0058,
+      "estimate": 0.7194,
+      "game_start_utc": "2026-12-31T00:00:00.000Z",
+      "group_key": "26DEC30CITUNCG",
+      "last_volume": 912.94,
+      "limit_price": 0.71,
+      "order_id": "ORD-FBB-0007",
+      "placed_utc": "2026-12-30T12:25:04+00:00",
+      "queue_ahead": 4831.92,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 0.0,
+        "kelly_full": 0.0202,
+        "kelly_raw_frac": 0.0114,
+        "q_agree": 0.717,
+        "q_books": 1.05,
+        "q_fav": 1.0,
+        "rem_game_cap": 100.0,
+        "rem_open": 252.71
+      },
+      "ticker": "KXNCAAMBGAME-26DEC30CITUNCG-UNCG",
+      "tier_pct": 0.02,
+      "title": "UNC Greensboro wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30cituncg"
     }
   },
   "peak_equity": 1000.0,
   "positions": {},
-  "run_gap_s": 270.3,
+  "run_gap_s": 295.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 4,
+  "trade_seq": 7,
   "traded_games": [],
   "trades_today": 0
 }
