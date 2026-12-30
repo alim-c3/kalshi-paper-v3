@@ -1,16 +1,16 @@
 {
-  "cash": 980.157,
-  "checksum": "64e35b6aad1e3c68",
+  "cash": 960.5819,
+  "checksum": "8f1779eb2dead975",
   "closed": [],
-  "cycle_duration_s": 5.95,
-  "cycles": 55,
+  "cycle_duration_s": 6.66,
+  "cycles": 56,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 07:30:07 AM ET",
-  "last_cycle_finished_utc": "2026-12-30T12:30:07+00:00",
-  "last_cycle_started_et": "Dec 30 07:30:01 AM ET",
-  "last_cycle_started_utc": "2026-12-30T12:30:01+00:00",
-  "last_cycle_utc": "2026-12-30T12:30:07+00:00",
+  "last_cycle_finished_et": "Dec 30 07:35:07 AM ET",
+  "last_cycle_finished_utc": "2026-12-30T12:35:07+00:00",
+  "last_cycle_started_et": "Dec 30 07:35:01 AM ET",
+  "last_cycle_started_utc": "2026-12-30T12:35:01+00:00",
+  "last_cycle_utc": "2026-12-30T12:35:07+00:00",
   "open_orders": {
     "ORD-FBB-0001": {
       "book_count": 6,
@@ -60,11 +60,11 @@
       "estimate": 0.7261,
       "game_start_utc": "2026-12-30T23:00:00.000Z",
       "group_key": "26DEC30FURVMI",
-      "last_volume": 9373.38,
+      "last_volume": 9925.83,
       "limit_price": 0.69,
       "order_id": "ORD-FBB-0001",
       "placed_utc": "2026-12-30T11:00:21+00:00",
-      "queue_ahead": 530.03,
+      "queue_ahead": 253.8,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -288,75 +288,6 @@
       "title": "Saint Louis wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30slufor"
     },
-    "ORD-FBB-0006": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.646,
-        "limit_c": 78.0,
-        "limit_queue_qty": 2.04,
-        "opp_top3_qty": 42367.18,
-        "opp_top_levels": [
-          [
-            21.0,
-            13367.25
-          ],
-          [
-            20.0,
-            13105.0
-          ],
-          [
-            19.0,
-            15894.93
-          ]
-        ],
-        "opp_within2c_qty": 42367.18,
-        "side": "yes",
-        "side_top3_qty": 9104.14,
-        "side_top_levels": [
-          [
-            78.0,
-            2.04
-          ],
-          [
-            77.0,
-            1552.65
-          ],
-          [
-            76.0,
-            7549.45
-          ]
-        ],
-        "side_within2c_qty": 9104.14
-      },
-      "book_disagreement": 0.0407,
-      "contracts": 25,
-      "cost_est": 19.5753,
-      "entry_edge": 0.0078,
-      "estimate": 0.7908,
-      "game_start_utc": "2026-12-31T00:00:00.000Z",
-      "group_key": "26DEC30RICHGMU",
-      "last_volume": 322.22,
-      "limit_price": 0.78,
-      "order_id": "ORD-FBB-0006",
-      "placed_utc": "2026-12-30T12:25:04+00:00",
-      "queue_ahead": 2.04,
-      "side": "yes",
-      "sizing": {
-        "drawdown_pct": 0.0,
-        "kelly_full": 0.0359,
-        "kelly_raw_frac": 0.018,
-        "q_agree": 0.6,
-        "q_books": 1.05,
-        "q_fav": 1.064,
-        "rem_game_cap": 100.0,
-        "rem_open": 272.28
-      },
-      "ticker": "KXNCAAMBGAME-26DEC30RICHGMU-GMU",
-      "tier_pct": 0.02,
-      "title": "George Mason wins",
-      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30richgmu"
-    },
     "ORD-FBB-0007": {
       "book_count": 6,
       "book_depth": {
@@ -474,11 +405,11 @@
       "estimate": 0.7311,
       "game_start_utc": "2026-12-31T00:30:00.000Z",
       "group_key": "26DEC30WASTOR",
-      "last_volume": 11658.44,
+      "last_volume": 11665.16,
       "limit_price": 0.72,
       "order_id": "ORD-FBB-0009",
       "placed_utc": "2026-12-30T12:30:05+00:00",
-      "queue_ahead": 13.1,
+      "queue_ahead": 9.74,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.01,
@@ -632,17 +563,86 @@
       "tier_pct": 0.0203,
       "title": "Detroit wins",
       "trade_id": "FBB-0008",
+      "unrealized_pnl": -0.083,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30nopdet"
+    },
+    "KXNCAAMBGAME-26DEC30RICHGMU-GMU": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.646,
+        "limit_c": 78.0,
+        "limit_queue_qty": 2.04,
+        "opp_top3_qty": 42367.18,
+        "opp_top_levels": [
+          [
+            21.0,
+            13367.25
+          ],
+          [
+            20.0,
+            13105.0
+          ],
+          [
+            19.0,
+            15894.93
+          ]
+        ],
+        "opp_within2c_qty": 42367.18,
+        "side": "yes",
+        "side_top3_qty": 9104.14,
+        "side_top_levels": [
+          [
+            78.0,
+            2.04
+          ],
+          [
+            77.0,
+            1552.65
+          ],
+          [
+            76.0,
+            7549.45
+          ]
+        ],
+        "side_within2c_qty": 9104.14
+      },
+      "book_disagreement": 0.0407,
+      "contracts": 25,
+      "cost": 19.5751,
+      "entry_edge": 0.0078,
+      "estimate": 0.7908,
+      "event_ticker": "KXNCAAMBGAME-26DEC30RICHGMU",
+      "fee": 0.0751,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-31T00:00:00.000Z",
+      "group_key": "26DEC30RICHGMU",
+      "mark_ask": 0.79,
+      "mark_bid": 0.78,
+      "mark_value": 19.5,
+      "min_bid": 0.78,
+      "opened_utc": "2026-12-30T12:35:03+00:00",
+      "peak_bid": 0.78,
+      "price": 0.78,
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261230T123503Z_FBB-0011_KXNCAAMBGAME-26DEC30RICHGMU-GMU.json",
+      "snapshot_sha256": "e35285d4101334c66af56c506f94d896a3bc839f5270e6872a9e2383bcbe7381",
+      "ticker": "KXNCAAMBGAME-26DEC30RICHGMU-GMU",
+      "tier_pct": 0.02,
+      "title": "George Mason wins",
+      "trade_id": "FBB-0011",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30richgmu"
     }
   },
-  "run_gap_s": 295.6,
+  "run_gap_s": 294.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 10,
+  "trade_seq": 11,
   "traded_games": [
-    "26DEC30NOPDET"
+    "26DEC30NOPDET",
+    "26DEC30RICHGMU"
   ],
-  "trades_today": 1
+  "trades_today": 2
 }
