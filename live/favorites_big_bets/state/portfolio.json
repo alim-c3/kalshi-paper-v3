@@ -1,16 +1,98 @@
 {
-  "cash": 767.291,
-  "checksum": "e4b5632f27c1bc94",
-  "closed": [],
-  "cycle_duration_s": 8.83,
-  "cycles": 182,
+  "cash": 796.291,
+  "checksum": "3a703f4f602de4fd",
+  "closed": [
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.001,
+        "limit_c": 67.0,
+        "limit_queue_qty": 8964.53,
+        "opp_top3_qty": 22255.94,
+        "opp_top_levels": [
+          [
+            32.0,
+            693.7
+          ],
+          [
+            31.0,
+            16600.44
+          ],
+          [
+            30.0,
+            4961.8
+          ]
+        ],
+        "opp_within2c_qty": 22255.94,
+        "side": "yes",
+        "side_top3_qty": 22302.76,
+        "side_top_levels": [
+          [
+            67.0,
+            8964.53
+          ],
+          [
+            66.0,
+            10040.23
+          ],
+          [
+            65.0,
+            3298.0
+          ]
+        ],
+        "side_within2c_qty": 22302.76
+      },
+      "book_disagreement": 0.051,
+      "clv_books_c": 0.17,
+      "clv_books_fair": 0.6717,
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.665,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.8,
+      "clv_ts_utc": "2026-12-30T20:45:09+00:00",
+      "contracts": 29,
+      "cost": 19.5423,
+      "early_exit": false,
+      "entry_edge": 0.0099,
+      "estimate": 0.6838,
+      "event_ticker": "KXNCAAMBGAME-26DEC30CALUNC",
+      "exit_reason": "settlement",
+      "fee": 0.1123,
+      "fill_trigger": "ask_crossed",
+      "game_start_utc": "2026-12-30T21:00:00.000Z",
+      "group_key": "26DEC30CALUNC",
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 28.71,
+      "min_bid": 0.64,
+      "opened_utc": "2026-12-30T18:10:31+00:00",
+      "payout": 29.0,
+      "peak_bid": 0.99,
+      "pnl": 9.4577,
+      "price": 0.67,
+      "result": "yes",
+      "settled_utc": "2026-12-30T23:10:55+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261230T181031Z_FBB-0024_KXNCAAMBGAME-26DEC30CALUNC-UNC.json",
+      "snapshot_sha256": "f96e1ba468d2e8cb2b61a451dca3c69c39c60d9863327d3f678da708996fccfb",
+      "ticker": "KXNCAAMBGAME-26DEC30CALUNC-UNC",
+      "tier_pct": 0.02,
+      "title": "North Carolina wins",
+      "trade_id": "FBB-0024",
+      "unrealized_pnl": 9.1677,
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30calunc"
+    }
+  ],
+  "cycle_duration_s": 4.78,
+  "cycles": 183,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 06:05:34 PM ET",
-  "last_cycle_finished_utc": "2026-12-30T23:05:34+00:00",
-  "last_cycle_started_et": "Dec 30 06:05:26 PM ET",
-  "last_cycle_started_utc": "2026-12-30T23:05:26+00:00",
-  "last_cycle_utc": "2026-12-30T23:05:34+00:00",
+  "last_cycle_finished_et": "Dec 30 06:10:59 PM ET",
+  "last_cycle_finished_utc": "2026-12-30T23:10:59+00:00",
+  "last_cycle_started_et": "Dec 30 06:10:55 PM ET",
+  "last_cycle_started_utc": "2026-12-30T23:10:55+00:00",
+  "last_cycle_utc": "2026-12-30T23:10:59+00:00",
   "open_orders": {
     "ORD-FBB-0007": {
       "book_count": 6,
@@ -60,7 +142,7 @@
       "estimate": 0.7194,
       "game_start_utc": "2026-12-31T00:00:00.000Z",
       "group_key": "26DEC30CITUNCG",
-      "last_volume": 2706.67,
+      "last_volume": 2707.97,
       "limit_price": 0.71,
       "order_id": "ORD-FBB-0007",
       "placed_utc": "2026-12-30T12:25:04+00:00",
@@ -198,7 +280,7 @@
       "estimate": 0.7423,
       "game_start_utc": "2026-12-31T01:00:00.000Z",
       "group_key": "26DEC30STETUALR",
-      "last_volume": 790.47,
+      "last_volume": 792.26,
       "limit_price": 0.73,
       "order_id": "ORD-FBB-0016",
       "placed_utc": "2026-12-30T14:10:03+00:00",
@@ -267,7 +349,7 @@
       "estimate": 0.654,
       "game_start_utc": "2026-12-31T02:00:00.000Z",
       "group_key": "26DEC30NYKUTA",
-      "last_volume": 88593.03,
+      "last_volume": 90589.0,
       "limit_price": 0.64,
       "order_id": "ORD-FBB-0021",
       "placed_utc": "2026-12-30T16:10:17+00:00",
@@ -405,7 +487,7 @@
       "estimate": 0.6993,
       "game_start_utc": "2026-12-31T01:00:00.000Z",
       "group_key": "26DEC30VCUSBON",
-      "last_volume": 10669.5,
+      "last_volume": 10678.3,
       "limit_price": 0.69,
       "order_id": "ORD-FBB-0025",
       "placed_utc": "2026-12-30T20:30:21+00:00",
@@ -549,7 +631,7 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-31T03:00:00.000Z",
       "group_key": "26DEC30HOUGSW",
-      "mark_ask": 0.64,
+      "mark_ask": 0.63,
       "mark_bid": 0.62,
       "mark_value": 16.74,
       "min_bid": 0.61,
@@ -702,81 +784,6 @@
       "unrealized_pnl": -0.3653,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30wastor"
     },
-    "KXNCAAMBGAME-26DEC30CALUNC-UNC": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.001,
-        "limit_c": 67.0,
-        "limit_queue_qty": 8964.53,
-        "opp_top3_qty": 22255.94,
-        "opp_top_levels": [
-          [
-            32.0,
-            693.7
-          ],
-          [
-            31.0,
-            16600.44
-          ],
-          [
-            30.0,
-            4961.8
-          ]
-        ],
-        "opp_within2c_qty": 22255.94,
-        "side": "yes",
-        "side_top3_qty": 22302.76,
-        "side_top_levels": [
-          [
-            67.0,
-            8964.53
-          ],
-          [
-            66.0,
-            10040.23
-          ],
-          [
-            65.0,
-            3298.0
-          ]
-        ],
-        "side_within2c_qty": 22302.76
-      },
-      "book_disagreement": 0.051,
-      "clv_books_c": 0.17,
-      "clv_books_fair": 0.6717,
-      "clv_kalshi_c": -0.5,
-      "clv_kalshi_mid": 0.665,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.8,
-      "clv_ts_utc": "2026-12-30T20:45:09+00:00",
-      "contracts": 29,
-      "cost": 19.5423,
-      "entry_edge": 0.0099,
-      "estimate": 0.6838,
-      "event_ticker": "KXNCAAMBGAME-26DEC30CALUNC",
-      "fee": 0.1123,
-      "fill_trigger": "ask_crossed",
-      "game_start_utc": "2026-12-30T21:00:00.000Z",
-      "group_key": "26DEC30CALUNC",
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 28.71,
-      "min_bid": 0.64,
-      "opened_utc": "2026-12-30T18:10:31+00:00",
-      "peak_bid": 0.99,
-      "price": 0.67,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20261230T181031Z_FBB-0024_KXNCAAMBGAME-26DEC30CALUNC-UNC.json",
-      "snapshot_sha256": "f96e1ba468d2e8cb2b61a451dca3c69c39c60d9863327d3f678da708996fccfb",
-      "ticker": "KXNCAAMBGAME-26DEC30CALUNC-UNC",
-      "tier_pct": 0.02,
-      "title": "North Carolina wins",
-      "trade_id": "FBB-0024",
-      "unrealized_pnl": 9.1677,
-      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30calunc"
-    },
     "KXNCAAMBGAME-26DEC30FURVMI-FUR": {
       "book_count": 6,
       "book_depth": {
@@ -835,9 +842,9 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-30T23:00:00.000Z",
       "group_key": "26DEC30FURVMI",
-      "mark_ask": 0.78,
-      "mark_bid": 0.77,
-      "mark_value": 53.9,
+      "mark_ask": 0.75,
+      "mark_bid": 0.74,
+      "mark_value": 51.8,
       "min_bid": 0.69,
       "opened_utc": "2026-12-30T14:40:04+00:00",
       "peak_bid": 0.77,
@@ -849,7 +856,7 @@
       "tier_pct": 0.049,
       "title": "Furman wins",
       "trade_id": "FBB-0017",
-      "unrealized_pnl": 5.3379,
+      "unrealized_pnl": 3.2379,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30furvmi"
     },
     "KXNCAAMBGAME-26DEC30MILWDET-MILW": {
@@ -1193,7 +1200,7 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30urijoes"
     }
   },
-  "run_gap_s": 298.0,
+  "run_gap_s": 321.2,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
