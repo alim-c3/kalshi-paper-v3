@@ -1,16 +1,16 @@
 {
-  "cash": 853.0106,
-  "checksum": "27f4248844a2a69a",
+  "cash": 833.1801,
+  "checksum": "55c67008392437d8",
   "closed": [],
-  "cycle_duration_s": 3.36,
-  "cycles": 95,
+  "cycle_duration_s": 2.84,
+  "cycles": 96,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 10:50:20 AM ET",
-  "last_cycle_finished_utc": "2026-12-30T15:50:20+00:00",
-  "last_cycle_started_et": "Dec 30 10:50:17 AM ET",
-  "last_cycle_started_utc": "2026-12-30T15:50:17+00:00",
-  "last_cycle_utc": "2026-12-30T15:50:20+00:00",
+  "last_cycle_finished_et": "Dec 30 10:55:27 AM ET",
+  "last_cycle_finished_utc": "2026-12-30T15:55:27+00:00",
+  "last_cycle_started_et": "Dec 30 10:55:24 AM ET",
+  "last_cycle_started_utc": "2026-12-30T15:55:24+00:00",
+  "last_cycle_utc": "2026-12-30T15:55:27+00:00",
   "open_orders": {
     "ORD-FBB-0002": {
       "book_count": 6,
@@ -60,11 +60,11 @@
       "estimate": 0.6838,
       "game_start_utc": "2026-12-30T21:00:00.000Z",
       "group_key": "26DEC30CALUNC",
-      "last_volume": 2274.52,
+      "last_volume": 2300.83,
       "limit_price": 0.67,
       "order_id": "ORD-FBB-0002",
       "placed_utc": "2026-12-30T11:35:23+00:00",
-      "queue_ahead": 8681.0,
+      "queue_ahead": 8667.84,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -80,75 +80,6 @@
       "tier_pct": 0.02,
       "title": "North Carolina wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30calunc"
-    },
-    "ORD-FBB-0005": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.007,
-        "limit_c": 68.0,
-        "limit_queue_qty": 4918.06,
-        "opp_top3_qty": 19457.65,
-        "opp_top_levels": [
-          [
-            31.0,
-            128.59
-          ],
-          [
-            30.0,
-            7614.86
-          ],
-          [
-            29.0,
-            11714.2
-          ]
-        ],
-        "opp_within2c_qty": 19457.65,
-        "side": "yes",
-        "side_top3_qty": 19204.27,
-        "side_top_levels": [
-          [
-            68.0,
-            4918.06
-          ],
-          [
-            67.0,
-            7561.21
-          ],
-          [
-            66.0,
-            6725.0
-          ]
-        ],
-        "side_within2c_qty": 19204.27
-      },
-      "book_disagreement": 0.0265,
-      "contracts": 29,
-      "cost_est": 19.8305,
-      "entry_edge": 0.0077,
-      "estimate": 0.6915,
-      "game_start_utc": "2026-12-31T00:00:00.000Z",
-      "group_key": "26DEC30SLUFOR",
-      "last_volume": 249.68,
-      "limit_price": 0.68,
-      "order_id": "ORD-FBB-0005",
-      "placed_utc": "2026-12-30T12:25:04+00:00",
-      "queue_ahead": 4914.88,
-      "side": "yes",
-      "sizing": {
-        "drawdown_pct": 0.0,
-        "kelly_full": 0.0243,
-        "kelly_raw_frac": 0.0112,
-        "q_agree": 0.6,
-        "q_books": 1.05,
-        "q_fav": 0.973,
-        "rem_game_cap": 100.0,
-        "rem_open": 292.11
-      },
-      "ticker": "KXNCAAMBGAME-26DEC30SLUFOR-SLU",
-      "tier_pct": 0.02,
-      "title": "Saint Louis wins",
-      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30slufor"
     },
     "ORD-FBB-0007": {
       "book_count": 6,
@@ -405,7 +336,7 @@
       "estimate": 0.806,
       "game_start_utc": "2026-12-30T21:00:00.000Z",
       "group_key": "26DEC30OREOSU",
-      "last_volume": 1756.77,
+      "last_volume": 1760.42,
       "limit_price": 0.79,
       "order_id": "ORD-FBB-0015",
       "placed_utc": "2026-12-30T13:55:04+00:00",
@@ -905,21 +836,89 @@
       "trade_id": "FBB-0011",
       "unrealized_pnl": -0.3251,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30richgmu"
+    },
+    "KXNCAAMBGAME-26DEC30SLUFOR-SLU": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.007,
+        "limit_c": 68.0,
+        "limit_queue_qty": 4918.06,
+        "opp_top3_qty": 19457.65,
+        "opp_top_levels": [
+          [
+            31.0,
+            128.59
+          ],
+          [
+            30.0,
+            7614.86
+          ],
+          [
+            29.0,
+            11714.2
+          ]
+        ],
+        "opp_within2c_qty": 19457.65,
+        "side": "yes",
+        "side_top3_qty": 19204.27,
+        "side_top_levels": [
+          [
+            68.0,
+            4918.06
+          ],
+          [
+            67.0,
+            7561.21
+          ],
+          [
+            66.0,
+            6725.0
+          ]
+        ],
+        "side_within2c_qty": 19204.27
+      },
+      "book_disagreement": 0.0265,
+      "contracts": 29,
+      "cost": 19.8305,
+      "entry_edge": 0.0077,
+      "estimate": 0.6915,
+      "event_ticker": "KXNCAAMBGAME-26DEC30SLUFOR",
+      "fee": 0.1105,
+      "fill_trigger": "ask_crossed",
+      "game_start_utc": "2026-12-31T00:00:00.000Z",
+      "group_key": "26DEC30SLUFOR",
+      "mark_ask": 0.68,
+      "mark_bid": 0.67,
+      "mark_value": 19.43,
+      "min_bid": 0.67,
+      "opened_utc": "2026-12-30T15:55:25+00:00",
+      "peak_bid": 0.68,
+      "price": 0.68,
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261230T155525Z_FBB-0020_KXNCAAMBGAME-26DEC30SLUFOR-SLU.json",
+      "snapshot_sha256": "346ace34e4566d2df5ec52a7e737c1ec02523f1d6514307b5a80ca1626092ba8",
+      "ticker": "KXNCAAMBGAME-26DEC30SLUFOR-SLU",
+      "tier_pct": 0.02,
+      "title": "Saint Louis wins",
+      "trade_id": "FBB-0020",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30slufor"
     }
   },
-  "run_gap_s": 303.0,
+  "run_gap_s": 304.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 19,
+  "trade_seq": 20,
   "traded_games": [
     "26DEC30NOPDET",
     "26DEC30RICHGMU",
     "26DEC30WASTOR",
     "26DEC30MILWDET",
     "26DEC30FURVMI",
-    "26DEC30HOUGSW"
+    "26DEC30HOUGSW",
+    "26DEC30SLUFOR"
   ],
-  "trades_today": 6
+  "trades_today": 7
 }
