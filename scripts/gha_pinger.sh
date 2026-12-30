@@ -22,8 +22,29 @@ ts() { date -u '+%Y-%m-%d %H:%M:%S UTC'; }
 logline() { echo "$(ts) $*" >> "$LOG"; }
 
 tick() {
-  local busy rc
+  local busy rc loops
   logline "TICK begin pid=$$"
+  loops="$(timeout -k 5 "$GH_TIMEOUT" bash -c '
+    set -euo pipefail
+    total=0
+    for status in in_progress queued pending waiting requested; do
+      n=$(gh api "repos/alim-c3/kalshi-paper-v3/actions/workflows/kalshi-v3-loop.yml/runs?status=$status&per_page=1" --jq .total_count)
+      total=$((total + n))
+    done
+    echo "$total"
+  ' 2>>"$LOG")"
+  rc=$?
+  if [ $rc -ne 0 ]; then
+    logline "ERROR could not list loop runs rc=$rc (timeout=${GH_TIMEOUT}s); skipping this tick"
+    date +%s > "$HB"
+    logline "TICK end pid=$$"
+    return
+  elif [ "${loops:-0}" != "0" ]; then
+    logline "SKIP loop_active runs=$loops"
+    date +%s > "$HB"
+    logline "TICK end pid=$$"
+    return
+  fi
   busy="$(timeout -k 5 "$GH_TIMEOUT" gh run list -R "$REPO" --workflow "$WF" --limit 15 --json status \
     --jq '[.[] | select(.status=="queued" or .status=="in_progress" or .status=="waiting" or .status=="pending" or .status=="requested")] | length' 2>>"$LOG")"
   rc=$?
@@ -32,7 +53,7 @@ tick() {
   elif [ "${busy:-0}" != "0" ]; then
     logline "SKIP busy_runs=$busy"
   else
-    timeout -k 5 "$GH_TIMEOUT" gh workflow run "$WF" -R "$REPO" --ref main >>"$LOG" 2>&1
+    timeout -k 5 "$GH_TIMEOUT" gh workflow run "$WF" -R "$REPO" --ref main -f source=backup >>"$LOG" 2>&1
     rc=$?
     if [ $rc -eq 0 ]; then
       logline "DISPATCHED $WF ref=main"
