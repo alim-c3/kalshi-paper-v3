@@ -1,16 +1,16 @@
 {
   "cash": 921.108,
-  "checksum": "841f1527b094b517",
+  "checksum": "f94d9f9d4ae0f2bf",
   "closed": [],
-  "cycle_duration_s": 8.99,
-  "cycles": 71,
+  "cycle_duration_s": 6.3,
+  "cycles": 72,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 08:50:10 AM ET",
-  "last_cycle_finished_utc": "2026-12-30T13:50:10+00:00",
-  "last_cycle_started_et": "Dec 30 08:50:01 AM ET",
-  "last_cycle_started_utc": "2026-12-30T13:50:01+00:00",
-  "last_cycle_utc": "2026-12-30T13:50:10+00:00",
+  "last_cycle_finished_et": "Dec 30 08:55:07 AM ET",
+  "last_cycle_finished_utc": "2026-12-30T13:55:07+00:00",
+  "last_cycle_started_et": "Dec 30 08:55:01 AM ET",
+  "last_cycle_started_utc": "2026-12-30T13:55:01+00:00",
+  "last_cycle_utc": "2026-12-30T13:55:07+00:00",
   "open_orders": {
     "ORD-FBB-0001": {
       "book_count": 6,
@@ -405,7 +405,7 @@
       "estimate": 0.6174,
       "game_start_utc": "2026-12-31T01:00:00.000Z",
       "group_key": "26DEC30USFTLSA",
-      "last_volume": 286.78,
+      "last_volume": 318.37,
       "limit_price": 0.6,
       "order_id": "ORD-FBB-0013",
       "placed_utc": "2026-12-30T13:20:03+00:00",
@@ -425,6 +425,75 @@
       "tier_pct": 0.02,
       "title": "Tulsa wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30usftlsa"
+    },
+    "ORD-FBB-0015": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.24,
+        "limit_c": 79.0,
+        "limit_queue_qty": 1130.0,
+        "opp_top3_qty": 35428.18,
+        "opp_top_levels": [
+          [
+            20.0,
+            97.0
+          ],
+          [
+            19.0,
+            19460.65
+          ],
+          [
+            18.0,
+            15870.53
+          ]
+        ],
+        "opp_within2c_qty": 35428.18,
+        "side": "yes",
+        "side_top3_qty": 21733.19,
+        "side_top_levels": [
+          [
+            79.0,
+            1130.0
+          ],
+          [
+            78.0,
+            11388.04
+          ],
+          [
+            77.0,
+            9215.15
+          ]
+        ],
+        "side_within2c_qty": 21733.19
+      },
+      "book_disagreement": 0.045,
+      "contracts": 40,
+      "cost_est": 31.7164,
+      "entry_edge": 0.0131,
+      "estimate": 0.806,
+      "game_start_utc": "2026-12-30T21:00:00.000Z",
+      "group_key": "26DEC30OREOSU",
+      "last_volume": 562.01,
+      "limit_price": 0.79,
+      "order_id": "ORD-FBB-0015",
+      "placed_utc": "2026-12-30T13:55:04+00:00",
+      "queue_ahead": 1130.0,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 0.16,
+        "kelly_full": 0.0632,
+        "kelly_raw_frac": 0.032,
+        "q_agree": 0.6,
+        "q_books": 1.05,
+        "q_fav": 1.073,
+        "rem_game_cap": 100.0,
+        "rem_open": 168.77
+      },
+      "ticker": "KXNCAAMBGAME-26DEC30OREOSU-OSU",
+      "tier_pct": 0.032,
+      "title": "Ohio St. wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30oreosu"
     }
   },
   "peak_equity": 1000.0,
@@ -617,9 +686,9 @@
       "game_start_utc": "2026-12-31T00:00:00.000Z",
       "group_key": "26DEC30MILWDET",
       "mark_ask": 0.59,
-      "mark_bid": 0.58,
-      "mark_value": 19.14,
-      "min_bid": 0.58,
+      "mark_bid": 0.57,
+      "mark_value": 18.81,
+      "min_bid": 0.57,
       "opened_utc": "2026-12-30T13:50:05+00:00",
       "peak_bid": 0.6,
       "price": 0.6,
@@ -630,6 +699,7 @@
       "tier_pct": 0.02,
       "title": "Milwaukee wins",
       "trade_id": "FBB-0014",
+      "unrealized_pnl": -1.1286,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30milwdet"
     },
     "KXNCAAMBGAME-26DEC30RICHGMU-GMU": {
@@ -701,12 +771,12 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30richgmu"
     }
   },
-  "run_gap_s": 292.6,
+  "run_gap_s": 291.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 14,
+  "trade_seq": 15,
   "traded_games": [
     "26DEC30NOPDET",
     "26DEC30RICHGMU",
