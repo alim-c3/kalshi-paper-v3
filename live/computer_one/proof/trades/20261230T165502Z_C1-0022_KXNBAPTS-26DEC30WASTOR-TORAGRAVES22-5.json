@@ -1,0 +1,139 @@
+{
+  "contracts": 103,
+  "cost": 27.1269,
+  "extra": {
+    "fill_reason": "ask_crossed_limit",
+    "order_id": "C1O-1798648204872-GRAVES22-5",
+    "queue_init": 0
+  },
+  "fee": 0.3469,
+  "fetched_utc": "2026-12-30T16:55:02+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-02T00:30:00Z",
+    "created_time": "2026-12-30T16:01:44.388131Z",
+    "custom_strike": {
+      "basketball_player": "4b224b47-fe0d-44e6-9dbd-fde66acd950e",
+      "basketball_team": "96c447dd-2cdd-4c58-a151-ef0df87de981"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAPTS-26DEC30WASTOR",
+    "exchange_index": 3,
+    "expected_expiration_time": "2026-12-31T03:30:00Z",
+    "expiration_value": "",
+    "floor_strike": 4.5,
+    "last_price_dollars": "0.0000",
+    "latest_expiration_time": "2027-01-02T00:30:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.2600",
+    "no_bid_dollars": "0.2500",
+    "no_sub_title": "Allen Graves: 5+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-31T03:30:00Z",
+    "open_interest_fp": "0.00",
+    "open_time": "2026-12-30T16:21:36Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "",
+    "rules_primary": "If Allen Graves records 5+ points in the Washington vs Toronto Pro Basketball game originally scheduled for Dec 30, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's points recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBAPTS-26DEC30WASTOR-TORAGRAVES22-5",
+    "title": "Allen Graves: 5+ points",
+    "updated_time": "2026-12-30T16:21:36.099907Z",
+    "volume_24h_fp": "0.00",
+    "volume_fp": "0.00",
+    "yes_ask_dollars": "0.7500",
+    "yes_ask_size_fp": "1.00",
+    "yes_bid_dollars": "0.7400",
+    "yes_bid_size_fp": "25.00",
+    "yes_sub_title": "Allen Graves: 5+"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.946,
+      "limit_c": 26.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 88.0,
+      "opp_top_levels": [
+        [
+          73.0,
+          6.0
+        ],
+        [
+          72.0,
+          32.0
+        ],
+        [
+          71.0,
+          50.0
+        ]
+      ],
+      "opp_within2c_qty": 88.0,
+      "side": "no",
+      "side_top3_qty": 3169.0,
+      "side_top_levels": [
+        [
+          25.0,
+          2.0
+        ],
+        [
+          24.0,
+          25.0
+        ],
+        [
+          23.0,
+          3142.0
+        ]
+      ],
+      "side_within2c_qty": 3169.0
+    },
+    "entry_edge": 0.1718,
+    "estimate": 0.4352,
+    "fill_reason": "ask_crossed_limit",
+    "full_kelly": 0.233267,
+    "group_key": "26DEC30WASTOR|TORAGRAVES22",
+    "kelly_mult": 0.45,
+    "player_name": "Allen Graves",
+    "projection": {
+      "base_rate_pm": 0.2229,
+      "injury_status": "active",
+      "key_teammates_out": 2,
+      "matchup_factor": 1.0185,
+      "mu": 6.244,
+      "n_games": 15,
+      "pace_factor": 0.9975,
+      "playable": true,
+      "position": "F",
+      "proj_min": 26.32,
+      "rest_days": 1,
+      "rest_factor": 1.0,
+      "sigma": 4.8309,
+      "stat": "pts",
+      "usage_factor": 1.0475,
+      "var": 23.3378
+    },
+    "queue_init": 0,
+    "sleeve": "nba_props",
+    "stat": "pts",
+    "threshold": 5,
+    "tier_pct": 0.025,
+    "tipoff_utc": "2026-12-31T00:30:00+00:00"
+  },
+  "price": 0.26,
+  "side": "no"
+}

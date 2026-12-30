@@ -1,22 +1,22 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 30, 2026 11:50:33 AM ET",
-  "updated_at_iso": "2026-12-30T11:50:33-05:00",
-  "updated_at_utc": "2026-12-30T16:50:33+00:00",
-  "updatedAt": "2026-12-30T11:50:33-05:00",
-  "updatedAtLabel": "Dec 30, 2026 11:50 AM ET",
+  "updated_at_et": "Dec 30, 2026 11:55:35 AM ET",
+  "updated_at_iso": "2026-12-30T11:55:35-05:00",
+  "updated_at_utc": "2026-12-30T16:55:35+00:00",
+  "updatedAt": "2026-12-30T11:55:35-05:00",
+  "updatedAtLabel": "Dec 30, 2026 11:55 AM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 7000.0,
-    "equity": 7071.52,
-    "mtm_pnl": 71.52,
-    "mtm_roi_pct": 1.02,
-    "cash": 6483.97,
-    "open_cost": 1187.08,
+    "equity": 7065.13,
+    "mtm_pnl": 65.13,
+    "mtm_roi_pct": 0.93,
+    "cash": 6456.85,
+    "open_cost": 1209.81,
     "realized": 122.7,
-    "open_count": 25,
+    "open_count": 26,
     "resting_count": 25,
     "settled": 26,
     "wins": 17,
@@ -25,10 +25,10 @@
     "bots_running": 7,
     "bots_total": 7,
     "startingCapital": 7000.0,
-    "mtmPnl": 71.52,
-    "mtmRoiPct": 1.02,
-    "openCost": 1187.08,
-    "openCount": 25,
+    "mtmPnl": 65.13,
+    "mtmRoiPct": 0.93,
+    "openCost": 1209.81,
+    "openCount": 26,
     "pendingCount": 25
   },
   "accounts": [
@@ -2486,25 +2486,25 @@
       "name": "Computer One — NBA Player Props",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1087.32,
-      "mtm_pnl": 87.32,
-      "mtm_roi_pct": 8.73,
+      "equity": 1085.95,
+      "mtm_pnl": 85.95,
+      "mtm_roi_pct": 8.59,
       "peak_equity": 1108.21,
-      "drawdown_pct": 1.88,
-      "cash": 1051.67,
+      "drawdown_pct": 2.01,
+      "cash": 1024.55,
       "open_cost": 299.39,
-      "positions_cost": 37.52,
-      "positions_mark_value": 35.65,
+      "positions_cost": 64.65,
+      "positions_mark_value": 61.4,
       "realized": 89.19,
       "wins": 12,
       "losses": 6,
       "win_rate_pct": 66.67,
       "settled": 18,
-      "open_count": 3,
-      "resting_count": 11,
-      "last_cycle_et": "Dec 30 11:50:04 AM ET",
-      "cycle_duration_s": 3.65,
-      "run_gap_s": 297.2,
+      "open_count": 4,
+      "resting_count": 10,
+      "last_cycle_et": "Dec 30 11:55:04 AM ET",
+      "cycle_duration_s": 3.47,
+      "run_gap_s": 297.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [
@@ -2576,23 +2576,32 @@
           "orig_contracts": null,
           "clv_books_c": null,
           "opened_et": "Dec 30 10:40 AM ET"
-        }
-      ],
-      "resting_orders": [
+        },
         {
-          "kind": "entry",
-          "order_id": "C1O-1798648204872-GRAVES22-5",
+          "trade_id": "C1-0022",
           "ticker": "KXNBAPTS-26DEC30WASTOR-TORAGRAVES22-5",
           "title": "Allen Graves: 5+ points",
           "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30wastor",
           "side": "NO",
           "contracts": 103,
-          "limit_price": 0.26,
+          "entry_price": 0.26,
           "tier_pct": 0.025,
-          "cost_est": 27.13,
-          "queue_ahead": 0,
-          "placed_et": "Dec 30 11:30 AM ET"
-        },
+          "cost": 27.13,
+          "mark_bid": 0.25,
+          "peak_bid": 0.26,
+          "mark_value": 25.75,
+          "unrealized": -1.38,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.26,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 30 11:55 AM ET"
+        }
+      ],
+      "resting_orders": [
         {
           "kind": "entry",
           "order_id": "C1O-1798648504860-YKJHART3-8",
@@ -2735,20 +2744,6 @@
         }
       ],
       "pending_orders": [
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798648204872-GRAVES22-5",
-          "ticker": "KXNBAPTS-26DEC30WASTOR-TORAGRAVES22-5",
-          "title": "Allen Graves: 5+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30wastor",
-          "side": "NO",
-          "contracts": 103,
-          "limit_price": 0.26,
-          "tier_pct": 0.025,
-          "cost_est": 27.13,
-          "queue_ahead": 0,
-          "placed_et": "Dec 30 11:30 AM ET"
-        },
         {
           "kind": "entry",
           "order_id": "C1O-1798648504860-YKJHART3-8",
@@ -3843,12 +3838,16 @@
         {
           "t": "Dec 30 11:50 AM ET",
           "v": 1087.32
+        },
+        {
+          "t": "Dec 30 11:55 AM ET",
+          "v": 1085.95
         }
       ],
       "openCost": 299.39,
-      "openCount": 3,
-      "pendingCount": 11,
-      "lastCycle": "Dec 30 11:50:04 AM ET",
+      "openCount": 4,
+      "pendingCount": 10,
+      "lastCycle": "Dec 30 11:55:04 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -3857,25 +3856,25 @@
       "name": "Computer Two — Weather Physics + Microstructure",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1010.8,
-      "mtm_pnl": 10.8,
-      "mtm_roi_pct": 1.08,
+      "equity": 1011.22,
+      "mtm_pnl": 11.22,
+      "mtm_roi_pct": 1.12,
       "peak_equity": 1036.48,
-      "drawdown_pct": 2.48,
+      "drawdown_pct": 2.44,
       "cash": 849.44,
-      "open_cost": 209.04,
+      "open_cost": 233.72,
       "positions_cost": 184.07,
-      "positions_mark_value": 161.36,
+      "positions_mark_value": 161.78,
       "realized": 33.51,
       "wins": 5,
       "losses": 3,
       "win_rate_pct": 62.5,
       "settled": 8,
       "open_count": 8,
-      "resting_count": 1,
-      "last_cycle_et": "Dec 30 11:50:16 AM ET",
-      "cycle_duration_s": 14.84,
-      "run_gap_s": 289.2,
+      "resting_count": 2,
+      "last_cycle_et": "Dec 30 11:55:23 AM ET",
+      "cycle_duration_s": 22.56,
+      "run_gap_s": 285.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -3981,10 +3980,10 @@
           "entry_price": 0.6,
           "tier_pct": 0.025,
           "cost": 25.38,
-          "mark_bid": 0.56,
+          "mark_bid": 0.57,
           "peak_bid": 0.63,
-          "mark_value": 23.52,
-          "unrealized": -1.86,
+          "mark_value": 23.94,
+          "unrealized": -1.44,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.6,
           "partial_exit_price": null,
@@ -4078,6 +4077,20 @@
           "cost_est": 24.98,
           "queue_ahead": 0,
           "placed_et": "Dec 30 11:30 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C2O-1798649723813-EC30-B45.5",
+          "ticker": "KXHIGHTSEA-26DEC30-B45.5",
+          "title": "Will the maximum temperature be 45-46° on Dec 30, 2026?",
+          "url": "https://kalshi.com/markets/kxhightsea/kxhightsea-26dec30",
+          "side": "NO",
+          "contracts": 30,
+          "limit_price": 0.82,
+          "tier_pct": 0.025,
+          "cost_est": 24.68,
+          "queue_ahead": 0,
+          "placed_et": "Dec 30 11:55 AM ET"
         }
       ],
       "pending_orders": [
@@ -4094,6 +4107,20 @@
           "cost_est": 24.98,
           "queue_ahead": 0,
           "placed_et": "Dec 30 11:30 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C2O-1798649723813-EC30-B45.5",
+          "ticker": "KXHIGHTSEA-26DEC30-B45.5",
+          "title": "Will the maximum temperature be 45-46° on Dec 30, 2026?",
+          "url": "https://kalshi.com/markets/kxhightsea/kxhightsea-26dec30",
+          "side": "NO",
+          "contracts": 30,
+          "limit_price": 0.82,
+          "tier_pct": 0.025,
+          "cost_est": 24.68,
+          "queue_ahead": 0,
+          "placed_et": "Dec 30 11:55 AM ET"
         }
       ],
       "recent_settled": [
@@ -4745,14 +4772,14 @@
           "v": 1010.75
         },
         {
-          "t": "Dec 30 11:50 AM ET",
-          "v": 1010.8
+          "t": "Dec 30 11:55 AM ET",
+          "v": 1011.22
         }
       ],
-      "openCost": 209.04,
+      "openCost": 233.72,
       "openCount": 8,
-      "pendingCount": 1,
-      "lastCycle": "Dec 30 11:50:16 AM ET",
+      "pendingCount": 2,
+      "lastCycle": "Dec 30 11:55:23 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -4777,9 +4804,9 @@
       "settled": 0,
       "open_count": 7,
       "resting_count": 8,
-      "last_cycle_et": "Dec 30 11:50:21 AM ET",
-      "cycle_duration_s": 5.18,
-      "run_gap_s": 299.1,
+      "last_cycle_et": "Dec 30 11:55:26 AM ET",
+      "cycle_duration_s": 3.12,
+      "run_gap_s": 302.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -4957,7 +4984,7 @@
           "limit_price": 0.67,
           "tier_pct": 0.02,
           "cost_est": 19.54,
-          "queue_ahead": 8516.05,
+          "queue_ahead": 8513.18,
           "placed_et": "Dec 30 6:35 AM ET"
         },
         {
@@ -4985,7 +5012,7 @@
           "limit_price": 0.64,
           "tier_pct": 0.0242,
           "cost_est": 23.83,
-          "queue_ahead": 4265.4,
+          "queue_ahead": 4261.65,
           "placed_et": "Dec 30 7:30 AM ET"
         },
         {
@@ -5055,7 +5082,7 @@
           "limit_price": 0.69,
           "tier_pct": 0.02,
           "cost_est": 19.43,
-          "queue_ahead": 10328.27,
+          "queue_ahead": 10323.03,
           "placed_et": "Dec 30 11:50 AM ET"
         }
       ],
@@ -5071,7 +5098,7 @@
           "limit_price": 0.67,
           "tier_pct": 0.02,
           "cost_est": 19.54,
-          "queue_ahead": 8516.05,
+          "queue_ahead": 8513.18,
           "placed_et": "Dec 30 6:35 AM ET"
         },
         {
@@ -5099,7 +5126,7 @@
           "limit_price": 0.64,
           "tier_pct": 0.0242,
           "cost_est": 23.83,
-          "queue_ahead": 4265.4,
+          "queue_ahead": 4261.65,
           "placed_et": "Dec 30 7:30 AM ET"
         },
         {
@@ -5169,7 +5196,7 @@
           "limit_price": 0.69,
           "tier_pct": 0.02,
           "cost_est": 19.43,
-          "queue_ahead": 10328.27,
+          "queue_ahead": 10323.03,
           "placed_et": "Dec 30 11:50 AM ET"
         }
       ],
@@ -5603,6 +5630,10 @@
         {
           "t": "Dec 30 11:50 AM ET",
           "v": 997.88
+        },
+        {
+          "t": "Dec 30 11:55 AM ET",
+          "v": 997.88
         }
       ],
       "clv_n": 0,
@@ -5611,7 +5642,7 @@
       "openCost": 340.38,
       "openCount": 7,
       "pendingCount": 8,
-      "lastCycle": "Dec 30 11:50:21 AM ET",
+      "lastCycle": "Dec 30 11:55:26 AM ET",
       "archived": false
     },
     {
@@ -5619,15 +5650,15 @@
       "name": "V5 Weather NO — NO on model <10% brackets priced ≥25% YES · evening next-day",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 975.16,
-      "mtm_pnl": -24.84,
-      "mtm_roi_pct": -2.48,
+      "equity": 969.72,
+      "mtm_pnl": -30.28,
+      "mtm_roi_pct": -3.03,
       "peak_equity": 1000.14,
-      "drawdown_pct": 2.5,
+      "drawdown_pct": 3.04,
       "cash": 763.58,
-      "open_cost": 292.23,
+      "open_cost": 290.28,
       "positions_cost": 236.42,
-      "positions_mark_value": 211.58,
+      "positions_mark_value": 206.14,
       "realized": 0.0,
       "wins": 0,
       "losses": 0,
@@ -5635,9 +5666,9 @@
       "settled": 0,
       "open_count": 6,
       "resting_count": 2,
-      "last_cycle_et": "Dec 30 11:50:33 AM ET",
-      "cycle_duration_s": 17.26,
-      "run_gap_s": 284.1,
+      "last_cycle_et": "Dec 30 11:55:32 AM ET",
+      "cycle_duration_s": 8.91,
+      "run_gap_s": 290.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -5720,10 +5751,10 @@
           "entry_price": 0.73,
           "tier_pct": 0.05,
           "cost": 49.87,
-          "mark_bid": 0.55,
+          "mark_bid": 0.47,
           "peak_bid": 0.75,
-          "mark_value": 37.4,
-          "unrealized": -12.47,
+          "mark_value": 31.96,
+          "unrealized": -17.91,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.73,
           "partial_exit_price": null,
@@ -5783,20 +5814,6 @@
       "resting_orders": [
         {
           "kind": "entry",
-          "order_id": "V5WNO-1798648832548-EC30-B60.5",
-          "ticker": "KXHIGHTNOLA-26DEC30-B60.5",
-          "title": "Will the maximum temperature be 60-61° on Dec 30, 2026?",
-          "url": "https://kalshi.com/markets/kxhightnola/kxhightnola-26dec30",
-          "side": "NO",
-          "contracts": 46,
-          "limit_price": 0.75,
-          "tier_pct": 0.03546,
-          "cost_est": 34.65,
-          "queue_ahead": 0.0,
-          "placed_et": "Dec 30 11:40 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "V5WNO-1798649433342-EC30-B69.5",
           "ticker": "KXHIGHAUS-26DEC30-B69.5",
           "title": "Will the maximum temperature be 69-70° on Dec 30, 2026?",
@@ -5806,27 +5823,27 @@
           "limit_price": 0.88,
           "tier_pct": 0.05,
           "cost_est": 21.16,
-          "queue_ahead": 0,
+          "queue_ahead": 0.0,
           "placed_et": "Dec 30 11:50 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "V5WNO-1798649732734-EC30-B60.5",
+          "ticker": "KXHIGHTNOLA-26DEC30-B60.5",
+          "title": "Will the maximum temperature be 60-61° on Dec 30, 2026?",
+          "url": "https://kalshi.com/markets/kxhightnola/kxhightnola-26dec30",
+          "side": "NO",
+          "contracts": 50,
+          "limit_price": 0.65,
+          "tier_pct": 0.05,
+          "cost_est": 32.7,
+          "queue_ahead": 0,
+          "placed_et": "Dec 30 11:55 AM ET"
         }
       ],
       "pending_orders": [
         {
           "kind": "entry",
-          "order_id": "V5WNO-1798648832548-EC30-B60.5",
-          "ticker": "KXHIGHTNOLA-26DEC30-B60.5",
-          "title": "Will the maximum temperature be 60-61° on Dec 30, 2026?",
-          "url": "https://kalshi.com/markets/kxhightnola/kxhightnola-26dec30",
-          "side": "NO",
-          "contracts": 46,
-          "limit_price": 0.75,
-          "tier_pct": 0.03546,
-          "cost_est": 34.65,
-          "queue_ahead": 0.0,
-          "placed_et": "Dec 30 11:40 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "V5WNO-1798649433342-EC30-B69.5",
           "ticker": "KXHIGHAUS-26DEC30-B69.5",
           "title": "Will the maximum temperature be 69-70° on Dec 30, 2026?",
@@ -5836,8 +5853,22 @@
           "limit_price": 0.88,
           "tier_pct": 0.05,
           "cost_est": 21.16,
-          "queue_ahead": 0,
+          "queue_ahead": 0.0,
           "placed_et": "Dec 30 11:50 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "V5WNO-1798649732734-EC30-B60.5",
+          "ticker": "KXHIGHTNOLA-26DEC30-B60.5",
+          "title": "Will the maximum temperature be 60-61° on Dec 30, 2026?",
+          "url": "https://kalshi.com/markets/kxhightnola/kxhightnola-26dec30",
+          "side": "NO",
+          "contracts": 50,
+          "limit_price": 0.65,
+          "tier_pct": 0.05,
+          "cost_est": 32.7,
+          "queue_ahead": 0,
+          "placed_et": "Dec 30 11:55 AM ET"
         }
       ],
       "recent_settled": [],
@@ -6270,15 +6301,19 @@
         {
           "t": "Dec 30 11:50 AM ET",
           "v": 975.16
+        },
+        {
+          "t": "Dec 30 11:55 AM ET",
+          "v": 969.72
         }
       ],
       "clv_n": 0,
       "avg_clv_kalshi_c": null,
       "clv_positive_share": null,
-      "openCost": 292.23,
+      "openCost": 290.28,
       "openCount": 6,
       "pendingCount": 2,
-      "lastCycle": "Dec 30 11:50:33 AM ET",
+      "lastCycle": "Dec 30 11:55:32 AM ET",
       "archived": false
     },
     {
@@ -6302,9 +6337,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 30 11:50:33 AM ET",
-      "cycle_duration_s": 17.16,
-      "run_gap_s": 301.1,
+      "last_cycle_et": "Dec 30 11:55:35 AM ET",
+      "cycle_duration_s": 11.25,
+      "run_gap_s": 290.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -6740,6 +6775,10 @@
         {
           "t": "Dec 30 11:50 AM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 30 11:55 AM ET",
+          "v": 1000.0
         }
       ],
       "clv_n": 0,
@@ -6748,7 +6787,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 30 11:50:33 AM ET",
+      "lastCycle": "Dec 30 11:55:35 AM ET",
       "archived": false
     },
     {
@@ -6772,9 +6811,9 @@
       "settled": 0,
       "open_count": 1,
       "resting_count": 3,
-      "last_cycle_et": "Dec 30 11:50:28 AM ET",
-      "cycle_duration_s": 6.77,
-      "run_gap_s": 299.3,
+      "last_cycle_et": "Dec 30 11:55:32 AM ET",
+      "cycle_duration_s": 5.85,
+      "run_gap_s": 299.0,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -6805,20 +6844,6 @@
       "resting_orders": [
         {
           "kind": "entry",
-          "order_id": "ORD-V5SH-0006",
-          "ticker": "KXNCAAMBSPREAD-26DEC30TOLMICH-MICH21",
-          "title": "Michigan wins by over 20.5 points",
-          "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30tolmich",
-          "side": "YES",
-          "contracts": 14,
-          "limit_price": 0.61,
-          "tier_pct": 0.00866,
-          "cost_est": 8.6,
-          "queue_ahead": 2237.34,
-          "placed_et": "Dec 30 9:00 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "ORD-V5SH-0009",
           "ticker": "KXNCAAMBSPREAD-26DEC30ARMYHC-HC2",
           "title": "Holy Cross wins by over 1.5 points",
@@ -6844,25 +6869,25 @@
           "cost_est": 9.19,
           "queue_ahead": 115.0,
           "placed_et": "Dec 30 11:35 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-V5SH-0011",
+          "ticker": "KXNCAAMBSPREAD-26DEC30TOLMICH-MICH21",
+          "title": "Michigan wins by over 20.5 points",
+          "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30tolmich",
+          "side": "YES",
+          "contracts": 14,
+          "limit_price": 0.61,
+          "tier_pct": 0.00898,
+          "cost_est": 8.6,
+          "queue_ahead": 3018.51,
+          "placed_et": "Dec 30 11:55 AM ET"
         }
       ],
       "pending_orders": [
         {
           "kind": "entry",
-          "order_id": "ORD-V5SH-0006",
-          "ticker": "KXNCAAMBSPREAD-26DEC30TOLMICH-MICH21",
-          "title": "Michigan wins by over 20.5 points",
-          "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30tolmich",
-          "side": "YES",
-          "contracts": 14,
-          "limit_price": 0.61,
-          "tier_pct": 0.00866,
-          "cost_est": 8.6,
-          "queue_ahead": 2237.34,
-          "placed_et": "Dec 30 9:00 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "ORD-V5SH-0009",
           "ticker": "KXNCAAMBSPREAD-26DEC30ARMYHC-HC2",
           "title": "Holy Cross wins by over 1.5 points",
@@ -6888,6 +6913,20 @@
           "cost_est": 9.19,
           "queue_ahead": 115.0,
           "placed_et": "Dec 30 11:35 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-V5SH-0011",
+          "ticker": "KXNCAAMBSPREAD-26DEC30TOLMICH-MICH21",
+          "title": "Michigan wins by over 20.5 points",
+          "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30tolmich",
+          "side": "YES",
+          "contracts": 14,
+          "limit_price": 0.61,
+          "tier_pct": 0.00898,
+          "cost_est": 8.6,
+          "queue_ahead": 3018.51,
+          "placed_et": "Dec 30 11:55 AM ET"
         }
       ],
       "recent_settled": [],
@@ -7320,6 +7359,10 @@
         {
           "t": "Dec 30 11:50 AM ET",
           "v": 1000.36
+        },
+        {
+          "t": "Dec 30 11:55 AM ET",
+          "v": 1000.36
         }
       ],
       "clv_n": 0,
@@ -7328,7 +7371,7 @@
       "openCost": 46.04,
       "openCount": 1,
       "pendingCount": 3,
-      "lastCycle": "Dec 30 11:50:28 AM ET",
+      "lastCycle": "Dec 30 11:55:32 AM ET",
       "archived": false
     },
     {
@@ -7352,9 +7395,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 30 11:50:29 AM ET",
-      "cycle_duration_s": 1.66,
-      "run_gap_s": 309.0,
+      "last_cycle_et": "Dec 30 11:55:34 AM ET",
+      "cycle_duration_s": 1.74,
+      "run_gap_s": 303.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -7790,6 +7833,10 @@
         {
           "t": "Dec 30 11:50 AM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 30 11:55 AM ET",
+          "v": 1000.0
         }
       ],
       "clv_n": 0,
@@ -7798,7 +7845,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 30 11:50:29 AM ET",
+      "lastCycle": "Dec 30 11:55:34 AM ET",
       "archived": false
     }
   ]
