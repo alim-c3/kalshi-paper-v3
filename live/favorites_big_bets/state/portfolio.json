@@ -1,16 +1,16 @@
 {
   "cash": 1000.0,
-  "checksum": "2630607cf77618a4",
+  "checksum": "8b6788672291c98b",
   "closed": [],
-  "cycle_duration_s": 4.18,
-  "cycles": 41,
+  "cycle_duration_s": 4.39,
+  "cycles": 42,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 06:30:34 AM ET",
-  "last_cycle_finished_utc": "2026-12-30T11:30:34+00:00",
-  "last_cycle_started_et": "Dec 30 06:30:30 AM ET",
-  "last_cycle_started_utc": "2026-12-30T11:30:30+00:00",
-  "last_cycle_utc": "2026-12-30T11:30:34+00:00",
+  "last_cycle_finished_et": "Dec 30 06:35:26 AM ET",
+  "last_cycle_finished_utc": "2026-12-30T11:35:26+00:00",
+  "last_cycle_started_et": "Dec 30 06:35:21 AM ET",
+  "last_cycle_started_utc": "2026-12-30T11:35:21+00:00",
+  "last_cycle_utc": "2026-12-30T11:35:26+00:00",
   "open_orders": {
     "ORD-FBB-0001": {
       "book_count": 6,
@@ -80,16 +80,85 @@
       "tier_pct": 0.049,
       "title": "Furman wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30furvmi"
+    },
+    "ORD-FBB-0002": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.001,
+        "limit_c": 67.0,
+        "limit_queue_qty": 8964.53,
+        "opp_top3_qty": 22255.94,
+        "opp_top_levels": [
+          [
+            32.0,
+            693.7
+          ],
+          [
+            31.0,
+            16600.44
+          ],
+          [
+            30.0,
+            4961.8
+          ]
+        ],
+        "opp_within2c_qty": 22255.94,
+        "side": "yes",
+        "side_top3_qty": 22302.76,
+        "side_top_levels": [
+          [
+            67.0,
+            8964.53
+          ],
+          [
+            66.0,
+            10040.23
+          ],
+          [
+            65.0,
+            3298.0
+          ]
+        ],
+        "side_within2c_qty": 22302.76
+      },
+      "book_disagreement": 0.051,
+      "contracts": 29,
+      "cost_est": 19.5422,
+      "entry_edge": 0.0099,
+      "estimate": 0.6838,
+      "game_start_utc": "2026-12-30T21:00:00.000Z",
+      "group_key": "26DEC30CALUNC",
+      "last_volume": 1560.62,
+      "limit_price": 0.67,
+      "order_id": "ORD-FBB-0002",
+      "placed_utc": "2026-12-30T11:35:23+00:00",
+      "queue_ahead": 8964.53,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 0.0,
+        "kelly_full": 0.0304,
+        "kelly_raw_frac": 0.0139,
+        "q_agree": 0.6,
+        "q_books": 1.05,
+        "q_fav": 0.964,
+        "rem_game_cap": 100.0,
+        "rem_open": 351.44
+      },
+      "ticker": "KXNCAAMBGAME-26DEC30CALUNC-UNC",
+      "tier_pct": 0.02,
+      "title": "North Carolina wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30calunc"
     }
   },
   "peak_equity": 1000.0,
   "positions": {},
-  "run_gap_s": 304.4,
+  "run_gap_s": 287.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 1,
+  "trade_seq": 2,
   "traded_games": [],
   "trades_today": 0
 }
