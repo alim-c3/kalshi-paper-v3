@@ -38,18 +38,25 @@ from paper import v5_common as v5  # noqa: E402
 log = logging.getLogger("paper.v5_weather")
 WHITELIST = CODE / "research" / "v5_calibration" / "whitelist.json"
 
-DEFAULT_WHITELIST = {
-    "source": "conservative_default",
-    "no_sleeve": {"cities": "ALL", "yes_mid_bands": [[0.25, 0.60]], "max_model_pyes": 0.08, "min_edge": 0.06},
-    "locked_sleeve": {"cities": "ALL"},
+# Final calibration (Dec 30, 2026). Enforced in code because the v3-state branch restores whitelist.json.
+CALIBRATED = {
+    "no_sleeve": {"cities": "ALL", "yes_mid_bands": [[0.15, 0.40]], "min_yes_mid": 0.15,
+                  "max_model_pyes": 0.20, "min_edge": 0.02},
+    "locked_sleeve": {"cities": "ALL", "allowed_reasons": ["topped_by_obs", "greater_cleared_by_obs"],
+                      "min_side_price": 0.80, "max_side_price": 0.95},
 }
+DEFAULT_WHITELIST = {"source": "calibrated_code_default", **CALIBRATED}
 
 
 def load_whitelist() -> dict:
     try:
-        return json.loads(WHITELIST.read_text(encoding="utf-8"))
+        wl = json.loads(WHITELIST.read_text(encoding="utf-8"))
     except Exception:  # noqa: BLE001
-        return DEFAULT_WHITELIST
+        wl = {}
+    wl = dict(wl)
+    for sleeve, vals in CALIBRATED.items():
+        wl[sleeve] = {**(wl.get(sleeve) or {}), **vals}
+    return wl
 
 
 def _city_ok(wl_cities, series: str) -> bool:
@@ -73,12 +80,8 @@ class V5WeatherDesk(ComputerTwoDesk):
                 return True
         return key in (self.state.get("traded_city_days") or [])
 
-    def _flat_dollars(self, key: str) -> float:
-        eq = self.equity()
-        frac = 0.01 if self.drawdown_pct() >= 0.10 - 1e-9 else 0.02
-        rem_group = max(0.0, eq * 0.03 - self.group_exposure(key))
-        rem_open = max(0.0, eq * 0.30 - self.open_exposure())
-        return round(min(eq * frac, rem_group, rem_open, max(0.0, f(self.state["cash"]))), 4)
+    def _sized_dollars(self, key: str, fair_side: float, cost_per: float) -> tuple[float, float, dict]:
+        return v5.v5_stake(self, fair_side, cost_per, key)
 
     def _place(self, m: dict, side: str, key: str, edge: float, fair_side: float, sleeve: str, extra: dict) -> bool:
         bid, ask = self.side_bid_ask(m, side)
@@ -94,9 +97,9 @@ class V5WeatherDesk(ComputerTwoDesk):
             return False
         if edge_at_limit < float(extra.get("min_edge", 0.04)) - 1e-9:
             return False
-        dollars = self._flat_dollars(key)
+        dollars, frac, det = self._sized_dollars(key, fair_side, L + fee_per)
         n, fee = self.compute_contracts(dollars, L, 0.0175, fee_mult)
-        if n < 1 or L * n + fee < 2.0:
+        if n < 1:
             return False
         ok, why = v5.try_claim(self.name, key, m["ticker"])
         if not ok:
@@ -113,7 +116,7 @@ class V5WeatherDesk(ComputerTwoDesk):
         self.place_maker_order_v4(
             m=m, side=side, limit_price=L, contracts=n, fee_est=fee, ob=ob, book_depth=depth,
             meta={"group_key": key, "sleeve": sleeve, "estimate": round(fair_side, 4),
-                  "entry_edge": edge_at_limit, "tier_pct": round(dollars / max(self.equity(), 1e-9), 4), **extra},
+                  "entry_edge": edge_at_limit, "tier_pct": frac, "sizing": det, **extra},
         )
         return True
 
@@ -121,9 +124,10 @@ class V5WeatherDesk(ComputerTwoDesk):
     def _scan_no(self, by_series: dict) -> dict:
         c = {"scanned": 0, "candidates": 0, "placed": 0, "sanity_skips": 0, "whitelist_skips": 0}
         wl = (self.wl.get("no_sleeve") or {})
-        max_pyes = float(wl.get("max_model_pyes", 0.10))
-        min_edge = float(wl.get("min_edge", 0.04))
-        bands = wl.get("yes_mid_bands") or [[0.25, 0.97]]
+        max_pyes = float(wl.get("max_model_pyes", 0.20))
+        min_edge = float(wl.get("min_edge", 0.02))
+        bands = wl.get("yes_mid_bands") or [[0.15, 0.40]]
+        min_yes_mid = float(wl.get("min_yes_mid", 0.15))
         cities = wl.get("cities", "ALL")
         evening = self.wl.get("evening_sleeve") or {}
         for series, mkts in by_series.items():
@@ -161,7 +165,7 @@ class V5WeatherDesk(ComputerTwoDesk):
                 if yb <= 0 or ya <= 0 or (ya - yb) > 0.10 + 1e-9:
                     continue
                 yes_mid = 0.5 * (yb + ya)
-                if yes_mid < 0.25 - 1e-9:
+                if yes_mid < min_yes_mid - 1e-9:
                     continue
                 if not any(lo - 1e-9 <= yes_mid <= hi + 1e-9 for lo, hi in bands):
                     c["whitelist_skips"] += 1
@@ -190,7 +194,11 @@ class V5WeatherDesk(ComputerTwoDesk):
     # ---------------------------------------------------------------- locked sleeve
     def _scan_locked(self, by_series: dict) -> dict:
         c = {"scanned": 0, "candidates": 0, "placed": 0, "sanity_skips": 0, "whitelist_skips": 0}
-        cities = (self.wl.get("locked_sleeve") or {}).get("cities", "ALL")
+        lwl = self.wl.get("locked_sleeve") or {}
+        cities = lwl.get("cities", "ALL")
+        min_side_price = float(lwl.get("min_side_price", 0.80))
+        max_side_price = float(lwl.get("max_side_price", 0.95))
+        allowed_reasons = set(lwl.get("allowed_reasons") or ["topped_by_obs", "greater_cleared_by_obs"])
         for series, mkts in by_series.items():
             meta = V3_CITIES.get(series)
             if not meta:
@@ -237,9 +245,14 @@ class V5WeatherDesk(ComputerTwoDesk):
                 bid, ask = self.side_bid_ask(m, side)
                 if bid <= 0 or ask <= 0 or (ask - bid) > 0.10 + 1e-9:
                     continue
-                if side == "yes" and ask < 0.50:
-                    continue  # learning: no cheap exact-bracket YES
-                if ask > 0.95:
+                if why not in allowed_reasons:
+                    c["locked_reason_skips"] = c.get("locked_reason_skips", 0) + 1
+                    continue
+                if ask < min_side_price - 1e-9:
+                    # Backtest: every 'locked' signal priced < 50c lost (obs disagreed with settlement).
+                    c["locked_price_skips"] = c.get("locked_price_skips", 0) + 1
+                    continue
+                if ask > max_side_price + 1e-9:
                     continue  # nothing left to earn
                 c["candidates"] += 1
                 key = f"{series}|{day.isoformat()}"

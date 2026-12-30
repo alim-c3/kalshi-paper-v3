@@ -180,3 +180,96 @@ def clv_summary(home: Path) -> dict:
     n = len(vals)
     return {"clv_n": n, "avg_clv_kalshi_c": round(sum(vals.values()) / n, 2) if n else None,
             "clv_positive_share": round(sum(1 for v in vals.values() if v > 0) / n, 3) if n else None}
+
+
+# =====================================================================================
+# V5 upgrade (Dec 30, 2026): edge-proportional sizing with a shrunk edge and a CLV ramp.
+# =====================================================================================
+SHRINK = 0.5            # model/consensus edge shrunk halfway toward the price (conservative prior)
+KELLY_START = 0.125     # ~1/8 Kelly until the account has CLV evidence
+KELLY_MID = 0.1875      # >= 10 settled trades with avg CLV > 0
+KELLY_PROVEN = 0.25     # >= 20 settled trades with avg CLV > 0 (quarter-Kelly ceiling)
+KELLY_CUT = 0.0625      # >= 10 settled trades with avg CLV <= 0
+MIN_FRAC = 0.005
+MAX_FRAC = 0.05
+GAME_CAP_DOLLARS = 100.0
+MAX_OPEN_FRAC_V5 = 0.30
+DD_HALVE = 0.10
+
+
+def settled_clv_stats(home: Path) -> dict:
+    """Average Kalshi CLV (cents) over SETTLED/closed trades only, one value per trade id."""
+    vals: dict[str, float] = {}
+    led = Path(home) / "ledger" / "trades.jsonl"
+    if led.exists():
+        for line in led.read_text(encoding="utf-8").splitlines():
+            try:
+                t = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if t.get("type") == "BUY":
+                continue
+            if t.get("clv_kalshi_c") is not None:
+                vals[t.get("trade_id") or t.get("ticker")] = float(t["clv_kalshi_c"])
+    n = len(vals)
+    return {"n": n, "avg_clv_c": round(sum(vals.values()) / n, 3) if n else None}
+
+
+def kelly_multiplier(n: int, avg_clv_c: float | None) -> tuple[float, str]:
+    if n >= 10 and avg_clv_c is not None and avg_clv_c <= 0:
+        return KELLY_CUT, "cut_negative_clv"
+    if n >= 20 and avg_clv_c is not None and avg_clv_c > 0:
+        return KELLY_PROVEN, "quarter_kelly_proven"
+    if n >= 10 and avg_clv_c is not None and avg_clv_c > 0:
+        return KELLY_MID, "ramp_mid"
+    return KELLY_START, "start"
+
+
+def sized_fraction(fair: float, cost_per: float, n_settled: int, avg_clv_c: float | None,
+                  drawdown: float) -> tuple[float, dict]:
+    """Edge-proportional fractional Kelly on a shrunk fair value, clamped to [0.5%, 5%] of equity."""
+    c = min(max(float(cost_per), 0.01), 0.99)
+    fair = min(max(float(fair), 0.0), 1.0)
+    edge = fair - c
+    p_shrunk = c + SHRINK * edge
+    f_full = max(0.0, (p_shrunk - c) / (1.0 - c))
+    k, stage = kelly_multiplier(int(n_settled), avg_clv_c)
+    raw = k * f_full
+    frac = min(MAX_FRAC, raw)
+    if edge > 0 and frac < MIN_FRAC:
+        frac = MIN_FRAC
+    if edge <= 0:
+        frac = 0.0
+    dd_halved = drawdown >= DD_HALVE - 1e-9
+    if dd_halved:
+        frac *= 0.5
+    return frac, {"edge": round(edge, 4), "fair_shrunk": round(p_shrunk, 4), "kelly_full_shrunk": round(f_full, 4),
+                  "kelly_mult": k, "ramp_stage": stage, "clv_n_settled": int(n_settled), "avg_clv_c": avg_clv_c,
+                  "raw_frac": round(raw, 5), "frac": round(frac, 5), "dd_halved": dd_halved}
+
+
+def v5_stake(desk, fair: float, cost_per: float, group_key: str) -> tuple[float, float, dict]:
+    """Dollar stake for a V5 account: sized fraction x equity, capped by $100 per game/city-day,
+    30% open exposure and cash."""
+    eq = desk.equity()
+    st = settled_clv_stats(desk.root)
+    frac, det = sized_fraction(fair, cost_per, st["n"], st["avg_clv_c"], desk.drawdown_pct())
+    rem_game = max(0.0, GAME_CAP_DOLLARS - desk.group_exposure(group_key))
+    rem_open = max(0.0, round(eq * MAX_OPEN_FRAC_V5, 4) - desk.open_exposure())
+    rem_cash = max(0.0, float(desk.state["cash"]))
+    allowed = round(min(round(eq * frac, 4), rem_game, rem_open, rem_cash), 4)
+    det.update({"stake": allowed, "rem_game_cap": round(rem_game, 2), "rem_open": round(rem_open, 2)})
+    return allowed, round(frac, 5), det
+
+
+def update_persistence(p: dict, bid: float, threshold: float, now_ts: float, persist_s: float = 600.0,
+                       min_bid: float = 0.02) -> bool:
+    """Track how long the bid has stayed <= threshold. True when it has persisted >= persist_s."""
+    if min_bid <= bid <= threshold + 1e-9:
+        since = p.get("salvage_below_since_ts")
+        if since is None:
+            p["salvage_below_since_ts"] = now_ts
+            return False
+        return (now_ts - float(since)) >= persist_s - 1e-9
+    p.pop("salvage_below_since_ts", None)
+    return False

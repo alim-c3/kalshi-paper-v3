@@ -1,23 +1,28 @@
 {
-  "source": "research/v5_calibration (Oct 1 - Dec 29, 2026 settled Kalshi daily highs vs Open-Meteo historical forecasts; decision snapshots 11:00 local, 14:00 local, 19:00 previous evening)",
+  "source": "research/v5_calibration + /workspace/v5_upgrade/wx_calib.py, wx_no_grid.py, wx_no_robust.py, wx_locked.py (Oct 1 - Dec 29, 2026 settled Kalshi daily highs, hourly candles, Open-Meteo historical forecasts, IEM METAR archive)",
   "generated_utc": "2026-12-30",
-  "finding": "Market Brier beat model Brier at every snapshot (e.g. 11:00 local: market 0.129 vs model 0.161). NO-sleeve trades were profitable only when the YES mid was 25-40c; YES mid 40-60c lost. Per-city samples are 1-4 trades, too small to whitelist cities, so all cities stay eligible and the price band is restricted.",
+  "finding": "Market Brier beat the model overall (11:00 local: market 0.075 vs model 0.099), but the model's low-probability tail is reliable: model P(YES) 5-10% realized 0.5% YES, 10-20% realized 2.3%. Buying NO where the model says P(YES) <= 20% and the YES mid is 15-40c was profitable at every snapshot and in both halves of the sample. The earlier 25-40c YES band with P(YES) <= 10% had only 0-7 trades per snapshot. Per-city samples are <= 14 trades and no city was negative with n >= 3, so all cities stay eligible. EU cities produced no qualifying NO trades in their 12 days of history.",
   "no_sleeve": {
     "cities": "ALL",
-    "yes_mid_bands": [
-      [
-        0.25,
-        0.4
-      ]
-    ],
-    "max_model_pyes": 0.1,
-    "min_edge": 0.04
+    "yes_mid_bands": [[0.15, 0.40]],
+    "min_yes_mid": 0.15,
+    "max_model_pyes": 0.20,
+    "min_edge": 0.02,
+    "evidence": {
+      "same_08_local": "114 trades, 109 wins, +24.5% ROI per contract at the NO ask (maker fee); halves +25.8% / +22.9%",
+      "prev_eve_19_local": "173 trades, 164 wins, +23.1%; halves +28.0% / +17.6%",
+      "same_11_local": "89 trades, 82 wins, +20.2%; halves +22.9% / +17.2%",
+      "baseline_no_model_same_08": "NO by price alone: 75-85c -2.7% ROI, 60-75c -3.4% ROI"
+    }
   },
   "evening_sleeve": {
     "cities": "ALL"
   },
   "locked_sleeve": {
     "cities": "ALL",
-    "note": "not backtestable from hourly candles + daily forecasts alone; conservative price bounds in code (NO<=95c, YES 50-95c)"
+    "allowed_reasons": ["topped_by_obs", "greater_cleared_by_obs"],
+    "min_side_price": 0.80,
+    "max_side_price": 0.95,
+    "evidence": "METAR high-so-far replay after an assumed peak (13:00-15:00 local): physically topped/cleared brackets priced 80-95c won every time (NY T57 NO at 82-90c, +15%); every 'locked' signal priced under 50c lost (MIA B79.5, SDF B52.5: obs spikes the market correctly ignored). 'Falling temperature' YES signals lost 3 times (DEN T40, BOS T50, OKC T42) and otherwise sat above 95c, so they are disabled. Sample is small (~30 unique signals)."
   }
 }

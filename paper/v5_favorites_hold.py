@@ -1,10 +1,22 @@
-"""v5_favorites_hold: v3_favorites signals at flat 2%, but winners held to settlement.
+"""v5_favorites_hold (upgraded Dec 30, 2026): v3_favorites signals, upgraded with replay evidence.
 
-Tests learning #7 (selling favorites at 93-99c gave up the last cents) against v3_favorites.
+Replay of 40 v3_favorites entries (pre-reset Dec 22-23 archive + Dec 23-30 ledger, 1-min Kalshi candles):
+  - Entry band 75-82c: 20 trades, 18 won, hold-to-settlement +$36.57 (+16.4% ROI). Below 75c: 20 trades,
+    13 won, -$17.30 (-8.5%). So min_price raised from 60c to 75c.
+  - Take-profit (+12c / 92c cap) and trailing stops cut winners: TP+salvage -$19.84 vs hold +$19.26 on all
+    entries. No take-profit, no trailing stop.
+  - Salvage at bid <= 22c immediately sold the Boston comeback (PORBOS dipped to 7c and won). Requiring the
+    bid to stay <= 22c for 10 minutes salvaged 6 losers and 0 later winners: +$29.97 vs hold +$19.26.
+  - Edge >= 2c would keep only 3 of 40 favorites entries, and 0-1c edge entries made +16.3%, so the
+    v3_favorites floor (0.5c net edge, >= 3 books, disagreement <= 6c) is kept. Edges > 20c skipped.
+  - Timing: CLV to start-15m averaged +0.6c with no consistent drift by hours-before-start; window unchanged.
+Sizing: edge-proportional fractional Kelly on a shrunk edge (paper.v5_common.sized_fraction), $100/game cap,
+30% max open exposure, size halved after 10% drawdown. v3_favorites and favorites_big_bets are not modified.
 """
 from __future__ import annotations
 
 import sys
+import time
 from pathlib import Path
 
 CODE = Path(__file__).resolve().parent.parent
@@ -15,21 +27,58 @@ from paper.favorites_big_bets import FavoritesBigBetsDesk  # noqa: E402
 from paper.v3_common import run_cli  # noqa: E402
 from paper import v5_common as v5  # noqa: E402
 
+MIN_PRICE = 0.75
+MAX_PRICE = 0.82
+SALVAGE_BID = 0.22
+SALVAGE_PERSIST_S = 600.0
+
 
 class V5FavoritesHoldDesk(FavoritesBigBetsDesk):
     name = "v5_favorites_hold"
     prefix = "V5FH"
 
+    def __init__(self, home_dir: Path | None = None):
+        super().__init__(home_dir=home_dir)
+        self.sc = self.cfg.get("v5_favorites_hold") or self.sc
+
     def stake_dollars(self, fair, cost_per, books, disagreement, L, group_key):
-        eq = self.equity()
-        frac = 0.01 if self.drawdown_pct() >= 0.10 - 1e-9 else 0.02
-        rem_game = max(0.0, round(eq * 0.03, 4) - self.group_exposure(group_key))
-        rem_open = max(0.0, round(eq * 0.30, 4) - self.open_exposure())
-        rem_cash = max(0.0, f(self.state["cash"]))
-        return round(min(round(eq * frac, 4), rem_game, rem_open, rem_cash), 4), frac, {"flat": True}
+        return v5.v5_stake(self, fair, cost_per, group_key)
 
     def max_open_exposure_dollars(self) -> float:
-        return round(self.equity() * 0.30, 4)
+        return round(self.equity() * v5.MAX_OPEN_FRAC_V5, 4)
+
+    def scan(self) -> dict:
+        # Band from replay: 75-82c. Enforced in code because the state branch restores paper.yaml.
+        self.sc["min_price"] = MIN_PRICE
+        self.sc["max_price"] = MAX_PRICE
+        return super().scan()
+
+    def manage_exits(self) -> dict:
+        """Hold winners to settlement. Salvage only if the bid stays <= 22c (>= 2c) for 10 minutes."""
+        out = {"tp_exits": 0, "trail_exits": 0, "salvage_exits": 0}
+        tickers = list(self.state["positions"].keys())
+        if not tickers:
+            return out
+        thr = float(self.sc.get("salvage_bid", SALVAGE_BID))
+        persist = float(self.sc.get("salvage_persist_minutes", SALVAGE_PERSIST_S / 60.0)) * 60.0
+        fetched = self.api.get_markets_many(tickers)
+        now_ts = time.time()
+        for tk in tickers:
+            p = self.state["positions"].get(tk)
+            item = fetched.get(tk)
+            if not p or not item:
+                continue
+            m = item["market"]
+            if m.get("status") not in ("active", "open"):
+                continue
+            bid, _ = self.side_bid_ask(m, p["side"])
+            if bid <= 0:
+                continue
+            p["peak_bid"] = round(max(f(p.get("peak_bid"), bid), bid), 4)
+            if v5.update_persistence(p, bid, thr, now_ts, persist):
+                self.sell_position(tk, p, m, bid, "salvage_22c_persist10m", is_taker=True)
+                out["salvage_exits"] += 1
+        return out
 
 
 if __name__ == "__main__":
