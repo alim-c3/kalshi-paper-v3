@@ -1,0 +1,121 @@
+{
+  "contracts": 75,
+  "cost": 25.7946,
+  "extra": {
+    "fill_reason": "fifo_queue_cleared",
+    "order_id": "C2O-1798644913091-EC30-B42.5",
+    "queue_init": 38.0
+  },
+  "fee": 0.2946,
+  "fetched_utc": "2026-12-30T15:40:15+00:00",
+  "market": {
+    "can_close_early": true,
+    "cap_strike": 43,
+    "close_time": "2026-12-31T04:59:00Z",
+    "created_time": "2026-12-29T10:30:52.582599Z",
+    "custom_strike": {
+      "City": "New York City",
+      "structured_city_id": "afac07e5-3006-4027-a9ac-f417ce55e0db"
+    },
+    "early_close_condition": "The Last Trading Time will be 11:59 PM local time on December 30, 2026 regardless of any data releases or events occurring. Expiration will occur on the sooner of the first 7:00 or 8:00\nAM ET following the release of the data for December 30, 2026, or one week after December 30, 2026.",
+    "event_ticker": "KXHIGHNY-26DEC30",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-31T20:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 42,
+    "last_price_dollars": "0.3600",
+    "latest_expiration_time": "2027-01-06T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.6600",
+    "no_bid_dollars": "0.6500",
+    "no_sub_title": "42\u00b0 to 43\u00b0",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-31T15:00:00Z",
+    "open_interest_fp": "7617.06",
+    "open_time": "2026-12-29T15:00:00Z",
+    "previous_price_dollars": "0.3900",
+    "previous_yes_ask_dollars": "0.3900",
+    "previous_yes_bid_dollars": "0.3800",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 30, 2026, is between 42-43\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 300,
+    "status": "active",
+    "strike_type": "between",
+    "ticker": "KXHIGHNY-26DEC30-B42.5",
+    "title": "Will the maximum temperature be 42-43\u00b0 on Dec 30, 2026?",
+    "updated_time": "2026-12-29T15:00:00.536871Z",
+    "volume_24h_fp": "9579.01",
+    "volume_fp": "9779.22",
+    "yes_ask_dollars": "0.3500",
+    "yes_ask_size_fp": "2.00",
+    "yes_bid_dollars": "0.3400",
+    "yes_bid_size_fp": "16.00",
+    "yes_sub_title": "42\u00b0 to 43\u00b0"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.139,
+      "limit_c": 34.0,
+      "limit_queue_qty": 38.0,
+      "opp_top3_qty": 173.47,
+      "opp_top_levels": [
+        [
+          65.0,
+          30.46
+        ],
+        [
+          64.0,
+          40.01
+        ],
+        [
+          63.0,
+          103.0
+        ]
+      ],
+      "opp_within2c_qty": 173.47,
+      "side": "yes",
+      "side_top3_qty": 229.57,
+      "side_top_levels": [
+        [
+          34.0,
+          38.0
+        ],
+        [
+          33.0,
+          27.57
+        ],
+        [
+          32.0,
+          164.0
+        ]
+      ],
+      "side_within2c_qty": 229.57
+    },
+    "entry_edge": 0.0845,
+    "estimate": 0.4285,
+    "fill_reason": "fifo_queue_cleared",
+    "full_kelly": 0.128778,
+    "group_key": "KXHIGHNY|2026-12-30",
+    "implied_temp": 43.74,
+    "queue_init": 38.0,
+    "sigma": 1.6,
+    "sigma_penalty": 1.0,
+    "sleeve": "main",
+    "t_peak_local": 14.0,
+    "tier_pct": 0.025,
+    "unit": "F"
+  },
+  "price": 0.34,
+  "side": "yes"
+}
