@@ -1,6 +1,6 @@
 {
-  "cash": 965.9312,
-  "checksum": "91d663fa2e7fe22e",
+  "cash": 967.1287,
+  "checksum": "e28af8dae60bb161",
   "closed": [
     {
       "book_count": 6,
@@ -86,17 +86,105 @@
       "trade_id": "V5SH-0008",
       "unrealized_pnl": 8.8734,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30chatwcu"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.682,
+        "limit_c": 57.0,
+        "limit_queue_qty": 143.0,
+        "opp_top3_qty": 16230.67,
+        "opp_top_levels": [
+          [
+            41.0,
+            12135.54
+          ],
+          [
+            40.0,
+            2060.01
+          ],
+          [
+            39.0,
+            2035.12
+          ]
+        ],
+        "opp_within2c_qty": 16230.67,
+        "side": "no",
+        "side_top3_qty": 3065.57,
+        "side_top_levels": [
+          [
+            57.0,
+            143.0
+          ],
+          [
+            56.0,
+            2321.56
+          ],
+          [
+            55.0,
+            601.01
+          ]
+        ],
+        "side_within2c_qty": 3065.57
+      },
+      "book_disagreement": 0.0375,
+      "bucket": "college",
+      "clv_books_c": 3.75,
+      "clv_books_fair": 0.6075,
+      "clv_kalshi_c": 1.5,
+      "clv_kalshi_mid": 0.585,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.6,
+      "clv_ts_utc": "2026-12-30T18:45:24+00:00",
+      "contracts": 16,
+      "cost": 9.1887,
+      "early_exit": true,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0321,
+      "estimate": 0.6064,
+      "event_ticker": "KXNCAAMBSPREAD-26DEC30NHCNEB",
+      "exit_price": 0.08,
+      "exit_reason": "salvage_18c_persist10m",
+      "fee": 0.0687,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-30T19:00:00+00:00",
+      "group_key": "26DEC30NHCNEB",
+      "hrs_to_end": 5.41,
+      "maker": true,
+      "mark_ask": 0.14,
+      "mark_bid": 0.08,
+      "mark_value": 1.28,
+      "min_bid": 0.08,
+      "opened_utc": "2026-12-30T18:00:33+00:00",
+      "partial_exit": false,
+      "payout": 1.1975,
+      "peak_bid": 0.64,
+      "pnl": -7.9912,
+      "price": 0.57,
+      "result": "early_exit_salvage_18c_persist10m",
+      "salvage_below_since_ts": 1798660841.321088,
+      "settled_utc": "2026-12-30T20:15:21+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261230T180033Z_V5SH-0015_KXNCAAMBSPREAD-26DEC30NHCNEB-NEB41.json",
+      "snapshot_sha256": "0adbdcab5474cee6efa13e27a8889818117ba5f86ca29be8b09b13ad8e8d54ce",
+      "ticker": "KXNCAAMBSPREAD-26DEC30NHCNEB-NEB41",
+      "tier_pct": 0.00943,
+      "title": "Nebraska wins by over 40.5 points",
+      "trade_id": "V5SH-0015",
+      "unrealized_pnl": -7.9087,
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30nhcneb"
     }
   ],
-  "cycle_duration_s": 9.83,
-  "cycles": 147,
+  "cycle_duration_s": 8.42,
+  "cycles": 148,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 03:10:37 PM ET",
-  "last_cycle_finished_utc": "2026-12-30T20:10:37+00:00",
-  "last_cycle_started_et": "Dec 30 03:10:27 PM ET",
-  "last_cycle_started_utc": "2026-12-30T20:10:27+00:00",
-  "last_cycle_utc": "2026-12-30T20:10:37+00:00",
+  "last_cycle_finished_et": "Dec 30 03:15:30 PM ET",
+  "last_cycle_finished_utc": "2026-12-30T20:15:30+00:00",
+  "last_cycle_started_et": "Dec 30 03:15:21 PM ET",
+  "last_cycle_started_utc": "2026-12-30T20:15:21+00:00",
+  "last_cycle_utc": "2026-12-30T20:15:30+00:00",
   "open_orders": {
     "ORD-V5SH-0017": {
       "book_count": 6,
@@ -414,86 +502,6 @@
       "unrealized_pnl": 6.6427,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30armyhc"
     },
-    "KXNCAAMBSPREAD-26DEC30NHCNEB-NEB41": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.682,
-        "limit_c": 57.0,
-        "limit_queue_qty": 143.0,
-        "opp_top3_qty": 16230.67,
-        "opp_top_levels": [
-          [
-            41.0,
-            12135.54
-          ],
-          [
-            40.0,
-            2060.01
-          ],
-          [
-            39.0,
-            2035.12
-          ]
-        ],
-        "opp_within2c_qty": 16230.67,
-        "side": "no",
-        "side_top3_qty": 3065.57,
-        "side_top_levels": [
-          [
-            57.0,
-            143.0
-          ],
-          [
-            56.0,
-            2321.56
-          ],
-          [
-            55.0,
-            601.01
-          ]
-        ],
-        "side_within2c_qty": 3065.57
-      },
-      "book_disagreement": 0.0375,
-      "bucket": "college",
-      "clv_books_c": 3.75,
-      "clv_books_fair": 0.6075,
-      "clv_kalshi_c": 1.5,
-      "clv_kalshi_mid": 0.585,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.6,
-      "clv_ts_utc": "2026-12-30T18:45:24+00:00",
-      "contracts": 16,
-      "cost": 9.1887,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0321,
-      "estimate": 0.6064,
-      "event_ticker": "KXNCAAMBSPREAD-26DEC30NHCNEB",
-      "fee": 0.0687,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2026-12-30T19:00:00+00:00",
-      "group_key": "26DEC30NHCNEB",
-      "hrs_to_end": 5.41,
-      "maker": true,
-      "mark_ask": 0.13,
-      "mark_bid": 0.11,
-      "mark_value": 1.76,
-      "min_bid": 0.08,
-      "opened_utc": "2026-12-30T18:00:33+00:00",
-      "peak_bid": 0.64,
-      "price": 0.57,
-      "salvage_below_since_ts": 1798660841.321088,
-      "side": "no",
-      "snapshot_file": "proof/trades/20261230T180033Z_V5SH-0015_KXNCAAMBSPREAD-26DEC30NHCNEB-NEB41.json",
-      "snapshot_sha256": "0adbdcab5474cee6efa13e27a8889818117ba5f86ca29be8b09b13ad8e8d54ce",
-      "ticker": "KXNCAAMBSPREAD-26DEC30NHCNEB-NEB41",
-      "tier_pct": 0.00943,
-      "title": "Nebraska wins by over 40.5 points",
-      "trade_id": "V5SH-0015",
-      "unrealized_pnl": -7.4287,
-      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30nhcneb"
-    },
     "KXNCAAMBSPREAD-26DEC30NIUYSU-YSU2": {
       "book_count": 6,
       "book_depth": {
@@ -639,7 +647,7 @@
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30uscpur"
     }
   },
-  "run_gap_s": 277.3,
+  "run_gap_s": 284.8,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
