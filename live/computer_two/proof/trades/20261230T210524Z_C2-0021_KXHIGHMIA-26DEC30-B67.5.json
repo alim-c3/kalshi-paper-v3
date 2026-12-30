@@ -1,0 +1,121 @@
+{
+  "contracts": 464,
+  "cost": 14.1563,
+  "extra": {
+    "fill_reason": "ask_crossed_limit",
+    "order_id": "C2O-1798662325121-EC30-B67.5",
+    "queue_init": 1.5
+  },
+  "fee": 0.2363,
+  "fetched_utc": "2026-12-30T21:05:24+00:00",
+  "market": {
+    "can_close_early": true,
+    "cap_strike": 68,
+    "close_time": "2026-12-31T04:59:00Z",
+    "created_time": "2026-12-29T10:30:55.546725Z",
+    "custom_strike": {
+      "City": "Miami",
+      "structured_city_id": "d78b5089-2428-4fdc-9427-f4aede824696"
+    },
+    "early_close_condition": "The Last Trading Time will be 11:59 PM local time on December 30, 2026 regardless of any data releases or events occurring. Expiration will occur on the sooner of the first 7:00 or 8:00\nAM ET following the release of the data for December 30, 2026, or one week after December 30, 2026.",
+    "event_ticker": "KXHIGHMIA-26DEC30",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-31T20:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 67,
+    "last_price_dollars": "0.0200",
+    "latest_expiration_time": "2027-01-06T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.9900",
+    "no_bid_dollars": "0.9700",
+    "no_sub_title": "67\u00b0 to 68\u00b0",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-31T15:00:00Z",
+    "open_interest_fp": "9387.43",
+    "open_time": "2026-12-29T15:00:00Z",
+    "previous_price_dollars": "0.2600",
+    "previous_yes_ask_dollars": "0.2400",
+    "previous_yes_bid_dollars": "0.2300",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If the maximum temperature recorded at Miami (CLIMIA) for Dec 30, 2026, is between 67-68\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 300,
+    "status": "active",
+    "strike_type": "between",
+    "ticker": "KXHIGHMIA-26DEC30-B67.5",
+    "title": "Will the maximum temperature be 67-68\u00b0 on Dec 30, 2026?",
+    "updated_time": "2026-12-29T15:00:00.536871Z",
+    "volume_24h_fp": "12554.67",
+    "volume_fp": "12699.75",
+    "yes_ask_dollars": "0.0300",
+    "yes_ask_size_fp": "140.00",
+    "yes_bid_dollars": "0.0100",
+    "yes_bid_size_fp": "1121.70",
+    "yes_sub_title": "67\u00b0 to 68\u00b0"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.746,
+      "limit_c": 3.0,
+      "limit_queue_qty": 1.5,
+      "opp_top3_qty": 177.0,
+      "opp_top_levels": [
+        [
+          96.0,
+          39.5
+        ],
+        [
+          95.0,
+          67.5
+        ],
+        [
+          94.0,
+          70.0
+        ]
+      ],
+      "opp_within2c_qty": 177.0,
+      "side": "yes",
+      "side_top3_qty": 1215.71,
+      "side_top_levels": [
+        [
+          3.0,
+          1.5
+        ],
+        [
+          2.0,
+          90.51
+        ],
+        [
+          1.0,
+          1123.7
+        ]
+      ],
+      "side_within2c_qty": 1215.71
+    },
+    "entry_edge": 0.106,
+    "estimate": 0.1366,
+    "fill_reason": "ask_crossed_limit",
+    "full_kelly": 0.109301,
+    "group_key": "KXHIGHMIA|2026-12-30",
+    "implied_temp": 65.84,
+    "queue_init": 1.5,
+    "sigma": 1.88,
+    "sigma_penalty": 1.0,
+    "sleeve": "underdog",
+    "t_peak_local": 20.5,
+    "tier_pct": 0.015,
+    "unit": "F"
+  },
+  "price": 0.03,
+  "side": "yes"
+}

@@ -1,6 +1,6 @@
 {
   "cash": 816.2606,
-  "checksum": "4c0d9008e482bbea",
+  "checksum": "3a2b927e24c25634",
   "closed": [
     {
       "book_depth": {
@@ -1839,100 +1839,100 @@
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec28minden"
     }
   ],
-  "cycle_duration_s": 6.24,
-  "cycles": 245,
+  "cycle_duration_s": 7.41,
+  "cycles": 246,
   "day": "2026-12-30",
   "day_start_equity": 1089.1922,
-  "last_cycle_finished_et": "Dec 30 04:00:07 PM ET",
-  "last_cycle_finished_utc": "2026-12-30T21:00:07+00:00",
-  "last_cycle_started_et": "Dec 30 04:00:01 PM ET",
-  "last_cycle_started_utc": "2026-12-30T21:00:01+00:00",
-  "last_cycle_utc": "2026-12-30T21:00:07+00:00",
+  "last_cycle_finished_et": "Dec 30 04:05:09 PM ET",
+  "last_cycle_finished_utc": "2026-12-30T21:05:09+00:00",
+  "last_cycle_started_et": "Dec 30 04:05:01 PM ET",
+  "last_cycle_started_utc": "2026-12-30T21:05:01+00:00",
+  "last_cycle_utc": "2026-12-30T21:05:09+00:00",
   "open_orders": {
-    "C1O-1798662005057-YKJHART3-8": {
+    "C1O-1798664709040-TMAXEY0-25": {
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": -0.318,
-        "limit_c": 44.0,
-        "limit_queue_qty": 980.0,
-        "opp_top3_qty": 3670.4,
+        "imbalance_top3": 0.832,
+        "limit_c": 36.0,
+        "limit_queue_qty": 3029.0,
+        "opp_top3_qty": 542.61,
         "opp_top_levels": [
           [
-            55.0,
-            335.03
+            63.0,
+            149.0
           ],
           [
-            54.0,
-            984.29
+            62.0,
+            46.61
           ],
           [
-            53.0,
-            2351.08
+            61.0,
+            347.0
           ]
         ],
-        "opp_within2c_qty": 3670.4,
-        "side": "yes",
-        "side_top3_qty": 1898.74,
+        "opp_within2c_qty": 542.61,
+        "side": "no",
+        "side_top3_qty": 5931.0,
         "side_top_levels": [
           [
-            44.0,
-            980.0
+            36.0,
+            3029.0
           ],
           [
-            43.0,
-            686.08
+            35.0,
+            630.0
           ],
           [
-            42.0,
-            232.66
+            34.0,
+            2272.0
           ]
         ],
-        "side_within2c_qty": 1898.74
+        "side_within2c_qty": 5931.0
       },
-      "contracts": 60,
-      "cost_est": 26.6588,
-      "entry_edge": 0.1744,
-      "estimate": 0.6188,
-      "event_ticker": "KXNBAREB-26DEC30NYKUTA",
-      "fee_est": 0.2588,
-      "full_kelly": 0.313872,
-      "group_key": "26DEC30NYKUTA|NYKJHART3",
+      "contracts": 74,
+      "cost_est": 26.9384,
+      "entry_edge": 0.1734,
+      "estimate": 0.5375,
+      "event_ticker": "KXNBAPTS-26DEC30PHIPHX",
+      "fee_est": 0.2984,
+      "full_kelly": 0.272757,
+      "group_key": "26DEC30PHIPHX|PHITMAXEY0",
       "kelly_mult": 0.45,
-      "last_bid": 0.44,
-      "last_volume": 126.62,
-      "limit_price": 0.44,
-      "order_id": "C1O-1798662005057-YKJHART3-8",
-      "placed_utc": "2026-12-30T20:20:05+00:00",
-      "player_name": "Josh Hart",
+      "last_bid": 0.36,
+      "last_volume": 2161.43,
+      "limit_price": 0.36,
+      "order_id": "C1O-1798664709040-TMAXEY0-25",
+      "placed_utc": "2026-12-30T21:05:09+00:00",
+      "player_name": "Tyrese Maxey",
       "projection": {
-        "base_rate_pm": 0.2216,
+        "base_rate_pm": 0.713,
         "injury_status": "active",
         "key_teammates_out": 2,
-        "matchup_factor": 1.008,
-        "mu": 8.6245,
+        "matchup_factor": 1.0078,
+        "mu": 24.4386,
         "n_games": 15,
-        "pace_factor": 0.9979,
+        "pace_factor": 0.9916,
         "playable": true,
         "position": "G",
-        "proj_min": 36.41,
-        "rest_days": 2,
-        "rest_factor": 1.012,
-        "sigma": 3.108,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 9.6595
+        "proj_min": 33.67,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 7.8711,
+        "stat": "pts",
+        "usage_factor": 1.045,
+        "var": 61.9545
       },
-      "queue_ahead": 942.6,
-      "queue_init": 980.0,
-      "side": "yes",
+      "queue_ahead": 3029.0,
+      "queue_init": 3029.0,
+      "side": "no",
       "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 8,
-      "ticker": "KXNBAREB-26DEC30NYKUTA-NYKJHART3-8",
+      "stat": "pts",
+      "threshold": 25,
+      "ticker": "KXNBAPTS-26DEC30PHIPHX-PHITMAXEY0-25",
       "tier_pct": 0.025,
       "tipoff_utc": "2026-12-31T02:00:00+00:00",
-      "title": "Josh Hart: 8+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec30nykuta"
+      "title": "Tyrese Maxey: 25+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30phiphx"
     }
   },
   "peak_equity": 1108.2122,
@@ -2715,9 +2715,9 @@
       "full_kelly": 0.861851,
       "group_key": "26DEC30PHIPHX|PHXOIGHODARO11",
       "kelly_mult": 0.45,
-      "mark_ask": 0.82,
-      "mark_bid": 0.8,
-      "mark_value": 26.4,
+      "mark_ask": 0.83,
+      "mark_bid": 0.81,
+      "mark_value": 26.73,
       "min_bid": 0.8,
       "opened_utc": "2026-12-30T17:15:03+00:00",
       "peak_bid": 0.82,
@@ -2753,7 +2753,7 @@
       "tipoff_utc": "2026-12-31T02:00:00+00:00",
       "title": "Oso Ighodaro: 10+ points",
       "trade_id": "C1-0024",
-      "unrealized_pnl": -0.4189,
+      "unrealized_pnl": -0.0889,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30phiphx"
     },
     "KXNBAPTS-26DEC30WASTOR-TORAGRAVES22-5": {
@@ -3121,7 +3121,7 @@
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec30wastor"
     }
   },
-  "run_gap_s": 293.4,
+  "run_gap_s": 294.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
