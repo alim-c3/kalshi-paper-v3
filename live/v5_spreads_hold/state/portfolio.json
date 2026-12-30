@@ -1,0 +1,88 @@
+{
+  "cash": 1000.0,
+  "checksum": "8e7ab5b92ccd620e",
+  "closed": [],
+  "cycle_duration_s": 8.35,
+  "cycles": 1,
+  "day": "2026-12-29",
+  "day_start_equity": 1000.0,
+  "last_cycle_finished_et": "Dec 29 10:23:45 PM ET",
+  "last_cycle_finished_utc": "2026-12-30T03:23:45+00:00",
+  "last_cycle_started_et": "Dec 29 10:23:36 PM ET",
+  "last_cycle_started_utc": "2026-12-30T03:23:36+00:00",
+  "last_cycle_utc": "2026-12-30T03:23:45+00:00",
+  "open_orders": {
+    "ORD-V5SH-0001": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.465,
+        "limit_c": 62.0,
+        "limit_queue_qty": 287.91,
+        "opp_top3_qty": 143169.05,
+        "opp_top_levels": [
+          [
+            37.0,
+            9268.81
+          ],
+          [
+            36.0,
+            19061.44
+          ],
+          [
+            35.0,
+            114838.8
+          ]
+        ],
+        "opp_within2c_qty": 143169.05,
+        "side": "no",
+        "side_top3_qty": 52324.11,
+        "side_top_levels": [
+          [
+            62.0,
+            287.91
+          ],
+          [
+            61.0,
+            1346.95
+          ],
+          [
+            60.0,
+            50689.25
+          ]
+        ],
+        "side_within2c_qty": 52324.11
+      },
+      "book_disagreement": 0.0213,
+      "bucket": "us_pro",
+      "contracts": 32,
+      "cost_est": 19.9722,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0353,
+      "estimate": 0.6594,
+      "game_start_utc": "2026-12-30T03:30:00+00:00",
+      "group_key": "26DEC29HOULAL",
+      "hrs_to_end": 3.11,
+      "last_volume": 97530.46,
+      "limit_price": 0.62,
+      "order_id": "ORD-V5SH-0001",
+      "placed_utc": "2026-12-30T03:23:36+00:00",
+      "queue_ahead": 287.91,
+      "side": "no",
+      "ticker": "KXNBASPREAD-26DEC29HOULAL-LAL4",
+      "tier_pct": 0.02,
+      "title": "Los Angeles L wins by over 3.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec29houlal"
+    }
+  },
+  "peak_equity": 1000.0,
+  "positions": {},
+  "run_gap_s": 0.0,
+  "start_bankroll": 1000.0,
+  "started_utc": "2026-12-30T03:23:36+00:00",
+  "state_version": 3,
+  "strategy": "v5_spreads_hold",
+  "trade_seq": 1,
+  "traded_games": [],
+  "trades_today": 0
+}
