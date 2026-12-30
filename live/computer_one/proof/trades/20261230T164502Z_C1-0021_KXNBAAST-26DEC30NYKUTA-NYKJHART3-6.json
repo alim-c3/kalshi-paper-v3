@@ -1,0 +1,139 @@
+{
+  "contracts": 12,
+  "cost": 5.452,
+  "extra": {
+    "fill_reason": "fifo_queue_cleared",
+    "order_id": "C1O-1798648505120-YKJHART3-6",
+    "queue_init": 17.09
+  },
+  "fee": 0.052,
+  "fetched_utc": "2026-12-30T16:45:02+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-02T02:00:00Z",
+    "created_time": "2026-12-30T04:01:50.319685Z",
+    "custom_strike": {
+      "basketball_player": "ee7a2d49-1c75-458b-992c-a5a2a60d5d12",
+      "basketball_team": "67468ecc-b868-43a4-b9dc-751a52894bb0"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAAST-26DEC30NYKUTA",
+    "exchange_index": 3,
+    "expected_expiration_time": "2026-12-31T05:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 5.5,
+    "last_price_dollars": "0.4400",
+    "latest_expiration_time": "2027-01-02T02:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5600",
+    "no_bid_dollars": "0.5400",
+    "no_sub_title": "Josh Hart: 6+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-31T05:00:00Z",
+    "open_interest_fp": "2091.02",
+    "open_time": "2026-12-30T04:06:33.090856Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "",
+    "rules_primary": "If Josh Hart records 6+ assists in the New York vs Utah Pro Basketball game originally scheduled for Dec 30, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's assists recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBAAST-26DEC30NYKUTA-NYKJHART3-6",
+    "title": "Josh Hart: 6+ assists",
+    "updated_time": "2026-12-30T09:25:51.973312Z",
+    "volume_24h_fp": "2091.02",
+    "volume_fp": "2091.02",
+    "yes_ask_dollars": "0.4600",
+    "yes_ask_size_fp": "163.00",
+    "yes_bid_dollars": "0.4400",
+    "yes_bid_size_fp": "2747.35",
+    "yes_sub_title": "Josh Hart: 6+"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.29,
+      "limit_c": 45.0,
+      "limit_queue_qty": 17.09,
+      "opp_top3_qty": 1433.02,
+      "opp_top_levels": [
+        [
+          54.0,
+          155.0
+        ],
+        [
+          53.0,
+          406.0
+        ],
+        [
+          52.0,
+          872.02
+        ]
+      ],
+      "opp_within2c_qty": 1433.02,
+      "side": "yes",
+      "side_top3_qty": 2602.09,
+      "side_top_levels": [
+        [
+          45.0,
+          17.09
+        ],
+        [
+          44.0,
+          2583.0
+        ],
+        [
+          43.0,
+          2.0
+        ]
+      ],
+      "side_within2c_qty": 2602.09
+    },
+    "entry_edge": 0.1656,
+    "estimate": 0.62,
+    "fill_reason": "fifo_queue_cleared",
+    "full_kelly": 0.303465,
+    "group_key": "26DEC30NYKUTA|NYKJHART3",
+    "kelly_mult": 0.45,
+    "player_name": "Josh Hart",
+    "projection": {
+      "base_rate_pm": 0.1682,
+      "injury_status": "active",
+      "key_teammates_out": 2,
+      "matchup_factor": 1.0346,
+      "mu": 6.642,
+      "n_games": 15,
+      "pace_factor": 0.9979,
+      "playable": true,
+      "position": "G",
+      "proj_min": 36.41,
+      "rest_days": 2,
+      "rest_factor": 1.012,
+      "sigma": 2.9573,
+      "stat": "ast",
+      "usage_factor": 1.0378,
+      "var": 8.7456
+    },
+    "queue_init": 17.09,
+    "sleeve": "nba_props",
+    "stat": "ast",
+    "threshold": 6,
+    "tier_pct": 0.025,
+    "tipoff_utc": "2026-12-31T02:00:00+00:00"
+  },
+  "price": 0.45,
+  "side": "yes"
+}
