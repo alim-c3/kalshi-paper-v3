@@ -1,6 +1,6 @@
 {
   "cash": 816.2606,
-  "checksum": "e56555a5295d594a",
+  "checksum": "c6b4a1033cdc48a2",
   "closed": [
     {
       "book_depth": {
@@ -1839,100 +1839,100 @@
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec28minden"
     }
   ],
-  "cycle_duration_s": 7.76,
-  "cycles": 275,
+  "cycle_duration_s": 4.69,
+  "cycles": 276,
   "day": "2026-12-30",
   "day_start_equity": 1089.1922,
-  "last_cycle_finished_et": "Dec 30 06:30:10 PM ET",
-  "last_cycle_finished_utc": "2026-12-30T23:30:10+00:00",
-  "last_cycle_started_et": "Dec 30 06:30:02 PM ET",
-  "last_cycle_started_utc": "2026-12-30T23:30:02+00:00",
-  "last_cycle_utc": "2026-12-30T23:30:10+00:00",
+  "last_cycle_finished_et": "Dec 30 06:35:06 PM ET",
+  "last_cycle_finished_utc": "2026-12-30T23:35:06+00:00",
+  "last_cycle_started_et": "Dec 30 06:35:01 PM ET",
+  "last_cycle_started_utc": "2026-12-30T23:35:01+00:00",
+  "last_cycle_utc": "2026-12-30T23:35:06+00:00",
   "open_orders": {
-    "C1O-1798670710080-YKJHART3-8": {
+    "C1O-1798673706165-SDAYTON8-5": {
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": 0.076,
-        "limit_c": 44.0,
-        "limit_queue_qty": 1208.75,
-        "opp_top3_qty": 2203.42,
+        "imbalance_top3": 0.944,
+        "limit_c": 34.0,
+        "limit_queue_qty": 235.0,
+        "opp_top3_qty": 109.03,
         "opp_top_levels": [
           [
-            55.0,
-            208.13
+            65.0,
+            0.03
           ],
           [
-            54.0,
-            643.29
+            64.0,
+            31.0
           ],
           [
-            53.0,
-            1352.0
+            63.0,
+            78.0
           ]
         ],
-        "opp_within2c_qty": 2203.42,
-        "side": "yes",
-        "side_top3_qty": 2565.76,
+        "opp_within2c_qty": 109.03,
+        "side": "no",
+        "side_top3_qty": 3809.0,
         "side_top_levels": [
           [
-            44.0,
-            1208.75
+            34.0,
+            235.0
           ],
           [
-            43.0,
-            808.01
+            33.0,
+            2941.0
           ],
           [
-            42.0,
-            549.0
+            32.0,
+            633.0
           ]
         ],
-        "side_within2c_qty": 2565.76
+        "side_within2c_qty": 3809.0
       },
-      "contracts": 60,
-      "cost_est": 26.6588,
-      "entry_edge": 0.1744,
-      "estimate": 0.6188,
-      "event_ticker": "KXNBAREB-26DEC30NYKUTA",
-      "fee_est": 0.2588,
-      "full_kelly": 0.313872,
-      "group_key": "26DEC30NYKUTA|NYKJHART3",
+      "contracts": 78,
+      "cost_est": 26.8264,
+      "entry_edge": 0.1751,
+      "estimate": 0.5191,
+      "event_ticker": "KXNBAPTS-26DEC30WASTOR",
+      "fee_est": 0.3064,
+      "full_kelly": 0.266857,
+      "group_key": "26DEC30WASTOR|WASDAYTON8",
       "kelly_mult": 0.45,
-      "last_bid": 0.44,
-      "last_volume": 540.69,
-      "limit_price": 0.44,
-      "order_id": "C1O-1798670710080-YKJHART3-8",
-      "placed_utc": "2026-12-30T22:45:10+00:00",
-      "player_name": "Josh Hart",
+      "last_bid": 0.34,
+      "last_volume": 6.12,
+      "limit_price": 0.34,
+      "order_id": "C1O-1798673706165-SDAYTON8-5",
+      "placed_utc": "2026-12-30T23:35:06+00:00",
+      "player_name": "Deandre Ayton",
       "projection": {
-        "base_rate_pm": 0.2216,
+        "base_rate_pm": 0.3056,
         "injury_status": "active",
         "key_teammates_out": 2,
-        "matchup_factor": 1.008,
-        "mu": 8.6245,
+        "matchup_factor": 0.9931,
+        "mu": 4.7904,
         "n_games": 15,
-        "pace_factor": 0.9979,
+        "pace_factor": 0.9975,
         "playable": true,
-        "position": "G",
-        "proj_min": 36.41,
+        "position": "C",
+        "proj_min": 14.57,
         "rest_days": 2,
         "rest_factor": 1.012,
-        "sigma": 3.108,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 9.6595
+        "sigma": 2.9132,
+        "stat": "pts",
+        "usage_factor": 1.0733,
+        "var": 8.487
       },
-      "queue_ahead": 1103.1,
-      "queue_init": 1208.75,
-      "side": "yes",
+      "queue_ahead": 235.0,
+      "queue_init": 235.0,
+      "side": "no",
       "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 8,
-      "ticker": "KXNBAREB-26DEC30NYKUTA-NYKJHART3-8",
+      "stat": "pts",
+      "threshold": 5,
+      "ticker": "KXNBAPTS-26DEC30WASTOR-WASDAYTON8-5",
       "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-31T02:00:00+00:00",
-      "title": "Josh Hart: 8+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec30nykuta"
+      "tipoff_utc": "2026-12-31T00:30:00+00:00",
+      "title": "Deandre Ayton: 5+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30wastor"
     }
   },
   "peak_equity": 1108.2122,
@@ -1987,9 +1987,9 @@
       "full_kelly": 0.317863,
       "group_key": "26DEC30HOUGSW|HOUMSMART36",
       "kelly_mult": 0.45,
-      "mark_ask": 0.42,
-      "mark_bid": 0.41,
-      "mark_value": 4.51,
+      "mark_ask": 0.43,
+      "mark_bid": 0.42,
+      "mark_value": 4.62,
       "min_bid": 0.41,
       "opened_utc": "2026-12-30T17:00:06+00:00",
       "peak_bid": 0.5,
@@ -2025,7 +2025,7 @@
       "tipoff_utc": "2026-12-31T03:00:00+00:00",
       "title": "Marcus Smart: 4+ assists",
       "trade_id": "C1-0023",
-      "unrealized_pnl": -1.0382,
+      "unrealized_pnl": -0.9282,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec30hougsw"
     },
     "KXNBAAST-26DEC30HOUGSW-HOURSHEPPARD15-4": {
@@ -2351,10 +2351,10 @@
       "full_kelly": 0.303093,
       "group_key": "26DEC30HOUGSW|HOURSHEPPARD15",
       "kelly_mult": 0.45,
-      "mark_ask": 0.34,
-      "mark_bid": 0.33,
-      "mark_value": 3.63,
-      "min_bid": 0.33,
+      "mark_ask": 0.33,
+      "mark_bid": 0.32,
+      "mark_value": 3.52,
+      "min_bid": 0.32,
       "opened_utc": "2026-12-30T16:00:06+00:00",
       "peak_bid": 0.48,
       "player_name": "Reed Sheppard",
@@ -2389,7 +2389,7 @@
       "tipoff_utc": "2026-12-31T03:00:00+00:00",
       "title": "Reed Sheppard: 10+ points",
       "trade_id": "C1-0020",
-      "unrealized_pnl": -1.6981,
+      "unrealized_pnl": -1.8081,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30hougsw"
     },
     "KXNBAPTS-26DEC30NYKUTA-NYKJBRUNSON11-25": {
@@ -3080,8 +3080,8 @@
       "group_key": "26DEC30WASTOR|WASBCOULIBALY0",
       "kelly_mult": 0.45,
       "mark_ask": 0.75,
-      "mark_bid": 0.73,
-      "mark_value": 25.55,
+      "mark_bid": 0.74,
+      "mark_value": 25.9,
       "min_bid": 0.73,
       "opened_utc": "2026-12-30T18:45:02+00:00",
       "peak_bid": 0.75,
@@ -3117,11 +3117,11 @@
       "tipoff_utc": "2026-12-31T00:30:00+00:00",
       "title": "Bilal Coulibaly: 6+ rebounds",
       "trade_id": "C1-0029",
-      "unrealized_pnl": -0.8149,
+      "unrealized_pnl": -0.4649,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec30wastor"
     }
   },
-  "run_gap_s": 293.3,
+  "run_gap_s": 291.5,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
