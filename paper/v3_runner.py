@@ -1,6 +1,7 @@
 """Stateless combined --once runner for the V3 + V4 paper portfolios (GitHub Actions + local).
 
-Runs v3_revised, v3_weather, v3_favorites, v3_underdog_weather, computer_one, and computer_two concurrently with hard timeouts,
+Runs v3_revised, v3_favorites, v3_underdog_weather, computer_one, computer_two, favorites_big_bets and the V5 batch concurrently.
+v3_weather was KILLED and ARCHIVED on Dec 30, 2026 (reports/v3_weather_archive_dec30) and is no longer run.
 writes atomic state + SHA-256 proofs, and builds live_snapshot_v3.json.
 """
 from __future__ import annotations
@@ -20,21 +21,33 @@ sys.path.insert(0, str(CODE))
 from paper.v3_common import DEFAULT_UNTIL_V3  # noqa: E402
 from paper.v3_favorites import V3FavoritesDesk  # noqa: E402
 from paper.v3_revised import V3RevisedDesk  # noqa: E402
-from paper.v3_weather import V3WeatherDesk  # noqa: E402
 from paper.v3_underdog_weather import V3UnderdogWeatherDesk  # noqa: E402
 from paper.v4_computer_one import ComputerOneDesk  # noqa: E402
 from paper.v4_computer_two import ComputerTwoDesk  # noqa: E402
+from paper.favorites_big_bets import FavoritesBigBetsDesk  # noqa: E402
+from paper.v5_favorites_hold import V5FavoritesHoldDesk  # noqa: E402
+from paper.v5_spreads_hold import V5SpreadsHoldDesk  # noqa: E402
+from paper.v5_weather import V5WeatherLockedDesk, V5WeatherNoDesk  # noqa: E402
+from paper.v5_common import DEFAULT_UNTIL_V5  # noqa: E402
 import publish_snapshot_v3  # noqa: E402
 
 log = logging.getLogger("paper.v3_runner")
 
 PORTFOLIOS = [
     ("v3_revised", V3RevisedDesk),
-    ("v3_weather", V3WeatherDesk),
     ("v3_favorites", V3FavoritesDesk),
     ("v3_underdog_weather", V3UnderdogWeatherDesk),
     ("computer_one", ComputerOneDesk),
     ("computer_two", ComputerTwoDesk),
+]
+
+# New Dec 30 batch: own deadline (DEFAULT_UNTIL_V5), independent of the --until passed for V3/V4.
+V5_PORTFOLIOS = [
+    ("favorites_big_bets", FavoritesBigBetsDesk),
+    ("v5_weather_no", V5WeatherNoDesk),
+    ("v5_weather_locked", V5WeatherLockedDesk),
+    ("v5_spreads_hold", V5SpreadsHoldDesk),
+    ("v5_favorites_hold", V5FavoritesHoldDesk),
 ]
 
 
@@ -50,6 +63,13 @@ def run_one(name: str, cls, until: datetime) -> dict:
 
 
 def main() -> int:
+    import fcntl
+    _lk = open('/tmp/kalshi_v3_runner.lock', 'w')
+    try:
+        fcntl.flock(_lk.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        print('another runner holds the lock; exiting', flush=True)
+        return 0
     ap = argparse.ArgumentParser()
     ap.add_argument("--once", action="store_true", default=True)
     ap.add_argument("--until", default=DEFAULT_UNTIL_V3)
@@ -59,8 +79,10 @@ def main() -> int:
     until = datetime.fromisoformat(args.until)
 
     t0 = time.time()
-    with ThreadPoolExecutor(max_workers=6) as ex:
+    with ThreadPoolExecutor(max_workers=5) as ex:
+        v5_until = datetime.fromisoformat(DEFAULT_UNTIL_V5)
         futs = [ex.submit(run_one, name, cls, until) for name, cls in PORTFOLIOS]
+        futs += [ex.submit(run_one, name, cls, v5_until) for name, cls in V5_PORTFOLIOS]
         results = [f.result() for f in futs]
 
     total_s = round(time.time() - t0, 2)

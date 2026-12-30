@@ -1,0 +1,79 @@
+base_url: https://api.elections.kalshi.com/trade-api/v2
+start_bankroll: 1000
+interval_seconds: 90
+calibration: state/calibration_live.json
+strategy: v3_weather
+expect:
+  order_style: maker
+  fee_rounding: centicent
+  taker_rate: 0.07
+  reference_contracts: 10
+risk:
+  max_open_exposure: 300
+  max_open_exposure_frac: 0.30
+  max_group_frac: 0.03
+  drawdown_throttle_pct: 0.10
+  max_trades_per_day: 25
+paths:
+  kill_switch: STOP
+weather:
+  maker_rate: 0.0175
+  min_price: 0.08
+  max_price: 0.45
+  min_edge: 0.06
+  max_edge: 0.18
+  min_order_dollars: 4.0
+  min_open_interest: 100
+  max_spread: 0.10
+  entry_start_hour_local: 9.0
+  entry_end_hour_local: 16.5
+  max_order_age_hours: 0.75
+  cancel_adverse_bid_drift: 0.03
+  cancel_fair_prob_drop: 0.03
+  momentum_lookback_minutes: 30
+  momentum_veto_delta: 0.06
+  cancel_before_close_minutes: 30
+  min_minutes_to_close: 60
+  apply_station_bias: true
+  sigma_floor_same_day_f: 1.6
+  sigma_floor_next_day_f: 2.6
+  sigma_floor_same_day_c: 0.9
+  sigma_floor_next_day_c: 1.45
+  obs_rounding_margin_f: 0.5
+  obs_rounding_margin_c: 0.2
+  min_forecast_sources: 2
+  forecast_cache_seconds: 900
+  ensemble_cache_seconds: 1200
+  nws_cache_seconds: 1800
+  series:
+    # 24 US Fahrenheit cities
+    - KXHIGHNY
+    - KXHIGHCHI
+    - KXHIGHMIA
+    - KXHIGHAUS
+    - KXHIGHDEN
+    - KXHIGHLAX
+    - KXHIGHPHIL
+    - KXHIGHTATL
+    - KXHIGHTBOS
+    - KXHIGHTDAL
+    - KXHIGHTDC
+    - KXHIGHTEWR
+    - KXHIGHTHOU
+    - KXHIGHTLV
+    - KXHIGHTMIN
+    - KXHIGHTNOLA
+    - KXHIGHTOKC
+    - KXHIGHTPHX
+    - KXHIGHTSAN
+    - KXHIGHTSATX
+    - KXHIGHTSDF
+    - KXHIGHTSEA
+    - KXHIGHTSFO
+    - KXHIGHTTTN
+    # 5 verified live European Celsius cities
+    - KXHIGHCEBBR
+    - KXHIGHCLSGG
+    - KXHIGHCEDDB
+    - KXHIGHCEHAM
+    - KXHIGHCEGLL

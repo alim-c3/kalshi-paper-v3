@@ -1,0 +1,23 @@
+{
+  "source": "research/v5_calibration (Oct 1 - Dec 29, 2026 settled Kalshi daily highs vs Open-Meteo historical forecasts; decision snapshots 11:00 local, 14:00 local, 19:00 previous evening)",
+  "generated_utc": "2026-12-30",
+  "finding": "Market Brier beat model Brier at every snapshot (e.g. 11:00 local: market 0.129 vs model 0.161). NO-sleeve trades were profitable only when the YES mid was 25-40c; YES mid 40-60c lost. Per-city samples are 1-4 trades, too small to whitelist cities, so all cities stay eligible and the price band is restricted.",
+  "no_sleeve": {
+    "cities": "ALL",
+    "yes_mid_bands": [
+      [
+        0.25,
+        0.4
+      ]
+    ],
+    "max_model_pyes": 0.1,
+    "min_edge": 0.04
+  },
+  "evening_sleeve": {
+    "cities": "ALL"
+  },
+  "locked_sleeve": {
+    "cities": "ALL",
+    "note": "not backtestable from hourly candles + daily forecasts alone; conservative price bounds in code (NO<=95c, YES 50-95c)"
+  }
+}

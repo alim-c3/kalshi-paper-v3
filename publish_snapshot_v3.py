@@ -26,12 +26,18 @@ DEFAULT_GIST_ID = "ff3e5f7bcbb392cc39b25a2c74dac305"
 RUN_UNTIL = "Dec 29, 2026 at 9:00 AM ET"
 BOTS = [
     ("v3_revised", "Revised V3 (Spreads 55-64c · 1-3%)"),
-    ("v3_weather", "Weather V3 (24 US °F + 5 EU °C · 1-3%)"),
+    ("v3_weather", "Weather V3 — ARCHIVED Dec 30 (killed; 0-10)"),
     ("v3_favorites", "Favorites V3 (NBA/NCAAB/NFL 60-82c · 1-3%)"),
     ("v3_underdog_weather", "Underdog Weather (brackets <=15c, <=20c if disagreement >=8c · 0.5-1%)"),
     ("computer_one", "Computer One — NBA Player Props"),
     ("computer_two", "Computer Two — Weather Physics + Microstructure"),
+    ("favorites_big_bets", "Favorites Big Bets — same signals as Favorites · confidence Kelly 2–10% · $100/game · 40% open"),
+    ("v5_weather_no", "V5 Weather NO — NO on model <10% brackets priced ≥25% YES · evening next-day"),
+    ("v5_weather_locked", "V5 Weather Locked — post-peak METAR-decided brackets"),
+    ("v5_spreads_hold", "V5 Spreads Hold — spreads 55–80c · flat 2% · hold to settlement"),
+    ("v5_favorites_hold", "V5 Favorites Hold — Favorites signals · flat 2% · hold to settlement"),
 ]
+ARCHIVED = {"v3_weather"}
 EXIT_TYPES = {"SETTLE", "SELL"}
 
 
@@ -89,6 +95,16 @@ def bot_running(home: Path) -> str:
             if last and (datetime.now(timezone.utc) - last).total_seconds() < 900:
                 return "cron_active"
         return "stopped"
+
+
+def _clv_fields(home: Path, key: str) -> dict:
+    if not (key.startswith("v5_") or key == "favorites_big_bets"):
+        return {}
+    try:
+        from paper.v5_common import clv_summary
+        return clv_summary(home)
+    except Exception:
+        return {}
 
 
 def build_bot(key: str, name: str) -> dict:
@@ -169,7 +185,7 @@ def build_bot(key: str, name: str) -> dict:
         curve.append(okc[-1])
 
     return {
-        "key": key, "name": name, "status": bot_running(home),
+        "key": key, "name": name, "status": ("archived" if key in ARCHIVED else bot_running(home)),
         "start_bankroll": start, "equity": r2(equity), "mtm_pnl": r2(equity - start),
         "mtm_roi_pct": r2((equity - start) / start * 100.0) if start else None,
         "peak_equity": r2(st.get("peak_equity")), "drawdown_pct": last.get("drawdown_pct", 0.0),
@@ -191,6 +207,7 @@ def build_bot(key: str, name: str) -> dict:
             for e in journal.values()
         ] if journal else [],
         "equity_curve": [{"t": et_short(c.get("utc")), "v": r2(c["equity_mtm"])} for c in curve],
+        **_clv_fields(home, key),
         "openCost": r2(pos_cost + ord_cost), "openCount": len(pos_rows),
         "pendingCount": len(resting), "lastCycle": st.get("last_cycle_finished_et"),
     }

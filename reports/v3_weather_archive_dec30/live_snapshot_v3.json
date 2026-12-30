@@ -1,0 +1,5583 @@
+{
+  "schema": "kalshi-paper-live-snapshot/2",
+  "version": "v3",
+  "updated_at_et": "Dec 29, 2026 9:49:15 PM ET",
+  "updated_at_iso": "2026-12-29T21:49:15-05:00",
+  "updated_at_utc": "2026-12-30T02:49:15+00:00",
+  "updatedAt": "2026-12-29T21:49:15-05:00",
+  "updatedAtLabel": "Dec 29, 2026 9:49 PM ET",
+  "runUntil": "Dec 29, 2026 at 9:00 AM ET",
+  "paper_only": true,
+  "totals": {
+    "starting_capital": 6000.0,
+    "equity": 6032.01,
+    "mtm_pnl": 32.01,
+    "mtm_roi_pct": 0.53,
+    "cash": 6032.01,
+    "open_cost": 24.57,
+    "realized": 56.58,
+    "open_count": 1,
+    "resting_count": 0,
+    "settled": 70,
+    "wins": 39,
+    "losses": 31,
+    "win_rate_pct": 55.71,
+    "bots_running": 6,
+    "bots_total": 6,
+    "startingCapital": 6000.0,
+    "mtmPnl": 32.01,
+    "mtmRoiPct": 0.53,
+    "openCost": 24.57,
+    "openCount": 1,
+    "pendingCount": 0
+  },
+  "accounts": [
+    {
+      "key": "v3_revised",
+      "name": "Revised V3 (Spreads 55-64c · 1-3%)",
+      "status": "cron_active",
+      "start_bankroll": 1000.0,
+      "equity": 1016.75,
+      "mtm_pnl": 16.75,
+      "mtm_roi_pct": 1.68,
+      "peak_equity": 1016.75,
+      "drawdown_pct": 0.0,
+      "cash": 1016.75,
+      "open_cost": 0.0,
+      "positions_cost": 0.0,
+      "positions_mark_value": 0.0,
+      "realized": 16.75,
+      "wins": 6,
+      "losses": 3,
+      "win_rate_pct": 66.67,
+      "settled": 9,
+      "open_count": 0,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 29 09:49:05 PM ET",
+      "cycle_duration_s": 0.0,
+      "run_gap_s": 306.7,
+      "last_cycle_status": "ok",
+      "started_et": "Dec 23 5:08 PM ET",
+      "open_positions": [],
+      "resting_orders": [],
+      "pending_orders": [],
+      "recent_settled": [
+        {
+          "clv_books_c": 5.1,
+          "clv_kalshi_c": 1.5,
+          "clv_ts_utc": "2026-12-29T01:40:40+00:00",
+          "contracts": 31,
+          "cost_or_payout": 31.0,
+          "eastern": "2026-12-29T03:05:10-05:00",
+          "entry_cost": 19.6565,
+          "entry_price": 0.63,
+          "fee": 0.0,
+          "group_key": "26DEC28IWARIZ",
+          "min_bid": 0.31,
+          "peak_bid": 0.64,
+          "pnl": 11.3435,
+          "price": 1.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261229T080510Z_KXNCAAMBSPREAD-26DEC28IWARIZ-ARIZ42.json",
+          "snapshot_sha256": "d420eaf39fbb88c4bff0d154cccbb5a6074bf6a5a4bdd15169a574a1d5ae1c01",
+          "ticker": "KXNCAAMBSPREAD-26DEC28IWARIZ-ARIZ42",
+          "tier_pct": 0.02,
+          "title": "Arizona wins by over 41.5 points",
+          "trade_id": "RV3-0041",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28iwariz",
+          "utc": "2026-12-29T08:05:10+00:00",
+          "entry_utc": "2026-12-28T23:41:04+00:00",
+          "entry_eastern": "2026-12-28T18:41:04-05:00",
+          "entry_et": "Dec 28 6:41 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 17,
+          "cost_or_payout": 15.9128,
+          "eastern": "2026-12-28T21:11:45-05:00",
+          "entry_cost": 9.5934,
+          "entry_price": 0.56,
+          "exit_reason": "tp_cap_92c",
+          "fee": 0.0672,
+          "group_key": "26DEC28MVSUTTU",
+          "min_bid": 0.56,
+          "partial_exit": false,
+          "peak_bid": 0.94,
+          "pnl": 6.3194,
+          "price": 0.94,
+          "side": "no",
+          "snapshot_file": "proof/exits/20261229T021145Z_RV3-0040_tp_cap_92c.json",
+          "snapshot_sha256": "447e1859c26bcefcf4b929607437ca0498865264bd04631b5d454b6e8ac3e82c",
+          "ticker": "KXNCAAMBSPREAD-26DEC28MVSUTTU-TTU40",
+          "tier_pct": 0.01,
+          "title": "Texas Tech wins by over 39.5 points",
+          "trade_id": "RV3-0040",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec28mvsuttu",
+          "utc": "2026-12-29T02:11:45+00:00",
+          "entry_utc": "2026-12-28T23:41:04+00:00",
+          "entry_eastern": "2026-12-28T18:41:04-05:00",
+          "entry_et": "Dec 28 6:41 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 15,
+          "cost_or_payout": 15.0,
+          "eastern": "2026-12-26T20:43:46-05:00",
+          "entry_cost": 9.5112,
+          "entry_price": 0.63,
+          "fee": 0.0,
+          "group_key": "26DEC26NOPBKN",
+          "min_bid": 0.63,
+          "peak_bid": 0.63,
+          "pnl": 5.4888,
+          "price": 1.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261227T014346Z_KXNBASPREAD-26DEC26NOPBKN-NOP4.json",
+          "snapshot_sha256": "0a411349fd479a31897fb532ddc1019d60aa021b1818102383615999718fd35f",
+          "ticker": "KXNBASPREAD-26DEC26NOPBKN-NOP4",
+          "tier_pct": 0.01,
+          "title": "New Orleans wins by over 3.5 points",
+          "trade_id": "RV3-0027",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec26nopbkn",
+          "utc": "2026-12-27T01:43:46+00:00",
+          "entry_utc": "2026-12-26T22:20:31+00:00",
+          "entry_eastern": "2026-12-26T17:20:31-05:00",
+          "entry_et": "Dec 26 5:20 PM ET"
+        },
+        {
+          "clv_books_c": 5.87,
+          "clv_kalshi_c": 1.5,
+          "clv_ts_utc": "2026-12-24T19:16:14+00:00",
+          "contracts": 35,
+          "cost_or_payout": 32.3905,
+          "eastern": "2026-12-24T16:18:21-05:00",
+          "entry_cost": 19.4016,
+          "entry_price": 0.55,
+          "exit_reason": "tp_cap_92c",
+          "fee": 0.1595,
+          "group_key": "26DEC24WYOTULN",
+          "min_bid": 0.55,
+          "partial_exit": false,
+          "peak_bid": 0.93,
+          "pnl": 12.9889,
+          "price": 0.93,
+          "side": "no",
+          "snapshot_file": "proof/exits/20261224T211821Z_RV3-0020_tp_cap_92c.json",
+          "snapshot_sha256": "96f31504d204321ac5264aeb509a01e7495619e3436c4f23c1d58a822f850ffc",
+          "ticker": "KXNCAAFSPREAD-26DEC24WYOTULN-TULN3",
+          "tier_pct": 0.02,
+          "title": "Tulane wins by over 2.5 points",
+          "trade_id": "RV3-0020",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec24wyotuln",
+          "utc": "2026-12-24T21:18:21+00:00",
+          "entry_utc": "2026-12-24T18:01:01+00:00",
+          "entry_eastern": "2026-12-24T13:01:01-05:00",
+          "entry_et": "Dec 24 1:01 PM ET"
+        },
+        {
+          "clv_books_c": 0.07,
+          "clv_kalshi_c": -3.5,
+          "clv_ts_utc": "2026-12-24T01:53:58+00:00",
+          "contracts": 16,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-24T01:46:17-05:00",
+          "entry_cost": 9.986,
+          "entry_price": 0.62,
+          "fee": 0.0,
+          "group_key": "26DEC23LIBUNM",
+          "min_bid": 0.53,
+          "peak_bid": 0.62,
+          "pnl": -9.986,
+          "price": 0.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261224T064617Z_KXNCAAFSPREAD-26DEC23LIBUNM-UNM3.json",
+          "snapshot_sha256": "c2fa0d6897e1affad9cfe48441d745df93a959244f980cfffaae0d10d987ebc9",
+          "ticker": "KXNCAAFSPREAD-26DEC23LIBUNM-UNM3",
+          "tier_pct": 0.01,
+          "title": "New Mexico wins by over 2.5 points",
+          "trade_id": "RV3-0017",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec23libunm",
+          "utc": "2026-12-24T06:46:17+00:00",
+          "entry_utc": "2026-12-24T01:33:55+00:00",
+          "entry_eastern": "2026-12-23T20:33:55-05:00",
+          "entry_et": "Dec 23 8:33 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 16,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-24T01:46:17-05:00",
+          "entry_cost": 9.8267,
+          "entry_price": 0.61,
+          "fee": 0.0,
+          "group_key": "26DEC23DENLAL",
+          "min_bid": 0.6,
+          "peak_bid": 0.61,
+          "pnl": -9.8267,
+          "price": 0.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261224T064617Z_KXNBASPREAD-26DEC23DENLAL-DEN2.json",
+          "snapshot_sha256": "dc9b3ba0444428caf7464d76f545512a6098fec064fe07732b4c562db28921f3",
+          "ticker": "KXNBASPREAD-26DEC23DENLAL-DEN2",
+          "tier_pct": 0.01,
+          "title": "Denver wins by over 1.5 points",
+          "trade_id": "RV3-0018",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23denlal",
+          "utc": "2026-12-24T06:46:17+00:00",
+          "entry_utc": "2026-12-24T02:12:05+00:00",
+          "entry_eastern": "2026-12-23T21:12:05-05:00",
+          "entry_et": "Dec 23 9:12 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 16,
+          "cost_or_payout": 1.4992,
+          "eastern": "2026-12-23T20:54:01-05:00",
+          "entry_cost": 9.986,
+          "entry_price": 0.62,
+          "exit_reason": "salvage_18c",
+          "fee": 0.1008,
+          "group_key": "26DEC23CHAORL",
+          "min_bid": 0.1,
+          "partial_exit": false,
+          "peak_bid": 0.66,
+          "pnl": -8.4868,
+          "price": 0.1,
+          "side": "no",
+          "snapshot_file": "proof/exits/20261224T015401Z_RV3-0007_salvage_18c.json",
+          "snapshot_sha256": "200534426d9e7df05bbb0b8d3ef33753e3438d95a1d638e85a12425ebed099e0",
+          "ticker": "KXNBASPREAD-26DEC23CHAORL-CHA2",
+          "tier_pct": 0.01,
+          "title": "Charlotte wins by over 1.5 points",
+          "trade_id": "RV3-0007",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23chaorl",
+          "utc": "2026-12-24T01:54:01+00:00",
+          "entry_utc": "2026-12-23T22:29:26+00:00",
+          "entry_eastern": "2026-12-23T17:29:26-05:00",
+          "entry_et": "Dec 23 5:29 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 16,
+          "cost_or_payout": 14.6375,
+          "eastern": "2026-12-23T20:24:39-05:00",
+          "entry_cost": 9.6672,
+          "entry_price": 0.6,
+          "exit_reason": "tp_cap_92c",
+          "fee": 0.0825,
+          "group_key": "26DEC23DETATL",
+          "min_bid": 0.59,
+          "partial_exit": false,
+          "peak_bid": 0.92,
+          "pnl": 4.9703,
+          "price": 0.92,
+          "side": "no",
+          "snapshot_file": "proof/exits/20261224T012439Z_RV3-0009_tp_cap_92c.json",
+          "snapshot_sha256": "141a45104fa5a8e7e511fbed0ce3a83b177464092a29ab2495fdb81fd2f27b4e",
+          "ticker": "KXNBASPREAD-26DEC23DETATL-DET3",
+          "tier_pct": 0.01,
+          "title": "Detroit wins by over 2.5 points",
+          "trade_id": "RV3-0009",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec23detatl",
+          "utc": "2026-12-24T01:24:39+00:00",
+          "entry_utc": "2026-12-23T22:52:33+00:00",
+          "entry_eastern": "2026-12-23T17:52:33-05:00",
+          "entry_et": "Dec 23 5:52 PM ET"
+        },
+        {
+          "clv_books_c": 4.08,
+          "clv_kalshi_c": 0.5,
+          "clv_ts_utc": "2026-12-23T22:52:30+00:00",
+          "contracts": 32,
+          "cost_or_payout": 23.9114,
+          "eastern": "2026-12-23T19:38:00-05:00",
+          "entry_cost": 19.972,
+          "entry_price": 0.62,
+          "exit_reason": "trailing_stop",
+          "fee": 0.4086,
+          "group_key": "26DEC23ORSTSCU",
+          "min_bid": 0.62,
+          "partial_exit": false,
+          "peak_bid": 0.88,
+          "pnl": 3.9394,
+          "price": 0.76,
+          "side": "no",
+          "snapshot_file": "proof/exits/20261224T003800Z_RV3-0008_trailing_stop.json",
+          "snapshot_sha256": "ce81995ebb8e652098b229f092b49900e07c310bd462d2e736b790abc887344f",
+          "ticker": "KXNCAAMBSPREAD-26DEC23ORSTSCU-SCU2",
+          "tier_pct": 0.02,
+          "title": "Santa Clara wins by over 1.5 points",
+          "trade_id": "RV3-0008",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec23orstscu",
+          "utc": "2026-12-24T00:38:00+00:00",
+          "entry_utc": "2026-12-23T22:48:35+00:00",
+          "entry_eastern": "2026-12-23T17:48:35-05:00",
+          "entry_et": "Dec 23 5:48 PM ET"
+        }
+      ],
+      "underdog_journal": [],
+      "equity_curve": [
+        {
+          "t": "Dec 23 5:08 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 5:17 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 5:25 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 5:29 PM ET",
+          "v": 999.77
+        },
+        {
+          "t": "Dec 23 5:30 PM ET",
+          "v": 999.77
+        },
+        {
+          "t": "Dec 23 5:48 PM ET",
+          "v": 999.64
+        },
+        {
+          "t": "Dec 23 5:52 PM ET",
+          "v": 999.41
+        },
+        {
+          "t": "Dec 23 5:59 PM ET",
+          "v": 999.41
+        },
+        {
+          "t": "Dec 23 7:02 PM ET",
+          "v": 1007.89
+        },
+        {
+          "t": "Dec 23 7:05 PM ET",
+          "v": 1007.57
+        },
+        {
+          "t": "Dec 23 7:31 PM ET",
+          "v": 1009.49
+        },
+        {
+          "t": "Dec 23 7:38 PM ET",
+          "v": 1005.09
+        },
+        {
+          "t": "Dec 23 7:53 PM ET",
+          "v": 1005.57
+        },
+        {
+          "t": "Dec 23 8:09 PM ET",
+          "v": 1005.89
+        },
+        {
+          "t": "Dec 23 8:24 PM ET",
+          "v": 1005.16
+        },
+        {
+          "t": "Dec 23 8:31 PM ET",
+          "v": 1005.96
+        },
+        {
+          "t": "Dec 23 8:33 PM ET",
+          "v": 1006.86
+        },
+        {
+          "t": "Dec 23 8:54 PM ET",
+          "v": 999.72
+        },
+        {
+          "t": "Dec 23 9:12 PM ET",
+          "v": 998.69
+        },
+        {
+          "t": "Dec 24 12:08 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 1:46 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 3:54 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 5:29 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 6:39 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 8:11 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 8:34 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 8:39 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 8:46 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 8:53 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 8:59 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 9:00 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 9:36 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 11:08 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 11:10 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 11:57 AM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 12:29 PM ET",
+          "v": 980.61
+        },
+        {
+          "t": "Dec 24 1:01 PM ET",
+          "v": 980.46
+        },
+        {
+          "t": "Dec 24 1:32 PM ET",
+          "v": 980.46
+        },
+        {
+          "t": "Dec 24 2:16 PM ET",
+          "v": 980.81
+        },
+        {
+          "t": "Dec 24 3:07 PM ET",
+          "v": 980.81
+        },
+        {
+          "t": "Dec 24 3:14 PM ET",
+          "v": 981.16
+        },
+        {
+          "t": "Dec 24 3:18 PM ET",
+          "v": 985.01
+        },
+        {
+          "t": "Dec 24 3:47 PM ET",
+          "v": 990.96
+        },
+        {
+          "t": "Dec 24 4:18 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 24 5:23 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 24 5:48 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 24 6:51 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 24 6:56 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 24 7:02 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 24 8:03 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 24 8:28 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 1:45 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 3:00 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 5:18 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 5:50 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 6:29 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 9:07 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 9:49 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 9:57 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 10:38 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 2:25 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 3:52 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 6:09 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 6:13 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 25 7:46 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 26 1:47 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 26 7:16 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 26 8:39 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 26 8:49 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 26 10:01 AM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 26 1:29 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 26 2:40 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 26 4:11 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 26 5:13 PM ET",
+          "v": 993.6
+        },
+        {
+          "t": "Dec 26 5:20 PM ET",
+          "v": 993.54
+        },
+        {
+          "t": "Dec 26 5:23 PM ET",
+          "v": 993.54
+        },
+        {
+          "t": "Dec 26 8:43 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 27 1:39 AM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 27 2:49 AM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 27 4:44 AM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 27 9:53 AM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 27 10:55 AM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 27 12:29 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 27 12:31 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 27 2:23 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 27 2:35 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 27 6:03 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 27 6:06 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 27 9:49 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 27 10:19 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 28 12:05 AM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 28 3:02 AM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 28 5:05 AM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 28 5:28 AM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 28 8:48 AM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 28 10:29 AM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 28 4:04 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 28 4:40 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 28 4:52 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 28 4:57 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 28 5:02 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 28 6:05 PM ET",
+          "v": 999.09
+        },
+        {
+          "t": "Dec 28 6:41 PM ET",
+          "v": 998.58
+        },
+        {
+          "t": "Dec 28 8:40 PM ET",
+          "v": 1003.45
+        },
+        {
+          "t": "Dec 28 9:02 PM ET",
+          "v": 1003.71
+        },
+        {
+          "t": "Dec 28 9:05 PM ET",
+          "v": 1002.67
+        },
+        {
+          "t": "Dec 28 9:11 PM ET",
+          "v": 995.36
+        },
+        {
+          "t": "Dec 28 10:38 PM ET",
+          "v": 1004.35
+        },
+        {
+          "t": "Dec 29 3:05 AM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 3:33 AM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 5:25 AM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 5:30 AM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 6:41 AM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 7:27 AM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 11:16 AM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 2:11 PM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 6:01 PM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 6:06 PM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 7:41 PM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 9:26 PM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 9:29 PM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 9:39 PM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 9:43 PM ET",
+          "v": 1016.75
+        },
+        {
+          "t": "Dec 29 9:49 PM ET",
+          "v": 1016.75
+        }
+      ],
+      "openCost": 0.0,
+      "openCount": 0,
+      "pendingCount": 0,
+      "lastCycle": "Dec 29 09:49:05 PM ET"
+    },
+    {
+      "key": "v3_weather",
+      "name": "Weather V3 (24 US °F + 5 EU °C · 1-3%)",
+      "status": "cron_active",
+      "start_bankroll": 1000.0,
+      "equity": 889.68,
+      "mtm_pnl": -110.32,
+      "mtm_roi_pct": -11.03,
+      "peak_equity": 1019.28,
+      "drawdown_pct": 12.71,
+      "cash": 889.68,
+      "open_cost": 0.0,
+      "positions_cost": 0.0,
+      "positions_mark_value": 0.0,
+      "realized": -110.32,
+      "wins": 0,
+      "losses": 10,
+      "win_rate_pct": 0.0,
+      "settled": 10,
+      "open_count": 0,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 29 09:49:13 PM ET",
+      "cycle_duration_s": 8.22,
+      "run_gap_s": 287.7,
+      "last_cycle_status": "ok",
+      "started_et": "Dec 23 5:08 PM ET",
+      "open_positions": [],
+      "resting_orders": [],
+      "pending_orders": [],
+      "recent_settled": [
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -14.0,
+          "clv_ts_utc": "2026-12-27T19:23:47+00:00",
+          "contracts": 30,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-28T08:50:28-05:00",
+          "entry_cost": 8.8081,
+          "entry_price": 0.29,
+          "fee": 0.0,
+          "group_key": "KXHIGHTSDF|2026-12-27",
+          "min_bid": 0.13,
+          "peak_bid": 0.29,
+          "pnl": -8.8081,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261228T135028Z_KXHIGHTSDF-26DEC27-B49.5.json",
+          "snapshot_sha256": "138540e92392db2572e13629d321953503858cbc02771708cd125a9a45c8affd",
+          "ticker": "KXHIGHTSDF-26DEC27-B49.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 49-50° on Dec 27, 2026?",
+          "trade_id": "WV3-0051",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightsdf/kxhightsdf-26dec27",
+          "utc": "2026-12-28T13:50:28+00:00",
+          "entry_utc": "2026-12-27T17:32:05+00:00",
+          "entry_eastern": "2026-12-27T12:32:05-05:00",
+          "entry_et": "Dec 27 12:32 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -38.5,
+          "clv_ts_utc": "2026-12-27T23:03:43+00:00",
+          "contracts": 21,
+          "cost_or_payout": 0.3911,
+          "eastern": "2026-12-27T18:03:43-05:00",
+          "entry_cost": 8.9096,
+          "entry_price": 0.42,
+          "exit_reason": "salvage_12c",
+          "fee": 0.0289,
+          "group_key": "KXHIGHTSEA|2026-12-27",
+          "min_bid": 0.02,
+          "partial_exit": false,
+          "peak_bid": 0.43,
+          "pnl": -8.5185,
+          "price": 0.02,
+          "side": "no",
+          "snapshot_file": "proof/exits/20261227T230343Z_WV3-0050_salvage_12c.json",
+          "snapshot_sha256": "4ee3ce397af6e12b1c67be472ac717d587a2f7b696d04f2526ea11776ceb7568",
+          "ticker": "KXHIGHTSEA-26DEC27-B51.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 51-52° on Dec 27, 2026?",
+          "trade_id": "WV3-0050",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxhightsea/kxhightsea-26dec27",
+          "utc": "2026-12-27T23:03:43+00:00",
+          "entry_utc": "2026-12-27T17:32:05+00:00",
+          "entry_eastern": "2026-12-27T12:32:05-05:00",
+          "entry_et": "Dec 27 12:32 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -8.0,
+          "clv_ts_utc": "2026-12-24T22:23:42+00:00",
+          "contracts": 108,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-25T10:38:44-05:00",
+          "entry_cost": 9.8748,
+          "entry_price": 0.09,
+          "fee": 0.0,
+          "group_key": "KXHIGHTSFO|2026-12-24",
+          "min_bid": 0.01,
+          "peak_bid": 0.09,
+          "pnl": -9.8748,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261225T153844Z_KXHIGHTSFO-26DEC24-B60.5.json",
+          "snapshot_sha256": "d70e88ec5267acd22fb59f7b3ff38c7b80bd19935e81f831de46eb11ce9d7fbe",
+          "ticker": "KXHIGHTSFO-26DEC24-B60.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 60-61° on Dec 24, 2026?",
+          "trade_id": "WV3-0029",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightsfo/kxhightsfo-26dec24",
+          "utc": "2026-12-25T15:38:44+00:00",
+          "entry_utc": "2026-12-24T18:32:35+00:00",
+          "entry_eastern": "2026-12-24T13:32:35-05:00",
+          "entry_et": "Dec 24 1:32 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 40.0,
+          "clv_ts_utc": "2026-12-24T20:10:16+00:00",
+          "contracts": 109,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-25T09:07:54-05:00",
+          "entry_cost": 19.9016,
+          "entry_price": 0.18,
+          "fee": 0.0,
+          "group_key": "KXHIGHTHOU|2026-12-24",
+          "min_bid": 0.13,
+          "peak_bid": 0.69,
+          "pnl": -19.9016,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261225T140754Z_KXHIGHTHOU-26DEC24-B49.5.json",
+          "snapshot_sha256": "34f22f0e138c3ec024cd154fd10a3d541812f66657edb1ad83acbb85677a6030",
+          "ticker": "KXHIGHTHOU-26DEC24-B49.5",
+          "tier_pct": 0.02,
+          "title": "Will the maximum temperature be 49-50° on Dec 24, 2026?",
+          "trade_id": "WV3-0013",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhighthou/kxhighthou-26dec24",
+          "utc": "2026-12-25T14:07:54+00:00",
+          "entry_utc": "2026-12-24T16:10:57+00:00",
+          "entry_eastern": "2026-12-24T11:10:57-05:00",
+          "entry_et": "Dec 24 11:10 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 22.5,
+          "clv_ts_utc": "2026-12-24T19:17:04+00:00",
+          "contracts": 80,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-25T09:07:54-05:00",
+          "entry_cost": 9.7479,
+          "entry_price": 0.12,
+          "fee": 0.0,
+          "group_key": "KXHIGHTBOS|2026-12-24",
+          "min_bid": 0.05,
+          "peak_bid": 0.35,
+          "pnl": -9.7479,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261225T140754Z_KXHIGHTBOS-26DEC24-B60.5.json",
+          "snapshot_sha256": "f72fc23a519d5916b6c6636a509eb2d8ec1147872a19c0b1db22c56124720573",
+          "ticker": "KXHIGHTBOS-26DEC24-B60.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 60-61° on Dec 24, 2026?",
+          "trade_id": "WV3-0022",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightbos/kxhightbos-26dec24",
+          "utc": "2026-12-25T14:07:54+00:00",
+          "entry_utc": "2026-12-24T17:29:14+00:00",
+          "entry_eastern": "2026-12-24T12:29:14-05:00",
+          "entry_et": "Dec 24 12:29 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -32.0,
+          "clv_ts_utc": "2026-12-24T19:17:04+00:00",
+          "contracts": 58,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-25T09:07:54-05:00",
+          "entry_cost": 19.9478,
+          "entry_price": 0.34,
+          "fee": 0.0,
+          "group_key": "KXHIGHPHIL|2026-12-24",
+          "min_bid": 0.01,
+          "peak_bid": 0.39,
+          "pnl": -19.9478,
+          "price": 0.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261225T140754Z_KXHIGHPHIL-26DEC24-B67.5.json",
+          "snapshot_sha256": "efa73fd0923d465e5b25fd7243e81a4748a63c76de6264c99ba7e1b496502ee3",
+          "ticker": "KXHIGHPHIL-26DEC24-B67.5",
+          "tier_pct": 0.02,
+          "title": "Will the maximum temperature be 67-68° on Dec 24, 2026?",
+          "trade_id": "WV3-0014",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhighphil/kxhighphil-26dec24",
+          "utc": "2026-12-25T14:07:54+00:00",
+          "entry_utc": "2026-12-24T16:10:57+00:00",
+          "entry_eastern": "2026-12-24T11:10:57-05:00",
+          "entry_et": "Dec 24 11:10 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -0.5,
+          "clv_ts_utc": "2026-12-24T21:18:39+00:00",
+          "contracts": 125,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-25T09:07:54-05:00",
+          "entry_cost": 10.161,
+          "entry_price": 0.08,
+          "fee": 0.0,
+          "group_key": "KXHIGHDEN|2026-12-24",
+          "min_bid": 0.01,
+          "peak_bid": 0.08,
+          "pnl": -10.161,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261225T140754Z_KXHIGHDEN-26DEC24-B46.5.json",
+          "snapshot_sha256": "7988b76026a60053842c00602d2005917eb13ba3d401db3e55393080c6403d30",
+          "ticker": "KXHIGHDEN-26DEC24-B46.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 46-47° on Dec 24, 2026?",
+          "trade_id": "WV3-0032",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhighden/kxhighden-26dec24",
+          "utc": "2026-12-25T14:07:54+00:00",
+          "entry_utc": "2026-12-24T20:18:06+00:00",
+          "entry_eastern": "2026-12-24T15:18:06-05:00",
+          "entry_et": "Dec 24 3:18 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 0.5,
+          "clv_ts_utc": "2026-12-24T20:10:16+00:00",
+          "contracts": 26,
+          "cost_or_payout": 6.6612,
+          "eastern": "2026-12-24T15:10:16-05:00",
+          "entry_cost": 9.7261,
+          "entry_price": 0.37,
+          "exit_reason": "trailing_stop_10c",
+          "fee": 0.3588,
+          "group_key": "KXHIGHTPHX|2026-12-24",
+          "min_bid": 0.27,
+          "partial_exit": false,
+          "peak_bid": 0.5,
+          "pnl": -3.0649,
+          "price": 0.27,
+          "side": "no",
+          "snapshot_file": "proof/exits/20261224T201016Z_WV3-0021_trailing_stop_10c.json",
+          "snapshot_sha256": "489a4bbddf179501dee1d7be383cfc762ababea9b34161b81ec6345a5926ee1c",
+          "ticker": "KXHIGHTPHX-26DEC24-B57.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 57-58° on Dec 24, 2026?",
+          "trade_id": "WV3-0021",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-26dec24",
+          "utc": "2026-12-24T20:10:16+00:00",
+          "entry_utc": "2026-12-24T17:29:14+00:00",
+          "entry_eastern": "2026-12-24T12:29:14-05:00",
+          "entry_et": "Dec 24 12:29 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -37.5,
+          "clv_ts_utc": "2026-12-24T18:32:35+00:00",
+          "contracts": 22,
+          "cost_or_payout": 1.4397,
+          "eastern": "2026-12-24T13:32:35-05:00",
+          "entry_cost": 9.9953,
+          "entry_price": 0.45,
+          "exit_reason": "salvage_12c",
+          "fee": 0.1003,
+          "group_key": "KXHIGHNY|2026-12-24",
+          "min_bid": 0.07,
+          "partial_exit": false,
+          "peak_bid": 0.52,
+          "pnl": -8.5556,
+          "price": 0.07,
+          "side": "yes",
+          "snapshot_file": "proof/exits/20261224T183235Z_WV3-0004_salvage_12c.json",
+          "snapshot_sha256": "3a24ddae20e634df4fc6ca0a5c2733d6577cbf254ac2571d851e720427ff6211",
+          "ticker": "KXHIGHNY-26DEC24-B64.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 64-65° on Dec 24, 2026?",
+          "trade_id": "WV3-0004",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxhighny/kxhighny-26dec24",
+          "utc": "2026-12-24T18:32:35+00:00",
+          "entry_utc": "2026-12-24T14:37:01+00:00",
+          "entry_eastern": "2026-12-24T09:37:01-05:00",
+          "entry_et": "Dec 24 9:37 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -13.0,
+          "clv_ts_utc": "2026-12-24T17:29:14+00:00",
+          "contracts": 73,
+          "cost_or_payout": 8.2203,
+          "eastern": "2026-12-24T12:29:14-05:00",
+          "entry_cost": 19.9618,
+          "entry_price": 0.27,
+          "exit_reason": "salvage_12c",
+          "fee": 0.5397,
+          "group_key": "KXHIGHTDAL|2026-12-24",
+          "min_bid": 0.12,
+          "partial_exit": false,
+          "peak_bid": 0.27,
+          "pnl": -11.7415,
+          "price": 0.12,
+          "side": "yes",
+          "snapshot_file": "proof/exits/20261224T172914Z_WV3-0015_salvage_12c.json",
+          "snapshot_sha256": "87d303880505324c5f7b4da137dcebdc57026351b5f886aa61e9d5cf283de08c",
+          "ticker": "KXHIGHTDAL-26DEC24-B47.5",
+          "tier_pct": 0.02,
+          "title": "Will the maximum temperature be 47-48° on Dec 24, 2026?",
+          "trade_id": "WV3-0015",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxhightdal/kxhightdal-26dec24",
+          "utc": "2026-12-24T17:29:14+00:00",
+          "entry_utc": "2026-12-24T16:10:57+00:00",
+          "entry_eastern": "2026-12-24T11:10:57-05:00",
+          "entry_et": "Dec 24 11:10 AM ET"
+        }
+      ],
+      "underdog_journal": [],
+      "equity_curve": [
+        {
+          "t": "Dec 23 5:08 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 5:18 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 5:25 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 5:29 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 5:30 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 5:48 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 5:52 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 6:00 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:02 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:05 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:31 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:38 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:53 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 8:08 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 8:24 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 8:32 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 8:33 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 8:54 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 9:12 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 12:08 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 1:47 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 3:55 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 5:29 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 6:39 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 8:11 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 8:34 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 8:39 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 8:46 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 8:53 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 8:59 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 9:01 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 9:37 AM ET",
+          "v": 999.9
+        },
+        {
+          "t": "Dec 24 11:09 AM ET",
+          "v": 999.68
+        },
+        {
+          "t": "Dec 24 11:10 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 11:57 AM ET",
+          "v": 981.57
+        },
+        {
+          "t": "Dec 24 12:29 PM ET",
+          "v": 978.76
+        },
+        {
+          "t": "Dec 24 1:01 PM ET",
+          "v": 990.36
+        },
+        {
+          "t": "Dec 24 1:32 PM ET",
+          "v": 1003.43
+        },
+        {
+          "t": "Dec 24 2:17 PM ET",
+          "v": 981.56
+        },
+        {
+          "t": "Dec 24 3:10 PM ET",
+          "v": 1004.31
+        },
+        {
+          "t": "Dec 24 3:14 PM ET",
+          "v": 1019.28
+        },
+        {
+          "t": "Dec 24 3:18 PM ET",
+          "v": 1019.24
+        },
+        {
+          "t": "Dec 24 3:47 PM ET",
+          "v": 1004.08
+        },
+        {
+          "t": "Dec 24 4:18 PM ET",
+          "v": 930.33
+        },
+        {
+          "t": "Dec 24 5:23 PM ET",
+          "v": 913.5
+        },
+        {
+          "t": "Dec 24 5:48 PM ET",
+          "v": 912.25
+        },
+        {
+          "t": "Dec 24 6:51 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 24 6:56 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 24 7:02 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 24 8:03 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 24 8:28 PM ET",
+          "v": 908.08
+        },
+        {
+          "t": "Dec 25 1:45 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 25 3:00 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 25 5:18 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 25 5:50 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 25 6:29 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 25 9:07 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 25 9:49 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 25 9:58 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 25 10:38 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 25 2:25 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 25 3:52 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 25 6:10 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 25 6:13 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 25 7:46 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 26 1:48 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 26 7:17 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 26 8:39 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 26 8:49 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 26 10:01 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 26 1:30 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 26 2:40 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 26 4:11 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 26 5:13 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 26 5:20 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 26 5:23 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 26 8:44 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 27 1:39 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 27 2:50 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 27 4:44 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 27 9:53 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 27 10:55 AM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 27 12:29 PM ET",
+          "v": 907.0
+        },
+        {
+          "t": "Dec 27 12:32 PM ET",
+          "v": 906.3
+        },
+        {
+          "t": "Dec 27 2:23 PM ET",
+          "v": 902.22
+        },
+        {
+          "t": "Dec 27 2:36 PM ET",
+          "v": 902.1
+        },
+        {
+          "t": "Dec 27 6:03 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 27 6:05 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 27 9:49 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 27 10:19 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 12:06 AM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 3:02 AM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 5:06 AM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 5:28 AM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 8:50 AM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 10:29 AM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 4:04 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 4:40 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 4:52 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 4:57 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 5:02 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 6:05 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 6:42 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 8:40 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 9:02 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 9:05 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 9:12 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 28 10:38 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 3:05 AM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 3:34 AM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 5:25 AM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 5:30 AM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 6:41 AM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 7:27 AM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 11:16 AM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 2:12 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 6:01 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 6:06 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 7:42 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 9:27 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 9:29 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 9:39 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 9:44 PM ET",
+          "v": 889.68
+        },
+        {
+          "t": "Dec 29 9:49 PM ET",
+          "v": 889.68
+        }
+      ],
+      "openCost": 0.0,
+      "openCount": 0,
+      "pendingCount": 0,
+      "lastCycle": "Dec 29 09:49:13 PM ET"
+    },
+    {
+      "key": "v3_favorites",
+      "name": "Favorites V3 (NBA/NCAAB/NFL 60-82c · 1-3%)",
+      "status": "cron_active",
+      "start_bankroll": 1000.0,
+      "equity": 1025.53,
+      "mtm_pnl": 25.53,
+      "mtm_roi_pct": 2.55,
+      "peak_equity": 1033.2,
+      "drawdown_pct": 0.74,
+      "cash": 1025.53,
+      "open_cost": 0.0,
+      "positions_cost": 0.0,
+      "positions_mark_value": 0.0,
+      "realized": 25.53,
+      "wins": 14,
+      "losses": 2,
+      "win_rate_pct": 87.5,
+      "settled": 16,
+      "open_count": 0,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 29 09:49:05 PM ET",
+      "cycle_duration_s": 0.0,
+      "run_gap_s": 306.7,
+      "last_cycle_status": "ok",
+      "started_et": "Dec 23 5:08 PM ET",
+      "open_positions": [],
+      "resting_orders": [],
+      "pending_orders": [],
+      "recent_settled": [
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 14,
+          "cost_or_payout": 12.6597,
+          "eastern": "2026-12-29T19:41:12-05:00",
+          "entry_cost": 10.1294,
+          "entry_price": 0.72,
+          "exit_reason": "tp_12c",
+          "fee": 0.0803,
+          "group_key": "26DEC29CLMBALBY",
+          "min_bid": 0.72,
+          "partial_exit": false,
+          "peak_bid": 0.91,
+          "pnl": 2.5303,
+          "price": 0.91,
+          "side": "yes",
+          "snapshot_file": "proof/exits/20261230T004112Z_FV3-0051_tp_12c.json",
+          "snapshot_sha256": "daaf21376abb64f18575232414b3cd4bbf8570231b1fb9912c22fbc7e866a6f2",
+          "ticker": "KXNCAAMBGAME-26DEC29CLMBALBY-CLMB",
+          "tier_pct": 0.01,
+          "title": "Columbia wins",
+          "trade_id": "FV3-0051",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec29clmbalby",
+          "utc": "2026-12-30T00:41:12+00:00",
+          "entry_utc": "2026-12-29T12:27:35+00:00",
+          "entry_eastern": "2026-12-29T07:27:35-05:00",
+          "entry_et": "Dec 29 7:27 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 15,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-29T03:05:10-05:00",
+          "entry_cost": 9.959,
+          "entry_price": 0.66,
+          "fee": 0.0,
+          "group_key": "26DEC28MINDEN",
+          "min_bid": 0.65,
+          "peak_bid": 0.68,
+          "pnl": -9.959,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261229T080510Z_KXNBAGAME-26DEC28MINDEN-DEN.json",
+          "snapshot_sha256": "59a2d5aceb8a77b0ba9a4bb5531afcee8925d09e5bedc2be062f89980f3bd506",
+          "ticker": "KXNBAGAME-26DEC28MINDEN-DEN",
+          "tier_pct": 0.01,
+          "title": "Denver wins",
+          "trade_id": "FV3-0047",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec28minden",
+          "utc": "2026-12-29T08:05:10+00:00",
+          "entry_utc": "2026-12-28T21:40:03+00:00",
+          "entry_eastern": "2026-12-28T16:40:03-05:00",
+          "entry_et": "Dec 28 4:40 PM ET"
+        },
+        {
+          "clv_books_c": 1.03,
+          "clv_kalshi_c": -0.5,
+          "clv_ts_utc": "2026-12-29T01:40:40+00:00",
+          "contracts": 27,
+          "cost_or_payout": 26.4229,
+          "eastern": "2026-12-28T22:38:39-05:00",
+          "entry_cost": 20.3386,
+          "entry_price": 0.75,
+          "exit_reason": "tp_12c",
+          "fee": 0.0371,
+          "group_key": "26DEC28GSWPHX",
+          "min_bid": 0.74,
+          "partial_exit": false,
+          "peak_bid": 0.98,
+          "pnl": 6.0843,
+          "price": 0.98,
+          "side": "yes",
+          "snapshot_file": "proof/exits/20261229T033839Z_FV3-0045_tp_12c.json",
+          "snapshot_sha256": "6c05d1713d8f9815a663c20f2afe4a1af9ab834379ba38309867844cc68bcfc2",
+          "ticker": "KXNBAGAME-26DEC28GSWPHX-PHX",
+          "tier_pct": 0.02,
+          "title": "Phoenix wins",
+          "trade_id": "FV3-0045",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec28gswphx",
+          "utc": "2026-12-29T03:38:39+00:00",
+          "entry_utc": "2026-12-28T21:04:26+00:00",
+          "entry_eastern": "2026-12-28T16:04:26-05:00",
+          "entry_et": "Dec 28 4:04 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 13,
+          "cost_or_payout": 12.8609,
+          "eastern": "2026-12-28T22:38:39-05:00",
+          "entry_cost": 10.0503,
+          "entry_price": 0.77,
+          "exit_reason": "tp_12c",
+          "fee": 0.0091,
+          "group_key": "26DEC28CLEBOS",
+          "min_bid": 0.76,
+          "partial_exit": false,
+          "peak_bid": 0.99,
+          "pnl": 2.8106,
+          "price": 0.99,
+          "side": "yes",
+          "snapshot_file": "proof/exits/20261229T033839Z_FV3-0044_tp_12c.json",
+          "snapshot_sha256": "58a0cf4a4aee25d21f0fca383f70f82769a3e02ef32084b5f157a734b6ad9510",
+          "ticker": "KXNBAGAME-26DEC28CLEBOS-BOS",
+          "tier_pct": 0.01,
+          "title": "Boston wins",
+          "trade_id": "FV3-0044",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec28clebos",
+          "utc": "2026-12-29T03:38:39+00:00",
+          "entry_utc": "2026-12-28T21:04:24+00:00",
+          "entry_eastern": "2026-12-28T16:04:24-05:00",
+          "entry_et": "Dec 28 4:04 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 16,
+          "cost_or_payout": 12.4541,
+          "eastern": "2026-12-28T21:02:16-05:00",
+          "entry_cost": 9.986,
+          "entry_price": 0.62,
+          "exit_reason": "tp_12c",
+          "fee": 0.1859,
+          "group_key": "26DEC28NOPTOR",
+          "min_bid": 0.61,
+          "partial_exit": false,
+          "peak_bid": 0.79,
+          "pnl": 2.4681,
+          "price": 0.79,
+          "side": "yes",
+          "snapshot_file": "proof/exits/20261229T020216Z_FV3-0043_tp_12c.json",
+          "snapshot_sha256": "dd2221977d5940ec74fb5c38ef594cb0aab5eeab7bd3ec1fdc7f6a281abe7dd1",
+          "ticker": "KXNBAGAME-26DEC28NOPTOR-TOR",
+          "tier_pct": 0.01,
+          "title": "Toronto wins",
+          "trade_id": "FV3-0043",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec28noptor",
+          "utc": "2026-12-29T02:02:16+00:00",
+          "entry_utc": "2026-12-28T21:04:24+00:00",
+          "entry_eastern": "2026-12-28T16:04:24-05:00",
+          "entry_et": "Dec 28 4:04 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 15,
+          "cost_or_payout": 15.0,
+          "eastern": "2026-12-28T00:05:31-05:00",
+          "entry_cost": 9.8098,
+          "entry_price": 0.65,
+          "fee": 0.0,
+          "group_key": "26DEC27JACDAL",
+          "min_bid": 0.54,
+          "peak_bid": 0.69,
+          "pnl": 5.1902,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261228T050531Z_KXNFLGAME-26DEC27JACDAL-JAC.json",
+          "snapshot_sha256": "cfb4efffd513a91b7be4a9be0d9f3ddcf6abdfb502c51691a53c25c024f5907a",
+          "ticker": "KXNFLGAME-26DEC27JACDAL-JAC",
+          "tier_pct": 0.01,
+          "title": "Jacksonville wins",
+          "trade_id": "FV3-0023",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec27jacdal",
+          "utc": "2026-12-28T05:05:31+00:00",
+          "entry_utc": "2026-12-27T06:38:57+00:00",
+          "entry_eastern": "2026-12-27T01:38:57-05:00",
+          "entry_et": "Dec 27 1:38 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 12,
+          "cost_or_payout": 12.0,
+          "eastern": "2026-12-28T00:05:31-05:00",
+          "entry_cost": 9.2772,
+          "entry_price": 0.77,
+          "fee": 0.0,
+          "group_key": "26DEC27PHILAC",
+          "min_bid": 0.77,
+          "peak_bid": 0.78,
+          "pnl": 2.7228,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261228T050531Z_KXNBAGAME-26DEC27PHILAC-PHI.json",
+          "snapshot_sha256": "628909db155dcf96462a397960647b5997e8c45477c87180b85b54466ef91f5c",
+          "ticker": "KXNBAGAME-26DEC27PHILAC-PHI",
+          "tier_pct": 0.01,
+          "title": "Philadelphia wins",
+          "trade_id": "FV3-0037",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27philac",
+          "utc": "2026-12-28T05:05:31+00:00",
+          "entry_utc": "2026-12-27T23:03:16+00:00",
+          "entry_eastern": "2026-12-27T18:03:16-05:00",
+          "entry_et": "Dec 27 6:03 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 12,
+          "cost_or_payout": 11.1053,
+          "eastern": "2026-12-27T21:49:00-05:00",
+          "entry_cost": 9.3961,
+          "entry_price": 0.78,
+          "exit_reason": "tp_12c",
+          "fee": 0.0547,
+          "group_key": "26DEC27INDDEN",
+          "min_bid": 0.78,
+          "partial_exit": false,
+          "peak_bid": 0.93,
+          "pnl": 1.7092,
+          "price": 0.93,
+          "side": "yes",
+          "snapshot_file": "proof/exits/20261228T024900Z_FV3-0031_tp_12c.json",
+          "snapshot_sha256": "ea9e4fb1313e170512a73f778bcdd279e52ec93e78af5ca84c2eb2375c86ba2c",
+          "ticker": "KXNBAGAME-26DEC27INDDEN-DEN",
+          "tier_pct": 0.01,
+          "title": "Denver wins",
+          "trade_id": "FV3-0031",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27indden",
+          "utc": "2026-12-28T02:49:00+00:00",
+          "entry_utc": "2026-12-27T15:55:34+00:00",
+          "entry_eastern": "2026-12-27T10:55:34-05:00",
+          "entry_et": "Dec 27 10:55 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 24,
+          "cost_or_payout": 24.0,
+          "eastern": "2026-12-27T21:49:00-05:00",
+          "entry_cost": 19.2672,
+          "entry_price": 0.8,
+          "fee": 0.0,
+          "group_key": "26DEC27WASCLE",
+          "min_bid": 0.76,
+          "peak_bid": 0.8,
+          "pnl": 4.7328,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261228T024900Z_KXNBAGAME-26DEC27WASCLE-CLE.json",
+          "snapshot_sha256": "d95133f26bccace0b9bbf104bed58e9c7a624a36413dc3a945cb972e29d5dac5",
+          "ticker": "KXNBAGAME-26DEC27WASCLE-CLE",
+          "tier_pct": 0.02,
+          "title": "Cleveland wins",
+          "trade_id": "FV3-0034",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27wascle",
+          "utc": "2026-12-28T02:49:00+00:00",
+          "entry_utc": "2026-12-27T17:29:00+00:00",
+          "entry_eastern": "2026-12-27T12:29:00-05:00",
+          "entry_et": "Dec 27 12:29 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 12,
+          "cost_or_payout": 12.0,
+          "eastern": "2026-12-27T21:49:00-05:00",
+          "entry_cost": 9.5149,
+          "entry_price": 0.79,
+          "fee": 0.0,
+          "group_key": "26DEC27BKNNYK",
+          "min_bid": 0.78,
+          "peak_bid": 0.79,
+          "pnl": 2.4851,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261228T024900Z_KXNBAGAME-26DEC27BKNNYK-NYK.json",
+          "snapshot_sha256": "d81f6e08c5ebcad660ff128a50a7ce9007b83806b985fc018a7d7c2e57caf6c1",
+          "ticker": "KXNBAGAME-26DEC27BKNNYK-NYK",
+          "tier_pct": 0.01,
+          "title": "New York wins",
+          "trade_id": "FV3-0036",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27bknnyk",
+          "utc": "2026-12-28T02:49:00+00:00",
+          "entry_utc": "2026-12-27T19:35:46+00:00",
+          "entry_eastern": "2026-12-27T14:35:46-05:00",
+          "entry_et": "Dec 27 2:35 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 15,
+          "cost_or_payout": 15.0,
+          "eastern": "2026-12-27T21:49:00-05:00",
+          "entry_cost": 9.959,
+          "entry_price": 0.66,
+          "fee": 0.0,
+          "group_key": "26DEC27ATLSAS",
+          "min_bid": 0.63,
+          "peak_bid": 0.66,
+          "pnl": 5.041,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261228T024900Z_KXNBAGAME-26DEC27ATLSAS-SAS.json",
+          "snapshot_sha256": "96fcbeb8e89a83beeca59746553d9e3897b1c20584e062ac7d08a7f223ca8f62",
+          "ticker": "KXNBAGAME-26DEC27ATLSAS-SAS",
+          "tier_pct": 0.01,
+          "title": "San Antonio wins",
+          "trade_id": "FV3-0032",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec27atlsas",
+          "utc": "2026-12-28T02:49:00+00:00",
+          "entry_utc": "2026-12-27T15:55:34+00:00",
+          "entry_eastern": "2026-12-27T10:55:34-05:00",
+          "entry_et": "Dec 27 10:55 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 13,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-27T01:38:56-05:00",
+          "entry_cost": 9.7927,
+          "entry_price": 0.75,
+          "fee": 0.0,
+          "group_key": "26DEC26WASMIN",
+          "min_bid": 0.75,
+          "peak_bid": 0.78,
+          "pnl": -9.7927,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261227T063856Z_KXNFLGAME-26DEC26WASMIN-MIN.json",
+          "snapshot_sha256": "b6746df3598299a292e1aa1a3bcbed7acd5f56096d18e209a71de7f5a001bc4b",
+          "ticker": "KXNFLGAME-26DEC26WASMIN-MIN",
+          "tier_pct": 0.01,
+          "title": "Minnesota wins",
+          "trade_id": "FV3-0020",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec26wasmin",
+          "utc": "2026-12-27T06:38:56+00:00",
+          "entry_utc": "2026-12-26T21:11:33+00:00",
+          "entry_eastern": "2026-12-26T16:11:33-05:00",
+          "entry_et": "Dec 26 4:11 PM ET"
+        },
+        {
+          "clv_books_c": -1.89,
+          "clv_kalshi_c": -2.5,
+          "clv_ts_utc": "2026-12-25T01:03:31+00:00",
+          "contracts": 13,
+          "cost_or_payout": 13.0,
+          "eastern": "2026-12-25T01:45:11-05:00",
+          "entry_cost": 9.7927,
+          "entry_price": 0.75,
+          "fee": 0.0,
+          "group_key": "26DEC24HOUPHI",
+          "min_bid": 0.72,
+          "peak_bid": 0.75,
+          "pnl": 3.2073,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261225T064511Z_KXNFLGAME-26DEC24HOUPHI-HOU.json",
+          "snapshot_sha256": "40222d74b60f9c073c47671f0de43df5cc96b7ffcb76b2da0d3806755866c371",
+          "ticker": "KXNFLGAME-26DEC24HOUPHI-HOU",
+          "tier_pct": 0.01,
+          "title": "Houston wins",
+          "trade_id": "FV3-0014",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec24houphi",
+          "utc": "2026-12-25T06:45:11+00:00",
+          "entry_utc": "2026-12-24T14:00:34+00:00",
+          "entry_eastern": "2026-12-24T09:00:34-05:00",
+          "entry_et": "Dec 24 9:00 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 12,
+          "cost_or_payout": 12.0,
+          "eastern": "2026-12-24T00:08:38-05:00",
+          "entry_cost": 9.7524,
+          "entry_price": 0.81,
+          "fee": 0.0,
+          "group_key": "26DEC23SASBKN",
+          "min_bid": 0.6,
+          "peak_bid": 0.9,
+          "pnl": 2.2476,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261224T050838Z_KXNBAGAME-26DEC23SASBKN-SAS.json",
+          "snapshot_sha256": "30f58b520e92edfa54041660c5298f82de7a1fb795720a44247ecd980ab5e2b2",
+          "ticker": "KXNBAGAME-26DEC23SASBKN-SAS",
+          "tier_pct": 0.01,
+          "title": "San Antonio wins",
+          "trade_id": "FV3-0010",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23sasbkn",
+          "utc": "2026-12-24T05:08:38+00:00",
+          "entry_utc": "2026-12-23T22:52:33+00:00",
+          "entry_eastern": "2026-12-23T17:52:33-05:00",
+          "entry_et": "Dec 23 5:52 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": null,
+          "clv_ts_utc": null,
+          "contracts": 12,
+          "cost_or_payout": 12.0,
+          "eastern": "2026-12-24T00:08:38-05:00",
+          "entry_cost": 9.6336,
+          "entry_price": 0.8,
+          "fee": 0.0,
+          "group_key": "26DEC23PORBOS",
+          "min_bid": 0.47,
+          "peak_bid": 0.83,
+          "pnl": 2.3664,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261224T050838Z_KXNBAGAME-26DEC23PORBOS-BOS.json",
+          "snapshot_sha256": "016dd1b460e3cbd4049af5c94ddfb7c3a96214ce32680cc297aadf95fa1ab87e",
+          "ticker": "KXNBAGAME-26DEC23PORBOS-BOS",
+          "tier_pct": 0.01,
+          "title": "Boston wins",
+          "trade_id": "FV3-0009",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23porbos",
+          "utc": "2026-12-24T05:08:38+00:00",
+          "entry_utc": "2026-12-23T22:17:41+00:00",
+          "entry_eastern": "2026-12-23T17:17:41-05:00",
+          "entry_et": "Dec 23 5:17 PM ET"
+        },
+        {
+          "clv_books_c": 1.15,
+          "clv_kalshi_c": 0.5,
+          "clv_ts_utc": "2026-12-24T00:53:13+00:00",
+          "contracts": 13,
+          "cost_or_payout": 11.4809,
+          "eastern": "2026-12-23T20:31:49-05:00",
+          "entry_cost": 9.7927,
+          "entry_price": 0.75,
+          "exit_reason": "tp_12c",
+          "fee": 0.0891,
+          "group_key": "26DEC23SJUHALL",
+          "min_bid": 0.73,
+          "partial_exit": false,
+          "peak_bid": 0.89,
+          "pnl": 1.6882,
+          "price": 0.89,
+          "side": "yes",
+          "snapshot_file": "proof/exits/20261224T013149Z_FV3-0011_tp_12c.json",
+          "snapshot_sha256": "e0165d0ea8f9a813d5d4ba403d4ee774eaa1ce04e399c407ccee33d09bf5b8c5",
+          "ticker": "KXNCAAMBGAME-26DEC23SJUHALL-SJU",
+          "tier_pct": 0.01,
+          "title": "St. John's wins",
+          "trade_id": "FV3-0011",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23sjuhall",
+          "utc": "2026-12-24T01:31:49+00:00",
+          "entry_utc": "2026-12-23T22:59:30+00:00",
+          "entry_eastern": "2026-12-23T17:59:30-05:00",
+          "entry_et": "Dec 23 5:59 PM ET"
+        }
+      ],
+      "underdog_journal": [],
+      "equity_curve": [
+        {
+          "t": "Dec 23 5:08 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 5:17 PM ET",
+          "v": 999.97
+        },
+        {
+          "t": "Dec 23 5:25 PM ET",
+          "v": 999.97
+        },
+        {
+          "t": "Dec 23 5:29 PM ET",
+          "v": 999.85
+        },
+        {
+          "t": "Dec 23 5:30 PM ET",
+          "v": 999.85
+        },
+        {
+          "t": "Dec 23 5:48 PM ET",
+          "v": 999.85
+        },
+        {
+          "t": "Dec 23 5:52 PM ET",
+          "v": 999.81
+        },
+        {
+          "t": "Dec 23 5:59 PM ET",
+          "v": 999.77
+        },
+        {
+          "t": "Dec 23 7:02 PM ET",
+          "v": 999.76
+        },
+        {
+          "t": "Dec 23 7:05 PM ET",
+          "v": 999.76
+        },
+        {
+          "t": "Dec 23 7:31 PM ET",
+          "v": 999.89
+        },
+        {
+          "t": "Dec 23 7:38 PM ET",
+          "v": 999.89
+        },
+        {
+          "t": "Dec 23 7:53 PM ET",
+          "v": 997.85
+        },
+        {
+          "t": "Dec 23 8:08 PM ET",
+          "v": 997.11
+        },
+        {
+          "t": "Dec 23 8:24 PM ET",
+          "v": 1001.27
+        },
+        {
+          "t": "Dec 23 8:31 PM ET",
+          "v": 999.1
+        },
+        {
+          "t": "Dec 23 8:33 PM ET",
+          "v": 997.78
+        },
+        {
+          "t": "Dec 23 8:54 PM ET",
+          "v": 998.98
+        },
+        {
+          "t": "Dec 23 9:12 PM ET",
+          "v": 1001.74
+        },
+        {
+          "t": "Dec 24 12:08 AM ET",
+          "v": 1006.3
+        },
+        {
+          "t": "Dec 24 1:46 AM ET",
+          "v": 1006.3
+        },
+        {
+          "t": "Dec 24 3:54 AM ET",
+          "v": 1006.3
+        },
+        {
+          "t": "Dec 24 5:29 AM ET",
+          "v": 1006.3
+        },
+        {
+          "t": "Dec 24 6:38 AM ET",
+          "v": 1006.3
+        },
+        {
+          "t": "Dec 24 8:11 AM ET",
+          "v": 1006.3
+        },
+        {
+          "t": "Dec 24 8:34 AM ET",
+          "v": 1006.3
+        },
+        {
+          "t": "Dec 24 8:39 AM ET",
+          "v": 1006.3
+        },
+        {
+          "t": "Dec 24 8:46 AM ET",
+          "v": 1006.3
+        },
+        {
+          "t": "Dec 24 8:53 AM ET",
+          "v": 1006.3
+        },
+        {
+          "t": "Dec 24 8:59 AM ET",
+          "v": 1006.3
+        },
+        {
+          "t": "Dec 24 9:00 AM ET",
+          "v": 1006.13
+        },
+        {
+          "t": "Dec 24 9:36 AM ET",
+          "v": 1006.13
+        },
+        {
+          "t": "Dec 24 11:08 AM ET",
+          "v": 1006.0
+        },
+        {
+          "t": "Dec 24 11:10 AM ET",
+          "v": 1006.0
+        },
+        {
+          "t": "Dec 24 11:56 AM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 12:29 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 1:01 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 1:32 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 2:16 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 3:07 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 3:14 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 3:17 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 3:47 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 4:18 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 5:23 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 5:47 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 6:51 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 6:56 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 7:02 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 8:03 PM ET",
+          "v": 1005.87
+        },
+        {
+          "t": "Dec 24 8:28 PM ET",
+          "v": 1006.0
+        },
+        {
+          "t": "Dec 25 1:45 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 25 3:00 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 25 5:18 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 25 5:50 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 25 6:28 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 25 9:07 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 25 9:49 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 25 9:57 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 25 10:38 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 25 2:25 PM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 25 3:52 PM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 25 6:09 PM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 25 6:13 PM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 25 7:46 PM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 26 1:47 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 26 7:16 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 26 8:39 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 26 8:49 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 26 10:01 AM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 26 1:29 PM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 26 2:40 PM ET",
+          "v": 1009.51
+        },
+        {
+          "t": "Dec 26 4:11 PM ET",
+          "v": 1009.47
+        },
+        {
+          "t": "Dec 26 5:13 PM ET",
+          "v": 1009.47
+        },
+        {
+          "t": "Dec 26 5:20 PM ET",
+          "v": 1009.47
+        },
+        {
+          "t": "Dec 26 5:23 PM ET",
+          "v": 1009.47
+        },
+        {
+          "t": "Dec 26 8:43 PM ET",
+          "v": 1009.86
+        },
+        {
+          "t": "Dec 27 1:38 AM ET",
+          "v": 999.36
+        },
+        {
+          "t": "Dec 27 2:49 AM ET",
+          "v": 999.36
+        },
+        {
+          "t": "Dec 27 4:44 AM ET",
+          "v": 999.36
+        },
+        {
+          "t": "Dec 27 9:53 AM ET",
+          "v": 999.21
+        },
+        {
+          "t": "Dec 27 10:55 AM ET",
+          "v": 999.11
+        },
+        {
+          "t": "Dec 27 12:29 PM ET",
+          "v": 998.65
+        },
+        {
+          "t": "Dec 27 12:31 PM ET",
+          "v": 998.17
+        },
+        {
+          "t": "Dec 27 2:23 PM ET",
+          "v": 997.63
+        },
+        {
+          "t": "Dec 27 2:35 PM ET",
+          "v": 997.48
+        },
+        {
+          "t": "Dec 27 6:03 PM ET",
+          "v": 998.16
+        },
+        {
+          "t": "Dec 27 6:05 PM ET",
+          "v": 998.16
+        },
+        {
+          "t": "Dec 27 9:49 PM ET",
+          "v": 1014.31
+        },
+        {
+          "t": "Dec 27 10:19 PM ET",
+          "v": 1012.06
+        },
+        {
+          "t": "Dec 28 12:05 AM ET",
+          "v": 1021.6
+        },
+        {
+          "t": "Dec 28 3:02 AM ET",
+          "v": 1021.6
+        },
+        {
+          "t": "Dec 28 5:05 AM ET",
+          "v": 1021.6
+        },
+        {
+          "t": "Dec 28 5:28 AM ET",
+          "v": 1021.6
+        },
+        {
+          "t": "Dec 28 8:48 AM ET",
+          "v": 1021.6
+        },
+        {
+          "t": "Dec 28 10:29 AM ET",
+          "v": 1021.6
+        },
+        {
+          "t": "Dec 28 4:04 PM ET",
+          "v": 1021.24
+        },
+        {
+          "t": "Dec 28 4:40 PM ET",
+          "v": 1021.34
+        },
+        {
+          "t": "Dec 28 4:52 PM ET",
+          "v": 1021.34
+        },
+        {
+          "t": "Dec 28 4:57 PM ET",
+          "v": 1021.34
+        },
+        {
+          "t": "Dec 28 5:02 PM ET",
+          "v": 1021.06
+        },
+        {
+          "t": "Dec 28 6:05 PM ET",
+          "v": 1021.76
+        },
+        {
+          "t": "Dec 28 6:41 PM ET",
+          "v": 1021.91
+        },
+        {
+          "t": "Dec 28 8:40 PM ET",
+          "v": 1022.46
+        },
+        {
+          "t": "Dec 28 9:02 PM ET",
+          "v": 1024.3
+        },
+        {
+          "t": "Dec 28 9:05 PM ET",
+          "v": 1024.82
+        },
+        {
+          "t": "Dec 28 9:11 PM ET",
+          "v": 1025.25
+        },
+        {
+          "t": "Dec 28 10:38 PM ET",
+          "v": 1033.2
+        },
+        {
+          "t": "Dec 29 3:05 AM ET",
+          "v": 1023.0
+        },
+        {
+          "t": "Dec 29 3:33 AM ET",
+          "v": 1023.0
+        },
+        {
+          "t": "Dec 29 5:25 AM ET",
+          "v": 1023.0
+        },
+        {
+          "t": "Dec 29 5:30 AM ET",
+          "v": 1023.0
+        },
+        {
+          "t": "Dec 29 6:41 AM ET",
+          "v": 1023.0
+        },
+        {
+          "t": "Dec 29 7:27 AM ET",
+          "v": 1022.95
+        },
+        {
+          "t": "Dec 29 11:16 AM ET",
+          "v": 1023.09
+        },
+        {
+          "t": "Dec 29 2:11 PM ET",
+          "v": 1023.09
+        },
+        {
+          "t": "Dec 29 6:01 PM ET",
+          "v": 1023.09
+        },
+        {
+          "t": "Dec 29 6:06 PM ET",
+          "v": 1023.09
+        },
+        {
+          "t": "Dec 29 7:41 PM ET",
+          "v": 1025.53
+        },
+        {
+          "t": "Dec 29 9:26 PM ET",
+          "v": 1025.53
+        },
+        {
+          "t": "Dec 29 9:29 PM ET",
+          "v": 1025.53
+        },
+        {
+          "t": "Dec 29 9:39 PM ET",
+          "v": 1025.53
+        },
+        {
+          "t": "Dec 29 9:43 PM ET",
+          "v": 1025.53
+        },
+        {
+          "t": "Dec 29 9:49 PM ET",
+          "v": 1025.53
+        }
+      ],
+      "openCost": 0.0,
+      "openCount": 0,
+      "pendingCount": 0,
+      "lastCycle": "Dec 29 09:49:05 PM ET"
+    },
+    {
+      "key": "v3_underdog_weather",
+      "name": "Underdog Weather (brackets <=15c, <=20c if disagreement >=8c · 0.5-1%)",
+      "status": "cron_active",
+      "start_bankroll": 1000.0,
+      "equity": 1017.35,
+      "mtm_pnl": 17.35,
+      "mtm_roi_pct": 1.74,
+      "peak_equity": 1085.14,
+      "drawdown_pct": 6.25,
+      "cash": 1017.35,
+      "open_cost": 0.0,
+      "positions_cost": 0.0,
+      "positions_mark_value": 0.0,
+      "realized": 17.35,
+      "wins": 3,
+      "losses": 7,
+      "win_rate_pct": 30.0,
+      "settled": 10,
+      "open_count": 0,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 29 09:49:15 PM ET",
+      "cycle_duration_s": 9.49,
+      "run_gap_s": 262.7,
+      "last_cycle_status": "ok",
+      "started_et": "Dec 23 5:08 PM ET",
+      "open_positions": [],
+      "resting_orders": [],
+      "pending_orders": [],
+      "recent_settled": [
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 8.5,
+          "clv_ts_utc": "2026-12-28T23:05:47+00:00",
+          "contracts": 91,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-29T11:16:35-05:00",
+          "entry_cost": 10.166,
+          "entry_price": 0.11,
+          "fee": 0.0,
+          "group_key": "KXHIGHTPHX|2026-12-28",
+          "min_bid": 0.09,
+          "peak_bid": 0.18,
+          "pnl": -10.166,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261229T161635Z_KXHIGHTPHX-26DEC28-B72.5.json",
+          "snapshot_sha256": "d6ec0d74adf481e3d928304a08ce058d8e91c9822aa085f581fb4d5574218c2d",
+          "ticker": "KXHIGHTPHX-26DEC28-B72.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 72-73° on Dec 28, 2026?",
+          "trade_id": "UW3-0032",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-26dec28",
+          "utc": "2026-12-29T16:16:35+00:00",
+          "entry_utc": "2026-12-28T21:40:21+00:00",
+          "entry_eastern": "2026-12-28T16:40:21-05:00",
+          "entry_et": "Dec 28 4:40 PM ET",
+          "partial_exit_price": null,
+          "partial_exit_contracts": 0,
+          "hold_to_settlement_pnl": -10.166,
+          "hold_settle_per_contract": 0.0,
+          "orig_contracts": 91
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -5.0,
+          "clv_ts_utc": "2026-12-27T23:03:59+00:00",
+          "contracts": 171,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-28T10:29:44-05:00",
+          "entry_cost": 10.4288,
+          "entry_price": 0.06,
+          "fee": 0.0,
+          "group_key": "KXHIGHTPHX|2026-12-27",
+          "min_bid": 0.05,
+          "peak_bid": 0.05,
+          "pnl": -10.4288,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261228T152944Z_KXHIGHTPHX-26DEC27-B67.5.json",
+          "snapshot_sha256": "53e6abb76cf6f7fbe307a8f1084b5810d11a6a3ce56dc97f8cd2985c33120599",
+          "ticker": "KXHIGHTPHX-26DEC27-B67.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 67-68° on Dec 27, 2026?",
+          "trade_id": "UW3-0029",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-26dec27",
+          "utc": "2026-12-28T15:29:44+00:00",
+          "entry_utc": "2026-12-27T19:36:05+00:00",
+          "entry_eastern": "2026-12-27T14:36:05-05:00",
+          "entry_et": "Dec 27 2:36 PM ET",
+          "partial_exit_price": null,
+          "partial_exit_contracts": 0,
+          "hold_to_settlement_pnl": -10.4288,
+          "hold_settle_per_contract": 0.0,
+          "orig_contracts": 171
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -12.0,
+          "clv_ts_utc": "2026-12-27T23:03:59+00:00",
+          "contracts": 40,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-28T08:48:22-05:00",
+          "entry_cost": 5.2792,
+          "entry_price": 0.13,
+          "fee": 0.0,
+          "group_key": "KXHIGHTMIN|2026-12-27",
+          "min_bid": 0.12,
+          "peak_bid": 0.12,
+          "pnl": -5.2792,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261228T134822Z_KXHIGHTMIN-26DEC27-B33.5.json",
+          "snapshot_sha256": "67c8bf30d08860c8ad78412fb87d18c84c47192b97a76d7b43cb35ed69c750dd",
+          "ticker": "KXHIGHTMIN-26DEC27-B33.5",
+          "tier_pct": 0.005,
+          "title": "Will the maximum temperature be 33-34° on Dec 27, 2026?",
+          "trade_id": "UW3-0024",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightmin/kxhightmin-26dec27",
+          "utc": "2026-12-28T13:48:22+00:00",
+          "entry_utc": "2026-12-27T17:32:05+00:00",
+          "entry_eastern": "2026-12-27T12:32:05-05:00",
+          "entry_et": "Dec 27 12:32 PM ET",
+          "partial_exit_price": null,
+          "partial_exit_contracts": 0,
+          "hold_to_settlement_pnl": -5.2792,
+          "hold_settle_per_contract": 0.0,
+          "orig_contracts": 40
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -8.0,
+          "clv_ts_utc": "2026-12-27T19:23:43+00:00",
+          "contracts": 115,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-28T08:48:22-05:00",
+          "entry_cost": 10.5149,
+          "entry_price": 0.09,
+          "fee": 0.0,
+          "group_key": "KXHIGHPHIL|2026-12-27",
+          "min_bid": 0.08,
+          "peak_bid": 0.08,
+          "pnl": -10.5149,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261228T134822Z_KXHIGHPHIL-26DEC27-T46.json",
+          "snapshot_sha256": "eebbbe2c572cb12a74b32bb74d6c25b3520eba968169415490a63a19456d5ba4",
+          "ticker": "KXHIGHPHIL-26DEC27-T46",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be <46° on Dec 27, 2026?",
+          "trade_id": "UW3-0023",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhighphil/kxhighphil-26dec27",
+          "utc": "2026-12-28T13:48:22+00:00",
+          "entry_utc": "2026-12-27T17:32:05+00:00",
+          "entry_eastern": "2026-12-27T12:32:05-05:00",
+          "entry_et": "Dec 27 12:32 PM ET",
+          "partial_exit_price": null,
+          "partial_exit_contracts": 0,
+          "hold_to_settlement_pnl": -10.5149,
+          "hold_settle_per_contract": 0.0,
+          "orig_contracts": 115
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -4.0,
+          "clv_ts_utc": "2026-12-27T23:03:59+00:00",
+          "contracts": 102,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-28T08:48:22-05:00",
+          "entry_cost": 5.1848,
+          "entry_price": 0.05,
+          "fee": 0.0,
+          "group_key": "KXHIGHAUS|2026-12-27",
+          "min_bid": 0.04,
+          "peak_bid": 0.04,
+          "pnl": -5.1848,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261228T134822Z_KXHIGHAUS-26DEC27-B65.5.json",
+          "snapshot_sha256": "ac7d351620cb42dbe143ae2534f6f1ec8c8a06756f3dc112c06bbe8f2976db6d",
+          "ticker": "KXHIGHAUS-26DEC27-B65.5",
+          "tier_pct": 0.005,
+          "title": "Will the maximum temperature be 65-66° on Dec 27, 2026?",
+          "trade_id": "UW3-0030",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhighaus/kxhighaus-26dec27",
+          "utc": "2026-12-28T13:48:22+00:00",
+          "entry_utc": "2026-12-27T19:36:05+00:00",
+          "entry_eastern": "2026-12-27T14:36:05-05:00",
+          "entry_et": "Dec 27 2:36 PM ET",
+          "partial_exit_price": null,
+          "partial_exit_contracts": 0,
+          "hold_to_settlement_pnl": -5.1848,
+          "hold_settle_per_contract": 0.0,
+          "orig_contracts": 102
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 20.0,
+          "clv_ts_utc": "2026-12-24T18:32:55+00:00",
+          "contracts": 44,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-25T09:08:04-05:00",
+          "entry_cost": 5.3613,
+          "entry_price": 0.12,
+          "fee": 0.0,
+          "group_key": "KXHIGHTBOS|2026-12-24",
+          "min_bid": 0.05,
+          "peak_bid": 0.35,
+          "pnl": -5.3613,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261225T140804Z_KXHIGHTBOS-26DEC24-B60.5.json",
+          "snapshot_sha256": "62fec44638c743ab1337408ae166f91b6b409784fe90a75ce698d1efb3c26ade",
+          "ticker": "KXHIGHTBOS-26DEC24-B60.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 60-61° on Dec 24, 2026?",
+          "trade_id": "UW3-0009",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightbos/kxhightbos-26dec24",
+          "utc": "2026-12-25T14:08:04+00:00",
+          "entry_utc": "2026-12-24T17:29:13+00:00",
+          "entry_eastern": "2026-12-24T12:29:13-05:00",
+          "entry_et": "Dec 24 12:29 PM ET",
+          "partial_exit_price": 0.31,
+          "partial_exit_contracts": 43,
+          "hold_to_settlement_pnl": -10.6008,
+          "hold_settle_per_contract": 0.0,
+          "orig_contracts": 87
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -0.5,
+          "clv_ts_utc": "2026-12-24T21:18:36+00:00",
+          "contracts": 133,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-25T09:08:04-05:00",
+          "entry_cost": 10.8114,
+          "entry_price": 0.08,
+          "fee": 0.0,
+          "group_key": "KXHIGHDEN|2026-12-24",
+          "min_bid": 0.01,
+          "peak_bid": 0.07,
+          "pnl": -10.8114,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261225T140804Z_KXHIGHDEN-26DEC24-B46.5.json",
+          "snapshot_sha256": "6277ed2004006f49855895700eec073660eee3fa774f503d79d7fc4d1bf822d1",
+          "ticker": "KXHIGHDEN-26DEC24-B46.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 46-47° on Dec 24, 2026?",
+          "trade_id": "UW3-0011",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhighden/kxhighden-26dec24",
+          "utc": "2026-12-25T14:08:04+00:00",
+          "entry_utc": "2026-12-24T20:18:03+00:00",
+          "entry_eastern": "2026-12-24T15:18:03-05:00",
+          "entry_et": "Dec 24 3:18 PM ET",
+          "partial_exit_price": null,
+          "partial_exit_contracts": 0,
+          "hold_to_settlement_pnl": -10.8114,
+          "hold_settle_per_contract": 0.0,
+          "orig_contracts": 133
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 20.0,
+          "clv_ts_utc": "2026-12-24T18:32:55+00:00",
+          "contracts": 43,
+          "cost_or_payout": 12.6861,
+          "eastern": "2026-12-24T13:32:55-05:00",
+          "entry_cost": 5.2395,
+          "entry_price": 0.12,
+          "exit_reason": "partial_exit_2_5x",
+          "fee": 0.6439,
+          "group_key": "KXHIGHTBOS|2026-12-24",
+          "min_bid": 0.21,
+          "partial_exit": true,
+          "peak_bid": 0.35,
+          "pnl": 7.4466,
+          "price": 0.31,
+          "side": "yes",
+          "snapshot_file": "proof/exits/20261224T183255Z_UW3-0009_partial_exit_2_5x.json",
+          "snapshot_sha256": "c5db806b4c07b200b3064fb840a72ac997bd0da314f96c7277aa7d71cb73aa99",
+          "ticker": "KXHIGHTBOS-26DEC24-B60.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 60-61° on Dec 24, 2026?",
+          "trade_id": "UW3-0009",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxhightbos/kxhightbos-26dec24",
+          "utc": "2026-12-24T18:32:55+00:00",
+          "entry_utc": "2026-12-24T17:29:13+00:00",
+          "entry_eastern": "2026-12-24T12:29:13-05:00",
+          "entry_et": "Dec 24 12:29 PM ET",
+          "partial_exit_price": 0.31,
+          "partial_exit_contracts": 43,
+          "hold_to_settlement_pnl": -10.6008,
+          "hold_settle_per_contract": 0.0,
+          "orig_contracts": 87
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -0.5,
+          "clv_ts_utc": "2026-12-23T22:48:41+00:00",
+          "contracts": 41,
+          "cost_or_payout": 41.0,
+          "eastern": "2026-12-24T11:09:02-05:00",
+          "entry_cost": 4.9958,
+          "entry_price": 0.12,
+          "fee": 0.0,
+          "group_key": "KXHIGHTSEA|2026-12-23",
+          "min_bid": 0.09,
+          "peak_bid": 0.99,
+          "pnl": 36.0042,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261224T160902Z_KXHIGHTSEA-26DEC23-B46.5.json",
+          "snapshot_sha256": "18a68ebe87fc91a1393bf892fa4fbe37723d03ab892d058872978bcec9c20ea4",
+          "ticker": "KXHIGHTSEA-26DEC23-B46.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 46-47° on Dec 23, 2026?",
+          "trade_id": "UW3-0003",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightsea/kxhightsea-26dec23",
+          "utc": "2026-12-24T16:09:02+00:00",
+          "entry_utc": "2026-12-23T22:17:48+00:00",
+          "entry_eastern": "2026-12-23T17:17:48-05:00",
+          "entry_et": "Dec 23 5:17 PM ET",
+          "partial_exit_price": 0.9,
+          "partial_exit_contracts": 41,
+          "hold_to_settlement_pnl": -0.1516,
+          "hold_settle_per_contract": 0.12,
+          "orig_contracts": 82
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -0.5,
+          "clv_ts_utc": "2026-12-23T22:48:41+00:00",
+          "contracts": 41,
+          "cost_or_payout": 36.6417,
+          "eastern": "2026-12-23T19:02:57-05:00",
+          "entry_cost": 4.9958,
+          "entry_price": 0.12,
+          "exit_reason": "partial_exit_2_5x",
+          "fee": 0.2583,
+          "group_key": "KXHIGHTSEA|2026-12-23",
+          "min_bid": 0.09,
+          "partial_exit": true,
+          "peak_bid": 0.99,
+          "pnl": 31.6459,
+          "price": 0.9,
+          "side": "yes",
+          "snapshot_file": "proof/exits/20261224T000257Z_UW3-0003_partial_exit_2_5x.json",
+          "snapshot_sha256": "5ac2e158989b277b567ce69fcc3102f3734a869f41ca3488d055d063c59dfdbc",
+          "ticker": "KXHIGHTSEA-26DEC23-B46.5",
+          "tier_pct": 0.01,
+          "title": "Will the maximum temperature be 46-47° on Dec 23, 2026?",
+          "trade_id": "UW3-0003",
+          "type": "SELL",
+          "url": "https://kalshi.com/markets/kxhightsea/kxhightsea-26dec23",
+          "utc": "2026-12-24T00:02:57+00:00",
+          "entry_utc": "2026-12-23T22:17:48+00:00",
+          "entry_eastern": "2026-12-23T17:17:48-05:00",
+          "entry_et": "Dec 23 5:17 PM ET",
+          "partial_exit_price": 0.9,
+          "partial_exit_contracts": 41,
+          "hold_to_settlement_pnl": -0.1516,
+          "hold_settle_per_contract": 0.12,
+          "orig_contracts": 82
+        }
+      ],
+      "underdog_journal": [
+        {
+          "trade_id": "UW3-0003",
+          "ticker": "KXHIGHTSEA-26DEC23-B46.5",
+          "side": "yes",
+          "entry_price": 0.12,
+          "peak_bid": 0.99,
+          "partial_exit_price": 0.9,
+          "partial_exit_contracts": 41,
+          "orig_contracts": 82,
+          "orig_cost": 9.9916,
+          "hold_to_settlement_pnl": -0.1516,
+          "hold_settle_per_contract": 0.12,
+          "model_disagreement_c": null,
+          "opened_utc": "2026-12-23T22:17:48+00:00",
+          "done": true
+        },
+        {
+          "trade_id": "UW3-0009",
+          "ticker": "KXHIGHTBOS-26DEC24-B60.5",
+          "side": "yes",
+          "entry_price": 0.12,
+          "peak_bid": 0.35,
+          "partial_exit_price": 0.31,
+          "partial_exit_contracts": 43,
+          "orig_contracts": 87,
+          "orig_cost": 10.6008,
+          "hold_to_settlement_pnl": -10.6008,
+          "hold_settle_per_contract": 0.0,
+          "model_disagreement_c": null,
+          "opened_utc": "2026-12-24T17:29:13+00:00",
+          "done": true
+        },
+        {
+          "trade_id": "UW3-0011",
+          "ticker": "KXHIGHDEN-26DEC24-B46.5",
+          "side": "yes",
+          "entry_price": 0.08,
+          "peak_bid": 0.07,
+          "partial_exit_price": null,
+          "partial_exit_contracts": 0,
+          "orig_contracts": 133,
+          "orig_cost": 10.8114,
+          "hold_to_settlement_pnl": -10.8114,
+          "hold_settle_per_contract": 0.0,
+          "model_disagreement_c": null,
+          "opened_utc": "2026-12-24T20:18:03+00:00",
+          "done": true
+        },
+        {
+          "trade_id": "UW3-0023",
+          "ticker": "KXHIGHPHIL-26DEC27-T46",
+          "side": "yes",
+          "entry_price": 0.09,
+          "peak_bid": 0.08,
+          "partial_exit_price": null,
+          "partial_exit_contracts": 0,
+          "orig_contracts": 115,
+          "orig_cost": 10.5149,
+          "hold_to_settlement_pnl": -10.5149,
+          "hold_settle_per_contract": 0.0,
+          "model_disagreement_c": null,
+          "opened_utc": "2026-12-27T17:32:05+00:00",
+          "done": true
+        },
+        {
+          "trade_id": "UW3-0024",
+          "ticker": "KXHIGHTMIN-26DEC27-B33.5",
+          "side": "yes",
+          "entry_price": 0.13,
+          "peak_bid": 0.12,
+          "partial_exit_price": null,
+          "partial_exit_contracts": 0,
+          "orig_contracts": 40,
+          "orig_cost": 5.2792,
+          "hold_to_settlement_pnl": -5.2792,
+          "hold_settle_per_contract": 0.0,
+          "model_disagreement_c": null,
+          "opened_utc": "2026-12-27T17:32:05+00:00",
+          "done": true
+        },
+        {
+          "trade_id": "UW3-0029",
+          "ticker": "KXHIGHTPHX-26DEC27-B67.5",
+          "side": "yes",
+          "entry_price": 0.06,
+          "peak_bid": 0.05,
+          "partial_exit_price": null,
+          "partial_exit_contracts": 0,
+          "orig_contracts": 171,
+          "orig_cost": 10.4288,
+          "hold_to_settlement_pnl": -10.4288,
+          "hold_settle_per_contract": 0.0,
+          "model_disagreement_c": null,
+          "opened_utc": "2026-12-27T19:36:05+00:00",
+          "done": true
+        },
+        {
+          "trade_id": "UW3-0030",
+          "ticker": "KXHIGHAUS-26DEC27-B65.5",
+          "side": "yes",
+          "entry_price": 0.05,
+          "peak_bid": 0.04,
+          "partial_exit_price": null,
+          "partial_exit_contracts": 0,
+          "orig_contracts": 102,
+          "orig_cost": 5.1848,
+          "hold_to_settlement_pnl": -5.1848,
+          "hold_settle_per_contract": 0.0,
+          "model_disagreement_c": null,
+          "opened_utc": "2026-12-27T19:36:05+00:00",
+          "done": true
+        },
+        {
+          "trade_id": "UW3-0032",
+          "ticker": "KXHIGHTPHX-26DEC28-B72.5",
+          "side": "yes",
+          "entry_price": 0.11,
+          "peak_bid": 0.18,
+          "partial_exit_price": null,
+          "partial_exit_contracts": 0,
+          "orig_contracts": 91,
+          "orig_cost": 10.166,
+          "hold_to_settlement_pnl": -10.166,
+          "hold_settle_per_contract": 0.0,
+          "model_disagreement_c": null,
+          "opened_utc": "2026-12-28T21:40:21+00:00",
+          "done": true
+        }
+      ],
+      "equity_curve": [
+        {
+          "t": "Dec 23 5:08 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 5:17 PM ET",
+          "v": 999.03
+        },
+        {
+          "t": "Dec 23 5:25 PM ET",
+          "v": 999.03
+        },
+        {
+          "t": "Dec 23 5:29 PM ET",
+          "v": 999.03
+        },
+        {
+          "t": "Dec 23 5:30 PM ET",
+          "v": 999.03
+        },
+        {
+          "t": "Dec 23 5:48 PM ET",
+          "v": 997.39
+        },
+        {
+          "t": "Dec 23 5:52 PM ET",
+          "v": 997.39
+        },
+        {
+          "t": "Dec 23 5:59 PM ET",
+          "v": 997.39
+        },
+        {
+          "t": "Dec 23 7:02 PM ET",
+          "v": 1063.55
+        },
+        {
+          "t": "Dec 23 7:05 PM ET",
+          "v": 1063.96
+        },
+        {
+          "t": "Dec 23 7:31 PM ET",
+          "v": 1066.01
+        },
+        {
+          "t": "Dec 23 7:38 PM ET",
+          "v": 1065.19
+        },
+        {
+          "t": "Dec 23 7:53 PM ET",
+          "v": 1066.01
+        },
+        {
+          "t": "Dec 23 8:09 PM ET",
+          "v": 1066.01
+        },
+        {
+          "t": "Dec 23 8:24 PM ET",
+          "v": 1066.42
+        },
+        {
+          "t": "Dec 23 8:31 PM ET",
+          "v": 1066.42
+        },
+        {
+          "t": "Dec 23 8:34 PM ET",
+          "v": 1066.42
+        },
+        {
+          "t": "Dec 23 8:54 PM ET",
+          "v": 1066.42
+        },
+        {
+          "t": "Dec 23 9:12 PM ET",
+          "v": 1066.42
+        },
+        {
+          "t": "Dec 24 12:08 AM ET",
+          "v": 1067.24
+        },
+        {
+          "t": "Dec 24 1:47 AM ET",
+          "v": 1066.83
+        },
+        {
+          "t": "Dec 24 3:55 AM ET",
+          "v": 1026.65
+        },
+        {
+          "t": "Dec 24 5:29 AM ET",
+          "v": 1026.65
+        },
+        {
+          "t": "Dec 24 6:39 AM ET",
+          "v": 1026.65
+        },
+        {
+          "t": "Dec 24 8:11 AM ET",
+          "v": 1026.65
+        },
+        {
+          "t": "Dec 24 8:34 AM ET",
+          "v": 1026.65
+        },
+        {
+          "t": "Dec 24 8:39 AM ET",
+          "v": 1026.65
+        },
+        {
+          "t": "Dec 24 8:46 AM ET",
+          "v": 1026.65
+        },
+        {
+          "t": "Dec 24 8:53 AM ET",
+          "v": 1026.65
+        },
+        {
+          "t": "Dec 24 8:59 AM ET",
+          "v": 1026.65
+        },
+        {
+          "t": "Dec 24 9:02 AM ET",
+          "v": 1026.65
+        },
+        {
+          "t": "Dec 24 9:37 AM ET",
+          "v": 1026.65
+        },
+        {
+          "t": "Dec 24 11:09 AM ET",
+          "v": 1067.65
+        },
+        {
+          "t": "Dec 24 11:10 AM ET",
+          "v": 1067.65
+        },
+        {
+          "t": "Dec 24 11:57 AM ET",
+          "v": 1067.65
+        },
+        {
+          "t": "Dec 24 12:29 PM ET",
+          "v": 1075.32
+        },
+        {
+          "t": "Dec 24 1:01 PM ET",
+          "v": 1082.28
+        },
+        {
+          "t": "Dec 24 1:32 PM ET",
+          "v": 1083.38
+        },
+        {
+          "t": "Dec 24 2:16 PM ET",
+          "v": 1083.38
+        },
+        {
+          "t": "Dec 24 3:08 PM ET",
+          "v": 1084.7
+        },
+        {
+          "t": "Dec 24 3:14 PM ET",
+          "v": 1085.14
+        },
+        {
+          "t": "Dec 24 3:18 PM ET",
+          "v": 1083.19
+        },
+        {
+          "t": "Dec 24 3:47 PM ET",
+          "v": 1078.32
+        },
+        {
+          "t": "Dec 24 4:18 PM ET",
+          "v": 1074.37
+        },
+        {
+          "t": "Dec 24 5:23 PM ET",
+          "v": 1063.78
+        },
+        {
+          "t": "Dec 24 5:48 PM ET",
+          "v": 1062.45
+        },
+        {
+          "t": "Dec 24 6:51 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 24 6:56 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 24 7:02 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 24 8:03 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 24 8:28 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 1:45 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 3:00 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 5:18 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 5:50 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 6:29 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 9:08 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 9:49 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 9:57 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 10:38 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 2:25 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 3:52 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 6:10 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 6:13 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 25 7:46 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 26 1:48 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 26 7:17 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 26 8:39 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 26 8:49 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 26 10:01 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 26 1:30 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 26 2:40 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 26 4:11 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 26 5:13 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 26 5:20 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 26 5:23 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 26 8:44 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 27 1:39 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 27 2:50 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 27 4:44 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 27 9:53 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 27 10:55 AM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 27 12:29 PM ET",
+          "v": 1058.92
+        },
+        {
+          "t": "Dec 27 12:32 PM ET",
+          "v": 1057.13
+        },
+        {
+          "t": "Dec 27 2:23 PM ET",
+          "v": 1043.13
+        },
+        {
+          "t": "Dec 27 2:36 PM ET",
+          "v": 1040.15
+        },
+        {
+          "t": "Dec 27 6:03 PM ET",
+          "v": 1027.52
+        },
+        {
+          "t": "Dec 27 6:05 PM ET",
+          "v": 1027.52
+        },
+        {
+          "t": "Dec 27 9:49 PM ET",
+          "v": 1027.52
+        },
+        {
+          "t": "Dec 27 10:19 PM ET",
+          "v": 1027.52
+        },
+        {
+          "t": "Dec 28 12:06 AM ET",
+          "v": 1027.52
+        },
+        {
+          "t": "Dec 28 3:02 AM ET",
+          "v": 1027.52
+        },
+        {
+          "t": "Dec 28 5:06 AM ET",
+          "v": 1027.52
+        },
+        {
+          "t": "Dec 28 5:29 AM ET",
+          "v": 1027.52
+        },
+        {
+          "t": "Dec 28 8:48 AM ET",
+          "v": 1027.52
+        },
+        {
+          "t": "Dec 28 10:29 AM ET",
+          "v": 1027.52
+        },
+        {
+          "t": "Dec 28 4:04 PM ET",
+          "v": 1027.52
+        },
+        {
+          "t": "Dec 28 4:40 PM ET",
+          "v": 1025.54
+        },
+        {
+          "t": "Dec 28 4:52 PM ET",
+          "v": 1027.36
+        },
+        {
+          "t": "Dec 28 4:57 PM ET",
+          "v": 1031.91
+        },
+        {
+          "t": "Dec 28 5:02 PM ET",
+          "v": 1033.73
+        },
+        {
+          "t": "Dec 28 6:05 PM ET",
+          "v": 1033.73
+        },
+        {
+          "t": "Dec 28 6:41 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 28 8:40 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 28 9:02 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 28 9:05 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 28 9:11 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 28 10:38 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 3:05 AM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 3:34 AM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 5:25 AM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 5:30 AM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 6:41 AM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 7:27 AM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 11:16 AM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 2:12 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 6:01 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 6:06 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 7:41 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 9:27 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 9:29 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 9:39 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 9:44 PM ET",
+          "v": 1017.35
+        },
+        {
+          "t": "Dec 29 9:49 PM ET",
+          "v": 1017.35
+        }
+      ],
+      "openCost": 0.0,
+      "openCount": 0,
+      "pendingCount": 0,
+      "lastCycle": "Dec 29 09:49:15 PM ET"
+    },
+    {
+      "key": "computer_one",
+      "name": "Computer One — NBA Player Props",
+      "status": "cron_active",
+      "start_bankroll": 1000.0,
+      "equity": 1089.19,
+      "mtm_pnl": 89.19,
+      "mtm_roi_pct": 8.92,
+      "peak_equity": 1108.21,
+      "drawdown_pct": 1.72,
+      "cash": 1089.19,
+      "open_cost": 0.0,
+      "positions_cost": 0.0,
+      "positions_mark_value": 0.0,
+      "realized": 89.19,
+      "wins": 12,
+      "losses": 6,
+      "win_rate_pct": 66.67,
+      "settled": 18,
+      "open_count": 0,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 29 09:49:11 PM ET",
+      "cycle_duration_s": 6.25,
+      "run_gap_s": 301.7,
+      "last_cycle_status": "ok",
+      "started_et": "Dec 23 6:22 PM ET",
+      "open_positions": [],
+      "resting_orders": [],
+      "pending_orders": [],
+      "recent_settled": [
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 6.0,
+          "clv_ts_utc": "2026-12-29T03:38:40+00:00",
+          "contracts": 98,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-29T03:05:11-05:00",
+          "entry_cost": 26.7981,
+          "entry_price": 0.27,
+          "fee": 0.0,
+          "group_key": "26DEC28MINDEN|DENDJONES5",
+          "min_bid": 0.3,
+          "peak_bid": 0.32,
+          "pnl": -26.7981,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261229T080511Z_KXNBAREB-26DEC28MINDEN-DENDJONES5-6.json",
+          "snapshot_sha256": "0855c0df66880c14e99ca2c0d4d4d48bbf90d3724e2b4970d2d05d73a0ee71ff",
+          "ticker": "KXNBAREB-26DEC28MINDEN-DENDJONES5-6",
+          "tier_pct": 0.025,
+          "title": "Derrick Jones Jr.: 6+ rebounds",
+          "trade_id": "C1-0011",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec28minden",
+          "utc": "2026-12-29T08:05:11+00:00",
+          "entry_utc": "2026-12-28T21:40:03+00:00",
+          "entry_eastern": "2026-12-28T16:40:03-05:00",
+          "entry_et": "Dec 28 4:40 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 5.5,
+          "clv_ts_utc": "2026-12-29T03:38:40+00:00",
+          "contracts": 9,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-29T03:05:11-05:00",
+          "entry_cost": 5.3481,
+          "entry_price": 0.59,
+          "fee": 0.0,
+          "group_key": "26DEC28MINDEN|DENDJONES5",
+          "min_bid": 0.63,
+          "peak_bid": 0.64,
+          "pnl": -5.3481,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261229T080511Z_KXNBAREB-26DEC28MINDEN-DENDJONES5-4.json",
+          "snapshot_sha256": "659a2f7a336920c8167baf49e43cbb1692de3567f444bea0877c3eca43a3eaf1",
+          "ticker": "KXNBAREB-26DEC28MINDEN-DENDJONES5-4",
+          "tier_pct": 0.025,
+          "title": "Derrick Jones Jr.: 4+ rebounds",
+          "trade_id": "C1-0013",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec28minden",
+          "utc": "2026-12-29T08:05:11+00:00",
+          "entry_utc": "2026-12-28T21:40:03+00:00",
+          "entry_eastern": "2026-12-28T16:40:03-05:00",
+          "entry_et": "Dec 28 4:40 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -18.0,
+          "clv_ts_utc": "2026-12-29T01:40:40+00:00",
+          "contracts": 47,
+          "cost_or_payout": 47.0,
+          "eastern": "2026-12-29T03:05:11-05:00",
+          "entry_cost": 26.9916,
+          "entry_price": 0.57,
+          "fee": 0.0,
+          "group_key": "26DEC28CLEBOS|BOSJWALSH27",
+          "min_bid": 0.21,
+          "peak_bid": 0.99,
+          "pnl": 20.0084,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261229T080511Z_KXNBAPTS-26DEC28CLEBOS-BOSJWALSH27-5.json",
+          "snapshot_sha256": "39c331e1f7597a22025e809adfe65eaa7d3b29dffba229559697330070fe2fe6",
+          "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSJWALSH27-5",
+          "tier_pct": 0.025,
+          "title": "Jordan Walsh: 5+ points",
+          "trade_id": "C1-0017",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec28clebos",
+          "utc": "2026-12-29T08:05:11+00:00",
+          "entry_utc": "2026-12-28T23:41:06+00:00",
+          "entry_eastern": "2026-12-28T18:41:06-05:00",
+          "entry_et": "Dec 28 6:41 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -23.0,
+          "clv_ts_utc": "2026-12-29T01:40:40+00:00",
+          "contracts": 34,
+          "cost_or_payout": 34.0,
+          "eastern": "2026-12-29T03:05:11-05:00",
+          "entry_cost": 26.9588,
+          "entry_price": 0.79,
+          "fee": 0.0,
+          "group_key": "26DEC28CLEBOS|BOSDWHITE9",
+          "min_bid": 0.46,
+          "peak_bid": 0.99,
+          "pnl": 7.0412,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261229T080511Z_KXNBAPTS-26DEC28CLEBOS-BOSDWHITE9-10.json",
+          "snapshot_sha256": "5bc5f6d6fe4422315c44267ff56fb069958931b7e2cdbcf38b709fab43d37201",
+          "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSDWHITE9-10",
+          "tier_pct": 0.025,
+          "title": "Derrick White: 10+ points",
+          "trade_id": "C1-0012",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec28clebos",
+          "utc": "2026-12-29T08:05:11+00:00",
+          "entry_utc": "2026-12-28T21:40:03+00:00",
+          "entry_eastern": "2026-12-28T16:40:03-05:00",
+          "entry_et": "Dec 28 4:40 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -1.5,
+          "clv_ts_utc": "2026-12-29T03:38:40+00:00",
+          "contracts": 43,
+          "cost_or_payout": 43.0,
+          "eastern": "2026-12-29T03:05:11-05:00",
+          "entry_cost": 26.8373,
+          "entry_price": 0.62,
+          "fee": 0.0,
+          "group_key": "26DEC28MINDEN|MINRGOBERT27",
+          "min_bid": 0.6,
+          "peak_bid": 0.62,
+          "pnl": 16.1627,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261229T080511Z_KXNBAAST-26DEC28MINDEN-MINRGOBERT27-2.json",
+          "snapshot_sha256": "c0164d306dcac34f8c5cc00c155d7fdceb7a32d5aba7cf2d1484e9d866c1eb4d",
+          "ticker": "KXNBAAST-26DEC28MINDEN-MINRGOBERT27-2",
+          "tier_pct": 0.025,
+          "title": "Rudy Gobert: 2+ assists",
+          "trade_id": "C1-0016",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec28minden",
+          "utc": "2026-12-29T08:05:11+00:00",
+          "entry_utc": "2026-12-28T23:41:06+00:00",
+          "entry_eastern": "2026-12-28T18:41:06-05:00",
+          "entry_et": "Dec 28 6:41 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -11.0,
+          "clv_ts_utc": "2026-12-29T01:40:40+00:00",
+          "contracts": 28,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-29T03:05:11-05:00",
+          "entry_cost": 5.6784,
+          "entry_price": 0.2,
+          "fee": 0.0,
+          "group_key": "26DEC28CLEBOS|BOSNQUETA88",
+          "min_bid": 0.03,
+          "peak_bid": 0.2,
+          "pnl": -5.6784,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261229T080511Z_KXNBAAST-26DEC28CLEBOS-BOSNQUETA88-4.json",
+          "snapshot_sha256": "bb3226d8c57f4052983bb971ec1a93b3835629e8ac5db2a5930c4341a3968cac",
+          "ticker": "KXNBAAST-26DEC28CLEBOS-BOSNQUETA88-4",
+          "tier_pct": 0.025,
+          "title": "Neemias Queta: 4+ assists",
+          "trade_id": "C1-0018",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec28clebos",
+          "utc": "2026-12-29T08:05:11+00:00",
+          "entry_utc": "2026-12-28T23:41:06+00:00",
+          "entry_eastern": "2026-12-28T18:41:06-05:00",
+          "entry_et": "Dec 28 6:41 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 7.5,
+          "clv_ts_utc": "2026-12-29T01:40:40+00:00",
+          "contracts": 58,
+          "cost_or_payout": 58.0,
+          "eastern": "2026-12-28T22:38:40-05:00",
+          "entry_cost": 26.9322,
+          "entry_price": 0.46,
+          "fee": 0.0,
+          "group_key": "26DEC28NOPTOR|TORJPOELTL19",
+          "min_bid": 0.45,
+          "peak_bid": 0.85,
+          "pnl": 31.0678,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261229T033840Z_KXNBAREB-26DEC28NOPTOR-TORJPOELTL19-8.json",
+          "snapshot_sha256": "c253f322213b17e190051177ee7e67c55f4dc334438fa4c56bfe9e310ea6f262",
+          "ticker": "KXNBAREB-26DEC28NOPTOR-TORJPOELTL19-8",
+          "tier_pct": 0.025,
+          "title": "Jakob Poeltl: 8+ rebounds",
+          "trade_id": "C1-0014",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec28noptor",
+          "utc": "2026-12-29T03:38:40+00:00",
+          "entry_utc": "2026-12-28T21:57:04+00:00",
+          "entry_eastern": "2026-12-28T16:57:04-05:00",
+          "entry_et": "Dec 28 4:57 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -29.5,
+          "clv_ts_utc": "2026-12-29T01:40:40+00:00",
+          "contracts": 54,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-28T22:38:40-05:00",
+          "entry_cost": 26.6962,
+          "entry_price": 0.49,
+          "fee": 0.0,
+          "group_key": "26DEC28NOPTOR|NOPYMISSI21",
+          "min_bid": 0.09,
+          "peak_bid": 0.49,
+          "pnl": -26.6962,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261229T033840Z_KXNBAREB-26DEC28NOPTOR-NOPYMISSI21-6.json",
+          "snapshot_sha256": "c9ffe26b68c7d1a7aca53ad41d230fd8cac8ff3a2945b14999dbce08a68e28f7",
+          "ticker": "KXNBAREB-26DEC28NOPTOR-NOPYMISSI21-6",
+          "tier_pct": 0.025,
+          "title": "Yves Missi: 6+ rebounds",
+          "trade_id": "C1-0015",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec28noptor",
+          "utc": "2026-12-29T03:38:40+00:00",
+          "entry_utc": "2026-12-28T23:41:05+00:00",
+          "entry_eastern": "2026-12-28T18:41:05-05:00",
+          "entry_et": "Dec 28 6:41 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 24.0,
+          "clv_ts_utc": "2026-12-27T01:43:47+00:00",
+          "contracts": 35,
+          "cost_or_payout": 35.0,
+          "eastern": "2026-12-27T01:38:56-05:00",
+          "entry_cost": 25.3235,
+          "entry_price": 0.72,
+          "fee": 0.0,
+          "group_key": "26DEC26DETCHI|DETDROBINSON55",
+          "min_bid": 0.71,
+          "peak_bid": 0.95,
+          "pnl": 9.6765,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261227T063856Z_KXNBAPTS-26DEC26DETCHI-DETDROBINSON55-10.json",
+          "snapshot_sha256": "bcbecc435f44c1565e7fd1888aea4f24c28dac2eef7f9fec43add43c0e1f63ac",
+          "ticker": "KXNBAPTS-26DEC26DETCHI-DETDROBINSON55-10",
+          "tier_pct": 0.025,
+          "title": "Duncan Robinson: 10+ points",
+          "trade_id": "C1-0010",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec26detchi",
+          "utc": "2026-12-27T06:38:56+00:00",
+          "entry_utc": "2026-12-26T22:20:35+00:00",
+          "entry_eastern": "2026-12-26T17:20:35-05:00",
+          "entry_et": "Dec 26 5:20 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 59.5,
+          "clv_ts_utc": "2026-12-27T01:43:47+00:00",
+          "contracts": 64,
+          "cost_or_payout": 64.0,
+          "eastern": "2026-12-27T01:38:56-05:00",
+          "entry_cost": 25.8688,
+          "entry_price": 0.4,
+          "fee": 0.0,
+          "group_key": "26DEC26TORORL|ORLDBANE3",
+          "min_bid": 0.4,
+          "peak_bid": 0.99,
+          "pnl": 38.1312,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261227T063856Z_KXNBAAST-26DEC26TORORL-ORLDBANE3-4.json",
+          "snapshot_sha256": "c92fe3d8207eca80489503873255b5a5b0f00d868bc62eda02e7f1760f856fa5",
+          "ticker": "KXNBAAST-26DEC26TORORL-ORLDBANE3-4",
+          "tier_pct": 0.025,
+          "title": "Desmond Bane: 4+ assists",
+          "trade_id": "C1-0008",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec26tororl",
+          "utc": "2026-12-27T06:38:56+00:00",
+          "entry_utc": "2026-12-26T13:49:17+00:00",
+          "entry_eastern": "2026-12-26T08:49:17-05:00",
+          "entry_et": "Dec 26 8:49 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -11.0,
+          "clv_ts_utc": "2026-12-27T01:43:47+00:00",
+          "contracts": 33,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-27T01:38:56-05:00",
+          "entry_cost": 6.6924,
+          "entry_price": 0.2,
+          "fee": 0.0,
+          "group_key": "26DEC26DETCHI|CHINPOWELL24",
+          "min_bid": 0.08,
+          "peak_bid": 0.2,
+          "pnl": -6.6924,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261227T063856Z_KXNBAAST-26DEC26DETCHI-CHINPOWELL24-4.json",
+          "snapshot_sha256": "1fc642badcee3193f061d88725c6110d1bbdbb41d9db6075966479431c945e0a",
+          "ticker": "KXNBAAST-26DEC26DETCHI-CHINPOWELL24-4",
+          "tier_pct": 0.025,
+          "title": "Norman Powell: 4+ assists",
+          "trade_id": "C1-0009",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec26detchi",
+          "utc": "2026-12-27T06:38:56+00:00",
+          "entry_utc": "2026-12-26T13:49:18+00:00",
+          "entry_eastern": "2026-12-26T08:49:18-05:00",
+          "entry_et": "Dec 26 8:49 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -35.5,
+          "clv_ts_utc": "2026-12-25T23:09:28+00:00",
+          "contracts": 6,
+          "cost_or_payout": 6.0,
+          "eastern": "2026-12-26T01:47:56-05:00",
+          "entry_cost": 4.8168,
+          "entry_price": 0.8,
+          "fee": 0.0,
+          "group_key": "26DEC25PHILAL|LALQGRIMES5",
+          "min_bid": 0.44,
+          "peak_bid": 0.99,
+          "pnl": 1.1832,
+          "price": 1.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261226T064756Z_KXNBAPTS-26DEC25PHILAL-LALQGRIMES5-25.json",
+          "snapshot_sha256": "b8040eccb8353ce629ba91f59c01d8557ae7729c20065a33b99ac46751367047",
+          "ticker": "KXNBAPTS-26DEC25PHILAL-LALQGRIMES5-25",
+          "tier_pct": 0.025,
+          "title": "Quentin Grimes: 25+ points",
+          "trade_id": "C1-0006",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25philal",
+          "utc": "2026-12-26T06:47:56+00:00",
+          "entry_utc": "2026-12-25T10:50:09+00:00",
+          "entry_eastern": "2026-12-25T05:50:09-05:00",
+          "entry_et": "Dec 25 5:50 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 0.5,
+          "clv_ts_utc": "2026-12-25T19:25:04+00:00",
+          "contracts": 10,
+          "cost_or_payout": 10.0,
+          "eastern": "2026-12-25T18:09:28-05:00",
+          "entry_cost": 4.8437,
+          "entry_price": 0.48,
+          "fee": 0.0,
+          "group_key": "26DEC25MIABOS|BOSDWHITE9",
+          "min_bid": 0.47,
+          "peak_bid": 0.73,
+          "pnl": 5.1563,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261225T230928Z_KXNBAREB-26DEC25MIABOS-BOSDWHITE9-4.json",
+          "snapshot_sha256": "b4091792de472bab03b7eaa7422b01c4aab902f87e6faacc1aeabf7283cbe3f9",
+          "ticker": "KXNBAREB-26DEC25MIABOS-BOSDWHITE9-4",
+          "tier_pct": 0.025,
+          "title": "Derrick White: 4+ rebounds",
+          "trade_id": "C1-0007",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec25miabos",
+          "utc": "2026-12-25T23:09:28+00:00",
+          "entry_utc": "2026-12-25T10:50:09+00:00",
+          "entry_eastern": "2026-12-25T05:50:09-05:00",
+          "entry_et": "Dec 25 5:50 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 44.5,
+          "clv_ts_utc": "2026-12-25T19:25:04+00:00",
+          "contracts": 45,
+          "cost_or_payout": 45.0,
+          "eastern": "2026-12-25T15:52:21-05:00",
+          "entry_cost": 24.945,
+          "entry_price": 0.55,
+          "fee": 0.0,
+          "group_key": "26DEC25SASNYK|SASCBRYANT11",
+          "min_bid": 0.53,
+          "peak_bid": 0.99,
+          "pnl": 20.055,
+          "price": 1.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261225T205221Z_KXNBAPTS-26DEC25SASNYK-SASCBRYANT11-5.json",
+          "snapshot_sha256": "94d6a18097daf440e3f1c3485707628799a950f259853a963b2115a7d3fde4c4",
+          "ticker": "KXNBAPTS-26DEC25SASNYK-SASCBRYANT11-5",
+          "tier_pct": 0.025,
+          "title": "Carter Bryant: 5+ points",
+          "trade_id": "C1-0005",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec25sasnyk",
+          "utc": "2026-12-25T20:52:21+00:00",
+          "entry_utc": "2026-12-25T10:50:09+00:00",
+          "entry_eastern": "2026-12-25T05:50:09-05:00",
+          "entry_et": "Dec 25 5:50 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -4.0,
+          "clv_ts_utc": "2026-12-24T05:08:38+00:00",
+          "contracts": 491,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-24T01:46:17-05:00",
+          "entry_cost": 24.9582,
+          "entry_price": 0.05,
+          "fee": 0.0,
+          "group_key": "26DEC23DENLAL|LALQGRIMES5",
+          "min_bid": 0.04,
+          "peak_bid": 0.05,
+          "pnl": -24.9582,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261224T064617Z_KXNBAPTS-26DEC23DENLAL-LALQGRIMES5-20.json",
+          "snapshot_sha256": "26b35ea3b8fc07b4964e26ee3a6a344f886597b9e850fbc77e52ede5b37d4069",
+          "ticker": "KXNBAPTS-26DEC23DENLAL-LALQGRIMES5-20",
+          "tier_pct": 0.025,
+          "title": "Quentin Grimes: 20+ points",
+          "trade_id": "C1-0002",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23denlal",
+          "utc": "2026-12-24T06:46:17+00:00",
+          "entry_utc": "2026-12-24T00:53:16+00:00",
+          "entry_eastern": "2026-12-23T19:53:16-05:00",
+          "entry_et": "Dec 23 7:53 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 4.0,
+          "clv_ts_utc": "2026-12-24T01:53:59+00:00",
+          "contracts": 28,
+          "cost_or_payout": 28.0,
+          "eastern": "2026-12-24T00:08:38-05:00",
+          "entry_cost": 21.6468,
+          "entry_price": 0.77,
+          "fee": 0.0,
+          "group_key": "26DEC23INDPHX|PHXOIGHODARO11",
+          "min_bid": 0.68,
+          "peak_bid": 0.8,
+          "pnl": 6.3532,
+          "price": 1.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261224T050838Z_KXNBAPTS-26DEC23INDPHX-PHXOIGHODARO11-10.json",
+          "snapshot_sha256": "d9bdc5959b2360563b52f2e2b15228fb905fc8f502f1719e86032517094fef20",
+          "ticker": "KXNBAPTS-26DEC23INDPHX-PHXOIGHODARO11-10",
+          "tier_pct": 0.025,
+          "title": "Oso Ighodaro: 10+ points",
+          "trade_id": "C1-0003",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23indphx",
+          "utc": "2026-12-24T05:08:38+00:00",
+          "entry_utc": "2026-12-24T01:08:54+00:00",
+          "entry_eastern": "2026-12-23T20:08:54-05:00",
+          "entry_et": "Dec 23 8:08 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 0.0,
+          "clv_ts_utc": "2026-12-24T01:53:59+00:00",
+          "contracts": 35,
+          "cost_or_payout": 35.0,
+          "eastern": "2026-12-24T00:08:38-05:00",
+          "entry_cost": 24.9762,
+          "entry_price": 0.71,
+          "fee": 0.0,
+          "group_key": "26DEC23INDPHX|PHXDMURRAY5",
+          "min_bid": 0.61,
+          "peak_bid": 0.71,
+          "pnl": 10.0238,
+          "price": 1.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261224T050838Z_KXNBAPTS-26DEC23INDPHX-PHXDMURRAY5-20.json",
+          "snapshot_sha256": "e18b590a3b8b5937a9d3be8468c9122a0a24f95745e4ab4219fb18738b1edd5f",
+          "ticker": "KXNBAPTS-26DEC23INDPHX-PHXDMURRAY5-20",
+          "tier_pct": 0.025,
+          "title": "Dejounte Murray: 20+ points",
+          "trade_id": "C1-0001",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23indphx",
+          "utc": "2026-12-24T05:08:38+00:00",
+          "entry_utc": "2026-12-24T00:53:15+00:00",
+          "entry_eastern": "2026-12-23T19:53:15-05:00",
+          "entry_et": "Dec 23 7:53 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -0.5,
+          "clv_ts_utc": "2026-12-24T01:53:59+00:00",
+          "contracts": 45,
+          "cost_or_payout": 45.0,
+          "eastern": "2026-12-24T00:08:38-05:00",
+          "entry_cost": 24.4957,
+          "entry_price": 0.54,
+          "fee": 0.0,
+          "group_key": "26DEC23INDPHX|INDANEMBHARD2",
+          "min_bid": 0.53,
+          "peak_bid": 0.54,
+          "pnl": 20.5043,
+          "price": 1.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261224T050838Z_KXNBAPTS-26DEC23INDPHX-INDANEMBHARD2-15.json",
+          "snapshot_sha256": "44cdf1f3a8a735f9b7f6f86a425ad7a4eb6409ee17fd73b867cb44c7360d70f4",
+          "ticker": "KXNBAPTS-26DEC23INDPHX-INDANEMBHARD2-15",
+          "tier_pct": 0.025,
+          "title": "Andrew Nembhard: 15+ points",
+          "trade_id": "C1-0004",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec23indphx",
+          "utc": "2026-12-24T05:08:38+00:00",
+          "entry_utc": "2026-12-24T01:31:51+00:00",
+          "entry_eastern": "2026-12-23T20:31:51-05:00",
+          "entry_et": "Dec 23 8:31 PM ET"
+        }
+      ],
+      "underdog_journal": [],
+      "equity_curve": [
+        {
+          "t": "Dec 23 6:23 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 6:24 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 6:26 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 6:27 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:04 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:05 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:31 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:38 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:53 PM ET",
+          "v": 994.21
+        },
+        {
+          "t": "Dec 23 8:08 PM ET",
+          "v": 994.96
+        },
+        {
+          "t": "Dec 23 8:24 PM ET",
+          "v": 994.96
+        },
+        {
+          "t": "Dec 23 8:31 PM ET",
+          "v": 994.31
+        },
+        {
+          "t": "Dec 23 8:33 PM ET",
+          "v": 994.31
+        },
+        {
+          "t": "Dec 23 8:54 PM ET",
+          "v": 994.31
+        },
+        {
+          "t": "Dec 23 9:12 PM ET",
+          "v": 987.8
+        },
+        {
+          "t": "Dec 24 12:08 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 1:46 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 3:54 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 5:29 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 6:38 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 8:11 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 8:34 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 8:39 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 8:46 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 8:53 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 8:59 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 9:00 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 9:36 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 11:08 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 11:10 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 11:57 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 12:29 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 1:01 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 1:32 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 2:16 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 3:07 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 3:14 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 3:17 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 3:47 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 4:18 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 5:23 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 5:47 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 6:51 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 6:56 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 7:02 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 8:03 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 24 8:28 PM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 25 1:45 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 25 3:00 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 25 5:18 AM ET",
+          "v": 1011.92
+        },
+        {
+          "t": "Dec 25 5:50 AM ET",
+          "v": 1011.51
+        },
+        {
+          "t": "Dec 25 6:29 AM ET",
+          "v": 1010.61
+        },
+        {
+          "t": "Dec 25 9:07 AM ET",
+          "v": 1011.22
+        },
+        {
+          "t": "Dec 25 9:49 AM ET",
+          "v": 1011.22
+        },
+        {
+          "t": "Dec 25 9:57 AM ET",
+          "v": 1011.22
+        },
+        {
+          "t": "Dec 25 10:38 AM ET",
+          "v": 1010.83
+        },
+        {
+          "t": "Dec 25 2:25 PM ET",
+          "v": 1031.53
+        },
+        {
+          "t": "Dec 25 3:52 PM ET",
+          "v": 1034.54
+        },
+        {
+          "t": "Dec 25 6:09 PM ET",
+          "v": 1034.96
+        },
+        {
+          "t": "Dec 25 6:13 PM ET",
+          "v": 1035.08
+        },
+        {
+          "t": "Dec 25 7:46 PM ET",
+          "v": 1038.26
+        },
+        {
+          "t": "Dec 26 1:48 AM ET",
+          "v": 1038.32
+        },
+        {
+          "t": "Dec 26 7:16 AM ET",
+          "v": 1038.32
+        },
+        {
+          "t": "Dec 26 8:39 AM ET",
+          "v": 1038.32
+        },
+        {
+          "t": "Dec 26 8:49 AM ET",
+          "v": 1037.96
+        },
+        {
+          "t": "Dec 26 10:01 AM ET",
+          "v": 1038.6
+        },
+        {
+          "t": "Dec 26 1:29 PM ET",
+          "v": 1039.24
+        },
+        {
+          "t": "Dec 26 2:40 PM ET",
+          "v": 1038.91
+        },
+        {
+          "t": "Dec 26 4:11 PM ET",
+          "v": 1038.58
+        },
+        {
+          "t": "Dec 26 5:13 PM ET",
+          "v": 1038.58
+        },
+        {
+          "t": "Dec 26 5:20 PM ET",
+          "v": 1038.1
+        },
+        {
+          "t": "Dec 26 5:23 PM ET",
+          "v": 1038.1
+        },
+        {
+          "t": "Dec 26 8:43 PM ET",
+          "v": 1079.68
+        },
+        {
+          "t": "Dec 27 1:38 AM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 27 2:49 AM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 27 4:44 AM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 27 9:53 AM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 27 10:55 AM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 27 12:29 PM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 27 12:31 PM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 27 2:23 PM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 27 2:35 PM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 27 6:03 PM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 27 6:06 PM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 27 9:49 PM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 27 10:19 PM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 28 12:05 AM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 28 3:02 AM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 28 5:05 AM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 28 5:28 AM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 28 8:48 AM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 28 10:29 AM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 28 4:04 PM ET",
+          "v": 1079.43
+        },
+        {
+          "t": "Dec 28 4:40 PM ET",
+          "v": 1083.88
+        },
+        {
+          "t": "Dec 28 4:52 PM ET",
+          "v": 1083.88
+        },
+        {
+          "t": "Dec 28 4:57 PM ET",
+          "v": 1083.05
+        },
+        {
+          "t": "Dec 28 5:02 PM ET",
+          "v": 1083.05
+        },
+        {
+          "t": "Dec 28 6:05 PM ET",
+          "v": 1083.14
+        },
+        {
+          "t": "Dec 28 6:41 PM ET",
+          "v": 1081.8
+        },
+        {
+          "t": "Dec 28 8:40 PM ET",
+          "v": 1048.67
+        },
+        {
+          "t": "Dec 28 9:02 PM ET",
+          "v": 1042.3
+        },
+        {
+          "t": "Dec 28 9:05 PM ET",
+          "v": 1055.39
+        },
+        {
+          "t": "Dec 28 9:11 PM ET",
+          "v": 1052.58
+        },
+        {
+          "t": "Dec 28 10:38 PM ET",
+          "v": 1108.21
+        },
+        {
+          "t": "Dec 29 3:05 AM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 3:33 AM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 5:25 AM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 5:30 AM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 6:41 AM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 7:27 AM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 11:16 AM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 2:11 PM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 6:01 PM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 6:06 PM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 7:41 PM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 9:26 PM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 9:29 PM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 9:39 PM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 9:44 PM ET",
+          "v": 1089.19
+        },
+        {
+          "t": "Dec 29 9:49 PM ET",
+          "v": 1089.19
+        }
+      ],
+      "openCost": 0.0,
+      "openCount": 0,
+      "pendingCount": 0,
+      "lastCycle": "Dec 29 09:49:11 PM ET"
+    },
+    {
+      "key": "computer_two",
+      "name": "Computer Two — Weather Physics + Microstructure",
+      "status": "cron_active",
+      "start_bankroll": 1000.0,
+      "equity": 993.51,
+      "mtm_pnl": -6.49,
+      "mtm_roi_pct": -0.65,
+      "peak_equity": 1020.85,
+      "drawdown_pct": 2.68,
+      "cash": 993.51,
+      "open_cost": 24.57,
+      "positions_cost": 24.57,
+      "positions_mark_value": 0.0,
+      "realized": 18.08,
+      "wins": 4,
+      "losses": 3,
+      "win_rate_pct": 57.14,
+      "settled": 7,
+      "open_count": 1,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 29 09:49:14 PM ET",
+      "cycle_duration_s": 8.47,
+      "run_gap_s": 263.7,
+      "last_cycle_status": "ok",
+      "started_et": "Dec 23 6:23 PM ET",
+      "open_positions": [
+        {
+          "trade_id": "C2-0004",
+          "ticker": "KXHIGHTSAN-26DEC24-B66.5",
+          "title": "Will the maximum temperature be 66-67° on Dec 24, 2026?",
+          "url": "https://kalshi.com/markets/kxhightsan/kxhightsan-26dec24",
+          "side": "NO",
+          "contracts": 40,
+          "entry_price": 0.61,
+          "tier_pct": 0.025,
+          "cost": 24.57,
+          "mark_bid": 0.0,
+          "peak_bid": 0.99,
+          "mark_value": 0.0,
+          "unrealized": -24.57,
+          "clv_kalshi_c": 11.5,
+          "entry_price_logged": 0.61,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 24 1:01 PM ET"
+        }
+      ],
+      "resting_orders": [],
+      "pending_orders": [],
+      "recent_settled": [
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 7.5,
+          "clv_ts_utc": "2026-12-25T20:52:21+00:00",
+          "contracts": 27,
+          "cost_or_payout": 27.0,
+          "eastern": "2026-12-26T08:39:35-05:00",
+          "entry_cost": 23.0103,
+          "entry_price": 0.85,
+          "fee": 0.0,
+          "group_key": "KXHIGHTDAL|2026-12-25",
+          "min_bid": 0.85,
+          "peak_bid": 0.99,
+          "pnl": 3.9897,
+          "price": 1.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261226T133935Z_KXHIGHTDAL-26DEC25-B63.5.json",
+          "snapshot_sha256": "487ae3535ac1ed221b50641382634b94d16647302ef385aecc4489d0c09f63f7",
+          "ticker": "KXHIGHTDAL-26DEC25-B63.5",
+          "tier_pct": 0.025,
+          "title": "Will the maximum temperature be 63-64° on Dec 25, 2026?",
+          "trade_id": "C2-0008",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightdal/kxhightdal-26dec25",
+          "utc": "2026-12-26T13:39:35+00:00",
+          "entry_utc": "2026-12-25T15:38:44+00:00",
+          "entry_eastern": "2026-12-25T10:38:44-05:00",
+          "entry_et": "Dec 25 10:38 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 15.0,
+          "clv_ts_utc": "2026-12-25T19:25:04+00:00",
+          "contracts": 30,
+          "cost_or_payout": 30.0,
+          "eastern": "2026-12-26T08:39:35-05:00",
+          "entry_cost": 23.193,
+          "entry_price": 0.77,
+          "fee": 0.0,
+          "group_key": "KXHIGHNY|2026-12-25",
+          "min_bid": 0.77,
+          "peak_bid": 0.99,
+          "pnl": 6.807,
+          "price": 1.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261226T133935Z_KXHIGHNY-26DEC25-B53.5.json",
+          "snapshot_sha256": "a22db9d724770c10cc7d25c9c7934e73a753c888a25720839a92b4607d227422",
+          "ticker": "KXHIGHNY-26DEC25-B53.5",
+          "tier_pct": 0.025,
+          "title": "Will the maximum temperature be 53-54° on Dec 25, 2026?",
+          "trade_id": "C2-0007",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhighny/kxhighny-26dec25",
+          "utc": "2026-12-26T13:39:35+00:00",
+          "entry_utc": "2026-12-25T14:57:29+00:00",
+          "entry_eastern": "2026-12-25T09:57:29-05:00",
+          "entry_et": "Dec 25 9:57 AM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 45.0,
+          "clv_ts_utc": "2026-12-24T22:23:31+00:00",
+          "contracts": 54,
+          "cost_or_payout": 54.0,
+          "eastern": "2026-12-25T10:38:21-05:00",
+          "entry_cost": 25.0748,
+          "entry_price": 0.46,
+          "fee": 0.0,
+          "group_key": "KXHIGHTSFO|2026-12-24",
+          "min_bid": 0.47,
+          "peak_bid": 0.98,
+          "pnl": 28.9252,
+          "price": 1.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261225T153821Z_KXHIGHTSFO-26DEC24-B58.5.json",
+          "snapshot_sha256": "8ae4960e516e83b14100b01f61520c769197c8fa3ee1f7818be373cf57e30402",
+          "ticker": "KXHIGHTSFO-26DEC24-B58.5",
+          "tier_pct": 0.025,
+          "title": "Will the maximum temperature be 58-59° on Dec 24, 2026?",
+          "trade_id": "C2-0005",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightsfo/kxhightsfo-26dec24",
+          "utc": "2026-12-25T15:38:21+00:00",
+          "entry_utc": "2026-12-24T19:16:59+00:00",
+          "entry_eastern": "2026-12-24T14:16:59-05:00",
+          "entry_et": "Dec 24 2:16 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 4.0,
+          "clv_ts_utc": "2026-12-24T20:07:46+00:00",
+          "contracts": 39,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-25T09:07:46-05:00",
+          "entry_cost": 24.7291,
+          "entry_price": 0.63,
+          "fee": 0.0,
+          "group_key": "KXHIGHTSATX|2026-12-24",
+          "min_bid": 0.01,
+          "peak_bid": 0.74,
+          "pnl": -24.7291,
+          "price": 0.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261225T140746Z_KXHIGHTSATX-26DEC24-B57.5.json",
+          "snapshot_sha256": "cda783e6ec5989f62747adb28549b4042aa127977e9d9462a6265d07bece5456",
+          "ticker": "KXHIGHTSATX-26DEC24-B57.5",
+          "tier_pct": 0.025,
+          "title": "Will the maximum temperature be 57-58° on Dec 24, 2026?",
+          "trade_id": "C2-0003",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightsatx/kxhightsatx-26dec24",
+          "utc": "2026-12-25T14:07:46+00:00",
+          "entry_utc": "2026-12-24T18:01:11+00:00",
+          "entry_eastern": "2026-12-24T13:01:11-05:00",
+          "entry_et": "Dec 24 1:01 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 2.0,
+          "clv_ts_utc": "2026-12-24T21:18:21+00:00",
+          "contracts": 11,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-25T09:07:46-05:00",
+          "entry_cost": 5.3281,
+          "entry_price": 0.48,
+          "fee": 0.0,
+          "group_key": "KXHIGHTPHX|2026-12-24",
+          "min_bid": 0.26,
+          "peak_bid": 0.9,
+          "pnl": -5.3281,
+          "price": 0.0,
+          "result": "yes",
+          "settlement_value_dollars": "1.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261225T140746Z_KXHIGHTPHX-26DEC24-B57.5.json",
+          "snapshot_sha256": "1423266c9d8803a84f918a3d974f7f96769b27960c8df54b0abc70b4955b8841",
+          "ticker": "KXHIGHTPHX-26DEC24-B57.5",
+          "tier_pct": 0.025,
+          "title": "Will the maximum temperature be 57-58° on Dec 24, 2026?",
+          "trade_id": "C2-0006",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-26dec24",
+          "utc": "2026-12-25T14:07:46+00:00",
+          "entry_utc": "2026-12-24T19:16:59+00:00",
+          "entry_eastern": "2026-12-24T14:16:59-05:00",
+          "entry_et": "Dec 24 2:16 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": -16.0,
+          "clv_ts_utc": "2026-12-24T21:18:21+00:00",
+          "contracts": 38,
+          "cost_or_payout": 38.0,
+          "eastern": "2026-12-25T09:07:46-05:00",
+          "entry_cost": 24.4733,
+          "entry_price": 0.64,
+          "fee": 0.0,
+          "group_key": "KXHIGHTPHX|2026-12-24",
+          "min_bid": 0.03,
+          "peak_bid": 0.99,
+          "pnl": 13.5267,
+          "price": 1.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "no",
+          "snapshot_file": "proof/settlements/20261225T140746Z_KXHIGHTPHX-26DEC24-B55.5.json",
+          "snapshot_sha256": "646a2816574db0b6e5d6a89bfea09c18d756a0ca0036e03c38f567a274f6a043",
+          "ticker": "KXHIGHTPHX-26DEC24-B55.5",
+          "tier_pct": 0.025,
+          "title": "Will the maximum temperature be 55-56° on Dec 24, 2026?",
+          "trade_id": "C2-0002",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-26dec24",
+          "utc": "2026-12-25T14:07:46+00:00",
+          "entry_utc": "2026-12-24T17:29:14+00:00",
+          "entry_eastern": "2026-12-24T12:29:14-05:00",
+          "entry_et": "Dec 24 12:29 PM ET"
+        },
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 20.5,
+          "clv_ts_utc": "2026-12-24T19:16:14+00:00",
+          "contracts": 36,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-25T09:07:46-05:00",
+          "entry_cost": 5.1159,
+          "entry_price": 0.14,
+          "fee": 0.0,
+          "group_key": "KXHIGHTBOS|2026-12-24",
+          "min_bid": 0.05,
+          "peak_bid": 0.35,
+          "pnl": -5.1159,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261225T140746Z_KXHIGHTBOS-26DEC24-B60.5.json",
+          "snapshot_sha256": "acaabb811658404a21ac24c8037074820365f71f504205f3d00060942a8d71ae",
+          "ticker": "KXHIGHTBOS-26DEC24-B60.5",
+          "tier_pct": 0.015,
+          "title": "Will the maximum temperature be 60-61° on Dec 24, 2026?",
+          "trade_id": "C2-0001",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxhightbos/kxhightbos-26dec24",
+          "utc": "2026-12-25T14:07:46+00:00",
+          "entry_utc": "2026-12-24T14:02:10+00:00",
+          "entry_eastern": "2026-12-24T09:02:10-05:00",
+          "entry_et": "Dec 24 9:02 AM ET"
+        }
+      ],
+      "underdog_journal": [],
+      "equity_curve": [
+        {
+          "t": "Dec 23 6:23 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 6:25 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 6:27 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:04 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:05 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:31 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:38 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 7:53 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 8:08 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 8:24 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 8:32 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 8:33 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 8:54 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 23 9:12 PM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 12:08 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 1:46 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 3:55 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 5:29 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 6:39 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 8:12 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 8:34 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 8:39 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 8:46 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 8:54 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 8:59 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Dec 24 9:02 AM ET",
+          "v": 999.56
+        },
+        {
+          "t": "Dec 24 9:36 AM ET",
+          "v": 998.84
+        },
+        {
+          "t": "Dec 24 11:09 AM ET",
+          "v": 997.76
+        },
+        {
+          "t": "Dec 24 11:11 AM ET",
+          "v": 997.76
+        },
+        {
+          "t": "Dec 24 11:57 AM ET",
+          "v": 998.84
+        },
+        {
+          "t": "Dec 24 12:29 PM ET",
+          "v": 1001.53
+        },
+        {
+          "t": "Dec 24 1:01 PM ET",
+          "v": 1005.63
+        },
+        {
+          "t": "Dec 24 1:32 PM ET",
+          "v": 1006.1
+        },
+        {
+          "t": "Dec 24 2:16 PM ET",
+          "v": 1004.71
+        },
+        {
+          "t": "Dec 24 3:08 PM ET",
+          "v": 1006.04
+        },
+        {
+          "t": "Dec 24 3:15 PM ET",
+          "v": 1014.0
+        },
+        {
+          "t": "Dec 24 3:18 PM ET",
+          "v": 1003.79
+        },
+        {
+          "t": "Dec 24 3:47 PM ET",
+          "v": 1011.85
+        },
+        {
+          "t": "Dec 24 4:18 PM ET",
+          "v": 992.58
+        },
+        {
+          "t": "Dec 24 5:23 PM ET",
+          "v": 973.46
+        },
+        {
+          "t": "Dec 24 5:48 PM ET",
+          "v": 977.21
+        },
+        {
+          "t": "Dec 24 6:51 PM ET",
+          "v": 1019.77
+        },
+        {
+          "t": "Dec 24 6:56 PM ET",
+          "v": 1018.69
+        },
+        {
+          "t": "Dec 24 7:02 PM ET",
+          "v": 997.09
+        },
+        {
+          "t": "Dec 24 8:03 PM ET",
+          "v": 1001.95
+        },
+        {
+          "t": "Dec 24 8:28 PM ET",
+          "v": 1002.49
+        },
+        {
+          "t": "Dec 25 1:45 AM ET",
+          "v": 1020.85
+        },
+        {
+          "t": "Dec 25 3:00 AM ET",
+          "v": 890.71
+        },
+        {
+          "t": "Dec 25 5:18 AM ET",
+          "v": 890.71
+        },
+        {
+          "t": "Dec 25 5:50 AM ET",
+          "v": 890.71
+        },
+        {
+          "t": "Dec 25 6:29 AM ET",
+          "v": 890.71
+        },
+        {
+          "t": "Dec 25 9:08 AM ET",
+          "v": 928.71
+        },
+        {
+          "t": "Dec 25 9:49 AM ET",
+          "v": 928.71
+        },
+        {
+          "t": "Dec 25 9:57 AM ET",
+          "v": 928.62
+        },
+        {
+          "t": "Dec 25 10:38 AM ET",
+          "v": 984.57
+        },
+        {
+          "t": "Dec 25 2:25 PM ET",
+          "v": 986.76
+        },
+        {
+          "t": "Dec 25 3:52 PM ET",
+          "v": 991.05
+        },
+        {
+          "t": "Dec 25 6:10 PM ET",
+          "v": 992.94
+        },
+        {
+          "t": "Dec 25 6:13 PM ET",
+          "v": 992.94
+        },
+        {
+          "t": "Dec 25 7:46 PM ET",
+          "v": 992.94
+        },
+        {
+          "t": "Dec 26 1:48 AM ET",
+          "v": 936.51
+        },
+        {
+          "t": "Dec 26 7:17 AM ET",
+          "v": 936.51
+        },
+        {
+          "t": "Dec 26 8:39 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 26 8:49 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 26 10:01 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 26 1:29 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 26 2:40 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 26 4:11 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 26 5:13 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 26 5:20 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 26 5:23 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 26 8:44 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 27 1:39 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 27 2:50 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 27 4:44 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 27 9:53 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 27 10:55 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 27 12:29 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 27 12:32 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 27 2:23 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 27 2:36 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 27 6:04 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 27 6:05 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 27 9:49 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 27 10:19 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 12:06 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 3:02 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 5:06 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 5:28 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 8:48 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 10:29 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 4:04 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 4:40 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 4:52 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 4:57 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 5:02 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 6:05 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 6:41 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 8:40 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 9:02 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 9:05 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 9:12 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 28 10:38 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 3:05 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 3:34 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 5:25 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 5:30 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 6:41 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 7:27 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 11:16 AM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 2:12 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 6:01 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 6:06 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 7:41 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 9:27 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 9:29 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 9:39 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 9:44 PM ET",
+          "v": 993.51
+        },
+        {
+          "t": "Dec 29 9:49 PM ET",
+          "v": 993.51
+        }
+      ],
+      "openCost": 24.57,
+      "openCount": 1,
+      "pendingCount": 0,
+      "lastCycle": "Dec 29 09:49:14 PM ET"
+    }
+  ]
+}
