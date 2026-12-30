@@ -1,16 +1,102 @@
 {
-  "cash": 942.9312,
-  "checksum": "7179973afa93ee1e",
-  "closed": [],
-  "cycle_duration_s": 9.36,
-  "cycles": 146,
+  "cash": 965.9312,
+  "checksum": "91d663fa2e7fe22e",
+  "closed": [
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.026,
+        "limit_c": 60.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 7501.32,
+        "opp_top_levels": [
+          [
+            38.0,
+            2653.0
+          ],
+          [
+            37.0,
+            3131.0
+          ],
+          [
+            36.0,
+            1717.32
+          ]
+        ],
+        "opp_within2c_qty": 7501.32,
+        "side": "no",
+        "side_top3_qty": 7116.63,
+        "side_top_levels": [
+          [
+            59.0,
+            2213.63
+          ],
+          [
+            58.0,
+            3163.0
+          ],
+          [
+            57.0,
+            1740.0
+          ]
+        ],
+        "side_within2c_qty": 7116.63
+      },
+      "book_disagreement": 0.0108,
+      "bucket": "college",
+      "clv_books_c": 5.17,
+      "clv_books_fair": 0.6517,
+      "clv_kalshi_c": 1.5,
+      "clv_kalshi_mid": 0.615,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.5,
+      "clv_ts_utc": "2026-12-30T17:45:27+00:00",
+      "contracts": 23,
+      "cost": 13.8966,
+      "early_exit": false,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0442,
+      "estimate": 0.6484,
+      "event_ticker": "KXNCAAMBSPREAD-26DEC30CHATWCU",
+      "exit_reason": "settlement",
+      "fee": 0.0966,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-30T18:00:00+00:00",
+      "group_key": "26DEC30CHATWCU",
+      "hrs_to_end": 5.99,
+      "maker": true,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 22.77,
+      "min_bid": 0.48,
+      "opened_utc": "2026-12-30T15:05:12+00:00",
+      "payout": 23.0,
+      "peak_bid": 0.99,
+      "pnl": 9.1034,
+      "price": 0.6,
+      "result": "no",
+      "settled_utc": "2026-12-30T20:10:27+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261230T150512Z_V5SH-0008_KXNCAAMBSPREAD-26DEC30CHATWCU-CHAT2.json",
+      "snapshot_sha256": "1262ffaa11385f5e2c76cf76560437a223faaa62943a3d0294e91f2bc5bd6783",
+      "ticker": "KXNCAAMBSPREAD-26DEC30CHATWCU-CHAT2",
+      "tier_pct": 0.01396,
+      "title": "Chattanooga wins by over 1.5 points",
+      "trade_id": "V5SH-0008",
+      "unrealized_pnl": 8.8734,
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30chatwcu"
+    }
+  ],
+  "cycle_duration_s": 9.83,
+  "cycles": 147,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 03:05:50 PM ET",
-  "last_cycle_finished_utc": "2026-12-30T20:05:50+00:00",
-  "last_cycle_started_et": "Dec 30 03:05:40 PM ET",
-  "last_cycle_started_utc": "2026-12-30T20:05:40+00:00",
-  "last_cycle_utc": "2026-12-30T20:05:50+00:00",
+  "last_cycle_finished_et": "Dec 30 03:10:37 PM ET",
+  "last_cycle_finished_utc": "2026-12-30T20:10:37+00:00",
+  "last_cycle_started_et": "Dec 30 03:10:27 PM ET",
+  "last_cycle_started_utc": "2026-12-30T20:10:27+00:00",
+  "last_cycle_utc": "2026-12-30T20:10:37+00:00",
   "open_orders": {
     "ORD-V5SH-0017": {
       "book_count": 6,
@@ -213,7 +299,7 @@
       "bucket": "college",
       "contracts": 21,
       "cost_est": 11.641,
-      "current_edge": 0.0419,
+      "current_edge": 0.0387,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0419,
       "estimate": 0.5962,
@@ -311,9 +397,9 @@
       "group_key": "26DEC30ARMYHC",
       "hrs_to_end": 5.99,
       "maker": true,
-      "mark_ask": 0.82,
-      "mark_bid": 0.81,
-      "mark_value": 20.25,
+      "mark_ask": 0.85,
+      "mark_bid": 0.84,
+      "mark_value": 21.0,
       "min_bid": 0.55,
       "opened_utc": "2026-12-30T17:10:27+00:00",
       "peak_bid": 0.95,
@@ -325,87 +411,8 @@
       "tier_pct": 0.01448,
       "title": "Holy Cross wins by over 1.5 points",
       "trade_id": "V5SH-0014",
-      "unrealized_pnl": 5.8927,
+      "unrealized_pnl": 6.6427,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30armyhc"
-    },
-    "KXNCAAMBSPREAD-26DEC30CHATWCU-CHAT2": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.026,
-        "limit_c": 60.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 7501.32,
-        "opp_top_levels": [
-          [
-            38.0,
-            2653.0
-          ],
-          [
-            37.0,
-            3131.0
-          ],
-          [
-            36.0,
-            1717.32
-          ]
-        ],
-        "opp_within2c_qty": 7501.32,
-        "side": "no",
-        "side_top3_qty": 7116.63,
-        "side_top_levels": [
-          [
-            59.0,
-            2213.63
-          ],
-          [
-            58.0,
-            3163.0
-          ],
-          [
-            57.0,
-            1740.0
-          ]
-        ],
-        "side_within2c_qty": 7116.63
-      },
-      "book_disagreement": 0.0108,
-      "bucket": "college",
-      "clv_books_c": 5.17,
-      "clv_books_fair": 0.6517,
-      "clv_kalshi_c": 1.5,
-      "clv_kalshi_mid": 0.615,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.5,
-      "clv_ts_utc": "2026-12-30T17:45:27+00:00",
-      "contracts": 23,
-      "cost": 13.8966,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0442,
-      "estimate": 0.6484,
-      "event_ticker": "KXNCAAMBSPREAD-26DEC30CHATWCU",
-      "fee": 0.0966,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2026-12-30T18:00:00+00:00",
-      "group_key": "26DEC30CHATWCU",
-      "hrs_to_end": 5.99,
-      "maker": true,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 22.77,
-      "min_bid": 0.48,
-      "opened_utc": "2026-12-30T15:05:12+00:00",
-      "peak_bid": 0.99,
-      "price": 0.6,
-      "side": "no",
-      "snapshot_file": "proof/trades/20261230T150512Z_V5SH-0008_KXNCAAMBSPREAD-26DEC30CHATWCU-CHAT2.json",
-      "snapshot_sha256": "1262ffaa11385f5e2c76cf76560437a223faaa62943a3d0294e91f2bc5bd6783",
-      "ticker": "KXNCAAMBSPREAD-26DEC30CHATWCU-CHAT2",
-      "tier_pct": 0.01396,
-      "title": "Chattanooga wins by over 1.5 points",
-      "trade_id": "V5SH-0008",
-      "unrealized_pnl": 8.8734,
-      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30chatwcu"
     },
     "KXNCAAMBSPREAD-26DEC30NHCNEB-NEB41": {
       "book_count": 6,
@@ -469,9 +476,9 @@
       "group_key": "26DEC30NHCNEB",
       "hrs_to_end": 5.41,
       "maker": true,
-      "mark_ask": 0.1,
-      "mark_bid": 0.08,
-      "mark_value": 1.28,
+      "mark_ask": 0.13,
+      "mark_bid": 0.11,
+      "mark_value": 1.76,
       "min_bid": 0.08,
       "opened_utc": "2026-12-30T18:00:33+00:00",
       "peak_bid": 0.64,
@@ -484,7 +491,7 @@
       "tier_pct": 0.00943,
       "title": "Nebraska wins by over 40.5 points",
       "trade_id": "V5SH-0015",
-      "unrealized_pnl": -7.9087,
+      "unrealized_pnl": -7.4287,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30nhcneb"
     },
     "KXNCAAMBSPREAD-26DEC30NIUYSU-YSU2": {
@@ -556,6 +563,7 @@
       "tier_pct": 0.00985,
       "title": "Youngstown St. wins by over 1.5 points",
       "trade_id": "V5SH-0026",
+      "unrealized_pnl": -0.2272,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30niuysu"
     },
     "KXNCAAMBSPREAD-26DEC30USCPUR-USC3": {
@@ -613,7 +621,7 @@
       "group_key": "26DEC30USCPUR",
       "hrs_to_end": 5.99,
       "maker": true,
-      "mark_ask": 0.67,
+      "mark_ask": 0.66,
       "mark_bid": 0.65,
       "mark_value": 9.75,
       "min_bid": 0.65,
@@ -627,10 +635,11 @@
       "tier_pct": 0.0104,
       "title": "USC wins by over 2.5 points",
       "trade_id": "V5SH-0027",
+      "unrealized_pnl": -0.209,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30uscpur"
     }
   },
-  "run_gap_s": 292.7,
+  "run_gap_s": 277.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
