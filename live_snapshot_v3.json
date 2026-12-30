@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 30, 2026 4:10:28 PM ET",
-  "updated_at_iso": "2026-12-30T16:10:28-05:00",
-  "updated_at_utc": "2026-12-30T21:10:28+00:00",
-  "updatedAt": "2026-12-30T16:10:28-05:00",
-  "updatedAtLabel": "Dec 30, 2026 4:10 PM ET",
+  "updated_at_et": "Dec 30, 2026 4:15:34 PM ET",
+  "updated_at_iso": "2026-12-30T16:15:34-05:00",
+  "updated_at_utc": "2026-12-30T21:15:34+00:00",
+  "updatedAt": "2026-12-30T16:15:34-05:00",
+  "updatedAtLabel": "Dec 30, 2026 4:15 PM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 7000.0,
-    "equity": 6882.66,
-    "mtm_pnl": -117.34,
-    "mtm_roi_pct": -1.68,
-    "cash": 6087.01,
+    "equity": 6885.36,
+    "mtm_pnl": -114.64,
+    "mtm_roi_pct": -1.64,
+    "cash": 6078.0,
     "open_cost": 1258.87,
     "realized": 134.45,
-    "open_count": 45,
-    "resting_count": 12,
+    "open_count": 46,
+    "resting_count": 11,
     "settled": 29,
     "wins": 19,
     "losses": 10,
@@ -25,11 +25,11 @@
     "bots_running": 7,
     "bots_total": 7,
     "startingCapital": 7000.0,
-    "mtmPnl": -117.34,
-    "mtmRoiPct": -1.68,
+    "mtmPnl": -114.64,
+    "mtmRoiPct": -1.64,
     "openCost": 1258.87,
-    "openCount": 45,
-    "pendingCount": 12
+    "openCount": 46,
+    "pendingCount": 11
   },
   "accounts": [
     {
@@ -2502,9 +2502,9 @@
       "settled": 18,
       "open_count": 13,
       "resting_count": 1,
-      "last_cycle_et": "Dec 30 04:10:06 PM ET",
-      "cycle_duration_s": 5.08,
-      "run_gap_s": 292.5,
+      "last_cycle_et": "Dec 30 04:15:06 PM ET",
+      "cycle_duration_s": 5.23,
+      "run_gap_s": 295.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [
@@ -3733,12 +3733,16 @@
         {
           "t": "Dec 30 4:10 PM ET",
           "v": 1085.43
+        },
+        {
+          "t": "Dec 30 4:15 PM ET",
+          "v": 1085.43
         }
       ],
       "openCost": 299.87,
       "openCount": 13,
       "pendingCount": 1,
-      "lastCycle": "Dec 30 04:10:06 PM ET",
+      "lastCycle": "Dec 30 04:15:06 PM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -3747,25 +3751,25 @@
       "name": "Computer Two — Weather Physics + Microstructure",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 918.09,
-      "mtm_pnl": -81.91,
-      "mtm_roi_pct": -8.19,
+      "equity": 918.18,
+      "mtm_pnl": -81.82,
+      "mtm_roi_pct": -8.18,
       "peak_equity": 1036.48,
-      "drawdown_pct": 11.42,
-      "cash": 776.57,
+      "drawdown_pct": 11.41,
+      "cash": 767.56,
       "open_cost": 265.95,
-      "positions_cost": 256.94,
-      "positions_mark_value": 141.52,
+      "positions_cost": 265.95,
+      "positions_mark_value": 150.62,
       "realized": 33.51,
       "wins": 5,
       "losses": 3,
       "win_rate_pct": 62.5,
       "settled": 8,
-      "open_count": 13,
-      "resting_count": 1,
-      "last_cycle_et": "Dec 30 04:10:17 PM ET",
-      "cycle_duration_s": 15.61,
-      "run_gap_s": 277.5,
+      "open_count": 14,
+      "resting_count": 0,
+      "last_cycle_et": "Dec 30 04:15:24 PM ET",
+      "cycle_duration_s": 23.02,
+      "run_gap_s": 284.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -3963,10 +3967,10 @@
           "entry_price": 0.6,
           "tier_pct": 0.025,
           "cost": 25.38,
-          "mark_bid": 0.01,
+          "mark_bid": 0.02,
           "peak_bid": 0.73,
-          "mark_value": 0.42,
-          "unrealized": -24.96,
+          "mark_value": 0.84,
+          "unrealized": -24.54,
           "clv_kalshi_c": -14.0,
           "entry_price_logged": 0.6,
           "partial_exit_price": null,
@@ -3998,6 +4002,29 @@
           "orig_contracts": null,
           "clv_books_c": null,
           "opened_et": "Dec 30 10:00 AM ET"
+        },
+        {
+          "trade_id": "C2-0022",
+          "ticker": "KXHIGHTLV-26DEC30-B62.5",
+          "title": "Will the maximum temperature be 62-63° on Dec 30, 2026?",
+          "url": "https://kalshi.com/markets/kxhightlv/kxhightlv-26dec30",
+          "side": "NO",
+          "contracts": 14,
+          "entry_price": 0.64,
+          "tier_pct": 0.01,
+          "cost": 9.02,
+          "mark_bid": 0.62,
+          "peak_bid": 0.64,
+          "mark_value": 8.68,
+          "unrealized": -0.34,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.64,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 30 4:15 PM ET"
         },
         {
           "trade_id": "C2-0015",
@@ -4069,38 +4096,8 @@
           "opened_et": "Dec 30 12:30 PM ET"
         }
       ],
-      "resting_orders": [
-        {
-          "kind": "entry",
-          "order_id": "C2O-1798665017057-EC30-B62.5",
-          "ticker": "KXHIGHTLV-26DEC30-B62.5",
-          "title": "Will the maximum temperature be 62-63° on Dec 30, 2026?",
-          "url": "https://kalshi.com/markets/kxhightlv/kxhightlv-26dec30",
-          "side": "NO",
-          "contracts": 14,
-          "limit_price": 0.64,
-          "tier_pct": 0.01,
-          "cost_est": 9.02,
-          "queue_ahead": 0,
-          "placed_et": "Dec 30 4:10 PM ET"
-        }
-      ],
-      "pending_orders": [
-        {
-          "kind": "entry",
-          "order_id": "C2O-1798665017057-EC30-B62.5",
-          "ticker": "KXHIGHTLV-26DEC30-B62.5",
-          "title": "Will the maximum temperature be 62-63° on Dec 30, 2026?",
-          "url": "https://kalshi.com/markets/kxhightlv/kxhightlv-26dec30",
-          "side": "NO",
-          "contracts": 14,
-          "limit_price": 0.64,
-          "tier_pct": 0.01,
-          "cost_est": 9.02,
-          "queue_ahead": 0,
-          "placed_et": "Dec 30 4:10 PM ET"
-        }
-      ],
+      "resting_orders": [],
+      "pending_orders": [],
       "recent_settled": [
         {
           "clv_books_c": null,
@@ -4690,14 +4687,14 @@
           "v": 931.01
         },
         {
-          "t": "Dec 30 4:10 PM ET",
-          "v": 918.09
+          "t": "Dec 30 4:15 PM ET",
+          "v": 918.18
         }
       ],
       "openCost": 265.95,
-      "openCount": 13,
-      "pendingCount": 1,
-      "lastCycle": "Dec 30 04:10:17 PM ET",
+      "openCount": 14,
+      "pendingCount": 0,
+      "lastCycle": "Dec 30 04:15:24 PM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -4706,15 +4703,15 @@
       "name": "Favorites Big Bets — same signals as Favorites · confidence Kelly 2–10% · $100/game · 40% open",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1002.48,
-      "mtm_pnl": 2.48,
-      "mtm_roi_pct": 0.25,
+      "equity": 1002.04,
+      "mtm_pnl": 2.04,
+      "mtm_roi_pct": 0.2,
       "peak_equity": 1002.48,
-      "drawdown_pct": 0.0,
+      "drawdown_pct": 0.04,
       "cash": 789.81,
       "open_cost": 348.02,
       "positions_cost": 210.19,
-      "positions_mark_value": 212.67,
+      "positions_mark_value": 212.23,
       "realized": 0.0,
       "wins": 0,
       "losses": 0,
@@ -4722,9 +4719,9 @@
       "settled": 0,
       "open_count": 9,
       "resting_count": 7,
-      "last_cycle_et": "Dec 30 04:10:22 PM ET",
-      "cycle_duration_s": 5.85,
-      "run_gap_s": 287.1,
+      "last_cycle_et": "Dec 30 04:15:31 PM ET",
+      "cycle_duration_s": 6.97,
+      "run_gap_s": 302.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -4738,10 +4735,10 @@
           "entry_price": 0.72,
           "tier_pct": 0.02,
           "cost": 19.54,
-          "mark_bid": 0.72,
+          "mark_bid": 0.65,
           "peak_bid": 0.73,
-          "mark_value": 19.44,
-          "unrealized": -0.1,
+          "mark_value": 17.55,
+          "unrealized": -1.99,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.72,
           "partial_exit_price": null,
@@ -4807,10 +4804,10 @@
           "entry_price": 0.67,
           "tier_pct": 0.02,
           "cost": 19.54,
-          "mark_bid": 0.82,
-          "peak_bid": 0.82,
-          "mark_value": 23.78,
-          "unrealized": 4.24,
+          "mark_bid": 0.87,
+          "peak_bid": 0.87,
+          "mark_value": 25.23,
+          "unrealized": 5.69,
           "clv_kalshi_c": -0.5,
           "entry_price_logged": 0.67,
           "partial_exit_price": null,
@@ -5004,7 +5001,7 @@
           "limit_price": 0.69,
           "tier_pct": 0.02,
           "cost_est": 19.43,
-          "queue_ahead": 10310.07,
+          "queue_ahead": 10309.38,
           "placed_et": "Dec 30 11:50 AM ET"
         },
         {
@@ -5032,7 +5029,7 @@
           "limit_price": 0.6,
           "tier_pct": 0.02,
           "cost_est": 19.94,
-          "queue_ahead": 10674.84,
+          "queue_ahead": 10674.06,
           "placed_et": "Dec 30 4:10 PM ET"
         }
       ],
@@ -5104,7 +5101,7 @@
           "limit_price": 0.69,
           "tier_pct": 0.02,
           "cost_est": 19.43,
-          "queue_ahead": 10310.07,
+          "queue_ahead": 10309.38,
           "placed_et": "Dec 30 11:50 AM ET"
         },
         {
@@ -5132,7 +5129,7 @@
           "limit_price": 0.6,
           "tier_pct": 0.02,
           "cost_est": 19.94,
-          "queue_ahead": 10674.84,
+          "queue_ahead": 10674.06,
           "placed_et": "Dec 30 4:10 PM ET"
         }
       ],
@@ -5144,15 +5141,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 29 10:26 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 29 10:31 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 29 10:37 PM ET",
           "v": 1000.0
         },
         {
@@ -5160,15 +5149,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 29 10:44 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 29 10:46 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 29 10:49 PM ET",
           "v": 1000.0
         },
         {
@@ -5176,15 +5157,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 2:21 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:16 AM ET",
           "v": 1000.0
         },
         {
@@ -5192,15 +5165,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:34 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:39 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:40 AM ET",
           "v": 1000.0
         },
         {
@@ -5208,15 +5173,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:50 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:55 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 4:00 AM ET",
           "v": 1000.0
         },
         {
@@ -5228,19 +5185,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:23 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:24 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:25 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:28 AM ET",
           "v": 1000.0
         },
         {
@@ -5248,15 +5193,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:33 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:35 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:36 AM ET",
           "v": 1000.0
         },
         {
@@ -5264,15 +5201,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:55 AM ET",
           "v": 1000.0
         },
         {
@@ -5280,15 +5209,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:15 AM ET",
           "v": 1000.0
         },
         {
@@ -5296,15 +5217,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:35 AM ET",
           "v": 1000.0
         },
         {
@@ -5312,15 +5225,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:52 AM ET",
           "v": 1000.0
         },
         {
@@ -5328,19 +5233,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:00 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:05 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:15 AM ET",
           "v": 1000.0
         },
         {
@@ -5352,31 +5245,15 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:30 AM ET",
           "v": 999.92
-        },
-        {
-          "t": "Dec 30 7:35 AM ET",
-          "v": 999.84
         },
         {
           "t": "Dec 30 7:40 AM ET",
           "v": 999.84
         },
         {
-          "t": "Dec 30 7:45 AM ET",
-          "v": 999.75
-        },
-        {
           "t": "Dec 30 7:50 AM ET",
-          "v": 999.75
-        },
-        {
-          "t": "Dec 30 7:55 AM ET",
           "v": 999.75
         },
         {
@@ -5384,23 +5261,11 @@
           "v": 999.75
         },
         {
-          "t": "Dec 30 8:05 AM ET",
-          "v": 999.75
-        },
-        {
           "t": "Dec 30 8:10 AM ET",
           "v": 999.75
         },
         {
-          "t": "Dec 30 8:15 AM ET",
-          "v": 999.5
-        },
-        {
           "t": "Dec 30 8:20 AM ET",
-          "v": 999.5
-        },
-        {
-          "t": "Dec 30 8:25 AM ET",
           "v": 999.5
         },
         {
@@ -5408,15 +5273,7 @@
           "v": 999.5
         },
         {
-          "t": "Dec 30 8:35 AM ET",
-          "v": 999.5
-        },
-        {
           "t": "Dec 30 8:40 AM ET",
-          "v": 999.5
-        },
-        {
-          "t": "Dec 30 8:45 AM ET",
           "v": 999.5
         },
         {
@@ -5424,15 +5281,7 @@
           "v": 998.7
         },
         {
-          "t": "Dec 30 8:55 AM ET",
-          "v": 998.37
-        },
-        {
           "t": "Dec 30 9:00 AM ET",
-          "v": 998.37
-        },
-        {
-          "t": "Dec 30 9:05 AM ET",
           "v": 998.37
         },
         {
@@ -5440,15 +5289,7 @@
           "v": 998.37
         },
         {
-          "t": "Dec 30 9:15 AM ET",
-          "v": 998.37
-        },
-        {
           "t": "Dec 30 9:20 AM ET",
-          "v": 998.37
-        },
-        {
-          "t": "Dec 30 9:25 AM ET",
           "v": 998.37
         },
         {
@@ -5456,15 +5297,7 @@
           "v": 998.37
         },
         {
-          "t": "Dec 30 9:35 AM ET",
-          "v": 998.37
-        },
-        {
           "t": "Dec 30 9:40 AM ET",
-          "v": 998.11
-        },
-        {
-          "t": "Dec 30 9:45 AM ET",
           "v": 998.11
         },
         {
@@ -5472,23 +5305,11 @@
           "v": 998.11
         },
         {
-          "t": "Dec 30 9:55 AM ET",
-          "v": 998.11
-        },
-        {
           "t": "Dec 30 10:00 AM ET",
           "v": 998.11
         },
         {
-          "t": "Dec 30 10:05 AM ET",
-          "v": 997.74
-        },
-        {
           "t": "Dec 30 10:10 AM ET",
-          "v": 997.74
-        },
-        {
-          "t": "Dec 30 10:15 AM ET",
           "v": 997.74
         },
         {
@@ -5496,23 +5317,11 @@
           "v": 997.74
         },
         {
-          "t": "Dec 30 10:25 AM ET",
-          "v": 998.01
-        },
-        {
           "t": "Dec 30 10:30 AM ET",
           "v": 997.74
         },
         {
-          "t": "Dec 30 10:35 AM ET",
-          "v": 998.01
-        },
-        {
           "t": "Dec 30 10:40 AM ET",
-          "v": 997.74
-        },
-        {
-          "t": "Dec 30 10:45 AM ET",
           "v": 997.74
         },
         {
@@ -5520,15 +5329,7 @@
           "v": 998.01
         },
         {
-          "t": "Dec 30 10:55 AM ET",
-          "v": 997.61
-        },
-        {
           "t": "Dec 30 11:00 AM ET",
-          "v": 997.61
-        },
-        {
-          "t": "Dec 30 11:05 AM ET",
           "v": 997.61
         },
         {
@@ -5536,15 +5337,7 @@
           "v": 997.61
         },
         {
-          "t": "Dec 30 11:15 AM ET",
-          "v": 997.61
-        },
-        {
           "t": "Dec 30 11:20 AM ET",
-          "v": 997.61
-        },
-        {
-          "t": "Dec 30 11:25 AM ET",
           "v": 997.61
         },
         {
@@ -5552,23 +5345,11 @@
           "v": 997.61
         },
         {
-          "t": "Dec 30 11:35 AM ET",
-          "v": 997.34
-        },
-        {
           "t": "Dec 30 11:40 AM ET",
           "v": 997.61
         },
         {
-          "t": "Dec 30 11:45 AM ET",
-          "v": 997.88
-        },
-        {
           "t": "Dec 30 11:50 AM ET",
-          "v": 997.88
-        },
-        {
-          "t": "Dec 30 11:55 AM ET",
           "v": 997.88
         },
         {
@@ -5576,31 +5357,15 @@
           "v": 998.39
         },
         {
-          "t": "Dec 30 12:05 PM ET",
-          "v": 998.39
-        },
-        {
           "t": "Dec 30 12:10 PM ET",
           "v": 998.65
-        },
-        {
-          "t": "Dec 30 12:15 PM ET",
-          "v": 998.98
         },
         {
           "t": "Dec 30 12:20 PM ET",
           "v": 998.98
         },
         {
-          "t": "Dec 30 12:25 PM ET",
-          "v": 998.69
-        },
-        {
           "t": "Dec 30 12:30 PM ET",
-          "v": 998.69
-        },
-        {
-          "t": "Dec 30 12:35 PM ET",
           "v": 998.69
         },
         {
@@ -5608,23 +5373,11 @@
           "v": 998.69
         },
         {
-          "t": "Dec 30 12:45 PM ET",
-          "v": 998.69
-        },
-        {
           "t": "Dec 30 12:50 PM ET",
           "v": 999.23
         },
         {
-          "t": "Dec 30 12:55 PM ET",
-          "v": 998.71
-        },
-        {
           "t": "Dec 30 1:00 PM ET",
-          "v": 998.71
-        },
-        {
-          "t": "Dec 30 1:05 PM ET",
           "v": 998.71
         },
         {
@@ -5632,15 +5385,7 @@
           "v": 998.31
         },
         {
-          "t": "Dec 30 1:15 PM ET",
-          "v": 998.31
-        },
-        {
           "t": "Dec 30 1:20 PM ET",
-          "v": 998.31
-        },
-        {
-          "t": "Dec 30 1:25 PM ET",
           "v": 998.31
         },
         {
@@ -5648,15 +5393,7 @@
           "v": 998.31
         },
         {
-          "t": "Dec 30 1:35 PM ET",
-          "v": 999.01
-        },
-        {
           "t": "Dec 30 1:40 PM ET",
-          "v": 998.74
-        },
-        {
-          "t": "Dec 30 1:45 PM ET",
           "v": 998.74
         },
         {
@@ -5664,15 +5401,7 @@
           "v": 998.74
         },
         {
-          "t": "Dec 30 1:55 PM ET",
-          "v": 998.74
-        },
-        {
           "t": "Dec 30 2:00 PM ET",
-          "v": 998.74
-        },
-        {
-          "t": "Dec 30 2:05 PM ET",
           "v": 998.74
         },
         {
@@ -5680,15 +5409,7 @@
           "v": 998.74
         },
         {
-          "t": "Dec 30 2:15 PM ET",
-          "v": 998.74
-        },
-        {
           "t": "Dec 30 2:20 PM ET",
-          "v": 998.74
-        },
-        {
-          "t": "Dec 30 2:25 PM ET",
           "v": 998.74
         },
         {
@@ -5696,15 +5417,7 @@
           "v": 998.74
         },
         {
-          "t": "Dec 30 2:35 PM ET",
-          "v": 998.74
-        },
-        {
           "t": "Dec 30 2:40 PM ET",
-          "v": 998.74
-        },
-        {
-          "t": "Dec 30 2:45 PM ET",
           "v": 998.74
         },
         {
@@ -5712,15 +5425,7 @@
           "v": 998.74
         },
         {
-          "t": "Dec 30 2:55 PM ET",
-          "v": 998.37
-        },
-        {
           "t": "Dec 30 3:00 PM ET",
-          "v": 998.37
-        },
-        {
-          "t": "Dec 30 3:05 PM ET",
           "v": 998.37
         },
         {
@@ -5728,15 +5433,7 @@
           "v": 998.37
         },
         {
-          "t": "Dec 30 3:15 PM ET",
-          "v": 998.37
-        },
-        {
           "t": "Dec 30 3:20 PM ET",
-          "v": 998.37
-        },
-        {
-          "t": "Dec 30 3:25 PM ET",
           "v": 998.37
         },
         {
@@ -5744,15 +5441,7 @@
           "v": 998.37
         },
         {
-          "t": "Dec 30 3:35 PM ET",
-          "v": 998.37
-        },
-        {
           "t": "Dec 30 3:40 PM ET",
-          "v": 998.1
-        },
-        {
-          "t": "Dec 30 3:45 PM ET",
           "v": 998.1
         },
         {
@@ -5760,20 +5449,16 @@
           "v": 998.1
         },
         {
-          "t": "Dec 30 3:55 PM ET",
-          "v": 997.84
-        },
-        {
           "t": "Dec 30 4:00 PM ET",
           "v": 997.84
         },
         {
-          "t": "Dec 30 4:05 PM ET",
-          "v": 996.99
-        },
-        {
           "t": "Dec 30 4:10 PM ET",
           "v": 1002.48
+        },
+        {
+          "t": "Dec 30 4:15 PM ET",
+          "v": 1002.04
         }
       ],
       "clv_n": 1,
@@ -5782,7 +5467,7 @@
       "openCost": 348.02,
       "openCount": 9,
       "pendingCount": 7,
-      "lastCycle": "Dec 30 04:10:22 PM ET",
+      "lastCycle": "Dec 30 04:15:31 PM ET",
       "archived": false
     },
     {
@@ -5790,15 +5475,15 @@
       "name": "V5 Weather NO — NO on model <10% brackets priced ≥25% YES · evening next-day",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 865.49,
-      "mtm_pnl": -134.51,
-      "mtm_roi_pct": -13.45,
+      "equity": 868.54,
+      "mtm_pnl": -131.46,
+      "mtm_roi_pct": -13.15,
       "peak_equity": 1000.14,
-      "drawdown_pct": 13.46,
+      "drawdown_pct": 13.16,
       "cash": 712.24,
       "open_cost": 287.76,
       "positions_cost": 287.76,
-      "positions_mark_value": 153.25,
+      "positions_mark_value": 156.3,
       "realized": 0.0,
       "wins": 0,
       "losses": 0,
@@ -5806,9 +5491,9 @@
       "settled": 0,
       "open_count": 8,
       "resting_count": 0,
-      "last_cycle_et": "Dec 30 04:10:27 PM ET",
-      "cycle_duration_s": 10.1,
-      "run_gap_s": 290.1,
+      "last_cycle_et": "Dec 30 04:15:34 PM ET",
+      "cycle_duration_s": 9.74,
+      "run_gap_s": 297.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -5891,10 +5576,10 @@
           "entry_price": 0.81,
           "tier_pct": 0.01586,
           "cost": 15.44,
-          "mark_bid": 0.97,
+          "mark_bid": 0.98,
           "peak_bid": 0.98,
-          "mark_value": 18.43,
-          "unrealized": 2.99,
+          "mark_value": 18.62,
+          "unrealized": 3.18,
           "clv_kalshi_c": 17.5,
           "entry_price_logged": 0.81,
           "partial_exit_price": null,
@@ -5914,10 +5599,10 @@
           "entry_price": 0.73,
           "tier_pct": 0.05,
           "cost": 49.87,
-          "mark_bid": 0.01,
+          "mark_bid": 0.0,
           "peak_bid": 0.75,
-          "mark_value": 0.68,
-          "unrealized": -49.19,
+          "mark_value": 0.0,
+          "unrealized": -49.87,
           "clv_kalshi_c": -67.5,
           "entry_price_logged": 0.73,
           "partial_exit_price": null,
@@ -5983,10 +5668,10 @@
           "entry_price": 0.84,
           "tier_pct": 0.05,
           "cost": 49.7,
-          "mark_bid": 0.56,
+          "mark_bid": 0.62,
           "peak_bid": 0.84,
-          "mark_value": 33.04,
-          "unrealized": -16.66,
+          "mark_value": 36.58,
+          "unrealized": -13.12,
           "clv_kalshi_c": -19.0,
           "entry_price_logged": 0.84,
           "partial_exit_price": null,
@@ -6007,15 +5692,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 29 10:26 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 29 10:31 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 29 10:37 PM ET",
           "v": 1000.0
         },
         {
@@ -6023,15 +5700,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 29 10:44 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 29 10:46 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 29 10:49 PM ET",
           "v": 1000.0
         },
         {
@@ -6039,15 +5708,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 2:21 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:16 AM ET",
           "v": 1000.0
         },
         {
@@ -6055,15 +5716,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:34 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:39 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:40 AM ET",
           "v": 1000.0
         },
         {
@@ -6071,15 +5724,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:52 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:57 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 4:02 AM ET",
           "v": 1000.0
         },
         {
@@ -6091,19 +5736,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:23 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:24 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:25 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:28 AM ET",
           "v": 1000.0
         },
         {
@@ -6111,15 +5744,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:33 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:35 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:36 AM ET",
           "v": 1000.0
         },
         {
@@ -6127,15 +5752,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:55 AM ET",
           "v": 1000.0
         },
         {
@@ -6143,15 +5760,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:15 AM ET",
           "v": 1000.0
         },
         {
@@ -6159,15 +5768,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:35 AM ET",
           "v": 1000.0
         },
         {
@@ -6175,15 +5776,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:52 AM ET",
           "v": 1000.0
         },
         {
@@ -6191,19 +5784,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:00 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:05 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:15 AM ET",
           "v": 1000.0
         },
         {
@@ -6215,15 +5796,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:35 AM ET",
           "v": 1000.0
         },
         {
@@ -6231,15 +5804,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:55 AM ET",
           "v": 1000.0
         },
         {
@@ -6247,15 +5812,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 8:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 8:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 8:15 AM ET",
           "v": 1000.0
         },
         {
@@ -6263,15 +5820,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 8:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 8:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 8:35 AM ET",
           "v": 1000.0
         },
         {
@@ -6279,15 +5828,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 8:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 8:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 8:55 AM ET",
           "v": 1000.0
         },
         {
@@ -6295,231 +5836,115 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 9:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 9:10 AM ET",
           "v": 1000.0
-        },
-        {
-          "t": "Dec 30 9:15 AM ET",
-          "v": 1000.14
         },
         {
           "t": "Dec 30 9:20 AM ET",
           "v": 998.17
         },
         {
-          "t": "Dec 30 9:25 AM ET",
-          "v": 997.79
-        },
-        {
           "t": "Dec 30 9:30 AM ET",
           "v": 997.79
-        },
-        {
-          "t": "Dec 30 9:35 AM ET",
-          "v": 998.57
         },
         {
           "t": "Dec 30 9:40 AM ET",
           "v": 997.08
         },
         {
-          "t": "Dec 30 9:45 AM ET",
-          "v": 996.21
-        },
-        {
           "t": "Dec 30 9:50 AM ET",
           "v": 997.08
-        },
-        {
-          "t": "Dec 30 9:55 AM ET",
-          "v": 997.76
         },
         {
           "t": "Dec 30 10:00 AM ET",
           "v": 997.06
         },
         {
-          "t": "Dec 30 10:05 AM ET",
-          "v": 999.09
-        },
-        {
           "t": "Dec 30 10:10 AM ET",
           "v": 998.09
-        },
-        {
-          "t": "Dec 30 10:15 AM ET",
-          "v": 996.62
         },
         {
           "t": "Dec 30 10:20 AM ET",
           "v": 999.29
         },
         {
-          "t": "Dec 30 10:25 AM ET",
-          "v": 999.48
-        },
-        {
           "t": "Dec 30 10:30 AM ET",
           "v": 998.57
-        },
-        {
-          "t": "Dec 30 10:35 AM ET",
-          "v": 998.86
         },
         {
           "t": "Dec 30 10:40 AM ET",
           "v": 996.11
         },
         {
-          "t": "Dec 30 10:45 AM ET",
-          "v": 995.4
-        },
-        {
           "t": "Dec 30 10:52 AM ET",
           "v": 997.08
-        },
-        {
-          "t": "Dec 30 10:55 AM ET",
-          "v": 998.03
         },
         {
           "t": "Dec 30 11:00 AM ET",
           "v": 991.89
         },
         {
-          "t": "Dec 30 11:05 AM ET",
-          "v": 986.53
-        },
-        {
           "t": "Dec 30 11:10 AM ET",
           "v": 987.01
-        },
-        {
-          "t": "Dec 30 11:15 AM ET",
-          "v": 984.38
         },
         {
           "t": "Dec 30 11:20 AM ET",
           "v": 983.8
         },
         {
-          "t": "Dec 30 11:25 AM ET",
-          "v": 981.65
-        },
-        {
           "t": "Dec 30 11:30 AM ET",
           "v": 982.42
-        },
-        {
-          "t": "Dec 30 11:37 AM ET",
-          "v": 984.2
         },
         {
           "t": "Dec 30 11:40 AM ET",
           "v": 983.42
         },
         {
-          "t": "Dec 30 11:45 AM ET",
-          "v": 981.82
-        },
-        {
           "t": "Dec 30 11:50 AM ET",
           "v": 975.16
-        },
-        {
-          "t": "Dec 30 11:55 AM ET",
-          "v": 969.72
         },
         {
           "t": "Dec 30 12:01 PM ET",
           "v": 968.98
         },
         {
-          "t": "Dec 30 12:05 PM ET",
-          "v": 964.87
-        },
-        {
           "t": "Dec 30 12:10 PM ET",
           "v": 964.77
-        },
-        {
-          "t": "Dec 30 12:16 PM ET",
-          "v": 961.42
         },
         {
           "t": "Dec 30 12:21 PM ET",
           "v": 964.93
         },
         {
-          "t": "Dec 30 12:26 PM ET",
-          "v": 961.65
-        },
-        {
           "t": "Dec 30 12:30 PM ET",
           "v": 968.24
-        },
-        {
-          "t": "Dec 30 12:35 PM ET",
-          "v": 975.83
         },
         {
           "t": "Dec 30 12:42 PM ET",
           "v": 978.21
         },
         {
-          "t": "Dec 30 12:45 PM ET",
-          "v": 975.02
-        },
-        {
           "t": "Dec 30 12:51 PM ET",
           "v": 969.75
-        },
-        {
-          "t": "Dec 30 12:56 PM ET",
-          "v": 960.32
         },
         {
           "t": "Dec 30 1:02 PM ET",
           "v": 955.19
         },
         {
-          "t": "Dec 30 1:06 PM ET",
-          "v": 955.01
-        },
-        {
           "t": "Dec 30 1:11 PM ET",
           "v": 954.26
-        },
-        {
-          "t": "Dec 30 1:15 PM ET",
-          "v": 949.22
         },
         {
           "t": "Dec 30 1:20 PM ET",
           "v": 953.87
         },
         {
-          "t": "Dec 30 1:26 PM ET",
-          "v": 953.05
-        },
-        {
           "t": "Dec 30 1:30 PM ET",
           "v": 945.4
         },
         {
-          "t": "Dec 30 1:36 PM ET",
-          "v": 944.64
-        },
-        {
           "t": "Dec 30 1:41 PM ET",
-          "v": 933.5
-        },
-        {
-          "t": "Dec 30 1:45 PM ET",
           "v": 933.5
         },
         {
@@ -6527,116 +5952,64 @@
           "v": 933.25
         },
         {
-          "t": "Dec 30 1:56 PM ET",
-          "v": 934.55
-        },
-        {
           "t": "Dec 30 2:01 PM ET",
           "v": 925.23
-        },
-        {
-          "t": "Dec 30 2:05 PM ET",
-          "v": 934.79
         },
         {
           "t": "Dec 30 2:11 PM ET",
           "v": 931.84
         },
         {
-          "t": "Dec 30 2:16 PM ET",
-          "v": 924.98
-        },
-        {
           "t": "Dec 30 2:21 PM ET",
           "v": 933.42
-        },
-        {
-          "t": "Dec 30 2:26 PM ET",
-          "v": 929.99
         },
         {
           "t": "Dec 30 2:31 PM ET",
           "v": 927.16
         },
         {
-          "t": "Dec 30 2:36 PM ET",
-          "v": 923.53
-        },
-        {
           "t": "Dec 30 2:40 PM ET",
           "v": 909.43
-        },
-        {
-          "t": "Dec 30 2:45 PM ET",
-          "v": 903.03
         },
         {
           "t": "Dec 30 2:50 PM ET",
           "v": 896.3
         },
         {
-          "t": "Dec 30 2:56 PM ET",
-          "v": 886.83
-        },
-        {
           "t": "Dec 30 3:02 PM ET",
           "v": 879.19
-        },
-        {
-          "t": "Dec 30 3:07 PM ET",
-          "v": 872.99
         },
         {
           "t": "Dec 30 3:10 PM ET",
           "v": 874.6
         },
         {
-          "t": "Dec 30 3:15 PM ET",
-          "v": 883.43
-        },
-        {
           "t": "Dec 30 3:21 PM ET",
           "v": 880.7
-        },
-        {
-          "t": "Dec 30 3:26 PM ET",
-          "v": 883.88
         },
         {
           "t": "Dec 30 3:31 PM ET",
           "v": 877.51
         },
         {
-          "t": "Dec 30 3:35 PM ET",
-          "v": 881.67
-        },
-        {
           "t": "Dec 30 3:40 PM ET",
           "v": 890.88
-        },
-        {
-          "t": "Dec 30 3:45 PM ET",
-          "v": 884.69
         },
         {
           "t": "Dec 30 3:50 PM ET",
           "v": 882.73
         },
         {
-          "t": "Dec 30 3:55 PM ET",
-          "v": 876.37
-        },
-        {
           "t": "Dec 30 4:00 PM ET",
           "v": 884.28
         },
         {
-          "t": "Dec 30 4:05 PM ET",
-          "v": 863.13
-        },
-        {
           "t": "Dec 30 4:10 PM ET",
           "v": 865.49
+        },
+        {
+          "t": "Dec 30 4:15 PM ET",
+          "v": 868.54
         }
       ],
       "clv_n": 7,
@@ -6645,7 +6018,7 @@
       "openCost": 287.76,
       "openCount": 8,
       "pendingCount": 0,
-      "lastCycle": "Dec 30 04:10:27 PM ET",
+      "lastCycle": "Dec 30 04:15:34 PM ET",
       "archived": false
     },
     {
@@ -6669,9 +6042,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 30 04:10:20 PM ET",
-      "cycle_duration_s": 3.23,
-      "run_gap_s": 286.1,
+      "last_cycle_et": "Dec 30 04:15:25 PM ET",
+      "cycle_duration_s": 1.06,
+      "run_gap_s": 304.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -6685,15 +6058,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 29 10:26 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 29 10:31 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 29 10:37 PM ET",
           "v": 1000.0
         },
         {
@@ -6701,15 +6066,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 29 10:44 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 29 10:46 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 29 10:49 PM ET",
           "v": 1000.0
         },
         {
@@ -6717,15 +6074,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 2:21 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:16 AM ET",
           "v": 1000.0
         },
         {
@@ -6733,15 +6082,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:34 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:39 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:40 AM ET",
           "v": 1000.0
         },
         {
@@ -6749,15 +6090,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:52 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:57 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 4:02 AM ET",
           "v": 1000.0
         },
         {
@@ -6769,19 +6102,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:23 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:24 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:25 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:28 AM ET",
           "v": 1000.0
         },
         {
@@ -6789,15 +6110,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:33 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:35 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:36 AM ET",
           "v": 1000.0
         },
         {
@@ -6805,15 +6118,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:55 AM ET",
           "v": 1000.0
         },
         {
@@ -6821,15 +6126,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:15 AM ET",
           "v": 1000.0
         },
         {
@@ -6837,15 +6134,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:35 AM ET",
           "v": 1000.0
         },
         {
@@ -6853,15 +6142,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:46 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:52 AM ET",
           "v": 1000.0
         },
         {
@@ -6869,19 +6150,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:00 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:05 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:15 AM ET",
           "v": 1000.0
         },
         {
@@ -6893,15 +6162,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:35 AM ET",
           "v": 1000.0
         },
         {
@@ -6909,15 +6170,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:55 AM ET",
           "v": 1000.0
         },
         {
@@ -6925,15 +6178,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 8:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 8:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 8:15 AM ET",
           "v": 1000.0
         },
         {
@@ -6941,15 +6186,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 8:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 8:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 8:35 AM ET",
           "v": 1000.0
         },
         {
@@ -6957,15 +6194,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 8:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 8:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 8:55 AM ET",
           "v": 1000.0
         },
         {
@@ -6973,15 +6202,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 9:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 9:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 9:15 AM ET",
           "v": 1000.0
         },
         {
@@ -6989,15 +6210,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 9:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 9:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 9:35 AM ET",
           "v": 1000.0
         },
         {
@@ -7005,15 +6218,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 9:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 9:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 9:55 AM ET",
           "v": 1000.0
         },
         {
@@ -7021,15 +6226,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 10:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 10:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 10:15 AM ET",
           "v": 1000.0
         },
         {
@@ -7037,15 +6234,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 10:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 10:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 10:35 AM ET",
           "v": 1000.0
         },
         {
@@ -7053,15 +6242,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 10:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 10:52 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 10:55 AM ET",
           "v": 1000.0
         },
         {
@@ -7069,15 +6250,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 11:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 11:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 11:15 AM ET",
           "v": 1000.0
         },
         {
@@ -7085,15 +6258,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 11:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 11:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 11:35 AM ET",
           "v": 1000.0
         },
         {
@@ -7101,15 +6266,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 11:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 11:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 11:55 AM ET",
           "v": 1000.0
         },
         {
@@ -7117,15 +6274,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 12:05 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 12:12 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 12:16 PM ET",
           "v": 1000.0
         },
         {
@@ -7133,15 +6282,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 12:26 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 12:31 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 12:36 PM ET",
           "v": 1000.0
         },
         {
@@ -7149,15 +6290,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 12:46 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 12:51 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 12:56 PM ET",
           "v": 1000.0
         },
         {
@@ -7165,15 +6298,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 1:06 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 1:11 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 1:16 PM ET",
           "v": 1000.0
         },
         {
@@ -7181,15 +6306,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 1:26 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 1:31 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 1:36 PM ET",
           "v": 1000.0
         },
         {
@@ -7197,15 +6314,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 1:46 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 1:51 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 1:56 PM ET",
           "v": 1000.0
         },
         {
@@ -7213,15 +6322,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 2:06 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 2:11 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 2:16 PM ET",
           "v": 1000.0
         },
         {
@@ -7229,15 +6330,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 2:26 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 2:31 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 2:36 PM ET",
           "v": 1000.0
         },
         {
@@ -7245,15 +6338,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 2:46 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 2:51 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 2:56 PM ET",
           "v": 1000.0
         },
         {
@@ -7261,15 +6346,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:06 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:11 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:16 PM ET",
           "v": 1000.0
         },
         {
@@ -7277,15 +6354,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:26 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:31 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:35 PM ET",
           "v": 1000.0
         },
         {
@@ -7293,15 +6362,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:45 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:50 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:55 PM ET",
           "v": 1000.0
         },
         {
@@ -7309,11 +6370,11 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 4:05 PM ET",
+          "t": "Dec 30 4:10 PM ET",
           "v": 1000.0
         },
         {
-          "t": "Dec 30 4:10 PM ET",
+          "t": "Dec 30 4:15 PM ET",
           "v": 1000.0
         }
       ],
@@ -7323,7 +6384,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 30 04:10:20 PM ET",
+      "lastCycle": "Dec 30 04:15:25 PM ET",
       "archived": false
     },
     {
@@ -7347,9 +6408,9 @@
       "settled": 3,
       "open_count": 2,
       "resting_count": 3,
-      "last_cycle_et": "Dec 30 04:10:28 PM ET",
-      "cycle_duration_s": 8.13,
-      "run_gap_s": 284.3,
+      "last_cycle_et": "Dec 30 04:15:34 PM ET",
+      "cycle_duration_s": 9.1,
+      "run_gap_s": 297.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -7590,15 +6651,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 29 10:27 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 29 10:31 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 29 10:37 PM ET",
           "v": 1000.0
         },
         {
@@ -7606,15 +6659,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 29 10:44 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 29 10:46 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 29 10:49 PM ET",
           "v": 1000.0
         },
         {
@@ -7622,15 +6667,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 2:21 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:16 AM ET",
           "v": 1000.0
         },
         {
@@ -7638,15 +6675,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:34 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:39 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:40 AM ET",
           "v": 1000.0
         },
         {
@@ -7654,15 +6683,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:50 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:55 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 4:00 AM ET",
           "v": 1000.0
         },
         {
@@ -7674,19 +6695,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:23 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:24 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:25 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:28 AM ET",
           "v": 1000.0
         },
         {
@@ -7694,15 +6703,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:33 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:35 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:36 AM ET",
           "v": 1000.0
         },
         {
@@ -7710,15 +6711,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:55 AM ET",
           "v": 1000.0
         },
         {
@@ -7726,15 +6719,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:15 AM ET",
           "v": 1000.0
         },
         {
@@ -7742,15 +6727,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:35 AM ET",
           "v": 1000.0
         },
         {
@@ -7758,15 +6735,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:52 AM ET",
           "v": 1000.0
         },
         {
@@ -7774,19 +6743,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:00 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:05 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:15 AM ET",
           "v": 1000.0
         },
         {
@@ -7798,15 +6755,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:35 AM ET",
           "v": 1000.0
         },
         {
@@ -7814,15 +6763,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:55 AM ET",
           "v": 1000.0
         },
         {
@@ -7830,15 +6771,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 8:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 8:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 8:15 AM ET",
           "v": 1000.0
         },
         {
@@ -7846,15 +6779,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 8:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 8:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 8:35 AM ET",
           "v": 1000.0
         },
         {
@@ -7862,15 +6787,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 8:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 8:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 8:55 AM ET",
           "v": 1000.0
         },
         {
@@ -7878,15 +6795,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 9:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 9:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 9:15 AM ET",
           "v": 1000.0
         },
         {
@@ -7894,15 +6803,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 9:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 9:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 9:35 AM ET",
           "v": 1000.0
         },
         {
@@ -7910,15 +6811,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 9:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 9:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 9:55 AM ET",
           "v": 1000.0
         },
         {
@@ -7926,15 +6819,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 10:05 AM ET",
-          "v": 999.67
-        },
-        {
           "t": "Dec 30 10:10 AM ET",
-          "v": 999.9
-        },
-        {
-          "t": "Dec 30 10:15 AM ET",
           "v": 999.9
         },
         {
@@ -7942,15 +6827,7 @@
           "v": 999.9
         },
         {
-          "t": "Dec 30 10:25 AM ET",
-          "v": 999.9
-        },
-        {
           "t": "Dec 30 10:30 AM ET",
-          "v": 999.9
-        },
-        {
-          "t": "Dec 30 10:35 AM ET",
           "v": 999.9
         },
         {
@@ -7958,15 +6835,7 @@
           "v": 999.9
         },
         {
-          "t": "Dec 30 10:45 AM ET",
-          "v": 999.9
-        },
-        {
           "t": "Dec 30 10:50 AM ET",
-          "v": 1000.13
-        },
-        {
-          "t": "Dec 30 10:55 AM ET",
           "v": 1000.13
         },
         {
@@ -7974,15 +6843,7 @@
           "v": 1000.13
         },
         {
-          "t": "Dec 30 11:05 AM ET",
-          "v": 1000.13
-        },
-        {
           "t": "Dec 30 11:10 AM ET",
-          "v": 1000.13
-        },
-        {
-          "t": "Dec 30 11:15 AM ET",
           "v": 1000.13
         },
         {
@@ -7990,23 +6851,11 @@
           "v": 1000.13
         },
         {
-          "t": "Dec 30 11:25 AM ET",
-          "v": 1000.13
-        },
-        {
           "t": "Dec 30 11:30 AM ET",
           "v": 1000.13
         },
         {
-          "t": "Dec 30 11:35 AM ET",
-          "v": 1000.36
-        },
-        {
           "t": "Dec 30 11:40 AM ET",
-          "v": 1000.36
-        },
-        {
-          "t": "Dec 30 11:45 AM ET",
           "v": 1000.36
         },
         {
@@ -8014,15 +6863,7 @@
           "v": 1000.36
         },
         {
-          "t": "Dec 30 11:55 AM ET",
-          "v": 1000.36
-        },
-        {
           "t": "Dec 30 12:00 PM ET",
-          "v": 1000.36
-        },
-        {
-          "t": "Dec 30 12:05 PM ET",
           "v": 1000.36
         },
         {
@@ -8030,15 +6871,7 @@
           "v": 1000.01
         },
         {
-          "t": "Dec 30 12:15 PM ET",
-          "v": 999.78
-        },
-        {
           "t": "Dec 30 12:20 PM ET",
-          "v": 999.78
-        },
-        {
-          "t": "Dec 30 12:25 PM ET",
           "v": 999.78
         },
         {
@@ -8046,15 +6879,7 @@
           "v": 999.78
         },
         {
-          "t": "Dec 30 12:35 PM ET",
-          "v": 999.78
-        },
-        {
           "t": "Dec 30 12:40 PM ET",
-          "v": 999.78
-        },
-        {
-          "t": "Dec 30 12:45 PM ET",
           "v": 999.78
         },
         {
@@ -8062,55 +6887,27 @@
           "v": 999.78
         },
         {
-          "t": "Dec 30 12:55 PM ET",
-          "v": 999.53
-        },
-        {
           "t": "Dec 30 1:00 PM ET",
           "v": 999.46
-        },
-        {
-          "t": "Dec 30 1:05 PM ET",
-          "v": 998.24
         },
         {
           "t": "Dec 30 1:10 PM ET",
           "v": 1000.31
         },
         {
-          "t": "Dec 30 1:15 PM ET",
-          "v": 996.63
-        },
-        {
           "t": "Dec 30 1:20 PM ET",
           "v": 998.93
-        },
-        {
-          "t": "Dec 30 1:25 PM ET",
-          "v": 1000.08
         },
         {
           "t": "Dec 30 1:30 PM ET",
           "v": 999.85
         },
         {
-          "t": "Dec 30 1:35 PM ET",
-          "v": 1000.54
-        },
-        {
           "t": "Dec 30 1:40 PM ET",
           "v": 1003.09
         },
         {
-          "t": "Dec 30 1:45 PM ET",
-          "v": 1003.11
-        },
-        {
           "t": "Dec 30 1:50 PM ET",
-          "v": 1001.96
-        },
-        {
-          "t": "Dec 30 1:55 PM ET",
           "v": 1001.96
         },
         {
@@ -8118,47 +6915,23 @@
           "v": 1001.8
         },
         {
-          "t": "Dec 30 2:05 PM ET",
-          "v": 1003.6
-        },
-        {
           "t": "Dec 30 2:10 PM ET",
           "v": 1009.4
-        },
-        {
-          "t": "Dec 30 2:15 PM ET",
-          "v": 1008.0
         },
         {
           "t": "Dec 30 2:20 PM ET",
           "v": 1012.36
         },
         {
-          "t": "Dec 30 2:25 PM ET",
-          "v": 1009.37
-        },
-        {
           "t": "Dec 30 2:30 PM ET",
           "v": 1005.45
-        },
-        {
-          "t": "Dec 30 2:35 PM ET",
-          "v": 1003.15
         },
         {
           "t": "Dec 30 2:40 PM ET",
           "v": 1007.61
         },
         {
-          "t": "Dec 30 2:45 PM ET",
-          "v": 1008.45
-        },
-        {
           "t": "Dec 30 2:50 PM ET",
-          "v": 1006.95
-        },
-        {
-          "t": "Dec 30 2:55 PM ET",
           "v": 1006.95
         },
         {
@@ -8166,39 +6939,19 @@
           "v": 1005.56
         },
         {
-          "t": "Dec 30 3:05 PM ET",
-          "v": 1006.42
-        },
-        {
           "t": "Dec 30 3:10 PM ET",
           "v": 1007.88
-        },
-        {
-          "t": "Dec 30 3:15 PM ET",
-          "v": 1007.32
         },
         {
           "t": "Dec 30 3:20 PM ET",
           "v": 1007.57
         },
         {
-          "t": "Dec 30 3:25 PM ET",
-          "v": 1009.82
-        },
-        {
           "t": "Dec 30 3:30 PM ET",
           "v": 1011.07
         },
         {
-          "t": "Dec 30 3:35 PM ET",
-          "v": 1010.82
-        },
-        {
           "t": "Dec 30 3:40 PM ET",
-          "v": 1011.07
-        },
-        {
-          "t": "Dec 30 3:45 PM ET",
           "v": 1011.07
         },
         {
@@ -8206,19 +6959,15 @@
           "v": 1011.07
         },
         {
-          "t": "Dec 30 3:55 PM ET",
-          "v": 1011.07
-        },
-        {
           "t": "Dec 30 4:00 PM ET",
           "v": 1011.07
         },
         {
-          "t": "Dec 30 4:05 PM ET",
-          "v": 986.17
+          "t": "Dec 30 4:10 PM ET",
+          "v": 1011.17
         },
         {
-          "t": "Dec 30 4:10 PM ET",
+          "t": "Dec 30 4:15 PM ET",
           "v": 1011.17
         }
       ],
@@ -8228,7 +6977,7 @@
       "openCost": 57.27,
       "openCount": 2,
       "pendingCount": 3,
-      "lastCycle": "Dec 30 04:10:28 PM ET",
+      "lastCycle": "Dec 30 04:15:34 PM ET",
       "archived": false
     },
     {
@@ -8252,9 +7001,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 30 04:10:24 PM ET",
-      "cycle_duration_s": 1.65,
-      "run_gap_s": 291.0,
+      "last_cycle_et": "Dec 30 04:15:33 PM ET",
+      "cycle_duration_s": 1.91,
+      "run_gap_s": 307.6,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -8268,15 +7017,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 29 10:26 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 29 10:31 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 29 10:37 PM ET",
           "v": 1000.0
         },
         {
@@ -8284,15 +7025,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 29 10:44 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 29 10:46 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 29 10:49 PM ET",
           "v": 1000.0
         },
         {
@@ -8300,15 +7033,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 2:21 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:16 AM ET",
           "v": 1000.0
         },
         {
@@ -8316,15 +7041,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:34 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:39 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:40 AM ET",
           "v": 1000.0
         },
         {
@@ -8332,15 +7049,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:50 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:55 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 4:00 AM ET",
           "v": 1000.0
         },
         {
@@ -8352,19 +7061,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:23 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:24 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:25 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:28 AM ET",
           "v": 1000.0
         },
         {
@@ -8372,15 +7069,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:33 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:35 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:36 AM ET",
           "v": 1000.0
         },
         {
@@ -8388,15 +7077,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 5:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 5:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 5:55 AM ET",
           "v": 1000.0
         },
         {
@@ -8404,15 +7085,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:15 AM ET",
           "v": 1000.0
         },
         {
@@ -8420,15 +7093,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:35 AM ET",
           "v": 1000.0
         },
         {
@@ -8436,15 +7101,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 6:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 6:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 6:52 AM ET",
           "v": 1000.0
         },
         {
@@ -8452,19 +7109,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:00 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:05 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:15 AM ET",
           "v": 1000.0
         },
         {
@@ -8476,15 +7121,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:35 AM ET",
           "v": 1000.0
         },
         {
@@ -8492,15 +7129,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 7:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 7:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 7:55 AM ET",
           "v": 1000.0
         },
         {
@@ -8508,15 +7137,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 8:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 8:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 8:15 AM ET",
           "v": 1000.0
         },
         {
@@ -8524,15 +7145,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 8:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 8:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 8:35 AM ET",
           "v": 1000.0
         },
         {
@@ -8540,15 +7153,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 8:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 8:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 8:55 AM ET",
           "v": 1000.0
         },
         {
@@ -8556,15 +7161,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 9:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 9:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 9:15 AM ET",
           "v": 1000.0
         },
         {
@@ -8572,15 +7169,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 9:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 9:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 9:35 AM ET",
           "v": 1000.0
         },
         {
@@ -8588,15 +7177,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 9:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 9:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 9:55 AM ET",
           "v": 1000.0
         },
         {
@@ -8604,15 +7185,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 10:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 10:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 10:15 AM ET",
           "v": 1000.0
         },
         {
@@ -8620,15 +7193,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 10:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 10:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 10:35 AM ET",
           "v": 1000.0
         },
         {
@@ -8636,15 +7201,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 10:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 10:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 10:55 AM ET",
           "v": 1000.0
         },
         {
@@ -8652,15 +7209,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 11:05 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 11:10 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 11:15 AM ET",
           "v": 1000.0
         },
         {
@@ -8668,15 +7217,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 11:25 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 11:30 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 11:35 AM ET",
           "v": 1000.0
         },
         {
@@ -8684,15 +7225,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 11:45 AM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 11:50 AM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 11:55 AM ET",
           "v": 1000.0
         },
         {
@@ -8700,15 +7233,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 12:05 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 12:10 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 12:15 PM ET",
           "v": 1000.0
         },
         {
@@ -8716,15 +7241,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 12:25 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 12:30 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 12:35 PM ET",
           "v": 1000.0
         },
         {
@@ -8732,15 +7249,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 12:45 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 12:50 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 12:55 PM ET",
           "v": 1000.0
         },
         {
@@ -8748,15 +7257,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 1:05 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 1:10 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 1:15 PM ET",
           "v": 1000.0
         },
         {
@@ -8764,15 +7265,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 1:25 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 1:30 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 1:35 PM ET",
           "v": 1000.0
         },
         {
@@ -8780,15 +7273,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 1:45 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 1:50 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 1:55 PM ET",
           "v": 1000.0
         },
         {
@@ -8796,15 +7281,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 2:05 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 2:10 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 2:15 PM ET",
           "v": 1000.0
         },
         {
@@ -8812,15 +7289,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 2:25 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 2:30 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 2:35 PM ET",
           "v": 1000.0
         },
         {
@@ -8828,15 +7297,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 2:45 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 2:50 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 2:55 PM ET",
           "v": 1000.0
         },
         {
@@ -8844,15 +7305,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:05 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:10 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:15 PM ET",
           "v": 1000.0
         },
         {
@@ -8860,15 +7313,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:25 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:30 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:35 PM ET",
           "v": 1000.0
         },
         {
@@ -8876,15 +7321,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 3:45 PM ET",
-          "v": 1000.0
-        },
-        {
           "t": "Dec 30 3:50 PM ET",
-          "v": 1000.0
-        },
-        {
-          "t": "Dec 30 3:55 PM ET",
           "v": 1000.0
         },
         {
@@ -8892,11 +7329,11 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 30 4:05 PM ET",
+          "t": "Dec 30 4:10 PM ET",
           "v": 1000.0
         },
         {
-          "t": "Dec 30 4:10 PM ET",
+          "t": "Dec 30 4:15 PM ET",
           "v": 1000.0
         }
       ],
@@ -8906,7 +7343,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 30 04:10:24 PM ET",
+      "lastCycle": "Dec 30 04:15:33 PM ET",
       "archived": false
     }
   ]
