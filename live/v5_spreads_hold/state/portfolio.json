@@ -1,95 +1,17 @@
 {
   "cash": 962.5574,
-  "checksum": "5563a2c6f4787c88",
+  "checksum": "43927bf40d0ab7c1",
   "closed": [],
-  "cycle_duration_s": 6.47,
-  "cycles": 143,
+  "cycle_duration_s": 8.21,
+  "cycles": 144,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 02:50:33 PM ET",
-  "last_cycle_finished_utc": "2026-12-30T19:50:33+00:00",
-  "last_cycle_started_et": "Dec 30 02:50:26 PM ET",
-  "last_cycle_started_utc": "2026-12-30T19:50:26+00:00",
-  "last_cycle_utc": "2026-12-30T19:50:33+00:00",
+  "last_cycle_finished_et": "Dec 30 02:55:31 PM ET",
+  "last_cycle_finished_utc": "2026-12-30T19:55:31+00:00",
+  "last_cycle_started_et": "Dec 30 02:55:23 PM ET",
+  "last_cycle_started_utc": "2026-12-30T19:55:23+00:00",
+  "last_cycle_utc": "2026-12-30T19:55:31+00:00",
   "open_orders": {
-    "ORD-V5SH-0012": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.153,
-        "limit_c": 58.0,
-        "limit_queue_qty": 47930.39,
-        "opp_top3_qty": 67339.67,
-        "opp_top_levels": [
-          [
-            41.0,
-            711.0
-          ],
-          [
-            40.0,
-            16918.67
-          ],
-          [
-            39.0,
-            49710.0
-          ]
-        ],
-        "opp_within2c_qty": 67339.67,
-        "side": "no",
-        "side_top3_qty": 91668.59,
-        "side_top_levels": [
-          [
-            58.0,
-            47930.39
-          ],
-          [
-            57.0,
-            27056.03
-          ],
-          [
-            56.0,
-            16682.17
-          ]
-        ],
-        "side_within2c_qty": 91668.59
-      },
-      "book_disagreement": 0.0142,
-      "bucket": "college",
-      "contracts": 19,
-      "cost_est": 11.101,
-      "current_edge": 0.0619,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0377,
-      "estimate": 0.622,
-      "game_start_utc": "2026-12-30T20:00:00+00:00",
-      "group_key": "26DEC30PSUUK",
-      "hrs_to_end": 5.99,
-      "last_volume": 30207.82,
-      "limit_price": 0.58,
-      "order_id": "ORD-V5SH-0012",
-      "placed_utc": "2026-12-30T17:00:29+00:00",
-      "queue_ahead": 47918.95,
-      "side": "no",
-      "sizing": {
-        "avg_clv_c": null,
-        "clv_n_settled": 0,
-        "dd_halved": false,
-        "edge": 0.0377,
-        "fair_shrunk": 0.6031,
-        "frac": 0.01134,
-        "kelly_full_shrunk": 0.0454,
-        "kelly_mult": 0.25,
-        "ramp_stage": "fixed_quarter_kelly",
-        "raw_frac": 0.01134,
-        "rem_game_cap": 100.0,
-        "rem_open": 243.01,
-        "stake": 11.3486
-      },
-      "ticker": "KXNCAAFSPREAD-26DEC30PSUUK-PSU3",
-      "tier_pct": 0.01134,
-      "title": "Penn St. wins by over 2.5 points",
-      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec30psuuk"
-    },
     "ORD-V5SH-0017": {
       "book_count": 6,
       "book_depth": {
@@ -167,6 +89,83 @@
       "tier_pct": 0.01295,
       "title": "Lehigh wins by over 2.5 points",
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30amerleh"
+    },
+    "ORD-V5SH-0020": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.256,
+        "limit_c": 60.0,
+        "limit_queue_qty": 9021.94,
+        "opp_top3_qty": 115190.14,
+        "opp_top_levels": [
+          [
+            39.0,
+            8442.14
+          ],
+          [
+            38.0,
+            31033.0
+          ],
+          [
+            37.0,
+            75715.0
+          ]
+        ],
+        "opp_within2c_qty": 115190.14,
+        "side": "no",
+        "side_top3_qty": 68160.93,
+        "side_top_levels": [
+          [
+            60.0,
+            9021.94
+          ],
+          [
+            59.0,
+            32562.99
+          ],
+          [
+            58.0,
+            26576.0
+          ]
+        ],
+        "side_within2c_qty": 68160.93
+      },
+      "book_disagreement": 0.0315,
+      "bucket": "college",
+      "contracts": 16,
+      "cost_est": 9.6672,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0311,
+      "estimate": 0.6353,
+      "game_start_utc": "2026-12-30T20:00:00+00:00",
+      "group_key": "26DEC30PSUUK",
+      "hrs_to_end": 3.08,
+      "last_volume": 30593.64,
+      "limit_price": 0.6,
+      "order_id": "ORD-V5SH-0020",
+      "placed_utc": "2026-12-30T19:55:23+00:00",
+      "queue_ahead": 9021.94,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": null,
+        "clv_n_settled": 0,
+        "dd_halved": false,
+        "edge": 0.0311,
+        "fair_shrunk": 0.6198,
+        "frac": 0.00982,
+        "kelly_full_shrunk": 0.0393,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.00982,
+        "rem_game_cap": 100.0,
+        "rem_open": 251.95,
+        "stake": 9.8901
+      },
+      "ticker": "KXNCAAFSPREAD-26DEC30PSUUK-PSU3",
+      "tier_pct": 0.00982,
+      "title": "Penn St. wins by over 2.5 points",
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec30psuuk"
     }
   },
   "peak_equity": 1012.3574,
@@ -409,12 +408,12 @@
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30nhcneb"
     }
   },
-  "run_gap_s": 293.6,
+  "run_gap_s": 290.2,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
   "strategy": "v5_spreads_hold",
-  "trade_seq": 19,
+  "trade_seq": 20,
   "traded_games": [
     "26DEC30CHATWCU",
     "26DEC30ARMYHC",
