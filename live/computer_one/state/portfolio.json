@@ -1,6 +1,6 @@
 {
-  "cash": 809.3427,
-  "checksum": "7f4b51569ae820fe",
+  "cash": 862.3427,
+  "checksum": "3bf19e08ff6f985d",
   "closed": [
     {
       "book_depth": {
@@ -4081,103 +4081,630 @@
       "trade_id": "C1-0037",
       "unrealized_pnl": -9.6769,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
-    }
-  ],
-  "cycle_duration_s": 8.83,
-  "cycles": 530,
-  "day": "2026-12-31",
-  "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 03:40:10 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T20:40:10+00:00",
-  "last_cycle_started_et": "Dec 31 03:40:01 PM ET",
-  "last_cycle_started_utc": "2026-12-31T20:40:01+00:00",
-  "last_cycle_utc": "2026-12-31T20:40:10+00:00",
-  "open_orders": {
-    "C1O-1798746907714-TCHELL2-15": {
+    },
+    {
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": 0.939,
-        "limit_c": 64.0,
+        "imbalance_top3": 0.947,
+        "limit_c": 65.0,
         "limit_queue_qty": 0,
-        "opp_top3_qty": 173.0,
+        "opp_top3_qty": 70.0,
         "opp_top_levels": [
           [
-            35.0,
-            8.0
-          ],
-          [
             34.0,
-            36.0
+            6.0
           ],
           [
             33.0,
-            129.0
+            30.0
+          ],
+          [
+            32.0,
+            34.0
           ]
         ],
-        "opp_within2c_qty": 173.0,
-        "side": "no",
-        "side_top3_qty": 5455.0,
+        "opp_within2c_qty": 70.0,
+        "side": "yes",
+        "side_top3_qty": 2560.0,
         "side_top_levels": [
           [
+            64.0,
+            25.0
+          ],
+          [
             63.0,
-            356.0
+            1389.0
           ],
           [
             62.0,
-            1193.0
-          ],
-          [
-            61.0,
-            3906.0
+            1146.0
           ]
         ],
-        "side_within2c_qty": 5455.0
+        "side_within2c_qty": 2560.0
       },
-      "contracts": 11,
-      "cost_est": 7.0844,
-      "entry_edge": 0.1747,
-      "estimate": 0.8188,
-      "event_ticker": "KXNBAPTS-26DEC31MIAOKC",
-      "fee_est": 0.0444,
-      "full_kelly": 0.490987,
-      "group_key": "26DEC31MIAOKC|MIADMITCHELL2",
+      "clv_kalshi_c": -1.5,
+      "clv_kalshi_mid": 0.635,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
+      "contracts": 14,
+      "cost": 9.1558,
+      "early_exit": false,
+      "entry_edge": 0.0968,
+      "estimate": 0.7508,
+      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
+      "exit_reason": "settlement",
+      "fee": 0.0558,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.279745,
+      "group_key": "26DEC31SASCHA|CHANREID0",
       "kelly_mult": 0.45,
-      "last_bid": 0.64,
-      "last_volume": 25.0,
-      "limit_price": 0.64,
-      "order_id": "C1O-1798746907714-TCHELL2-15",
-      "placed_utc": "2026-12-31T19:55:07+00:00",
-      "player_name": "Davion Mitchell",
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 13.86,
+      "min_bid": 0.03,
+      "opened_utc": "2026-12-31T07:05:04+00:00",
+      "payout": 14.0,
+      "peak_bid": 0.99,
+      "player_name": "Naz Reid",
+      "pnl": 4.8442,
+      "price": 0.65,
       "projection": {
-        "base_rate_pm": 0.3351,
+        "base_rate_pm": 0.5367,
         "injury_status": "active",
-        "key_teammates_out": 0,
-        "matchup_factor": 0.9834,
-        "mu": 10.8785,
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9565,
+        "mu": 20.0287,
         "n_games": 15,
-        "pace_factor": 1.0084,
+        "pace_factor": 0.9998,
         "playable": true,
-        "position": "G",
-        "proj_min": 33.32,
+        "position": "C",
+        "proj_min": 37.02,
         "rest_days": 1,
         "rest_factor": 1.0,
-        "sigma": 4.0843,
+        "sigma": 7.6606,
         "stat": "pts",
-        "usage_factor": 0.9823,
-        "var": 16.6811
+        "usage_factor": 1.0541,
+        "var": 58.685
       },
-      "queue_ahead": 0,
       "queue_init": 0,
-      "side": "no",
+      "result": "yes",
+      "settled_utc": "2026-12-31T20:45:02+00:00",
+      "side": "yes",
       "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T070504Z_C1-0043_KXNBAPTS-26DEC31SASCHA-CHANREID0-15.json",
+      "snapshot_sha256": "9b56de6e78261ef613a9d425eaa783444e405d3c210640d39420c0bb0f9fcf97",
       "stat": "pts",
       "threshold": 15,
-      "ticker": "KXNBAPTS-26DEC31MIAOKC-MIADMITCHELL2-15",
+      "ticker": "KXNBAPTS-26DEC31SASCHA-CHANREID0-15",
       "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T01:00:00+00:00",
-      "title": "Davion Mitchell: 15+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
+      "tipoff_utc": "2026-12-31T18:00:00+00:00",
+      "title": "Naz Reid: 15+ points",
+      "trade_id": "C1-0043",
+      "unrealized_pnl": 4.7042,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
     },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.586,
+        "limit_c": 38.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 395.99,
+        "opp_top_levels": [
+          [
+            61.0,
+            77.0
+          ],
+          [
+            60.0,
+            147.99
+          ],
+          [
+            59.0,
+            171.0
+          ]
+        ],
+        "opp_within2c_qty": 395.99,
+        "side": "yes",
+        "side_top3_qty": 1516.26,
+        "side_top_levels": [
+          [
+            37.0,
+            54.0
+          ],
+          [
+            36.0,
+            158.26
+          ],
+          [
+            35.0,
+            1304.0
+          ]
+        ],
+        "side_within2c_qty": 1516.26
+      },
+      "clv_kalshi_c": -3.5,
+      "clv_kalshi_mid": 0.345,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
+      "contracts": 25,
+      "cost": 9.6031,
+      "early_exit": false,
+      "entry_edge": 0.1011,
+      "estimate": 0.4853,
+      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
+      "exit_reason": "settlement",
+      "fee": 0.1031,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.164158,
+      "group_key": "26DEC31SASCHA|CHANREID0",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.01,
+      "opened_utc": "2026-12-31T07:00:04+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.5,
+      "player_name": "Naz Reid",
+      "pnl": -9.6031,
+      "price": 0.38,
+      "projection": {
+        "base_rate_pm": 0.5367,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9565,
+        "mu": 20.0287,
+        "n_games": 15,
+        "pace_factor": 0.9998,
+        "playable": true,
+        "position": "C",
+        "proj_min": 37.02,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.6606,
+        "stat": "pts",
+        "usage_factor": 1.0541,
+        "var": 58.685
+      },
+      "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2026-12-31T20:45:02+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T070004Z_C1-0042_KXNBAPTS-26DEC31SASCHA-CHANREID0-20.json",
+      "snapshot_sha256": "fc89aaed97eee94e305f5b99a78b010403758c10d8465dfccbde3be42aadafec",
+      "stat": "pts",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-26DEC31SASCHA-CHANREID0-20",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T18:00:00+00:00",
+      "title": "Naz Reid: 20+ points",
+      "trade_id": "C1-0042",
+      "unrealized_pnl": -9.6031,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.095,
+        "limit_c": 45.0,
+        "limit_queue_qty": 52.0,
+        "opp_top3_qty": 255.4,
+        "opp_top_levels": [
+          [
+            54.0,
+            18.0
+          ],
+          [
+            53.0,
+            24.0
+          ],
+          [
+            52.0,
+            213.4
+          ]
+        ],
+        "opp_within2c_qty": 255.4,
+        "side": "yes",
+        "side_top3_qty": 309.15,
+        "side_top_levels": [
+          [
+            45.0,
+            52.0
+          ],
+          [
+            44.0,
+            109.15
+          ],
+          [
+            43.0,
+            148.0
+          ]
+        ],
+        "side_within2c_qty": 309.15
+      },
+      "clv_kalshi_c": -2.5,
+      "clv_kalshi_mid": 0.425,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
+      "contracts": 21,
+      "cost": 9.541,
+      "early_exit": false,
+      "entry_edge": 0.0728,
+      "estimate": 0.5272,
+      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
+      "exit_reason": "settlement",
+      "fee": 0.091,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.133502,
+      "group_key": "26DEC31SASCHA|SASDHARPER2",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.01,
+      "opened_utc": "2026-12-31T07:05:04+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.45,
+      "player_name": "Dylan Harper",
+      "pnl": -9.541,
+      "price": 0.45,
+      "projection": {
+        "base_rate_pm": 0.6291,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9674,
+        "mu": 20.8669,
+        "n_games": 15,
+        "pace_factor": 0.9998,
+        "playable": true,
+        "position": "G",
+        "proj_min": 32.76,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.9454,
+        "stat": "pts",
+        "usage_factor": 1.047,
+        "var": 63.1298
+      },
+      "queue_init": 52.0,
+      "result": "no",
+      "settled_utc": "2026-12-31T20:45:02+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T070504Z_C1-0045_KXNBAPTS-26DEC31SASCHA-SASDHARPER2-20.json",
+      "snapshot_sha256": "aeffc2371a3f2ac0c444a7e793c3eb9385722d1a7cc025688e9554509df03908",
+      "stat": "pts",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-20",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T18:00:00+00:00",
+      "title": "Dylan Harper: 20+ points",
+      "trade_id": "C1-0045",
+      "unrealized_pnl": -9.541,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.919,
+        "limit_c": 20.0,
+        "limit_queue_qty": 10.0,
+        "opp_top3_qty": 61.0,
+        "opp_top_levels": [
+          [
+            79.0,
+            24.0
+          ],
+          [
+            78.0,
+            12.0
+          ],
+          [
+            77.0,
+            25.0
+          ]
+        ],
+        "opp_within2c_qty": 61.0,
+        "side": "yes",
+        "side_top3_qty": 1447.0,
+        "side_top_levels": [
+          [
+            20.0,
+            10.0
+          ],
+          [
+            19.0,
+            20.0
+          ],
+          [
+            18.0,
+            1417.0
+          ]
+        ],
+        "side_within2c_qty": 1447.0
+      },
+      "clv_kalshi_c": -2.0,
+      "clv_kalshi_mid": 0.18,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
+      "contracts": 47,
+      "cost": 9.5316,
+      "early_exit": false,
+      "entry_edge": 0.0912,
+      "estimate": 0.294,
+      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
+      "exit_reason": "settlement",
+      "fee": 0.1316,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.114361,
+      "group_key": "26DEC31SASCHA|SASDHARPER2",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.01,
+      "opened_utc": "2026-12-31T07:05:04+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.2,
+      "player_name": "Dylan Harper",
+      "pnl": -9.5316,
+      "price": 0.2,
+      "projection": {
+        "base_rate_pm": 0.6291,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9674,
+        "mu": 20.8669,
+        "n_games": 15,
+        "pace_factor": 0.9998,
+        "playable": true,
+        "position": "G",
+        "proj_min": 32.76,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.9454,
+        "stat": "pts",
+        "usage_factor": 1.047,
+        "var": 63.1298
+      },
+      "queue_init": 10.0,
+      "result": "no",
+      "settled_utc": "2026-12-31T20:45:02+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T070504Z_C1-0044_KXNBAPTS-26DEC31SASCHA-SASDHARPER2-25.json",
+      "snapshot_sha256": "23c54ae5a56439c926d7dda7866f52dfee575f29b90224ffbcd96157d69c857e",
+      "stat": "pts",
+      "threshold": 25,
+      "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-25",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T18:00:00+00:00",
+      "title": "Dylan Harper: 25+ points",
+      "trade_id": "C1-0044",
+      "unrealized_pnl": -9.5316,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.789,
+        "limit_c": 7.0,
+        "limit_queue_qty": 23.86,
+        "opp_top3_qty": 252.0,
+        "opp_top_levels": [
+          [
+            92.0,
+            24.0
+          ],
+          [
+            91.0,
+            40.0
+          ],
+          [
+            90.0,
+            188.0
+          ]
+        ],
+        "opp_within2c_qty": 252.0,
+        "side": "yes",
+        "side_top3_qty": 2137.86,
+        "side_top_levels": [
+          [
+            7.0,
+            23.86
+          ],
+          [
+            6.0,
+            185.0
+          ],
+          [
+            5.0,
+            1929.0
+          ]
+        ],
+        "side_within2c_qty": 2137.86
+      },
+      "clv_kalshi_c": -1.0,
+      "clv_kalshi_mid": 0.06,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
+      "contracts": 136,
+      "cost": 9.675,
+      "early_exit": false,
+      "entry_edge": 0.0677,
+      "estimate": 0.1389,
+      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
+      "exit_reason": "settlement",
+      "fee": 0.155,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.072862,
+      "group_key": "26DEC31SASCHA|SASDHARPER2",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.01,
+      "opened_utc": "2026-12-31T07:05:04+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.07,
+      "player_name": "Dylan Harper",
+      "pnl": -9.675,
+      "price": 0.07,
+      "projection": {
+        "base_rate_pm": 0.6291,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9674,
+        "mu": 20.8669,
+        "n_games": 15,
+        "pace_factor": 0.9998,
+        "playable": true,
+        "position": "G",
+        "proj_min": 32.76,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.9454,
+        "stat": "pts",
+        "usage_factor": 1.047,
+        "var": 63.1298
+      },
+      "queue_init": 23.86,
+      "result": "no",
+      "settled_utc": "2026-12-31T20:45:02+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T070504Z_C1-0046_KXNBAPTS-26DEC31SASCHA-SASDHARPER2-30.json",
+      "snapshot_sha256": "ddcb906c098bfc271db880172429fb683f6eb6641b7f9d77d85f3630e1b93978",
+      "stat": "pts",
+      "threshold": 30,
+      "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-30",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T18:00:00+00:00",
+      "title": "Dylan Harper: 30+ points",
+      "trade_id": "C1-0046",
+      "unrealized_pnl": -9.675,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.156,
+        "limit_c": 24.0,
+        "limit_queue_qty": 5.0,
+        "opp_top3_qty": 242.21,
+        "opp_top_levels": [
+          [
+            75.0,
+            6.0
+          ],
+          [
+            74.0,
+            92.74
+          ],
+          [
+            73.0,
+            143.47
+          ]
+        ],
+        "opp_within2c_qty": 242.21,
+        "side": "yes",
+        "side_top3_qty": 177.0,
+        "side_top_levels": [
+          [
+            24.0,
+            5.0
+          ],
+          [
+            23.0,
+            51.0
+          ],
+          [
+            22.0,
+            121.0
+          ]
+        ],
+        "side_within2c_qty": 177.0
+      },
+      "clv_kalshi_c": 1.5,
+      "clv_kalshi_mid": 0.255,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
+      "contracts": 39,
+      "cost": 9.4845,
+      "early_exit": false,
+      "entry_edge": 0.1177,
+      "estimate": 0.3609,
+      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
+      "exit_reason": "settlement",
+      "fee": 0.1245,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.155554,
+      "group_key": "26DEC31SASCHA|SASDVASSELL24",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 38.61,
+      "min_bid": 0.01,
+      "opened_utc": "2026-12-31T07:40:04+00:00",
+      "payout": 39.0,
+      "peak_bid": 0.99,
+      "player_name": "Devin Vassell",
+      "pnl": 29.5155,
+      "price": 0.24,
+      "projection": {
+        "base_rate_pm": 0.3788,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9674,
+        "mu": 13.1611,
+        "n_games": 15,
+        "pace_factor": 0.9998,
+        "playable": true,
+        "position": "G",
+        "proj_min": 33.83,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.9292,
+        "stat": "pts",
+        "usage_factor": 1.062,
+        "var": 24.2972
+      },
+      "queue_init": 5.0,
+      "result": "yes",
+      "settled_utc": "2026-12-31T20:45:02+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T074004Z_C1-0051_KXNBAPTS-26DEC31SASCHA-SASDVASSELL24-15.json",
+      "snapshot_sha256": "d233150b4e4d190b9ba6e6c961c21499637edf072fe71e62758df63ed3c0b43e",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-26DEC31SASCHA-SASDVASSELL24-15",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T18:00:00+00:00",
+      "title": "Devin Vassell: 15+ points",
+      "trade_id": "C1-0051",
+      "unrealized_pnl": 29.1255,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
+    }
+  ],
+  "cycle_duration_s": 7.18,
+  "cycles": 531,
+  "day": "2026-12-31",
+  "day_start_equity": 911.012,
+  "last_cycle_finished_et": "Dec 31 03:45:08 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T20:45:08+00:00",
+  "last_cycle_started_et": "Dec 31 03:45:01 PM ET",
+  "last_cycle_started_utc": "2026-12-31T20:45:01+00:00",
+  "last_cycle_utc": "2026-12-31T20:45:08+00:00",
+  "open_orders": {
     "C1O-1798747210250-AMARA15-12": {
       "book_depth": {
         "book_seen": true,
@@ -4398,7 +4925,7 @@
       "group_key": "26DEC31DENMIN|DENKDUNN8",
       "kelly_mult": 0.45,
       "last_bid": 0.72,
-      "last_volume": 36.93,
+      "last_volume": 50.71,
       "limit_price": 0.72,
       "order_id": "C1O-1798748405409-NKDUNN8-10",
       "placed_utc": "2026-12-31T20:20:05+00:00",
@@ -4421,7 +4948,7 @@
         "usage_factor": 1.0257,
         "var": 12.0693
       },
-      "queue_ahead": 2425.9,
+      "queue_ahead": 2412.12,
       "queue_init": 2455.0,
       "side": "no",
       "sleeve": "nba_props",
@@ -4653,7 +5180,7 @@
       "group_key": "26DEC31DENMIN|DENKDUNN8",
       "kelly_mult": 0.45,
       "last_bid": 0.33,
-      "last_volume": 421.81,
+      "last_volume": 423.81,
       "limit_price": 0.33,
       "order_id": "C1O-1798749308904-ENKDUNN8-5",
       "placed_utc": "2026-12-31T20:35:08+00:00",
@@ -4676,7 +5203,7 @@
         "usage_factor": 1.0257,
         "var": 12.0694
       },
-      "queue_ahead": 294.0,
+      "queue_ahead": 292.0,
       "queue_init": 296.0,
       "side": "no",
       "sleeve": "nba_props",
@@ -4823,7 +5350,7 @@
       "group_key": "26DEC31LALNOP|LALWKESSLER14",
       "kelly_mult": 0.45,
       "last_bid": 0.4,
-      "last_volume": 442.45,
+      "last_volume": 445.69,
       "limit_price": 0.4,
       "order_id": "C1O-1798749309183-SSLER14-10",
       "placed_utc": "2026-12-31T20:35:09+00:00",
@@ -4846,7 +5373,7 @@
         "usage_factor": 0.9962,
         "var": 16.5254
       },
-      "queue_ahead": 462.0,
+      "queue_ahead": 458.76,
       "queue_init": 462.0,
       "side": "no",
       "sleeve": "nba_props",
@@ -4942,6 +5469,601 @@
       "tipoff_utc": "2026-12-31T23:00:00+00:00",
       "title": "Julius Randle: 6+ rebounds",
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31bknsac"
+    },
+    "C1O-1798749907960-QGRIMES5-4": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.332,
+        "limit_c": 25.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1123.0,
+        "opp_top_levels": [
+          [
+            72.0,
+            133.0
+          ],
+          [
+            71.0,
+            237.0
+          ],
+          [
+            70.0,
+            753.0
+          ]
+        ],
+        "opp_within2c_qty": 1123.0,
+        "side": "yes",
+        "side_top3_qty": 2238.0,
+        "side_top_levels": [
+          [
+            24.0,
+            13.0
+          ],
+          [
+            23.0,
+            1116.0
+          ],
+          [
+            22.0,
+            1109.0
+          ]
+        ],
+        "side_within2c_qty": 2238.0
+      },
+      "contracts": 40,
+      "cost_est": 10.1313,
+      "entry_edge": 0.1602,
+      "estimate": 0.4135,
+      "event_ticker": "KXNBAAST-26DEC31LALNOP",
+      "fee_est": 0.1313,
+      "full_kelly": 0.214569,
+      "group_key": "26DEC31LALNOP|LALQGRIMES5",
+      "kelly_mult": 0.45,
+      "last_bid": 0.24,
+      "last_volume": 1.0,
+      "limit_price": 0.25,
+      "order_id": "C1O-1798749907960-QGRIMES5-4",
+      "placed_utc": "2026-12-31T20:45:07+00:00",
+      "player_name": "Quentin Grimes",
+      "projection": {
+        "base_rate_pm": 0.1031,
+        "injury_status": "active",
+        "key_teammates_out": 0,
+        "matchup_factor": 1.04,
+        "mu": 3.314,
+        "n_games": 15,
+        "pace_factor": 1.0122,
+        "playable": true,
+        "position": "G",
+        "proj_min": 30.02,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.0631,
+        "stat": "ast",
+        "usage_factor": 1.0167,
+        "var": 4.2564
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 4,
+      "ticker": "KXNBAAST-26DEC31LALNOP-LALQGRIMES5-4",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Quentin Grimes: 4+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31lalnop"
+    },
+    "C1O-1798749908127-REAVES15-6": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.141,
+        "limit_c": 49.0,
+        "limit_queue_qty": 882.5,
+        "opp_top3_qty": 1542.0,
+        "opp_top_levels": [
+          [
+            50.0,
+            100.0
+          ],
+          [
+            49.0,
+            423.0
+          ],
+          [
+            48.0,
+            1019.0
+          ]
+        ],
+        "opp_within2c_qty": 1542.0,
+        "side": "yes",
+        "side_top3_qty": 2048.5,
+        "side_top_levels": [
+          [
+            49.0,
+            882.5
+          ],
+          [
+            48.0,
+            298.0
+          ],
+          [
+            47.0,
+            868.0
+          ]
+        ],
+        "side_within2c_qty": 2048.5
+      },
+      "contracts": 20,
+      "cost_est": 9.8875,
+      "entry_edge": 0.1586,
+      "estimate": 0.653,
+      "event_ticker": "KXNBAAST-26DEC31LALNOP",
+      "fee_est": 0.0875,
+      "full_kelly": 0.313676,
+      "group_key": "26DEC31LALNOP|LALAREAVES15",
+      "kelly_mult": 0.45,
+      "last_bid": 0.49,
+      "last_volume": 218.82,
+      "limit_price": 0.49,
+      "order_id": "C1O-1798749908127-REAVES15-6",
+      "placed_utc": "2026-12-31T20:45:08+00:00",
+      "player_name": "Austin Reaves",
+      "projection": {
+        "base_rate_pm": 0.1786,
+        "injury_status": "active",
+        "key_teammates_out": 0,
+        "matchup_factor": 1.04,
+        "mu": 6.7519,
+        "n_games": 15,
+        "pace_factor": 1.0122,
+        "playable": true,
+        "position": "G",
+        "proj_min": 35.64,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.7499,
+        "stat": "ast",
+        "usage_factor": 1.0079,
+        "var": 7.5621
+      },
+      "queue_ahead": 882.5,
+      "queue_init": 882.5,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 6,
+      "ticker": "KXNBAAST-26DEC31LALNOP-LALAREAVES15-6",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Austin Reaves: 6+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31lalnop"
+    },
+    "C1O-1798749908272-REAVES15-8": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.137,
+        "limit_c": 21.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1432.0,
+        "opp_top_levels": [
+          [
+            77.0,
+            144.0
+          ],
+          [
+            76.0,
+            505.0
+          ],
+          [
+            75.0,
+            783.0
+          ]
+        ],
+        "opp_within2c_qty": 1432.0,
+        "side": "yes",
+        "side_top3_qty": 1886.0,
+        "side_top_levels": [
+          [
+            20.0,
+            3.0
+          ],
+          [
+            19.0,
+            473.0
+          ],
+          [
+            18.0,
+            1410.0
+          ]
+        ],
+        "side_within2c_qty": 1886.0
+      },
+      "contracts": 47,
+      "cost_est": 10.0065,
+      "entry_edge": 0.1532,
+      "estimate": 0.3662,
+      "event_ticker": "KXNBAAST-26DEC31LALNOP",
+      "fee_est": 0.1365,
+      "full_kelly": 0.19471,
+      "group_key": "26DEC31LALNOP|LALAREAVES15",
+      "kelly_mult": 0.45,
+      "last_bid": 0.2,
+      "last_volume": 30.0,
+      "limit_price": 0.21,
+      "order_id": "C1O-1798749908272-REAVES15-8",
+      "placed_utc": "2026-12-31T20:45:08+00:00",
+      "player_name": "Austin Reaves",
+      "projection": {
+        "base_rate_pm": 0.1786,
+        "injury_status": "active",
+        "key_teammates_out": 0,
+        "matchup_factor": 1.04,
+        "mu": 6.7519,
+        "n_games": 15,
+        "pace_factor": 1.0122,
+        "playable": true,
+        "position": "G",
+        "proj_min": 35.64,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.7499,
+        "stat": "ast",
+        "usage_factor": 1.0079,
+        "var": 7.5621
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 8,
+      "ticker": "KXNBAAST-26DEC31LALNOP-LALAREAVES15-8",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Austin Reaves: 8+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31lalnop"
+    },
+    "C1O-1798749908352-MURPHY25-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.109,
+        "limit_c": 31.0,
+        "limit_queue_qty": 32.0,
+        "opp_top3_qty": 1276.99,
+        "opp_top_levels": [
+          [
+            68.0,
+            25.0
+          ],
+          [
+            67.0,
+            179.99
+          ],
+          [
+            66.0,
+            1072.0
+          ]
+        ],
+        "opp_within2c_qty": 1276.99,
+        "side": "no",
+        "side_top3_qty": 1027.0,
+        "side_top_levels": [
+          [
+            31.0,
+            32.0
+          ],
+          [
+            30.0,
+            56.0
+          ],
+          [
+            29.0,
+            939.0
+          ]
+        ],
+        "side_within2c_qty": 1027.0
+      },
+      "contracts": 32,
+      "cost_est": 10.0398,
+      "entry_edge": 0.1447,
+      "estimate": 0.4585,
+      "event_ticker": "KXNBAAST-26DEC31BKNSAC",
+      "fee_est": 0.1198,
+      "full_kelly": 0.210937,
+      "group_key": "26DEC31BKNSAC|BKNTMURPHY25",
+      "kelly_mult": 0.45,
+      "last_bid": 0.31,
+      "last_volume": 25.0,
+      "limit_price": 0.31,
+      "order_id": "C1O-1798749908352-MURPHY25-2",
+      "placed_utc": "2026-12-31T20:45:08+00:00",
+      "player_name": "Trey Murphy III",
+      "projection": {
+        "base_rate_pm": 0.0531,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 1.0357,
+        "mu": 1.8628,
+        "n_games": 15,
+        "pace_factor": 1.0021,
+        "playable": true,
+        "position": "F",
+        "proj_min": 33.34,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 1.4444,
+        "stat": "ast",
+        "usage_factor": 1.0143,
+        "var": 2.0864
+      },
+      "queue_ahead": 32.0,
+      "queue_init": 32.0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 2,
+      "ticker": "KXNBAAST-26DEC31BKNSAC-BKNTMURPHY25-2",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T23:00:00+00:00",
+      "title": "Trey Murphy III: 2+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31bknsac"
+    },
+    "C1O-1798749908425-PJGREEN4-4": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.126,
+        "limit_c": 61.0,
+        "limit_queue_qty": 377.0,
+        "opp_top3_qty": 744.0,
+        "opp_top_levels": [
+          [
+            38.0,
+            167.0
+          ],
+          [
+            37.0,
+            449.0
+          ],
+          [
+            36.0,
+            128.0
+          ]
+        ],
+        "opp_within2c_qty": 744.0,
+        "side": "no",
+        "side_top3_qty": 578.04,
+        "side_top_levels": [
+          [
+            61.0,
+            377.0
+          ],
+          [
+            60.0,
+            41.0
+          ],
+          [
+            59.0,
+            160.04
+          ]
+        ],
+        "side_within2c_qty": 578.04
+      },
+      "contracts": 16,
+      "cost_est": 9.8267,
+      "entry_edge": 0.1423,
+      "estimate": 0.7565,
+      "event_ticker": "KXNBAAST-26DEC31LALNOP",
+      "fee_est": 0.0667,
+      "full_kelly": 0.368798,
+      "group_key": "26DEC31LALNOP|NOPJGREEN4",
+      "kelly_mult": 0.45,
+      "last_bid": 0.61,
+      "last_volume": 492.11,
+      "limit_price": 0.61,
+      "order_id": "C1O-1798749908425-PJGREEN4-4",
+      "placed_utc": "2026-12-31T20:45:08+00:00",
+      "player_name": "Jalen Green",
+      "projection": {
+        "base_rate_pm": 0.0838,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 0.9997,
+        "mu": 2.4008,
+        "n_games": 15,
+        "pace_factor": 1.0122,
+        "playable": true,
+        "position": "G",
+        "proj_min": 28.28,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 1.9717,
+        "stat": "ast",
+        "usage_factor": 1.0268,
+        "var": 3.8877
+      },
+      "queue_ahead": 377.0,
+      "queue_init": 377.0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 4,
+      "ticker": "KXNBAAST-26DEC31LALNOP-NOPJGREEN4-4",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Jalen Green: 4+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31lalnop"
+    },
+    "C1O-1798749908495-EXANDER2-8": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.094,
+        "limit_c": 26.0,
+        "limit_queue_qty": 1.0,
+        "opp_top3_qty": 559.0,
+        "opp_top_levels": [
+          [
+            73.0,
+            6.0
+          ],
+          [
+            72.0,
+            30.0
+          ],
+          [
+            71.0,
+            523.0
+          ]
+        ],
+        "opp_within2c_qty": 559.0,
+        "side": "yes",
+        "side_top3_qty": 463.0,
+        "side_top_levels": [
+          [
+            26.0,
+            1.0
+          ],
+          [
+            25.0,
+            46.0
+          ],
+          [
+            24.0,
+            416.0
+          ]
+        ],
+        "side_within2c_qty": 463.0
+      },
+      "contracts": 38,
+      "cost_est": 10.008,
+      "entry_edge": 0.1368,
+      "estimate": 0.4002,
+      "event_ticker": "KXNBAAST-26DEC31MIAOKC",
+      "fee_est": 0.128,
+      "full_kelly": 0.185772,
+      "group_key": "26DEC31MIAOKC|OKCSGILGEOUSALEXANDER2",
+      "kelly_mult": 0.45,
+      "last_bid": 0.25,
+      "last_volume": 10.0,
+      "limit_price": 0.26,
+      "order_id": "C1O-1798749908495-EXANDER2-8",
+      "placed_utc": "2026-12-31T20:45:08+00:00",
+      "player_name": "Shai Gilgeous-Alexander",
+      "projection": {
+        "base_rate_pm": 0.1698,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0361,
+        "mu": 6.9937,
+        "n_games": 15,
+        "pace_factor": 1.0084,
+        "playable": true,
+        "position": "G",
+        "proj_min": 37.84,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.7987,
+        "stat": "ast",
+        "usage_factor": 1.042,
+        "var": 7.8329
+      },
+      "queue_ahead": 1.0,
+      "queue_init": 1.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 8,
+      "ticker": "KXNBAAST-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-8",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Shai Gilgeous-Alexander: 8+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31miaokc"
+    },
+    "C1O-1798749908573-PJFEARS0-4": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.952,
+        "limit_c": 21.0,
+        "limit_queue_qty": 75.0,
+        "opp_top3_qty": 41.0,
+        "opp_top_levels": [
+          [
+            78.0,
+            18.0
+          ],
+          [
+            77.0,
+            10.0
+          ],
+          [
+            75.0,
+            13.0
+          ]
+        ],
+        "opp_within2c_qty": 28.0,
+        "side": "no",
+        "side_top3_qty": 1663.0,
+        "side_top_levels": [
+          [
+            21.0,
+            75.0
+          ],
+          [
+            20.0,
+            100.0
+          ],
+          [
+            19.0,
+            1488.0
+          ]
+        ],
+        "side_within2c_qty": 1663.0
+      },
+      "contracts": 22,
+      "cost_est": 4.6839,
+      "entry_edge": 0.1311,
+      "estimate": 0.3441,
+      "event_ticker": "KXNBAAST-26DEC31LALNOP",
+      "fee_est": 0.0639,
+      "full_kelly": 0.16654,
+      "group_key": "26DEC31LALNOP|NOPJFEARS0",
+      "kelly_mult": 0.45,
+      "last_bid": 0.21,
+      "last_volume": 0.0,
+      "limit_price": 0.21,
+      "order_id": "C1O-1798749908573-PJFEARS0-4",
+      "placed_utc": "2026-12-31T20:45:08+00:00",
+      "player_name": "Jeremiah Fears",
+      "projection": {
+        "base_rate_pm": 0.1448,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 0.9997,
+        "mu": 4.5774,
+        "n_games": 15,
+        "pace_factor": 1.0122,
+        "playable": true,
+        "position": "G",
+        "proj_min": 31.53,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 2.2642,
+        "stat": "ast",
+        "usage_factor": 1.0161,
+        "var": 5.1267
+      },
+      "queue_ahead": 75.0,
+      "queue_init": 75.0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 4,
+      "ticker": "KXNBAAST-26DEC31LALNOP-NOPJFEARS0-4",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Jeremiah Fears: 4+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31lalnop"
     }
   },
   "peak_equity": 1255.722,
@@ -4986,6 +6108,11 @@
         ],
         "side_within2c_qty": 2393.5
       },
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.365,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T20:45:02+00:00",
       "contracts": 20,
       "cost": 7.4816,
       "entry_edge": 0.1747,
@@ -5034,6 +6161,7 @@
       "tipoff_utc": "2026-12-31T21:00:00+00:00",
       "title": "Nikola Joki\u0107: 10+ assists",
       "trade_id": "C1-0063",
+      "unrealized_pnl": -0.2816,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31denmin"
     },
     "KXNBAAST-26DEC31LALNOP-NOPJFEARS0-6": {
@@ -5359,6 +6487,11 @@
         ],
         "side_within2c_qty": 717.0
       },
+      "clv_kalshi_c": 4.5,
+      "clv_kalshi_mid": 0.595,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T20:45:02+00:00",
       "contracts": 16,
       "cost": 8.8693,
       "entry_edge": 0.1755,
@@ -5450,6 +6583,11 @@
         ],
         "side_within2c_qty": 218.46
       },
+      "clv_kalshi_c": 2.5,
+      "clv_kalshi_mid": 0.175,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T20:45:02+00:00",
       "contracts": 63,
       "cost": 9.5906,
       "entry_edge": 0.1402,
@@ -5460,7 +6598,7 @@
       "full_kelly": 0.165439,
       "group_key": "26DEC31DENMIN|DENJMURRAY27",
       "kelly_mult": 0.45,
-      "mark_ask": 0.19,
+      "mark_ask": 0.18,
       "mark_bid": 0.17,
       "mark_value": 10.71,
       "min_bid": 0.14,
@@ -5683,582 +6821,6 @@
       "unrealized_pnl": -0.213,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
     },
-    "KXNBAPTS-26DEC31SASCHA-CHANREID0-15": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.947,
-        "limit_c": 65.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 70.0,
-        "opp_top_levels": [
-          [
-            34.0,
-            6.0
-          ],
-          [
-            33.0,
-            30.0
-          ],
-          [
-            32.0,
-            34.0
-          ]
-        ],
-        "opp_within2c_qty": 70.0,
-        "side": "yes",
-        "side_top3_qty": 2560.0,
-        "side_top_levels": [
-          [
-            64.0,
-            25.0
-          ],
-          [
-            63.0,
-            1389.0
-          ],
-          [
-            62.0,
-            1146.0
-          ]
-        ],
-        "side_within2c_qty": 2560.0
-      },
-      "clv_kalshi_c": -1.5,
-      "clv_kalshi_mid": 0.635,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
-      "contracts": 14,
-      "cost": 9.1558,
-      "entry_edge": 0.0968,
-      "estimate": 0.7508,
-      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
-      "fee": 0.0558,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.279745,
-      "group_key": "26DEC31SASCHA|CHANREID0",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 13.86,
-      "min_bid": 0.03,
-      "opened_utc": "2026-12-31T07:05:04+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Naz Reid",
-      "price": 0.65,
-      "projection": {
-        "base_rate_pm": 0.5367,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9565,
-        "mu": 20.0287,
-        "n_games": 15,
-        "pace_factor": 0.9998,
-        "playable": true,
-        "position": "C",
-        "proj_min": 37.02,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 7.6606,
-        "stat": "pts",
-        "usage_factor": 1.0541,
-        "var": 58.685
-      },
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T070504Z_C1-0043_KXNBAPTS-26DEC31SASCHA-CHANREID0-15.json",
-      "snapshot_sha256": "9b56de6e78261ef613a9d425eaa783444e405d3c210640d39420c0bb0f9fcf97",
-      "stat": "pts",
-      "threshold": 15,
-      "ticker": "KXNBAPTS-26DEC31SASCHA-CHANREID0-15",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2026-12-31T18:00:00+00:00",
-      "title": "Naz Reid: 15+ points",
-      "trade_id": "C1-0043",
-      "unrealized_pnl": 4.7042,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
-    },
-    "KXNBAPTS-26DEC31SASCHA-CHANREID0-20": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.586,
-        "limit_c": 38.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 395.99,
-        "opp_top_levels": [
-          [
-            61.0,
-            77.0
-          ],
-          [
-            60.0,
-            147.99
-          ],
-          [
-            59.0,
-            171.0
-          ]
-        ],
-        "opp_within2c_qty": 395.99,
-        "side": "yes",
-        "side_top3_qty": 1516.26,
-        "side_top_levels": [
-          [
-            37.0,
-            54.0
-          ],
-          [
-            36.0,
-            158.26
-          ],
-          [
-            35.0,
-            1304.0
-          ]
-        ],
-        "side_within2c_qty": 1516.26
-      },
-      "clv_kalshi_c": -3.5,
-      "clv_kalshi_mid": 0.345,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
-      "contracts": 25,
-      "cost": 9.6031,
-      "entry_edge": 0.1011,
-      "estimate": 0.4853,
-      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
-      "fee": 0.1031,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.164158,
-      "group_key": "26DEC31SASCHA|CHANREID0",
-      "kelly_mult": 0.45,
-      "mark_ask": 0.01,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.01,
-      "opened_utc": "2026-12-31T07:00:04+00:00",
-      "peak_bid": 0.5,
-      "player_name": "Naz Reid",
-      "price": 0.38,
-      "projection": {
-        "base_rate_pm": 0.5367,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9565,
-        "mu": 20.0287,
-        "n_games": 15,
-        "pace_factor": 0.9998,
-        "playable": true,
-        "position": "C",
-        "proj_min": 37.02,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 7.6606,
-        "stat": "pts",
-        "usage_factor": 1.0541,
-        "var": 58.685
-      },
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T070004Z_C1-0042_KXNBAPTS-26DEC31SASCHA-CHANREID0-20.json",
-      "snapshot_sha256": "fc89aaed97eee94e305f5b99a78b010403758c10d8465dfccbde3be42aadafec",
-      "stat": "pts",
-      "threshold": 20,
-      "ticker": "KXNBAPTS-26DEC31SASCHA-CHANREID0-20",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2026-12-31T18:00:00+00:00",
-      "title": "Naz Reid: 20+ points",
-      "trade_id": "C1-0042",
-      "unrealized_pnl": -9.6031,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
-    },
-    "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-20": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.095,
-        "limit_c": 45.0,
-        "limit_queue_qty": 52.0,
-        "opp_top3_qty": 255.4,
-        "opp_top_levels": [
-          [
-            54.0,
-            18.0
-          ],
-          [
-            53.0,
-            24.0
-          ],
-          [
-            52.0,
-            213.4
-          ]
-        ],
-        "opp_within2c_qty": 255.4,
-        "side": "yes",
-        "side_top3_qty": 309.15,
-        "side_top_levels": [
-          [
-            45.0,
-            52.0
-          ],
-          [
-            44.0,
-            109.15
-          ],
-          [
-            43.0,
-            148.0
-          ]
-        ],
-        "side_within2c_qty": 309.15
-      },
-      "clv_kalshi_c": -2.5,
-      "clv_kalshi_mid": 0.425,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
-      "contracts": 21,
-      "cost": 9.541,
-      "entry_edge": 0.0728,
-      "estimate": 0.5272,
-      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
-      "fee": 0.091,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.133502,
-      "group_key": "26DEC31SASCHA|SASDHARPER2",
-      "kelly_mult": 0.45,
-      "mark_ask": 0.01,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.01,
-      "opened_utc": "2026-12-31T07:05:04+00:00",
-      "peak_bid": 0.45,
-      "player_name": "Dylan Harper",
-      "price": 0.45,
-      "projection": {
-        "base_rate_pm": 0.6291,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9674,
-        "mu": 20.8669,
-        "n_games": 15,
-        "pace_factor": 0.9998,
-        "playable": true,
-        "position": "G",
-        "proj_min": 32.76,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 7.9454,
-        "stat": "pts",
-        "usage_factor": 1.047,
-        "var": 63.1298
-      },
-      "queue_init": 52.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T070504Z_C1-0045_KXNBAPTS-26DEC31SASCHA-SASDHARPER2-20.json",
-      "snapshot_sha256": "aeffc2371a3f2ac0c444a7e793c3eb9385722d1a7cc025688e9554509df03908",
-      "stat": "pts",
-      "threshold": 20,
-      "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-20",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2026-12-31T18:00:00+00:00",
-      "title": "Dylan Harper: 20+ points",
-      "trade_id": "C1-0045",
-      "unrealized_pnl": -9.541,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
-    },
-    "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-25": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.919,
-        "limit_c": 20.0,
-        "limit_queue_qty": 10.0,
-        "opp_top3_qty": 61.0,
-        "opp_top_levels": [
-          [
-            79.0,
-            24.0
-          ],
-          [
-            78.0,
-            12.0
-          ],
-          [
-            77.0,
-            25.0
-          ]
-        ],
-        "opp_within2c_qty": 61.0,
-        "side": "yes",
-        "side_top3_qty": 1447.0,
-        "side_top_levels": [
-          [
-            20.0,
-            10.0
-          ],
-          [
-            19.0,
-            20.0
-          ],
-          [
-            18.0,
-            1417.0
-          ]
-        ],
-        "side_within2c_qty": 1447.0
-      },
-      "clv_kalshi_c": -2.0,
-      "clv_kalshi_mid": 0.18,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
-      "contracts": 47,
-      "cost": 9.5316,
-      "entry_edge": 0.0912,
-      "estimate": 0.294,
-      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
-      "fee": 0.1316,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.114361,
-      "group_key": "26DEC31SASCHA|SASDHARPER2",
-      "kelly_mult": 0.45,
-      "mark_ask": 0.01,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.01,
-      "opened_utc": "2026-12-31T07:05:04+00:00",
-      "peak_bid": 0.2,
-      "player_name": "Dylan Harper",
-      "price": 0.2,
-      "projection": {
-        "base_rate_pm": 0.6291,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9674,
-        "mu": 20.8669,
-        "n_games": 15,
-        "pace_factor": 0.9998,
-        "playable": true,
-        "position": "G",
-        "proj_min": 32.76,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 7.9454,
-        "stat": "pts",
-        "usage_factor": 1.047,
-        "var": 63.1298
-      },
-      "queue_init": 10.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T070504Z_C1-0044_KXNBAPTS-26DEC31SASCHA-SASDHARPER2-25.json",
-      "snapshot_sha256": "23c54ae5a56439c926d7dda7866f52dfee575f29b90224ffbcd96157d69c857e",
-      "stat": "pts",
-      "threshold": 25,
-      "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-25",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2026-12-31T18:00:00+00:00",
-      "title": "Dylan Harper: 25+ points",
-      "trade_id": "C1-0044",
-      "unrealized_pnl": -9.5316,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
-    },
-    "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-30": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.789,
-        "limit_c": 7.0,
-        "limit_queue_qty": 23.86,
-        "opp_top3_qty": 252.0,
-        "opp_top_levels": [
-          [
-            92.0,
-            24.0
-          ],
-          [
-            91.0,
-            40.0
-          ],
-          [
-            90.0,
-            188.0
-          ]
-        ],
-        "opp_within2c_qty": 252.0,
-        "side": "yes",
-        "side_top3_qty": 2137.86,
-        "side_top_levels": [
-          [
-            7.0,
-            23.86
-          ],
-          [
-            6.0,
-            185.0
-          ],
-          [
-            5.0,
-            1929.0
-          ]
-        ],
-        "side_within2c_qty": 2137.86
-      },
-      "clv_kalshi_c": -1.0,
-      "clv_kalshi_mid": 0.06,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
-      "contracts": 136,
-      "cost": 9.675,
-      "entry_edge": 0.0677,
-      "estimate": 0.1389,
-      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
-      "fee": 0.155,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.072862,
-      "group_key": "26DEC31SASCHA|SASDHARPER2",
-      "kelly_mult": 0.45,
-      "mark_ask": 0.01,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.01,
-      "opened_utc": "2026-12-31T07:05:04+00:00",
-      "peak_bid": 0.07,
-      "player_name": "Dylan Harper",
-      "price": 0.07,
-      "projection": {
-        "base_rate_pm": 0.6291,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9674,
-        "mu": 20.8669,
-        "n_games": 15,
-        "pace_factor": 0.9998,
-        "playable": true,
-        "position": "G",
-        "proj_min": 32.76,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 7.9454,
-        "stat": "pts",
-        "usage_factor": 1.047,
-        "var": 63.1298
-      },
-      "queue_init": 23.86,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T070504Z_C1-0046_KXNBAPTS-26DEC31SASCHA-SASDHARPER2-30.json",
-      "snapshot_sha256": "ddcb906c098bfc271db880172429fb683f6eb6641b7f9d77d85f3630e1b93978",
-      "stat": "pts",
-      "threshold": 30,
-      "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-30",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2026-12-31T18:00:00+00:00",
-      "title": "Dylan Harper: 30+ points",
-      "trade_id": "C1-0046",
-      "unrealized_pnl": -9.675,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
-    },
-    "KXNBAPTS-26DEC31SASCHA-SASDVASSELL24-15": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.156,
-        "limit_c": 24.0,
-        "limit_queue_qty": 5.0,
-        "opp_top3_qty": 242.21,
-        "opp_top_levels": [
-          [
-            75.0,
-            6.0
-          ],
-          [
-            74.0,
-            92.74
-          ],
-          [
-            73.0,
-            143.47
-          ]
-        ],
-        "opp_within2c_qty": 242.21,
-        "side": "yes",
-        "side_top3_qty": 177.0,
-        "side_top_levels": [
-          [
-            24.0,
-            5.0
-          ],
-          [
-            23.0,
-            51.0
-          ],
-          [
-            22.0,
-            121.0
-          ]
-        ],
-        "side_within2c_qty": 177.0
-      },
-      "clv_kalshi_c": 1.5,
-      "clv_kalshi_mid": 0.255,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
-      "contracts": 39,
-      "cost": 9.4845,
-      "entry_edge": 0.1177,
-      "estimate": 0.3609,
-      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
-      "fee": 0.1245,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.155554,
-      "group_key": "26DEC31SASCHA|SASDVASSELL24",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 38.61,
-      "min_bid": 0.01,
-      "opened_utc": "2026-12-31T07:40:04+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Devin Vassell",
-      "price": 0.24,
-      "projection": {
-        "base_rate_pm": 0.3788,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9674,
-        "mu": 13.1611,
-        "n_games": 15,
-        "pace_factor": 0.9998,
-        "playable": true,
-        "position": "G",
-        "proj_min": 33.83,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 4.9292,
-        "stat": "pts",
-        "usage_factor": 1.062,
-        "var": 24.2972
-      },
-      "queue_init": 5.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T074004Z_C1-0051_KXNBAPTS-26DEC31SASCHA-SASDVASSELL24-15.json",
-      "snapshot_sha256": "d233150b4e4d190b9ba6e6c961c21499637edf072fe71e62758df63ed3c0b43e",
-      "stat": "pts",
-      "threshold": 15,
-      "ticker": "KXNBAPTS-26DEC31SASCHA-SASDVASSELL24-15",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2026-12-31T18:00:00+00:00",
-      "title": "Devin Vassell: 15+ points",
-      "trade_id": "C1-0051",
-      "unrealized_pnl": 29.1255,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
-    },
     "KXNBAREB-26DEC31BKNSAC-SACKMURRAY13-4": {
       "book_depth": {
         "book_seen": true,
@@ -6390,6 +6952,11 @@
         ],
         "side_within2c_qty": 127.0
       },
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.245,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T20:45:02+00:00",
       "contracts": 36,
       "cost": 9.1182,
       "entry_edge": 0.1672,
@@ -6496,9 +7063,9 @@
       "full_kelly": 0.399926,
       "group_key": "26DEC31MILATL|ATLZEJIOFOR20",
       "kelly_mult": 0.45,
-      "mark_ask": 0.95,
-      "mark_bid": 0.87,
-      "mark_value": 13.05,
+      "mark_ask": 0.85,
+      "mark_bid": 0.83,
+      "mark_value": 12.45,
       "min_bid": 0.59,
       "opened_utc": "2026-12-31T11:35:04+00:00",
       "peak_bid": 0.87,
@@ -6534,7 +7101,7 @@
       "tipoff_utc": "2026-12-31T20:00:00+00:00",
       "title": "Zuby Ejiofor: 4+ rebounds",
       "trade_id": "C1-0055",
-      "unrealized_pnl": 3.987,
+      "unrealized_pnl": 3.387,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31milatl"
     },
     "KXNBAREB-26DEC31ORLIND-ORLWCARTER34-8": {
@@ -6592,9 +7159,9 @@
       "full_kelly": 0.353435,
       "group_key": "26DEC31ORLIND|ORLWCARTER34",
       "kelly_mult": 0.45,
-      "mark_ask": 0.61,
-      "mark_bid": 0.6,
-      "mark_value": 10.8,
+      "mark_ask": 0.54,
+      "mark_bid": 0.53,
+      "mark_value": 9.54,
       "min_bid": 0.51,
       "opened_utc": "2026-12-31T18:30:05+00:00",
       "peak_bid": 0.71,
@@ -6630,7 +7197,7 @@
       "tipoff_utc": "2026-12-31T20:00:00+00:00",
       "title": "Wendell Carter Jr.: 8+ rebounds",
       "trade_id": "C1-0060",
-      "unrealized_pnl": 1.7212,
+      "unrealized_pnl": 0.4612,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31orlind"
     },
     "KXNBAREB-26DEC31SASCHA-CHAGALLEN8-4": {
@@ -7114,7 +7681,7 @@
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31sascha"
     }
   },
-  "run_gap_s": 292.3,
+  "run_gap_s": 291.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
