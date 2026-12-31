@@ -1,6 +1,6 @@
 {
-  "cash": 986.3821,
-  "checksum": "8a365bb76e50be90",
+  "cash": 1013.3821,
+  "checksum": "a9170f10b11d329e",
   "closed": [
     {
       "book_count": 6,
@@ -651,17 +651,98 @@
       "trade_id": "FBB-0023",
       "unrealized_pnl": -23.8292,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30tulnuab"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.726,
+        "limit_c": 72.0,
+        "limit_queue_qty": 13.1,
+        "opp_top3_qty": 91230.47,
+        "opp_top_levels": [
+          [
+            27.0,
+            34747.1
+          ],
+          [
+            26.0,
+            22699.37
+          ],
+          [
+            25.0,
+            33784.0
+          ]
+        ],
+        "opp_within2c_qty": 91230.47,
+        "side": "yes",
+        "side_top3_qty": 14510.58,
+        "side_top_levels": [
+          [
+            72.0,
+            13.1
+          ],
+          [
+            71.0,
+            5169.55
+          ],
+          [
+            70.0,
+            9327.93
+          ]
+        ],
+        "side_within2c_qty": 14510.58
+      },
+      "book_disagreement": 0.0132,
+      "clv_books_c": 0.16,
+      "clv_books_fair": 0.7216,
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.715,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.8,
+      "clv_ts_utc": "2026-12-31T00:15:12+00:00",
+      "contracts": 27,
+      "cost": 19.5353,
+      "early_exit": false,
+      "entry_edge": 0.0076,
+      "estimate": 0.7311,
+      "event_ticker": "KXNBAGAME-26DEC30WASTOR",
+      "exit_reason": "settlement",
+      "fee": 0.0953,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-31T00:30:00.000Z",
+      "group_key": "26DEC30WASTOR",
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 26.73,
+      "min_bid": 0.66,
+      "opened_utc": "2026-12-30T12:45:07+00:00",
+      "payout": 27.0,
+      "peak_bid": 0.99,
+      "pnl": 7.4647,
+      "price": 0.72,
+      "result": "yes",
+      "settled_utc": "2026-12-31T03:15:10+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261230T124507Z_FBB-0012_KXNBAGAME-26DEC30WASTOR-TOR.json",
+      "snapshot_sha256": "b2bb8f7d7e90660deb5da2533bd05e9b27550329a25dc509b13e143233745480",
+      "ticker": "KXNBAGAME-26DEC30WASTOR-TOR",
+      "tier_pct": 0.02,
+      "title": "Toronto wins",
+      "trade_id": "FBB-0012",
+      "unrealized_pnl": 7.1947,
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30wastor"
     }
   ],
-  "cycle_duration_s": 7.29,
-  "cycles": 231,
+  "cycle_duration_s": 5.97,
+  "cycles": 232,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 10:10:19 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T03:10:19+00:00",
-  "last_cycle_started_et": "Dec 30 10:10:12 PM ET",
-  "last_cycle_started_utc": "2026-12-31T03:10:12+00:00",
-  "last_cycle_utc": "2026-12-31T03:10:19+00:00",
+  "last_cycle_finished_et": "Dec 30 10:15:16 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T03:15:16+00:00",
+  "last_cycle_started_et": "Dec 30 10:15:10 PM ET",
+  "last_cycle_started_utc": "2026-12-31T03:15:10+00:00",
+  "last_cycle_utc": "2026-12-31T03:15:16+00:00",
   "open_orders": {},
   "peak_equity": 1051.4221,
   "positions": {
@@ -723,9 +804,9 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-31T03:00:00.000Z",
       "group_key": "26DEC30HOUGSW",
-      "mark_ask": 0.66,
-      "mark_bid": 0.65,
-      "mark_value": 17.55,
+      "mark_ask": 0.68,
+      "mark_bid": 0.67,
+      "mark_value": 18.09,
       "min_bid": 0.61,
       "opened_utc": "2026-12-30T15:05:13+00:00",
       "peak_bid": 0.73,
@@ -737,86 +818,11 @@
       "tier_pct": 0.02,
       "title": "Houston wins",
       "trade_id": "FBB-0019",
-      "unrealized_pnl": -1.9853,
+      "unrealized_pnl": -1.4453,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30hougsw"
-    },
-    "KXNBAGAME-26DEC30WASTOR-TOR": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.726,
-        "limit_c": 72.0,
-        "limit_queue_qty": 13.1,
-        "opp_top3_qty": 91230.47,
-        "opp_top_levels": [
-          [
-            27.0,
-            34747.1
-          ],
-          [
-            26.0,
-            22699.37
-          ],
-          [
-            25.0,
-            33784.0
-          ]
-        ],
-        "opp_within2c_qty": 91230.47,
-        "side": "yes",
-        "side_top3_qty": 14510.58,
-        "side_top_levels": [
-          [
-            72.0,
-            13.1
-          ],
-          [
-            71.0,
-            5169.55
-          ],
-          [
-            70.0,
-            9327.93
-          ]
-        ],
-        "side_within2c_qty": 14510.58
-      },
-      "book_disagreement": 0.0132,
-      "clv_books_c": 0.16,
-      "clv_books_fair": 0.7216,
-      "clv_kalshi_c": -0.5,
-      "clv_kalshi_mid": 0.715,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.8,
-      "clv_ts_utc": "2026-12-31T00:15:12+00:00",
-      "contracts": 27,
-      "cost": 19.5353,
-      "entry_edge": 0.0076,
-      "estimate": 0.7311,
-      "event_ticker": "KXNBAGAME-26DEC30WASTOR",
-      "fee": 0.0953,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2026-12-31T00:30:00.000Z",
-      "group_key": "26DEC30WASTOR",
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 26.73,
-      "min_bid": 0.66,
-      "opened_utc": "2026-12-30T12:45:07+00:00",
-      "peak_bid": 0.99,
-      "price": 0.72,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20261230T124507Z_FBB-0012_KXNBAGAME-26DEC30WASTOR-TOR.json",
-      "snapshot_sha256": "b2bb8f7d7e90660deb5da2533bd05e9b27550329a25dc509b13e143233745480",
-      "ticker": "KXNBAGAME-26DEC30WASTOR-TOR",
-      "tier_pct": 0.02,
-      "title": "Toronto wins",
-      "trade_id": "FBB-0012",
-      "unrealized_pnl": 7.1947,
-      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30wastor"
     }
   },
-  "run_gap_s": 294.3,
+  "run_gap_s": 291.5,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
