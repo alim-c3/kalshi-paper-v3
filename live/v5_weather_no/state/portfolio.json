@@ -1,6 +1,6 @@
 {
   "cash": 796.3699,
-  "checksum": "44c8d4cdc2186a2d",
+  "checksum": "0ec0fa13dee21c3e",
   "closed": [
     {
       "book_depth": {
@@ -682,87 +682,87 @@
       "yes_mid": 0.115
     }
   ],
-  "cycle_duration_s": 9.73,
-  "cycles": 371,
+  "cycle_duration_s": 83.37,
+  "cycles": 372,
   "day": "2026-12-31",
   "day_start_equity": 888.4637,
-  "last_cycle_finished_et": "Dec 31 09:45:21 AM ET",
-  "last_cycle_finished_utc": "2026-12-31T14:45:21+00:00",
-  "last_cycle_started_et": "Dec 31 09:45:11 AM ET",
-  "last_cycle_started_utc": "2026-12-31T14:45:11+00:00",
-  "last_cycle_utc": "2026-12-31T14:45:21+00:00",
+  "last_cycle_finished_et": "Dec 31 09:51:41 AM ET",
+  "last_cycle_finished_utc": "2026-12-31T14:51:41+00:00",
+  "last_cycle_started_et": "Dec 31 09:50:17 AM ET",
+  "last_cycle_started_utc": "2026-12-31T14:50:17+00:00",
+  "last_cycle_utc": "2026-12-31T14:51:41+00:00",
   "open_orders": {
-    "V5WNO-1798725633226-EC31-B48.5": {
+    "V5WNO-1798728701232-EC31-B48.5": {
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": 0.25,
-        "limit_c": 79.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 18.0,
+        "imbalance_top3": -0.862,
+        "limit_c": 85.0,
+        "limit_queue_qty": 7.0,
+        "opp_top3_qty": 108.0,
         "opp_top_levels": [
           [
-            18.0,
-            6.0
+            11.0,
+            52.0
           ],
           [
-            14.0,
+            10.0,
+            46.0
+          ],
+          [
+            9.0,
+            10.0
+          ]
+        ],
+        "opp_within2c_qty": 108.0,
+        "side": "no",
+        "side_top3_qty": 8.0,
+        "side_top_levels": [
+          [
+            86.0,
             1.0
           ],
           [
-            13.0,
-            11.0
-          ]
-        ],
-        "opp_within2c_qty": 6.0,
-        "side": "no",
-        "side_top3_qty": 30.0,
-        "side_top_levels": [
-          [
-            78.0,
-            18.0
+            85.0,
+            6.0
           ],
           [
-            77.0,
-            7.0
-          ],
-          [
-            75.0,
-            5.0
+            83.0,
+            1.0
           ]
         ],
-        "side_within2c_qty": 25.0
+        "side_within2c_qty": 7.0
       },
       "contracts": 25,
-      "cost_est": 19.8226,
-      "entry_edge": 0.1279,
-      "estimate": 0.9208,
+      "cost_est": 21.3058,
+      "entry_edge": 0.0687,
+      "estimate": 0.9209,
       "event_ticker": "KXHIGHTSDF-26DEC31",
-      "fee_est": 0.0726,
+      "fee_est": 0.0558,
       "group_key": "KXHIGHTSDF|2026-12-31",
       "last_bid": 0.84,
       "last_volume": 1371.97,
-      "limit_price": 0.79,
+      "limit_price": 0.85,
       "min_edge": 0.02,
-      "model_p_yes": 0.0792,
-      "order_id": "V5WNO-1798725633226-EC31-B48.5",
-      "placed_utc": "2026-12-31T14:00:33+00:00",
-      "queue_ahead": 0,
-      "queue_init": 0,
+      "model_p_yes": 0.0791,
+      "order_id": "V5WNO-1798728701232-EC31-B48.5",
+      "placed_utc": "2026-12-31T14:51:41+00:00",
+      "queue_ahead": 7.0,
+      "queue_init": 7.0,
       "side": "no",
       "sizing": {
-        "avg_clv_c": -27.167,
-        "clv_n_settled": 6,
+        "avg_clv_c": -21.643,
+        "clv_n_settled": 7,
         "dd_halved": true,
-        "edge": 0.1279,
-        "fair_shrunk": 0.8569,
+        "edge": 0.0687,
+        "fair_shrunk": 0.8866,
         "frac": 0.025,
-        "kelly_full_shrunk": 0.3088,
+        "kelly_full_shrunk": 0.2324,
         "kelly_mult": 0.25,
         "ramp_stage": "fixed_quarter_kelly",
-        "raw_frac": 0.07719,
+        "raw_frac": 0.0581,
         "rem_game_cap": 100.0,
-        "rem_open": 121.79,
-        "stake": 20.3602
+        "rem_open": 167.66,
+        "stake": 21.3925
       },
       "sleeve": "no_same_day",
       "t_peak_local": 16.0,
@@ -770,7 +770,7 @@
       "tier_pct": 0.025,
       "title": "Will the maximum temperature be 48-49\u00b0 on Dec 31, 2026?",
       "url": "https://kalshi.com/markets/kxhightsdf/kxhightsdf-26dec31",
-      "yes_mid": 0.2
+      "yes_mid": 0.135
     }
   },
   "peak_equity": 1000.1388,
@@ -1125,7 +1125,7 @@
       "yes_mid": 0.125
     }
   },
-  "run_gap_s": 174.3,
+  "run_gap_s": 296.9,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
