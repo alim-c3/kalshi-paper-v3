@@ -1,0 +1,193 @@
+{
+  "contracts": 23,
+  "cost": 12.52,
+  "extra": {
+    "order": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.034,
+        "limit_c": 54.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 11835.26,
+        "opp_top_levels": [
+          [
+            45.0,
+            4640.0
+          ],
+          [
+            44.0,
+            4350.0
+          ],
+          [
+            43.0,
+            2845.26
+          ]
+        ],
+        "opp_within2c_qty": 11835.26,
+        "side": "no",
+        "side_top3_qty": 11063.87,
+        "side_top_levels": [
+          [
+            53.0,
+            2760.0
+          ],
+          [
+            52.0,
+            5059.87
+          ],
+          [
+            51.0,
+            3244.0
+          ]
+        ],
+        "side_within2c_qty": 11063.87
+      },
+      "book_disagreement": 0.0169,
+      "bucket": "college",
+      "contracts": 23,
+      "cost_est": 12.52,
+      "current_edge": 0.0454,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0454,
+      "estimate": 0.5897,
+      "game_start_utc": "2026-12-31T22:00:00+00:00",
+      "group_key": "26DEC31CPUCRV",
+      "hrs_to_end": 5.99,
+      "last_volume": 112.1,
+      "limit_price": 0.54,
+      "order_id": "ORD-V5SH-0078",
+      "placed_utc": "2026-12-31T19:00:23+00:00",
+      "queue_ahead": 0,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": 0.0,
+        "clv_n_settled": 7,
+        "dd_halved": false,
+        "edge": 0.0454,
+        "fair_shrunk": 0.567,
+        "frac": 0.01244,
+        "kelly_full_shrunk": 0.0498,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.01244,
+        "rem_game_cap": 100.0,
+        "rem_open": 172.45,
+        "stake": 12.711
+      },
+      "ticker": "KXNCAAMBSPREAD-26DEC31CPUCRV-CP2",
+      "tier_pct": 0.01244,
+      "title": "Cal Poly wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31cpucrv"
+    }
+  },
+  "fee": 0.1,
+  "fetched_utc": "2026-12-31T19:05:28+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-02T22:00:00Z",
+    "created_time": "2026-12-30T21:19:52.717212Z",
+    "custom_strike": {
+      "basketball_team": "1be28ec6-a1bd-42c2-8958-989f875d1636"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNCAAMBSPREAD-26DEC31CPUCRV",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T01:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 1.5,
+    "last_price_dollars": "0.4600",
+    "latest_expiration_time": "2027-01-02T22:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5500",
+    "no_bid_dollars": "0.5300",
+    "no_sub_title": "Cal Poly wins by over 1.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T01:00:00Z",
+    "open_interest_fp": "112.10",
+    "open_time": "2026-12-30T21:20:00Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Cal Poly wins by more than 1.5 points in the Cal Poly vs UC Riverside men's college basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNCAAMBSPREAD-26DEC31CPUCRV-CP2",
+    "title": "Cal Poly wins by over 1.5 points",
+    "updated_time": "2026-12-30T21:20:29.462263Z",
+    "volume_24h_fp": "112.10",
+    "volume_fp": "112.10",
+    "yes_ask_dollars": "0.4700",
+    "yes_ask_size_fp": "2760.00",
+    "yes_bid_dollars": "0.4500",
+    "yes_bid_size_fp": "4640.00",
+    "yes_sub_title": "Cal Poly wins by over 1.5 points"
+  },
+  "meta": {
+    "book_count": 6,
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.034,
+      "limit_c": 54.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 11835.26,
+      "opp_top_levels": [
+        [
+          45.0,
+          4640.0
+        ],
+        [
+          44.0,
+          4350.0
+        ],
+        [
+          43.0,
+          2845.26
+        ]
+      ],
+      "opp_within2c_qty": 11835.26,
+      "side": "no",
+      "side_top3_qty": 11063.87,
+      "side_top_levels": [
+        [
+          53.0,
+          2760.0
+        ],
+        [
+          52.0,
+          5059.87
+        ],
+        [
+          51.0,
+          3244.0
+        ]
+      ],
+      "side_within2c_qty": 11063.87
+    },
+    "book_disagreement": 0.0169,
+    "bucket": "college",
+    "edge_source": "sportsbook_alt",
+    "entry_edge": 0.0454,
+    "estimate": 0.5897,
+    "fill_trigger": "queue_cleared",
+    "game_start_utc": "2026-12-31T22:00:00+00:00",
+    "group_key": "26DEC31CPUCRV",
+    "hrs_to_end": 5.99,
+    "maker": true,
+    "tier_pct": 0.01244
+  },
+  "price": 0.54,
+  "side": "no"
+}
