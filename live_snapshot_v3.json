@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 31, 2026 2:01:14 AM ET",
-  "updated_at_iso": "2026-12-31T02:01:14-05:00",
-  "updated_at_utc": "2026-12-31T07:01:14+00:00",
-  "updatedAt": "2026-12-31T02:01:14-05:00",
-  "updatedAtLabel": "Dec 31, 2026 2:01 AM ET",
+  "updated_at_et": "Dec 31, 2026 2:07:31 AM ET",
+  "updated_at_iso": "2026-12-31T02:07:31-05:00",
+  "updated_at_utc": "2026-12-31T07:07:31+00:00",
+  "updatedAt": "2026-12-31T02:07:31-05:00",
+  "updatedAtLabel": "Dec 31, 2026 2:07 AM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 7000.0,
-    "equity": 6550.3,
-    "mtm_pnl": -449.7,
-    "mtm_roi_pct": -6.42,
-    "cash": 6395.98,
-    "open_cost": 975.05,
+    "equity": 6547.68,
+    "mtm_pnl": -452.32,
+    "mtm_roi_pct": -6.46,
+    "cash": 6358.07,
+    "open_cost": 994.15,
     "realized": 42.53,
-    "open_count": 32,
-    "resting_count": 26,
+    "open_count": 36,
+    "resting_count": 23,
     "settled": 57,
     "wins": 35,
     "losses": 22,
@@ -25,11 +25,11 @@
     "bots_running": 7,
     "bots_total": 7,
     "startingCapital": 7000.0,
-    "mtmPnl": -449.7,
-    "mtmRoiPct": -6.42,
-    "openCost": 975.05,
-    "openCount": 32,
-    "pendingCount": 26
+    "mtmPnl": -452.32,
+    "mtmRoiPct": -6.46,
+    "openCost": 994.15,
+    "openCount": 36,
+    "pendingCount": 23
   },
   "accounts": [
     {
@@ -2486,25 +2486,25 @@
       "name": "Computer One — NBA Player Props",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 968.72,
-      "mtm_pnl": -31.28,
-      "mtm_roi_pct": -3.13,
+      "equity": 966.1,
+      "mtm_pnl": -33.9,
+      "mtm_roi_pct": -3.39,
       "peak_equity": 1255.72,
-      "drawdown_pct": 22.86,
-      "cash": 878.75,
-      "open_cost": 290.46,
-      "positions_cost": 92.84,
-      "positions_mark_value": 89.97,
+      "drawdown_pct": 23.06,
+      "cash": 840.84,
+      "open_cost": 289.76,
+      "positions_cost": 130.75,
+      "positions_mark_value": 125.26,
       "realized": -28.41,
       "wins": 18,
       "losses": 14,
       "win_rate_pct": 56.25,
       "settled": 32,
-      "open_count": 10,
-      "resting_count": 21,
-      "last_cycle_et": "Dec 31 02:00:04 AM ET",
-      "cycle_duration_s": 3.19,
-      "run_gap_s": 296.5,
+      "open_count": 14,
+      "resting_count": 17,
+      "last_cycle_et": "Dec 31 02:05:06 AM ET",
+      "cycle_duration_s": 4.64,
+      "run_gap_s": 297.4,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [
@@ -2624,6 +2624,29 @@
           "opened_et": "Dec 31 1:55 AM ET"
         },
         {
+          "trade_id": "C1-0043",
+          "ticker": "KXNBAPTS-26DEC31SASCHA-CHANREID0-15",
+          "title": "Naz Reid: 15+ points",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
+          "side": "YES",
+          "contracts": 14,
+          "entry_price": 0.65,
+          "tier_pct": 0.01,
+          "cost": 9.16,
+          "mark_bid": 0.64,
+          "peak_bid": 0.65,
+          "mark_value": 8.96,
+          "unrealized": -0.2,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.65,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 31 2:05 AM ET"
+        },
+        {
           "trade_id": "C1-0042",
           "ticker": "KXNBAPTS-26DEC31SASCHA-CHANREID0-20",
           "title": "Naz Reid: 20+ points",
@@ -2645,6 +2668,75 @@
           "orig_contracts": null,
           "clv_books_c": null,
           "opened_et": "Dec 31 2:00 AM ET"
+        },
+        {
+          "trade_id": "C1-0045",
+          "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-20",
+          "title": "Dylan Harper: 20+ points",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
+          "side": "YES",
+          "contracts": 21,
+          "entry_price": 0.45,
+          "tier_pct": 0.01,
+          "cost": 9.54,
+          "mark_bid": 0.44,
+          "peak_bid": 0.45,
+          "mark_value": 9.24,
+          "unrealized": -0.3,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.45,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 31 2:05 AM ET"
+        },
+        {
+          "trade_id": "C1-0044",
+          "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-25",
+          "title": "Dylan Harper: 25+ points",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
+          "side": "YES",
+          "contracts": 47,
+          "entry_price": 0.2,
+          "tier_pct": 0.01,
+          "cost": 9.53,
+          "mark_bid": 0.19,
+          "peak_bid": 0.2,
+          "mark_value": 8.93,
+          "unrealized": -0.6,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.2,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 31 2:05 AM ET"
+        },
+        {
+          "trade_id": "C1-0046",
+          "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-30",
+          "title": "Dylan Harper: 30+ points",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
+          "side": "YES",
+          "contracts": 136,
+          "entry_price": 0.07,
+          "tier_pct": 0.01,
+          "cost": 9.68,
+          "mark_bid": 0.06,
+          "peak_bid": 0.07,
+          "mark_value": 8.16,
+          "unrealized": -1.52,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.07,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 31 2:05 AM ET"
         },
         {
           "trade_id": "C1-0037",
@@ -2742,20 +2834,6 @@
       "resting_orders": [
         {
           "kind": "entry",
-          "order_id": "C1O-1798697704085-BANYAMA1-2",
-          "ticker": "KXNBAAST-26DEC31SASCHA-SASVWEMBANYAMA1-2",
-          "title": "Victor Wembanyama: 2+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31sascha",
-          "side": "NO",
-          "contracts": 34,
-          "limit_price": 0.28,
-          "tier_pct": 0.01,
-          "cost_est": 9.64,
-          "queue_ahead": 116.0,
-          "placed_et": "Dec 31 1:15 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798699506113-HANREID0-2",
           "ticker": "KXNBAAST-26DEC31SASCHA-CHANREID0-2",
           "title": "Naz Reid: 2+ assists",
@@ -2812,34 +2890,6 @@
         },
         {
           "kind": "entry",
-          "order_id": "C1O-1798699506349-ANREID0-15",
-          "ticker": "KXNBAPTS-26DEC31SASCHA-CHANREID0-15",
-          "title": "Naz Reid: 15+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
-          "side": "YES",
-          "contracts": 14,
-          "limit_price": 0.65,
-          "tier_pct": 0.01,
-          "cost_est": 9.16,
-          "queue_ahead": 0,
-          "placed_et": "Dec 31 1:45 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798699506368-HARPER2-25",
-          "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-25",
-          "title": "Dylan Harper: 25+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
-          "side": "YES",
-          "contracts": 47,
-          "limit_price": 0.2,
-          "tier_pct": 0.01,
-          "cost_est": 9.53,
-          "queue_ahead": 10.0,
-          "placed_et": "Dec 31 1:45 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798699506494-SCASTLE5-8",
           "ticker": "KXNBAAST-26DEC31SASCHA-SASSCASTLE5-8",
           "title": "Stephon Castle: 8+ assists",
@@ -2854,20 +2904,6 @@
         },
         {
           "kind": "entry",
-          "order_id": "C1O-1798699506531-HARPER2-20",
-          "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-20",
-          "title": "Dylan Harper: 20+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
-          "side": "YES",
-          "contracts": 21,
-          "limit_price": 0.45,
-          "tier_pct": 0.01,
-          "cost_est": 9.54,
-          "queue_ahead": 52.0,
-          "placed_et": "Dec 31 1:45 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798699506568-ABATE14-14",
           "ticker": "KXNBAREB-26DEC31SASCHA-CHAMDIABATE14-14",
           "title": "Moussa Diabaté: 14+ rebounds",
@@ -2878,20 +2914,6 @@
           "tier_pct": 0.01,
           "cost_est": 9.65,
           "queue_ahead": 36.0,
-          "placed_et": "Dec 31 1:45 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798699506587-HARPER2-30",
-          "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-30",
-          "title": "Dylan Harper: 30+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
-          "side": "YES",
-          "contracts": 136,
-          "limit_price": 0.07,
-          "tier_pct": 0.01,
-          "cost_est": 9.68,
-          "queue_ahead": 23.86,
           "placed_et": "Dec 31 1:45 AM ET"
         },
         {
@@ -3003,7 +3025,7 @@
           "limit_price": 0.46,
           "tier_pct": 0.01,
           "cost_est": 9.29,
-          "queue_ahead": 304.0,
+          "queue_ahead": 301.88,
           "placed_et": "Dec 31 1:55 AM ET"
         },
         {
@@ -3033,25 +3055,25 @@
           "cost_est": 8.68,
           "queue_ahead": 0,
           "placed_et": "Dec 31 2:00 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798700706004-MILLER24-2",
+          "ticker": "KXNBAAST-26DEC31SASCHA-CHABMILLER24-2",
+          "title": "Brandon Miller: 2+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31sascha",
+          "side": "YES",
+          "contracts": 11,
+          "limit_price": 0.81,
+          "tier_pct": 0.01,
+          "cost_est": 8.94,
+          "queue_ahead": 24.0,
+          "placed_et": "Dec 31 2:05 AM ET"
         }
       ],
       "pending_orders": [
         {
           "kind": "entry",
-          "order_id": "C1O-1798697704085-BANYAMA1-2",
-          "ticker": "KXNBAAST-26DEC31SASCHA-SASVWEMBANYAMA1-2",
-          "title": "Victor Wembanyama: 2+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31sascha",
-          "side": "NO",
-          "contracts": 34,
-          "limit_price": 0.28,
-          "tier_pct": 0.01,
-          "cost_est": 9.64,
-          "queue_ahead": 116.0,
-          "placed_et": "Dec 31 1:15 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798699506113-HANREID0-2",
           "ticker": "KXNBAAST-26DEC31SASCHA-CHANREID0-2",
           "title": "Naz Reid: 2+ assists",
@@ -3108,34 +3130,6 @@
         },
         {
           "kind": "entry",
-          "order_id": "C1O-1798699506349-ANREID0-15",
-          "ticker": "KXNBAPTS-26DEC31SASCHA-CHANREID0-15",
-          "title": "Naz Reid: 15+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
-          "side": "YES",
-          "contracts": 14,
-          "limit_price": 0.65,
-          "tier_pct": 0.01,
-          "cost_est": 9.16,
-          "queue_ahead": 0,
-          "placed_et": "Dec 31 1:45 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798699506368-HARPER2-25",
-          "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-25",
-          "title": "Dylan Harper: 25+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
-          "side": "YES",
-          "contracts": 47,
-          "limit_price": 0.2,
-          "tier_pct": 0.01,
-          "cost_est": 9.53,
-          "queue_ahead": 10.0,
-          "placed_et": "Dec 31 1:45 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798699506494-SCASTLE5-8",
           "ticker": "KXNBAAST-26DEC31SASCHA-SASSCASTLE5-8",
           "title": "Stephon Castle: 8+ assists",
@@ -3150,20 +3144,6 @@
         },
         {
           "kind": "entry",
-          "order_id": "C1O-1798699506531-HARPER2-20",
-          "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-20",
-          "title": "Dylan Harper: 20+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
-          "side": "YES",
-          "contracts": 21,
-          "limit_price": 0.45,
-          "tier_pct": 0.01,
-          "cost_est": 9.54,
-          "queue_ahead": 52.0,
-          "placed_et": "Dec 31 1:45 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798699506568-ABATE14-14",
           "ticker": "KXNBAREB-26DEC31SASCHA-CHAMDIABATE14-14",
           "title": "Moussa Diabaté: 14+ rebounds",
@@ -3174,20 +3154,6 @@
           "tier_pct": 0.01,
           "cost_est": 9.65,
           "queue_ahead": 36.0,
-          "placed_et": "Dec 31 1:45 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798699506587-HARPER2-30",
-          "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-30",
-          "title": "Dylan Harper: 30+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
-          "side": "YES",
-          "contracts": 136,
-          "limit_price": 0.07,
-          "tier_pct": 0.01,
-          "cost_est": 9.68,
-          "queue_ahead": 23.86,
           "placed_et": "Dec 31 1:45 AM ET"
         },
         {
@@ -3299,7 +3265,7 @@
           "limit_price": 0.46,
           "tier_pct": 0.01,
           "cost_est": 9.29,
-          "queue_ahead": 304.0,
+          "queue_ahead": 301.88,
           "placed_et": "Dec 31 1:55 AM ET"
         },
         {
@@ -3329,6 +3295,20 @@
           "cost_est": 8.68,
           "queue_ahead": 0,
           "placed_et": "Dec 31 2:00 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798700706004-MILLER24-2",
+          "ticker": "KXNBAAST-26DEC31SASCHA-CHABMILLER24-2",
+          "title": "Brandon Miller: 2+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31sascha",
+          "side": "YES",
+          "contracts": 11,
+          "limit_price": 0.81,
+          "tier_pct": 0.01,
+          "cost_est": 8.94,
+          "queue_ahead": 24.0,
+          "placed_et": "Dec 31 2:05 AM ET"
         }
       ],
       "recent_settled": [
@@ -4694,12 +4674,16 @@
         {
           "t": "Dec 31 2:00 AM ET",
           "v": 968.72
+        },
+        {
+          "t": "Dec 31 2:05 AM ET",
+          "v": 966.1
         }
       ],
-      "openCost": 290.46,
-      "openCount": 10,
-      "pendingCount": 21,
-      "lastCycle": "Dec 31 02:00:04 AM ET",
+      "openCost": 289.76,
+      "openCount": 14,
+      "pendingCount": 17,
+      "lastCycle": "Dec 31 02:05:06 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -4724,9 +4708,9 @@
       "settled": 8,
       "open_count": 14,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:00:13 AM ET",
-      "cycle_duration_s": 12.43,
-      "run_gap_s": 283.5,
+      "last_cycle_et": "Dec 31 02:05:15 AM ET",
+      "cycle_duration_s": 14.34,
+      "run_gap_s": 288.4,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -5680,14 +5664,14 @@
           "v": 802.21
         },
         {
-          "t": "Dec 31 2:00 AM ET",
+          "t": "Dec 31 2:05 AM ET",
           "v": 797.26
         }
       ],
       "openCost": 265.95,
       "openCount": 14,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:00:13 AM ET",
+      "lastCycle": "Dec 31 02:05:15 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -5702,7 +5686,7 @@
       "peak_equity": 1051.42,
       "drawdown_pct": 3.16,
       "cash": 1018.22,
-      "open_cost": 130.88,
+      "open_cost": 150.68,
       "positions_cost": 0.0,
       "positions_mark_value": 0.0,
       "realized": 18.22,
@@ -5711,10 +5695,10 @@
       "win_rate_pct": 70.0,
       "settled": 10,
       "open_count": 0,
-      "resting_count": 5,
-      "last_cycle_et": "Dec 31 02:00:18 AM ET",
-      "cycle_duration_s": 4.01,
-      "run_gap_s": 292.0,
+      "resting_count": 6,
+      "last_cycle_et": "Dec 31 02:05:28 AM ET",
+      "cycle_duration_s": 12.44,
+      "run_gap_s": 297.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -5772,7 +5756,7 @@
           "limit_price": 0.77,
           "tier_pct": 0.0293,
           "cost_est": 29.38,
-          "queue_ahead": 509.24,
+          "queue_ahead": 508.61,
           "placed_et": "Dec 31 2:00 AM ET"
         },
         {
@@ -5788,6 +5772,20 @@
           "cost_est": 41.52,
           "queue_ahead": 3482.0,
           "placed_et": "Dec 31 2:00 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FBB-0034",
+          "ticker": "KXNCAAMBGAME-26DEC31USMGAST-GAST",
+          "title": "Georgia St. wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31usmgast",
+          "side": "YES",
+          "contracts": 27,
+          "limit_price": 0.73,
+          "tier_pct": 0.02,
+          "cost_est": 19.8,
+          "queue_ahead": 875.0,
+          "placed_et": "Dec 31 2:05 AM ET"
         }
       ],
       "pending_orders": [
@@ -5844,7 +5842,7 @@
           "limit_price": 0.77,
           "tier_pct": 0.0293,
           "cost_est": 29.38,
-          "queue_ahead": 509.24,
+          "queue_ahead": 508.61,
           "placed_et": "Dec 31 2:00 AM ET"
         },
         {
@@ -5860,6 +5858,20 @@
           "cost_est": 41.52,
           "queue_ahead": 3482.0,
           "placed_et": "Dec 31 2:00 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FBB-0034",
+          "ticker": "KXNCAAMBGAME-26DEC31USMGAST-GAST",
+          "title": "Georgia St. wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31usmgast",
+          "side": "YES",
+          "contracts": 27,
+          "limit_price": 0.73,
+          "tier_pct": 0.02,
+          "cost_est": 19.8,
+          "queue_ahead": 875.0,
+          "placed_et": "Dec 31 2:05 AM ET"
         }
       ],
       "recent_settled": [
@@ -6547,15 +6559,19 @@
         {
           "t": "Dec 31 2:00 AM ET",
           "v": 1018.22
+        },
+        {
+          "t": "Dec 31 2:05 AM ET",
+          "v": 1018.22
         }
       ],
       "clv_n": 10,
       "avg_clv_kalshi_c": -0.7,
       "clv_positive_share": 0.3,
-      "openCost": 130.88,
+      "openCost": 150.68,
       "openCount": 0,
-      "pendingCount": 5,
-      "lastCycle": "Dec 31 02:00:18 AM ET",
+      "pendingCount": 6,
+      "lastCycle": "Dec 31 02:05:28 AM ET",
       "archived": false
     },
     {
@@ -6579,9 +6595,9 @@
       "settled": 0,
       "open_count": 8,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:01:14 AM ET",
-      "cycle_duration_s": 60.01,
-      "run_gap_s": 289.0,
+      "last_cycle_et": "Dec 31 02:07:31 AM ET",
+      "cycle_duration_s": 135.97,
+      "run_gap_s": 241.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -7146,6 +7162,10 @@
         {
           "t": "Dec 31 2:01 AM ET",
           "v": 746.89
+        },
+        {
+          "t": "Dec 31 2:07 AM ET",
+          "v": 746.89
         }
       ],
       "clv_n": 8,
@@ -7154,7 +7174,7 @@
       "openCost": 287.76,
       "openCount": 8,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:01:14 AM ET",
+      "lastCycle": "Dec 31 02:07:31 AM ET",
       "archived": false
     },
     {
@@ -7178,9 +7198,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:01:11 AM ET",
-      "cycle_duration_s": 57.35,
-      "run_gap_s": 180.0,
+      "last_cycle_et": "Dec 31 02:06:38 AM ET",
+      "cycle_duration_s": 82.75,
+      "run_gap_s": 244.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -7560,6 +7580,10 @@
         {
           "t": "Dec 31 2:01 AM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 31 2:06 AM ET",
+          "v": 1000.0
         }
       ],
       "clv_n": 0,
@@ -7568,7 +7592,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:01:11 AM ET",
+      "lastCycle": "Dec 31 02:06:38 AM ET",
       "archived": false
     },
     {
@@ -7592,9 +7616,9 @@
       "settled": 7,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:00:18 AM ET",
-      "cycle_duration_s": 0.18,
-      "run_gap_s": 294.0,
+      "last_cycle_et": "Dec 31 02:05:28 AM ET",
+      "cycle_duration_s": 0.19,
+      "run_gap_s": 310.2,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -8192,6 +8216,10 @@
         {
           "t": "Dec 31 2:00 AM ET",
           "v": 1019.21
+        },
+        {
+          "t": "Dec 31 2:05 AM ET",
+          "v": 1019.21
         }
       ],
       "clv_n": 7,
@@ -8200,7 +8228,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:00:18 AM ET",
+      "lastCycle": "Dec 31 02:05:28 AM ET",
       "archived": false
     },
     {
@@ -8224,9 +8252,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:00:19 AM ET",
-      "cycle_duration_s": 1.54,
-      "run_gap_s": 292.2,
+      "last_cycle_et": "Dec 31 02:05:29 AM ET",
+      "cycle_duration_s": 1.51,
+      "run_gap_s": 309.4,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -8606,6 +8634,10 @@
         {
           "t": "Dec 31 2:00 AM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 31 2:05 AM ET",
+          "v": 1000.0
         }
       ],
       "clv_n": 0,
@@ -8614,7 +8646,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:00:19 AM ET",
+      "lastCycle": "Dec 31 02:05:29 AM ET",
       "archived": false
     }
   ]
