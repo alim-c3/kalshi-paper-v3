@@ -1,6 +1,6 @@
 {
-  "cash": 830.9373,
-  "checksum": "cb3de8de535df751",
+  "cash": 810.9723,
+  "checksum": "b3b6c3c040ace902",
   "closed": [
     {
       "book_count": 6,
@@ -817,15 +817,15 @@
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30hougsw"
     }
   ],
-  "cycle_duration_s": 4.18,
-  "cycles": 416,
+  "cycle_duration_s": 5.46,
+  "cycles": 417,
   "day": "2026-12-31",
   "day_start_equity": 1032.5521,
-  "last_cycle_finished_et": "Dec 31 01:30:31 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T18:30:31+00:00",
-  "last_cycle_started_et": "Dec 31 01:30:27 PM ET",
-  "last_cycle_started_utc": "2026-12-31T18:30:27+00:00",
-  "last_cycle_utc": "2026-12-31T18:30:31+00:00",
+  "last_cycle_finished_et": "Dec 31 01:35:24 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T18:35:24+00:00",
+  "last_cycle_started_et": "Dec 31 01:35:18 PM ET",
+  "last_cycle_started_utc": "2026-12-31T18:35:18+00:00",
+  "last_cycle_utc": "2026-12-31T18:35:24+00:00",
   "open_orders": {
     "ORD-FBB-0035": {
       "book_count": 4,
@@ -944,7 +944,7 @@
       "estimate": 0.8001,
       "game_start_utc": "2026-12-31T20:00:00.000Z",
       "group_key": "26DEC31MILATL",
-      "last_volume": 58869.93,
+      "last_volume": 59093.2,
       "limit_price": 0.79,
       "order_id": "ORD-FBB-0039",
       "placed_utc": "2026-12-31T08:10:13+00:00",
@@ -1033,75 +1033,6 @@
       "tier_pct": 0.0213,
       "title": "Cal State Fullerton wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31ucsdcsf"
-    },
-    "ORD-FBB-0043": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.73,
-        "limit_c": 64.0,
-        "limit_queue_qty": 5425.0,
-        "opp_top3_qty": 124993.04,
-        "opp_top_levels": [
-          [
-            35.0,
-            31167.5
-          ],
-          [
-            34.0,
-            63593.12
-          ],
-          [
-            33.0,
-            30232.42
-          ]
-        ],
-        "opp_within2c_qty": 124993.04,
-        "side": "yes",
-        "side_top3_qty": 19515.37,
-        "side_top_levels": [
-          [
-            64.0,
-            5425.0
-          ],
-          [
-            63.0,
-            6067.24
-          ],
-          [
-            62.0,
-            8023.13
-          ]
-        ],
-        "side_within2c_qty": 19515.37
-      },
-      "book_disagreement": 0.0194,
-      "contracts": 31,
-      "cost_est": 19.9652,
-      "entry_edge": 0.0102,
-      "estimate": 0.6542,
-      "game_start_utc": "2026-12-31T23:00:00.000Z",
-      "group_key": "26DEC31BKNSAC",
-      "last_volume": 22283.48,
-      "limit_price": 0.64,
-      "order_id": "ORD-FBB-0043",
-      "placed_utc": "2026-12-31T11:20:19+00:00",
-      "queue_ahead": 140.66,
-      "side": "yes",
-      "sizing": {
-        "drawdown_pct": 3.13,
-        "kelly_full": 0.0285,
-        "kelly_raw_frac": 0.0142,
-        "q_agree": 0.677,
-        "q_books": 1.05,
-        "q_fav": 0.936,
-        "rem_game_cap": 100.0,
-        "rem_open": 101.01
-      },
-      "ticker": "KXNBAGAME-26DEC31BKNSAC-BKN",
-      "tier_pct": 0.02,
-      "title": "Brooklyn wins",
-      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec31bknsac"
     },
     "ORD-FBB-0046": {
       "book_count": 6,
@@ -1382,6 +1313,73 @@
   },
   "peak_equity": 1051.4221,
   "positions": {
+    "KXNBAGAME-26DEC31BKNSAC-BKN": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.73,
+        "limit_c": 64.0,
+        "limit_queue_qty": 5425.0,
+        "opp_top3_qty": 124993.04,
+        "opp_top_levels": [
+          [
+            35.0,
+            31167.5
+          ],
+          [
+            34.0,
+            63593.12
+          ],
+          [
+            33.0,
+            30232.42
+          ]
+        ],
+        "opp_within2c_qty": 124993.04,
+        "side": "yes",
+        "side_top3_qty": 19515.37,
+        "side_top_levels": [
+          [
+            64.0,
+            5425.0
+          ],
+          [
+            63.0,
+            6067.24
+          ],
+          [
+            62.0,
+            8023.13
+          ]
+        ],
+        "side_within2c_qty": 19515.37
+      },
+      "book_disagreement": 0.0194,
+      "contracts": 31,
+      "cost": 19.965,
+      "entry_edge": 0.0102,
+      "estimate": 0.6542,
+      "event_ticker": "KXNBAGAME-26DEC31BKNSAC",
+      "fee": 0.125,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-31T23:00:00.000Z",
+      "group_key": "26DEC31BKNSAC",
+      "mark_ask": 0.65,
+      "mark_bid": 0.64,
+      "mark_value": 19.84,
+      "min_bid": 0.64,
+      "opened_utc": "2026-12-31T18:35:23+00:00",
+      "peak_bid": 0.64,
+      "price": 0.64,
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261231T183523Z_FBB-0056_KXNBAGAME-26DEC31BKNSAC-BKN.json",
+      "snapshot_sha256": "cf14216f61631ace7fca5bdb81575451e58df9bc8bf5dc6ae4d95794043cbad0",
+      "ticker": "KXNBAGAME-26DEC31BKNSAC-BKN",
+      "tier_pct": 0.02,
+      "title": "Brooklyn wins",
+      "trade_id": "FBB-0056",
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec31bknsac"
+    },
     "KXNBAGAME-26DEC31SASCHA-SAS": {
       "book_count": 5,
       "book_depth": {
@@ -1440,10 +1438,10 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-31T18:00:00.000Z",
       "group_key": "26DEC31SASCHA",
-      "mark_ask": 0.77,
-      "mark_bid": 0.76,
-      "mark_value": 19.76,
-      "min_bid": 0.73,
+      "mark_ask": 0.69,
+      "mark_bid": 0.68,
+      "mark_value": 17.68,
+      "min_bid": 0.68,
       "opened_utc": "2026-12-31T17:20:24+00:00",
       "peak_bid": 0.8,
       "price": 0.76,
@@ -1454,7 +1452,7 @@
       "tier_pct": 0.02,
       "title": "San Antonio wins",
       "trade_id": "FBB-0055",
-      "unrealized_pnl": -0.083,
+      "unrealized_pnl": -2.163,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec31sascha"
     },
     "KXNCAAMBGAME-26DEC31CAMPUNCW-UNCW": {
@@ -1787,10 +1785,10 @@
       "fill_trigger": "ask_crossed",
       "game_start_utc": "2026-12-31T18:00:00.000Z",
       "group_key": "26DEC31TROYAPP",
-      "mark_ask": 0.61,
-      "mark_bid": 0.6,
-      "mark_value": 15.0,
-      "min_bid": 0.6,
+      "mark_ask": 0.6,
+      "mark_bid": 0.59,
+      "mark_value": 14.75,
+      "min_bid": 0.59,
       "opened_utc": "2026-12-31T12:40:22+00:00",
       "peak_bid": 0.8,
       "price": 0.8,
@@ -1801,7 +1799,7 @@
       "tier_pct": 0.0205,
       "title": "Appalachian St. wins",
       "trade_id": "FBB-0044",
-      "unrealized_pnl": -5.07,
+      "unrealized_pnl": -5.32,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31troyapp"
     },
     "KXNCAAMBGAME-26DEC31UTUIDHO-IDHO": {
@@ -1941,12 +1939,12 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31uwgalip"
     }
   },
-  "run_gap_s": 302.7,
+  "run_gap_s": 288.0,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 55,
+  "trade_seq": 56,
   "traded_games": [
     "26DEC30NOPDET",
     "26DEC30RICHGMU",
@@ -1965,7 +1963,8 @@
     "26DEC31SUUEWU",
     "26DEC31FGCUCARK",
     "26DEC31UTUIDHO",
-    "26DEC31SASCHA"
+    "26DEC31SASCHA",
+    "26DEC31BKNSAC"
   ],
-  "trades_today": 8
+  "trades_today": 9
 }
