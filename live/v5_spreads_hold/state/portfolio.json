@@ -1,6 +1,6 @@
 {
   "cash": 932.2923,
-  "checksum": "2d76395ea4ec3247",
+  "checksum": "9f610b3deea07bc3",
   "closed": [
     {
       "book_count": 6,
@@ -600,17 +600,102 @@
       "trade_id": "V5SH-0056",
       "unrealized_pnl": 9.1469,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec30phiphx"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.002,
+        "limit_c": 59.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 35984.5,
+        "opp_top_levels": [
+          [
+            40.0,
+            2199.77
+          ],
+          [
+            39.0,
+            23093.57
+          ],
+          [
+            38.0,
+            10691.16
+          ]
+        ],
+        "opp_within2c_qty": 35984.5,
+        "side": "no",
+        "side_top3_qty": 36119.17,
+        "side_top_levels": [
+          [
+            58.0,
+            15619.86
+          ],
+          [
+            57.0,
+            6260.31
+          ],
+          [
+            56.0,
+            14239.0
+          ]
+        ],
+        "side_within2c_qty": 36119.17
+      },
+      "book_disagreement": 0.0154,
+      "bucket": "college",
+      "clv_books_c": 2.09,
+      "clv_books_fair": 0.6109,
+      "clv_kalshi_c": -1.5,
+      "clv_kalshi_mid": 0.575,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.8,
+      "clv_ts_utc": "2026-12-31T16:45:13+00:00",
+      "contracts": 22,
+      "cost": 13.0732,
+      "early_exit": false,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0418,
+      "estimate": 0.636,
+      "event_ticker": "KXNCAAFSPREAD-26DEC31FLANEB",
+      "exit_reason": "settlement",
+      "fee": 0.0932,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-31T17:00:00+00:00",
+      "group_key": "26DEC31FLANEB",
+      "hrs_to_end": 5.99,
+      "maker": true,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.28,
+      "opened_utc": "2026-12-31T14:05:15+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.97,
+      "pnl": -13.0732,
+      "price": 0.59,
+      "result": "yes",
+      "settled_utc": "2026-12-31T20:40:23+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261231T140515Z_V5SH-0061_KXNCAAFSPREAD-26DEC31FLANEB-NEB3.json",
+      "snapshot_sha256": "cfc4e489f83f6b832ba9f25b1e19b9836356d1301db1f520ea025d55d25fa137",
+      "ticker": "KXNCAAFSPREAD-26DEC31FLANEB-NEB3",
+      "tier_pct": 0.01286,
+      "title": "Nebraska wins by over 2.5 points",
+      "trade_id": "V5SH-0061",
+      "unrealized_pnl": -13.0732,
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec31flaneb"
     }
   ],
-  "cycle_duration_s": 11.43,
-  "cycles": 441,
+  "cycle_duration_s": 9.9,
+  "cycles": 442,
   "day": "2026-12-31",
   "day_start_equity": 1019.2099,
-  "last_cycle_finished_et": "Dec 31 03:35:24 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T20:35:24+00:00",
-  "last_cycle_started_et": "Dec 31 03:35:13 PM ET",
-  "last_cycle_started_utc": "2026-12-31T20:35:13+00:00",
-  "last_cycle_utc": "2026-12-31T20:35:24+00:00",
+  "last_cycle_finished_et": "Dec 31 03:40:33 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T20:40:33+00:00",
+  "last_cycle_started_et": "Dec 31 03:40:23 PM ET",
+  "last_cycle_started_utc": "2026-12-31T20:40:23+00:00",
+  "last_cycle_utc": "2026-12-31T20:40:33+00:00",
   "open_orders": {
     "ORD-V5SH-0071": {
       "book_count": 5,
@@ -657,14 +742,14 @@
       "bucket": "us_pro",
       "contracts": 23,
       "cost_est": 12.9792,
-      "current_edge": 0.05,
+      "current_edge": 0.0456,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0456,
       "estimate": 0.6099,
       "game_start_utc": "2026-12-31T21:00:00+00:00",
       "group_key": "26DEC31DENMIN",
       "hrs_to_end": 5.99,
-      "last_volume": 2709.91,
+      "last_volume": 2999.49,
       "limit_price": 0.56,
       "order_id": "ORD-V5SH-0071",
       "placed_utc": "2026-12-31T18:00:23+00:00",
@@ -742,11 +827,11 @@
       "game_start_utc": "2026-12-31T23:00:00+00:00",
       "group_key": "26DEC31WKUKENN",
       "hrs_to_end": 5.99,
-      "last_volume": 3898.17,
+      "last_volume": 3898.88,
       "limit_price": 0.58,
       "order_id": "ORD-V5SH-0085",
       "placed_utc": "2026-12-31T20:00:37+00:00",
-      "queue_ahead": 201.0,
+      "queue_ahead": 200.64,
       "side": "no",
       "sizing": {
         "avg_clv_c": 0.0,
@@ -833,10 +918,10 @@
       "group_key": "26DEC31ORLIND",
       "hrs_to_end": 5.98,
       "maker": true,
-      "mark_ask": 0.31,
-      "mark_bid": 0.3,
-      "mark_value": 6.3,
-      "min_bid": 0.3,
+      "mark_ask": 0.3,
+      "mark_bid": 0.29,
+      "mark_value": 6.09,
+      "min_bid": 0.29,
       "opened_utc": "2026-12-31T19:00:21+00:00",
       "peak_bid": 0.57,
       "price": 0.57,
@@ -847,87 +932,8 @@
       "tier_pct": 0.01198,
       "title": "Orlando wins by over 1.5 points",
       "trade_id": "V5SH-0074",
-      "unrealized_pnl": -5.7601,
+      "unrealized_pnl": -5.9701,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec31orlind"
-    },
-    "KXNCAAFSPREAD-26DEC31FLANEB-NEB3": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.002,
-        "limit_c": 59.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 35984.5,
-        "opp_top_levels": [
-          [
-            40.0,
-            2199.77
-          ],
-          [
-            39.0,
-            23093.57
-          ],
-          [
-            38.0,
-            10691.16
-          ]
-        ],
-        "opp_within2c_qty": 35984.5,
-        "side": "no",
-        "side_top3_qty": 36119.17,
-        "side_top_levels": [
-          [
-            58.0,
-            15619.86
-          ],
-          [
-            57.0,
-            6260.31
-          ],
-          [
-            56.0,
-            14239.0
-          ]
-        ],
-        "side_within2c_qty": 36119.17
-      },
-      "book_disagreement": 0.0154,
-      "bucket": "college",
-      "clv_books_c": 2.09,
-      "clv_books_fair": 0.6109,
-      "clv_kalshi_c": -1.5,
-      "clv_kalshi_mid": 0.575,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.8,
-      "clv_ts_utc": "2026-12-31T16:45:13+00:00",
-      "contracts": 22,
-      "cost": 13.0732,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0418,
-      "estimate": 0.636,
-      "event_ticker": "KXNCAAFSPREAD-26DEC31FLANEB",
-      "fee": 0.0932,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2026-12-31T17:00:00+00:00",
-      "group_key": "26DEC31FLANEB",
-      "hrs_to_end": 5.99,
-      "maker": true,
-      "mark_ask": 0.01,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.28,
-      "opened_utc": "2026-12-31T14:05:15+00:00",
-      "peak_bid": 0.97,
-      "price": 0.59,
-      "side": "no",
-      "snapshot_file": "proof/trades/20261231T140515Z_V5SH-0061_KXNCAAFSPREAD-26DEC31FLANEB-NEB3.json",
-      "snapshot_sha256": "cfc4e489f83f6b832ba9f25b1e19b9836356d1301db1f520ea025d55d25fa137",
-      "ticker": "KXNCAAFSPREAD-26DEC31FLANEB-NEB3",
-      "tier_pct": 0.01286,
-      "title": "Nebraska wins by over 2.5 points",
-      "trade_id": "V5SH-0061",
-      "unrealized_pnl": -13.0732,
-      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec31flaneb"
     },
     "KXNCAAFSPREAD-26DEC31USCMISS-MISS10": {
       "book_count": 6,
@@ -1123,6 +1129,12 @@
       },
       "book_disagreement": 0.0081,
       "bucket": "college",
+      "clv_books_c": 6.43,
+      "clv_books_fair": 0.6743,
+      "clv_kalshi_c": 0.0,
+      "clv_kalshi_mid": 0.61,
+      "clv_mins_to_start": 19.6,
+      "clv_ts_utc": "2026-12-31T20:40:23+00:00",
       "contracts": 26,
       "cost": 15.9683,
       "edge_source": "sportsbook_alt",
@@ -1214,9 +1226,9 @@
       "group_key": "26DEC31LTCCAR",
       "hrs_to_end": 5.98,
       "maker": true,
-      "mark_ask": 0.83,
-      "mark_bid": 0.81,
-      "mark_value": 17.01,
+      "mark_ask": 0.81,
+      "mark_bid": 0.78,
+      "mark_value": 16.38,
       "min_bid": 0.57,
       "opened_utc": "2026-12-31T17:05:25+00:00",
       "peak_bid": 0.81,
@@ -1228,7 +1240,7 @@
       "tier_pct": 0.01249,
       "title": "Coastal Carolina wins by over 2.5 points",
       "trade_id": "V5SH-0066",
-      "unrealized_pnl": 4.7404,
+      "unrealized_pnl": 4.1104,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31ltccar"
     },
     "KXNCAAMBSPREAD-26DEC31MARQCREI-MARQ3": {
@@ -1304,7 +1316,7 @@
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31marqcrei"
     }
   },
-  "run_gap_s": 272.1,
+  "run_gap_s": 299.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
