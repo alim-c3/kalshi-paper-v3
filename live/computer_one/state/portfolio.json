@@ -1,6 +1,6 @@
 {
   "cash": 915.1357,
-  "checksum": "fcb404486fa5df20",
+  "checksum": "659f1fee3a7bf10a",
   "closed": [
     {
       "book_depth": {
@@ -3267,15 +3267,15 @@
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec30hougsw"
     }
   ],
-  "cycle_duration_s": 4.5,
-  "cycles": 355,
+  "cycle_duration_s": 2.6,
+  "cycles": 356,
   "day": "2026-12-31",
   "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 01:10:06 AM ET",
-  "last_cycle_finished_utc": "2026-12-31T06:10:06+00:00",
-  "last_cycle_started_et": "Dec 31 01:10:01 AM ET",
-  "last_cycle_started_utc": "2026-12-31T06:10:01+00:00",
-  "last_cycle_utc": "2026-12-31T06:10:06+00:00",
+  "last_cycle_finished_et": "Dec 31 01:15:04 AM ET",
+  "last_cycle_finished_utc": "2026-12-31T06:15:04+00:00",
+  "last_cycle_started_et": "Dec 31 01:15:01 AM ET",
+  "last_cycle_started_utc": "2026-12-31T06:15:01+00:00",
+  "last_cycle_utc": "2026-12-31T06:15:04+00:00",
   "open_orders": {
     "C1O-1798696802501-IABATE14-8": {
       "book_depth": {
@@ -3667,7 +3667,7 @@
       "group_key": "26DEC31SASCHA|SASTHARRIS23",
       "kelly_mult": 0.323,
       "last_bid": 0.84,
-      "last_volume": 0.0,
+      "last_volume": 6.0,
       "limit_price": 0.84,
       "order_id": "C1O-1798696802742-HARRIS23-5",
       "placed_utc": "2026-12-31T06:00:02+00:00",
@@ -3690,7 +3690,7 @@
         "usage_factor": 1.0355,
         "var": 17.835
       },
-      "queue_ahead": 6.0,
+      "queue_ahead": 0.0,
       "queue_init": 6.0,
       "side": "yes",
       "sleeve": "nba_props",
@@ -3836,7 +3836,7 @@
       "full_kelly": 0.164158,
       "group_key": "26DEC31SASCHA|CHANREID0",
       "kelly_mult": 0.45,
-      "last_bid": 0.37,
+      "last_bid": 0.38,
       "last_volume": 395.45,
       "limit_price": 0.38,
       "order_id": "C1O-1798696802837-ANREID0-20",
@@ -5111,7 +5111,7 @@
       "full_kelly": 0.081113,
       "group_key": "26DEC31SASCHA|CHAGALLEN8",
       "kelly_mult": 0.45,
-      "last_bid": 0.25,
+      "last_bid": 0.26,
       "last_volume": 7.0,
       "limit_price": 0.26,
       "order_id": "C1O-1798697105468-GALLEN8-10",
@@ -5145,6 +5145,261 @@
       "tier_pct": 0.01,
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Grayson Allen: 10+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
+    },
+    "C1O-1798697703984-MILLER24-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.099,
+        "limit_c": 81.0,
+        "limit_queue_qty": 24.0,
+        "opp_top3_qty": 1507.0,
+        "opp_top_levels": [
+          [
+            18.0,
+            25.0
+          ],
+          [
+            17.0,
+            461.0
+          ],
+          [
+            16.0,
+            1021.0
+          ]
+        ],
+        "opp_within2c_qty": 1507.0,
+        "side": "yes",
+        "side_top3_qty": 1236.0,
+        "side_top_levels": [
+          [
+            81.0,
+            24.0
+          ],
+          [
+            80.0,
+            12.0
+          ],
+          [
+            76.0,
+            1200.0
+          ]
+        ],
+        "side_within2c_qty": 36.0
+      },
+      "contracts": 11,
+      "cost_est": 8.9397,
+      "entry_edge": 0.1079,
+      "estimate": 0.9206,
+      "event_ticker": "KXNBAAST-26DEC31SASCHA",
+      "fee_est": 0.0297,
+      "full_kelly": 0.57602,
+      "group_key": "26DEC31SASCHA|CHABMILLER24",
+      "kelly_mult": 0.45,
+      "last_bid": 0.81,
+      "last_volume": 0.0,
+      "limit_price": 0.81,
+      "order_id": "C1O-1798697703984-MILLER24-2",
+      "placed_utc": "2026-12-31T06:15:03+00:00",
+      "player_name": "Brandon Miller",
+      "projection": {
+        "base_rate_pm": 0.1261,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9598,
+        "mu": 4.3643,
+        "n_games": 15,
+        "pace_factor": 0.9998,
+        "playable": true,
+        "position": "F",
+        "proj_min": 34.31,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.2109,
+        "stat": "ast",
+        "usage_factor": 1.0514,
+        "var": 4.888
+      },
+      "queue_ahead": 24.0,
+      "queue_init": 24.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 2,
+      "ticker": "KXNBAAST-26DEC31SASCHA-CHABMILLER24-2",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T18:00:00+00:00",
+      "title": "Brandon Miller: 2+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31sascha"
+    },
+    "C1O-1798697704085-BANYAMA1-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.716,
+        "limit_c": 28.0,
+        "limit_queue_qty": 116.0,
+        "opp_top3_qty": 98.0,
+        "opp_top_levels": [
+          [
+            71.0,
+            10.0
+          ],
+          [
+            70.0,
+            23.0
+          ],
+          [
+            69.0,
+            65.0
+          ]
+        ],
+        "opp_within2c_qty": 98.0,
+        "side": "no",
+        "side_top3_qty": 593.0,
+        "side_top_levels": [
+          [
+            28.0,
+            116.0
+          ],
+          [
+            27.0,
+            158.0
+          ],
+          [
+            26.0,
+            319.0
+          ]
+        ],
+        "side_within2c_qty": 593.0
+      },
+      "contracts": 34,
+      "cost_est": 9.64,
+      "entry_edge": 0.0775,
+      "estimate": 0.3611,
+      "event_ticker": "KXNBAAST-26DEC31SASCHA",
+      "fee_est": 0.12,
+      "full_kelly": 0.10824,
+      "group_key": "26DEC31SASCHA|SASVWEMBANYAMA1",
+      "kelly_mult": 0.45,
+      "last_bid": 0.28,
+      "last_volume": 5.0,
+      "limit_price": 0.28,
+      "order_id": "C1O-1798697704085-BANYAMA1-2",
+      "placed_utc": "2026-12-31T06:15:04+00:00",
+      "player_name": "Victor Wembanyama",
+      "projection": {
+        "base_rate_pm": 0.0696,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.977,
+        "mu": 2.5272,
+        "n_games": 15,
+        "pace_factor": 0.9998,
+        "playable": true,
+        "position": "F",
+        "proj_min": 35.47,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.0413,
+        "stat": "ast",
+        "usage_factor": 1.0481,
+        "var": 4.1668
+      },
+      "queue_ahead": 116.0,
+      "queue_init": 116.0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 2,
+      "ticker": "KXNBAAST-26DEC31SASCHA-SASVWEMBANYAMA1-2",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T18:00:00+00:00",
+      "title": "Victor Wembanyama: 2+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31sascha"
+    },
+    "C1O-1798697704246-GALLEN8-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.111,
+        "limit_c": 56.0,
+        "limit_queue_qty": 16.0,
+        "opp_top3_qty": 413.0,
+        "opp_top_levels": [
+          [
+            42.0,
+            53.0
+          ],
+          [
+            41.0,
+            162.0
+          ],
+          [
+            40.0,
+            198.0
+          ]
+        ],
+        "opp_within2c_qty": 413.0,
+        "side": "no",
+        "side_top3_qty": 330.55,
+        "side_top_levels": [
+          [
+            56.0,
+            16.0
+          ],
+          [
+            55.0,
+            50.0
+          ],
+          [
+            54.0,
+            264.55
+          ]
+        ],
+        "side_within2c_qty": 330.55
+      },
+      "contracts": 14,
+      "cost_est": 7.9004,
+      "entry_edge": 0.0473,
+      "estimate": 0.6117,
+      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
+      "fee_est": 0.0604,
+      "full_kelly": 0.108665,
+      "group_key": "26DEC31SASCHA|CHAGALLEN8",
+      "kelly_mult": 0.45,
+      "last_bid": 0.56,
+      "last_volume": 31.33,
+      "limit_price": 0.56,
+      "order_id": "C1O-1798697704246-GALLEN8-15",
+      "placed_utc": "2026-12-31T06:15:04+00:00",
+      "player_name": "Grayson Allen",
+      "projection": {
+        "base_rate_pm": 0.444,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9431,
+        "mu": 13.5493,
+        "n_games": 15,
+        "pace_factor": 0.9998,
+        "playable": true,
+        "position": "G",
+        "proj_min": 30.66,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.2202,
+        "stat": "pts",
+        "usage_factor": 1.0557,
+        "var": 52.1306
+      },
+      "queue_ahead": 16.0,
+      "queue_init": 16.0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-26DEC31SASCHA-CHAGALLEN8-15",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T18:00:00+00:00",
+      "title": "Grayson Allen: 15+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
     }
   },
@@ -5382,7 +5637,7 @@
       "full_kelly": 0.327668,
       "group_key": "26DEC31SASCHA|CHADSCHRODERPG",
       "kelly_mult": 0.45,
-      "mark_ask": 0.7,
+      "mark_ask": 0.71,
       "mark_bid": 0.68,
       "mark_value": 8.84,
       "min_bid": 0.68,
@@ -5655,7 +5910,7 @@
       "full_kelly": 0.12406,
       "group_key": "26DEC31SASCHA|SASSCASTLE5",
       "kelly_mult": 0.45,
-      "mark_ask": 0.65,
+      "mark_ask": 0.66,
       "mark_bid": 0.64,
       "mark_value": 8.96,
       "min_bid": 0.64,
@@ -5693,10 +5948,11 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Stephon Castle: 4+ rebounds",
       "trade_id": "C1-0038",
+      "unrealized_pnl": -0.1958,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31sascha"
     }
   },
-  "run_gap_s": 296.6,
+  "run_gap_s": 295.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
