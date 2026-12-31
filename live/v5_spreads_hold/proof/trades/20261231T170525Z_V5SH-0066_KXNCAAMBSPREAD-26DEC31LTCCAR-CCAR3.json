@@ -1,0 +1,193 @@
+{
+  "contracts": 21,
+  "cost": 12.2696,
+  "extra": {
+    "order": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.219,
+        "limit_c": 58.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 16487.03,
+        "opp_top_levels": [
+          [
+            41.0,
+            1713.0
+          ],
+          [
+            40.0,
+            10451.01
+          ],
+          [
+            39.0,
+            4323.02
+          ]
+        ],
+        "opp_within2c_qty": 16487.03,
+        "side": "no",
+        "side_top3_qty": 25708.01,
+        "side_top_levels": [
+          [
+            57.0,
+            11964.0
+          ],
+          [
+            56.0,
+            4870.01
+          ],
+          [
+            55.0,
+            8874.0
+          ]
+        ],
+        "side_within2c_qty": 25708.01
+      },
+      "book_disagreement": 0.0074,
+      "bucket": "college",
+      "contracts": 21,
+      "cost_est": 12.2696,
+      "current_edge": 0.0415,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0415,
+      "estimate": 0.6258,
+      "game_start_utc": "2026-12-31T20:00:00+00:00",
+      "group_key": "26DEC31LTCCAR",
+      "hrs_to_end": 5.98,
+      "last_volume": 254.0,
+      "limit_price": 0.58,
+      "order_id": "ORD-V5SH-0064",
+      "placed_utc": "2026-12-31T17:01:05+00:00",
+      "queue_ahead": 0,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": 0.0,
+        "clv_n_settled": 7,
+        "dd_halved": false,
+        "edge": 0.0415,
+        "fair_shrunk": 0.605,
+        "frac": 0.01249,
+        "kelly_full_shrunk": 0.0499,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.01249,
+        "rem_game_cap": 100.0,
+        "rem_open": 265.59,
+        "stake": 12.7093
+      },
+      "ticker": "KXNCAAMBSPREAD-26DEC31LTCCAR-CCAR3",
+      "tier_pct": 0.01249,
+      "title": "Coastal Carolina wins by over 2.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31ltccar"
+    }
+  },
+  "fee": 0.0896,
+  "fetched_utc": "2026-12-31T17:05:25+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-02T20:00:00Z",
+    "created_time": "2026-12-30T20:06:06.490198Z",
+    "custom_strike": {
+      "basketball_team": "8786642e-49fc-4038-a268-850158616673"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNCAAMBSPREAD-26DEC31LTCCAR",
+    "exchange_index": 3,
+    "expected_expiration_time": "2026-12-31T23:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 2.5,
+    "last_price_dollars": "0.4100",
+    "latest_expiration_time": "2027-01-02T20:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5900",
+    "no_bid_dollars": "0.5700",
+    "no_sub_title": "Coastal Carolina wins by over 2.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-31T23:00:00Z",
+    "open_interest_fp": "254.00",
+    "open_time": "2026-12-30T20:07:00Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Coastal Carolina wins by more than 2.5 points in the Louisiana Tech vs Coastal Carolina men's college basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNCAAMBSPREAD-26DEC31LTCCAR-CCAR3",
+    "title": "Coastal Carolina wins by over 2.5 points",
+    "updated_time": "2026-12-30T21:12:25.156013Z",
+    "volume_24h_fp": "254.00",
+    "volume_fp": "254.00",
+    "yes_ask_dollars": "0.4300",
+    "yes_ask_size_fp": "11964.00",
+    "yes_bid_dollars": "0.4100",
+    "yes_bid_size_fp": "1713.00",
+    "yes_sub_title": "Coastal Carolina wins by over 2.5 points"
+  },
+  "meta": {
+    "book_count": 6,
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.219,
+      "limit_c": 58.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 16487.03,
+      "opp_top_levels": [
+        [
+          41.0,
+          1713.0
+        ],
+        [
+          40.0,
+          10451.01
+        ],
+        [
+          39.0,
+          4323.02
+        ]
+      ],
+      "opp_within2c_qty": 16487.03,
+      "side": "no",
+      "side_top3_qty": 25708.01,
+      "side_top_levels": [
+        [
+          57.0,
+          11964.0
+        ],
+        [
+          56.0,
+          4870.01
+        ],
+        [
+          55.0,
+          8874.0
+        ]
+      ],
+      "side_within2c_qty": 25708.01
+    },
+    "book_disagreement": 0.0074,
+    "bucket": "college",
+    "edge_source": "sportsbook_alt",
+    "entry_edge": 0.0415,
+    "estimate": 0.6258,
+    "fill_trigger": "queue_cleared",
+    "game_start_utc": "2026-12-31T20:00:00+00:00",
+    "group_key": "26DEC31LTCCAR",
+    "hrs_to_end": 5.98,
+    "maker": true,
+    "tier_pct": 0.01249
+  },
+  "price": 0.58,
+  "side": "no"
+}
