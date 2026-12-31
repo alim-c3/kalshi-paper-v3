@@ -1,0 +1,139 @@
+{
+  "contracts": 36,
+  "cost": 9.1182,
+  "extra": {
+    "fill_reason": "ask_crossed_limit",
+    "order_id": "C1O-1798721406283-DANIELS3-8",
+    "queue_init": 0
+  },
+  "fee": 0.1182,
+  "fetched_utc": "2026-12-31T13:05:03+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-02T21:00:00Z",
+    "created_time": "2026-12-31T10:02:15.229159Z",
+    "custom_strike": {
+      "basketball_player": "4432f713-dfc6-47db-881d-bace88c4d9c1",
+      "basketball_team": "29e3c04e-fadb-4006-be20-cbb8c159ce0e"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAREB-26DEC31DENMIN",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T00:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 7.5,
+    "last_price_dollars": "0.0000",
+    "latest_expiration_time": "2027-01-02T21:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.7600",
+    "no_bid_dollars": "0.7500",
+    "no_sub_title": "Jaden McDaniels: 8+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T00:00:00Z",
+    "open_interest_fp": "0.00",
+    "open_time": "2026-12-31T10:06:44.659703Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "",
+    "rules_primary": "If Jaden McDaniels records 8+ rebounds in the Denver vs Minnesota Pro Basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's rebounds recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBAREB-26DEC31DENMIN-MINJMCDANIELS3-8",
+    "title": "Jaden McDaniels: 8+ rebounds",
+    "updated_time": "2026-12-31T10:14:17.742127Z",
+    "volume_24h_fp": "0.00",
+    "volume_fp": "0.00",
+    "yes_ask_dollars": "0.2500",
+    "yes_ask_size_fp": "13.00",
+    "yes_bid_dollars": "0.2400",
+    "yes_bid_size_fp": "47.00",
+    "yes_sub_title": "Jaden McDaniels: 8+"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.306,
+      "limit_c": 25.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 239.0,
+      "opp_top_levels": [
+        [
+          74.0,
+          51.0
+        ],
+        [
+          73.0,
+          130.0
+        ],
+        [
+          72.0,
+          58.0
+        ]
+      ],
+      "opp_within2c_qty": 239.0,
+      "side": "yes",
+      "side_top3_qty": 127.0,
+      "side_top_levels": [
+        [
+          24.0,
+          27.0
+        ],
+        [
+          23.0,
+          31.0
+        ],
+        [
+          22.0,
+          69.0
+        ]
+      ],
+      "side_within2c_qty": 127.0
+    },
+    "entry_edge": 0.1672,
+    "estimate": 0.4205,
+    "fill_reason": "ask_crossed_limit",
+    "full_kelly": 0.223962,
+    "group_key": "26DEC31DENMIN|MINJMCDANIELS3",
+    "kelly_mult": 0.45,
+    "player_name": "Jaden McDaniels",
+    "projection": {
+      "base_rate_pm": 0.1751,
+      "injury_status": "active",
+      "key_teammates_out": 2,
+      "matchup_factor": 1.0214,
+      "mu": 7.1456,
+      "n_games": 15,
+      "pace_factor": 1.0093,
+      "playable": true,
+      "position": "F",
+      "proj_min": 37.26,
+      "rest_days": 2,
+      "rest_factor": 1.012,
+      "sigma": 2.943,
+      "stat": "reb",
+      "usage_factor": 1.05,
+      "var": 8.6612
+    },
+    "queue_init": 0,
+    "sleeve": "nba_props",
+    "stat": "reb",
+    "threshold": 8,
+    "tier_pct": 0.01,
+    "tipoff_utc": "2026-12-31T21:00:00+00:00"
+  },
+  "price": 0.25,
+  "side": "yes"
+}
