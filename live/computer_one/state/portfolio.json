@@ -1,6 +1,6 @@
 {
   "cash": 716.1113,
-  "checksum": "26576f198dccfb35",
+  "checksum": "a7973f363de97b12",
   "closed": [
     {
       "book_depth": {
@@ -3369,101 +3369,16 @@
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
     }
   ],
-  "cycle_duration_s": 9.65,
-  "cycles": 520,
+  "cycle_duration_s": 6.3,
+  "cycles": 521,
   "day": "2026-12-31",
   "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 02:50:11 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T19:50:11+00:00",
-  "last_cycle_started_et": "Dec 31 02:50:01 PM ET",
-  "last_cycle_started_utc": "2026-12-31T19:50:01+00:00",
-  "last_cycle_utc": "2026-12-31T19:50:11+00:00",
+  "last_cycle_finished_et": "Dec 31 02:55:07 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T19:55:07+00:00",
+  "last_cycle_started_et": "Dec 31 02:55:01 PM ET",
+  "last_cycle_started_utc": "2026-12-31T19:55:01+00:00",
+  "last_cycle_utc": "2026-12-31T19:55:07+00:00",
   "open_orders": {
-    "C1O-1798743907781-TCHELL2-15": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.628,
-        "limit_c": 64.0,
-        "limit_queue_qty": 707.0,
-        "opp_top3_qty": 501.0,
-        "opp_top_levels": [
-          [
-            35.0,
-            8.0
-          ],
-          [
-            33.0,
-            100.0
-          ],
-          [
-            32.0,
-            393.0
-          ]
-        ],
-        "opp_within2c_qty": 108.0,
-        "side": "no",
-        "side_top3_qty": 2191.0,
-        "side_top_levels": [
-          [
-            64.0,
-            707.0
-          ],
-          [
-            63.0,
-            793.0
-          ],
-          [
-            62.0,
-            691.0
-          ]
-        ],
-        "side_within2c_qty": 2191.0
-      },
-      "contracts": 12,
-      "cost_est": 7.7284,
-      "entry_edge": 0.1751,
-      "estimate": 0.8192,
-      "event_ticker": "KXNBAPTS-26DEC31MIAOKC",
-      "fee_est": 0.0484,
-      "full_kelly": 0.49205,
-      "group_key": "26DEC31MIAOKC|MIADMITCHELL2",
-      "kelly_mult": 0.45,
-      "last_bid": 0.63,
-      "last_volume": 25.0,
-      "limit_price": 0.64,
-      "order_id": "C1O-1798743907781-TCHELL2-15",
-      "placed_utc": "2026-12-31T19:05:07+00:00",
-      "player_name": "Davion Mitchell",
-      "projection": {
-        "base_rate_pm": 0.3351,
-        "injury_status": "active",
-        "key_teammates_out": 0,
-        "matchup_factor": 0.9834,
-        "mu": 10.8724,
-        "n_games": 15,
-        "pace_factor": 1.0079,
-        "playable": true,
-        "position": "G",
-        "proj_min": 33.32,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 4.0836,
-        "stat": "pts",
-        "usage_factor": 0.9823,
-        "var": 16.6761
-      },
-      "queue_ahead": 707.0,
-      "queue_init": 707.0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 15,
-      "ticker": "KXNBAPTS-26DEC31MIAOKC-MIADMITCHELL2-15",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T01:00:00+00:00",
-      "title": "Davion Mitchell: 15+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
-    },
     "C1O-1798744210918-MBAGLEY3-5": {
       "book_depth": {
         "book_seen": true,
@@ -3718,6 +3633,91 @@
       "tipoff_utc": "2026-12-31T23:00:00+00:00",
       "title": "Zach LaVine: 6+ rebounds",
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31bknsac"
+    },
+    "C1O-1798746907714-TCHELL2-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.939,
+        "limit_c": 64.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 173.0,
+        "opp_top_levels": [
+          [
+            35.0,
+            8.0
+          ],
+          [
+            34.0,
+            36.0
+          ],
+          [
+            33.0,
+            129.0
+          ]
+        ],
+        "opp_within2c_qty": 173.0,
+        "side": "no",
+        "side_top3_qty": 5455.0,
+        "side_top_levels": [
+          [
+            63.0,
+            356.0
+          ],
+          [
+            62.0,
+            1193.0
+          ],
+          [
+            61.0,
+            3906.0
+          ]
+        ],
+        "side_within2c_qty": 5455.0
+      },
+      "contracts": 11,
+      "cost_est": 7.0844,
+      "entry_edge": 0.1747,
+      "estimate": 0.8188,
+      "event_ticker": "KXNBAPTS-26DEC31MIAOKC",
+      "fee_est": 0.0444,
+      "full_kelly": 0.490987,
+      "group_key": "26DEC31MIAOKC|MIADMITCHELL2",
+      "kelly_mult": 0.45,
+      "last_bid": 0.63,
+      "last_volume": 25.0,
+      "limit_price": 0.64,
+      "order_id": "C1O-1798746907714-TCHELL2-15",
+      "placed_utc": "2026-12-31T19:55:07+00:00",
+      "player_name": "Davion Mitchell",
+      "projection": {
+        "base_rate_pm": 0.3351,
+        "injury_status": "active",
+        "key_teammates_out": 0,
+        "matchup_factor": 0.9834,
+        "mu": 10.8785,
+        "n_games": 15,
+        "pace_factor": 1.0084,
+        "playable": true,
+        "position": "G",
+        "proj_min": 33.32,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.0843,
+        "stat": "pts",
+        "usage_factor": 0.9823,
+        "var": 16.6811
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-26DEC31MIAOKC-MIADMITCHELL2-15",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Davion Mitchell: 15+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
     }
   },
   "peak_equity": 1255.722,
@@ -3868,9 +3868,9 @@
       "full_kelly": 0.09472,
       "group_key": "26DEC31SASCHA|CHACANDERSON5",
       "kelly_mult": 0.45,
-      "mark_ask": 0.6,
-      "mark_bid": 0.56,
-      "mark_value": 17.36,
+      "mark_ask": 0.46,
+      "mark_bid": 0.44,
+      "mark_value": 13.64,
       "min_bid": 0.02,
       "opened_utc": "2026-12-31T07:15:02+00:00",
       "peak_bid": 0.63,
@@ -3906,7 +3906,7 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Christian Anderson Jr.: 4+ assists",
       "trade_id": "C1-0048",
-      "unrealized_pnl": 7.946,
+      "unrealized_pnl": 4.226,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31sascha"
     },
     "KXNBAAST-26DEC31SASCHA-SASJCHAMPAGNIE30-2": {
@@ -4243,8 +4243,8 @@
       "group_key": "26DEC31DENMIN|DENJMURRAY27",
       "kelly_mult": 0.45,
       "mark_ask": 0.18,
-      "mark_bid": 0.16,
-      "mark_value": 10.08,
+      "mark_bid": 0.17,
+      "mark_value": 10.71,
       "min_bid": 0.14,
       "opened_utc": "2026-12-31T10:20:04+00:00",
       "peak_bid": 0.18,
@@ -4280,7 +4280,7 @@
       "tipoff_utc": "2026-12-31T21:00:00+00:00",
       "title": "Jamal Murray: 35+ points",
       "trade_id": "C1-0053",
-      "unrealized_pnl": 0.4894,
+      "unrealized_pnl": 1.1194,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31denmin"
     },
     "KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-10": {
@@ -4333,7 +4333,7 @@
       "full_kelly": 0.453757,
       "group_key": "26DEC31LALNOP|LALQGRIMES5",
       "kelly_mult": 0.45,
-      "mark_ask": 0.6,
+      "mark_ask": 0.61,
       "mark_bid": 0.59,
       "mark_value": 8.85,
       "min_bid": 0.58,
@@ -4425,8 +4425,8 @@
       "group_key": "26DEC31MIAOKC|OKCSGILGEOUSALEXANDER2",
       "kelly_mult": 0.45,
       "mark_ask": 0.62,
-      "mark_bid": 0.59,
-      "mark_value": 8.85,
+      "mark_bid": 0.6,
+      "mark_value": 9.0,
       "min_bid": 0.59,
       "opened_utc": "2026-12-31T16:05:08+00:00",
       "peak_bid": 0.6,
@@ -4462,7 +4462,7 @@
       "tipoff_utc": "2027-01-01T01:00:00+00:00",
       "title": "Shai Gilgeous-Alexander: 30+ points",
       "trade_id": "C1-0057",
-      "unrealized_pnl": -0.213,
+      "unrealized_pnl": -0.063,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
     },
     "KXNBAPTS-26DEC31SASCHA-CHADSCHRODERPG-10": {
@@ -4520,9 +4520,9 @@
       "full_kelly": 0.254307,
       "group_key": "26DEC31SASCHA|CHADSCHRODERPG",
       "kelly_mult": 0.45,
-      "mark_ask": 0.71,
-      "mark_bid": 0.7,
-      "mark_value": 17.5,
+      "mark_ask": 0.8,
+      "mark_bid": 0.79,
+      "mark_value": 19.75,
       "min_bid": 0.26,
       "opened_utc": "2026-12-31T06:05:04+00:00",
       "peak_bid": 0.81,
@@ -4558,7 +4558,7 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Dennis Schr\u00f6der: 10+ points",
       "trade_id": "C1-0033",
-      "unrealized_pnl": 7.8969,
+      "unrealized_pnl": 10.1469,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
     },
     "KXNBAPTS-26DEC31SASCHA-CHADSCHRODERPG-15": {
@@ -4616,9 +4616,9 @@
       "full_kelly": 0.327668,
       "group_key": "26DEC31SASCHA|CHADSCHRODERPG",
       "kelly_mult": 0.45,
-      "mark_ask": 0.97,
-      "mark_bid": 0.95,
-      "mark_value": 12.35,
+      "mark_ask": 0.98,
+      "mark_bid": 0.97,
+      "mark_value": 12.61,
       "min_bid": 0.22,
       "opened_utc": "2026-12-31T06:05:04+00:00",
       "peak_bid": 0.97,
@@ -4654,7 +4654,7 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Dennis Schr\u00f6der: 15+ points",
       "trade_id": "C1-0035",
-      "unrealized_pnl": 3.2022,
+      "unrealized_pnl": 3.4622,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
     },
     "KXNBAPTS-26DEC31SASCHA-CHAGALLEN8-15": {
@@ -4712,9 +4712,9 @@
       "full_kelly": 0.108665,
       "group_key": "26DEC31SASCHA|CHAGALLEN8",
       "kelly_mult": 0.45,
-      "mark_ask": 0.55,
-      "mark_bid": 0.54,
-      "mark_value": 7.56,
+      "mark_ask": 0.51,
+      "mark_bid": 0.49,
+      "mark_value": 6.86,
       "min_bid": 0.17,
       "opened_utc": "2026-12-31T06:55:04+00:00",
       "peak_bid": 0.71,
@@ -4750,7 +4750,7 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Grayson Allen: 15+ points",
       "trade_id": "C1-0040",
-      "unrealized_pnl": -0.3404,
+      "unrealized_pnl": -1.0404,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
     },
     "KXNBAPTS-26DEC31SASCHA-CHANREID0-15": {
@@ -4808,9 +4808,9 @@
       "full_kelly": 0.279745,
       "group_key": "26DEC31SASCHA|CHANREID0",
       "kelly_mult": 0.45,
-      "mark_ask": 0.69,
-      "mark_bid": 0.67,
-      "mark_value": 9.38,
+      "mark_ask": 0.77,
+      "mark_bid": 0.76,
+      "mark_value": 10.64,
       "min_bid": 0.03,
       "opened_utc": "2026-12-31T07:05:04+00:00",
       "peak_bid": 0.77,
@@ -4846,7 +4846,7 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Naz Reid: 15+ points",
       "trade_id": "C1-0043",
-      "unrealized_pnl": 0.2242,
+      "unrealized_pnl": 1.4842,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
     },
     "KXNBAPTS-26DEC31SASCHA-CHANREID0-20": {
@@ -4904,9 +4904,9 @@
       "full_kelly": 0.164158,
       "group_key": "26DEC31SASCHA|CHANREID0",
       "kelly_mult": 0.45,
-      "mark_ask": 0.24,
-      "mark_bid": 0.22,
-      "mark_value": 5.5,
+      "mark_ask": 0.29,
+      "mark_bid": 0.27,
+      "mark_value": 6.75,
       "min_bid": 0.17,
       "opened_utc": "2026-12-31T07:00:04+00:00",
       "peak_bid": 0.5,
@@ -4942,7 +4942,7 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Naz Reid: 20+ points",
       "trade_id": "C1-0042",
-      "unrealized_pnl": -4.1031,
+      "unrealized_pnl": -2.8531,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
     },
     "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-20": {
@@ -5000,9 +5000,9 @@
       "full_kelly": 0.133502,
       "group_key": "26DEC31SASCHA|SASDHARPER2",
       "kelly_mult": 0.45,
-      "mark_ask": 0.03,
-      "mark_bid": 0.01,
-      "mark_value": 0.21,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
       "min_bid": 0.01,
       "opened_utc": "2026-12-31T07:05:04+00:00",
       "peak_bid": 0.45,
@@ -5038,7 +5038,7 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Dylan Harper: 20+ points",
       "trade_id": "C1-0045",
-      "unrealized_pnl": -9.331,
+      "unrealized_pnl": -9.541,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
     },
     "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-25": {
@@ -5288,9 +5288,9 @@
       "full_kelly": 0.155554,
       "group_key": "26DEC31SASCHA|SASDVASSELL24",
       "kelly_mult": 0.45,
-      "mark_ask": 0.15,
-      "mark_bid": 0.06,
-      "mark_value": 2.34,
+      "mark_ask": 0.09,
+      "mark_bid": 0.08,
+      "mark_value": 3.12,
       "min_bid": 0.03,
       "opened_utc": "2026-12-31T07:40:04+00:00",
       "peak_bid": 0.25,
@@ -5326,7 +5326,7 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Devin Vassell: 15+ points",
       "trade_id": "C1-0051",
-      "unrealized_pnl": -7.1445,
+      "unrealized_pnl": -6.3645,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
     },
     "KXNBAPTS-26DEC31SASCHA-SASJCHAMPAGNIE30-10": {
@@ -5384,9 +5384,9 @@
       "full_kelly": 0.123173,
       "group_key": "26DEC31SASCHA|SASJCHAMPAGNIE30",
       "kelly_mult": 0.45,
-      "mark_ask": 0.63,
-      "mark_bid": 0.61,
-      "mark_value": 12.2,
+      "mark_ask": 0.57,
+      "mark_bid": 0.55,
+      "mark_value": 11.0,
       "min_bid": 0.2,
       "opened_utc": "2026-12-31T07:20:02+00:00",
       "peak_bid": 0.71,
@@ -5422,7 +5422,7 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Julian Champagnie: 10+ points",
       "trade_id": "C1-0049",
-      "unrealized_pnl": 2.913,
+      "unrealized_pnl": 1.713,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
     },
     "KXNBAPTS-26DEC31SASCHA-SASJCHAMPAGNIE30-15": {
@@ -5480,9 +5480,9 @@
       "full_kelly": 0.050093,
       "group_key": "26DEC31SASCHA|SASJCHAMPAGNIE30",
       "kelly_mult": 0.45,
-      "mark_ask": 0.11,
-      "mark_bid": 0.09,
-      "mark_value": 4.77,
+      "mark_ask": 0.07,
+      "mark_bid": 0.05,
+      "mark_value": 2.65,
       "min_bid": 0.04,
       "opened_utc": "2026-12-31T06:05:05+00:00",
       "peak_bid": 0.18,
@@ -5518,7 +5518,7 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Julian Champagnie: 15+ points",
       "trade_id": "C1-0037",
-      "unrealized_pnl": -4.9069,
+      "unrealized_pnl": -7.0269,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
     },
     "KXNBAPTS-26DEC31SASCHA-SASSCASTLE5-20": {
@@ -5576,9 +5576,9 @@
       "full_kelly": 0.211193,
       "group_key": "26DEC31SASCHA|SASSCASTLE5",
       "kelly_mult": 0.45,
-      "mark_ask": 0.72,
-      "mark_bid": 0.71,
-      "mark_value": 21.3,
+      "mark_ask": 0.69,
+      "mark_bid": 0.68,
+      "mark_value": 20.4,
       "min_bid": 0.16,
       "opened_utc": "2026-12-31T06:05:04+00:00",
       "peak_bid": 0.95,
@@ -5614,7 +5614,7 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Stephon Castle: 20+ points",
       "trade_id": "C1-0034",
-      "unrealized_pnl": 11.5857,
+      "unrealized_pnl": 10.6857,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha"
     },
     "KXNBAREB-26DEC31DENMIN-MINJMCDANIELS3-8": {
@@ -5764,11 +5764,11 @@
       "group_key": "26DEC31MILATL|ATLZEJIOFOR20",
       "kelly_mult": 0.45,
       "mark_ask": 0.8,
-      "mark_bid": 0.78,
-      "mark_value": 11.7,
+      "mark_bid": 0.79,
+      "mark_value": 11.85,
       "min_bid": 0.59,
       "opened_utc": "2026-12-31T11:35:04+00:00",
-      "peak_bid": 0.78,
+      "peak_bid": 0.79,
       "player_name": "Zuby Ejiofor",
       "price": 0.6,
       "projection": {
@@ -5801,7 +5801,7 @@
       "tipoff_utc": "2026-12-31T20:00:00+00:00",
       "title": "Zuby Ejiofor: 4+ rebounds",
       "trade_id": "C1-0055",
-      "unrealized_pnl": 2.637,
+      "unrealized_pnl": 2.787,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31milatl"
     },
     "KXNBAREB-26DEC31ORLIND-ORLWCARTER34-8": {
@@ -5859,7 +5859,7 @@
       "full_kelly": 0.353435,
       "group_key": "26DEC31ORLIND|ORLWCARTER34",
       "kelly_mult": 0.45,
-      "mark_ask": 0.56,
+      "mark_ask": 0.55,
       "mark_bid": 0.53,
       "mark_value": 9.54,
       "min_bid": 0.51,
@@ -6051,10 +6051,10 @@
       "full_kelly": 0.180184,
       "group_key": "26DEC31SASCHA|CHAMDIABATE14",
       "kelly_mult": 0.45,
-      "mark_ask": 0.11,
-      "mark_bid": 0.09,
-      "mark_value": 1.98,
-      "min_bid": 0.08,
+      "mark_ask": 0.09,
+      "mark_bid": 0.07,
+      "mark_value": 1.54,
+      "min_bid": 0.07,
       "opened_utc": "2026-12-31T07:25:02+00:00",
       "peak_bid": 0.42,
       "player_name": "Moussa Diabat\u00e9",
@@ -6089,7 +6089,7 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Moussa Diabat\u00e9: 10+ rebounds",
       "trade_id": "C1-0050",
-      "unrealized_pnl": -7.3538,
+      "unrealized_pnl": -7.7938,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31sascha"
     },
     "KXNBAREB-26DEC31SASCHA-CHANREID0-10": {
@@ -6147,9 +6147,9 @@
       "full_kelly": 0.266157,
       "group_key": "26DEC31SASCHA|CHANREID0",
       "kelly_mult": 0.45,
-      "mark_ask": 0.12,
-      "mark_bid": 0.1,
-      "mark_value": 2.7,
+      "mark_ask": 0.16,
+      "mark_bid": 0.14,
+      "mark_value": 3.78,
       "min_bid": 0.08,
       "opened_utc": "2026-12-31T10:35:02+00:00",
       "peak_bid": 0.34,
@@ -6185,7 +6185,7 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Naz Reid: 10+ rebounds",
       "trade_id": "C1-0054",
-      "unrealized_pnl": -6.5861,
+      "unrealized_pnl": -5.5061,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31sascha"
     },
     "KXNBAREB-26DEC31SASCHA-SASDVASSELL24-4": {
@@ -6339,9 +6339,9 @@
       "full_kelly": 0.12406,
       "group_key": "26DEC31SASCHA|SASSCASTLE5",
       "kelly_mult": 0.45,
-      "mark_ask": 0.18,
-      "mark_bid": 0.15,
-      "mark_value": 2.1,
+      "mark_ask": 0.15,
+      "mark_bid": 0.13,
+      "mark_value": 1.82,
       "min_bid": 0.12,
       "opened_utc": "2026-12-31T06:10:05+00:00",
       "peak_bid": 0.65,
@@ -6377,11 +6377,11 @@
       "tipoff_utc": "2026-12-31T18:00:00+00:00",
       "title": "Stephon Castle: 4+ rebounds",
       "trade_id": "C1-0038",
-      "unrealized_pnl": -7.0558,
+      "unrealized_pnl": -7.3358,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31sascha"
     }
   },
-  "run_gap_s": 291.4,
+  "run_gap_s": 290.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
