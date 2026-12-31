@@ -1,0 +1,139 @@
+{
+  "contracts": 13,
+  "cost": 6.6869,
+  "extra": {
+    "fill_reason": "ask_crossed_limit",
+    "order_id": "C1O-1798745708712-PJFEARS0-6",
+    "queue_init": 100.0
+  },
+  "fee": 0.0569,
+  "fetched_utc": "2026-12-31T19:45:08+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-03T01:00:00Z",
+    "created_time": "2026-12-31T10:02:01.381903Z",
+    "custom_strike": {
+      "basketball_player": "fbb39d19-504e-42c6-af35-1f45ae8328c0",
+      "basketball_team": "d3c8c2ac-c4a0-4d67-8b16-53cb91118dfc"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAAST-26DEC31LALNOP",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T04:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 5.5,
+    "last_price_dollars": "0.4900",
+    "latest_expiration_time": "2027-01-03T01:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5100",
+    "no_bid_dollars": "0.5000",
+    "no_sub_title": "Jeremiah Fears: 6+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T04:00:00Z",
+    "open_interest_fp": "47.84",
+    "open_time": "2026-12-31T10:06:44.363945Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "",
+    "rules_primary": "If Jeremiah Fears records 6+ assists in the Los Angeles L vs New Orleans Pro Basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's assists recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBAAST-26DEC31LALNOP-NOPJFEARS0-6",
+    "title": "Jeremiah Fears: 6+ assists",
+    "updated_time": "2026-12-31T19:22:37.202643Z",
+    "volume_24h_fp": "47.84",
+    "volume_fp": "47.84",
+    "yes_ask_dollars": "0.5000",
+    "yes_ask_size_fp": "2266.40",
+    "yes_bid_dollars": "0.4900",
+    "yes_bid_size_fp": "170.50",
+    "yes_sub_title": "Jeremiah Fears: 6+"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.889,
+      "limit_c": 51.0,
+      "limit_queue_qty": 100.0,
+      "opp_top3_qty": 185.0,
+      "opp_top_levels": [
+        [
+          48.0,
+          62.0
+        ],
+        [
+          47.0,
+          21.0
+        ],
+        [
+          46.0,
+          102.0
+        ]
+      ],
+      "opp_within2c_qty": 185.0,
+      "side": "no",
+      "side_top3_qty": 3161.4,
+      "side_top_levels": [
+        [
+          51.0,
+          100.0
+        ],
+        [
+          50.0,
+          2668.4
+        ],
+        [
+          49.0,
+          393.0
+        ]
+      ],
+      "side_within2c_qty": 3161.4
+    },
+    "entry_edge": 0.1719,
+    "estimate": 0.6863,
+    "fill_reason": "ask_crossed_limit",
+    "full_kelly": 0.353966,
+    "group_key": "26DEC31LALNOP|NOPJFEARS0",
+    "kelly_mult": 0.45,
+    "player_name": "Jeremiah Fears",
+    "projection": {
+      "base_rate_pm": 0.1448,
+      "injury_status": "active",
+      "key_teammates_out": 1,
+      "matchup_factor": 0.9997,
+      "mu": 4.5747,
+      "n_games": 15,
+      "pace_factor": 1.0117,
+      "playable": true,
+      "position": "G",
+      "proj_min": 31.53,
+      "rest_days": 0,
+      "rest_factor": 0.975,
+      "sigma": 2.2636,
+      "stat": "ast",
+      "usage_factor": 1.0161,
+      "var": 5.1237
+    },
+    "queue_init": 100.0,
+    "sleeve": "nba_props",
+    "stat": "ast",
+    "threshold": 6,
+    "tier_pct": 0.01,
+    "tipoff_utc": "2027-01-01T01:00:00+00:00"
+  },
+  "price": 0.51,
+  "side": "no"
+}
