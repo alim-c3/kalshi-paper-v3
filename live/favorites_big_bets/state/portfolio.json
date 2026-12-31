@@ -1,6 +1,6 @@
 {
-  "cash": 880.5889,
-  "checksum": "69d1e70ad77c2470",
+  "cash": 909.5889,
+  "checksum": "7a82bcb3b38d8150",
   "closed": [
     {
       "book_count": 6,
@@ -1224,17 +1224,98 @@
       "trade_id": "FBB-0038",
       "unrealized_pnl": 16.9557,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31uwgalip"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.097,
+        "limit_c": 68.0,
+        "limit_queue_qty": 7.0,
+        "opp_top3_qty": 6367.0,
+        "opp_top_levels": [
+          [
+            30.0,
+            16.0
+          ],
+          [
+            29.0,
+            3222.0
+          ],
+          [
+            28.0,
+            3129.0
+          ]
+        ],
+        "opp_within2c_qty": 6367.0,
+        "side": "yes",
+        "side_top3_qty": 5239.0,
+        "side_top_levels": [
+          [
+            68.0,
+            7.0
+          ],
+          [
+            67.0,
+            2515.0
+          ],
+          [
+            66.0,
+            2717.0
+          ]
+        ],
+        "side_within2c_qty": 5239.0
+      },
+      "book_disagreement": 0.0124,
+      "clv_books_c": 2.29,
+      "clv_books_fair": 0.7029,
+      "clv_kalshi_c": 1.5,
+      "clv_kalshi_mid": 0.695,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.7,
+      "clv_ts_utc": "2026-12-31T20:45:16+00:00",
+      "contracts": 29,
+      "cost": 19.8305,
+      "early_exit": false,
+      "entry_edge": 0.0096,
+      "estimate": 0.6934,
+      "event_ticker": "KXNCAAMBGAME-26DEC31CSBUVU",
+      "exit_reason": "settlement",
+      "fee": 0.1105,
+      "fill_trigger": "ask_crossed",
+      "game_start_utc": "2026-12-31T21:00:00.000Z",
+      "group_key": "26DEC31CSBUVU",
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 28.71,
+      "min_bid": 0.58,
+      "opened_utc": "2026-12-31T13:00:21+00:00",
+      "payout": 29.0,
+      "peak_bid": 0.99,
+      "pnl": 9.1695,
+      "price": 0.68,
+      "result": "yes",
+      "settled_utc": "2026-12-31T23:05:18+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261231T130021Z_FBB-0045_KXNCAAMBGAME-26DEC31CSBUVU-UVU.json",
+      "snapshot_sha256": "b979062b755ef0b1b908bde650d38dbc8dc8754ba47189026613f612021f17cf",
+      "ticker": "KXNCAAMBGAME-26DEC31CSBUVU-UVU",
+      "tier_pct": 0.02,
+      "title": "Utah Valley wins",
+      "trade_id": "FBB-0045",
+      "unrealized_pnl": 8.8795,
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31csbuvu"
     }
   ],
-  "cycle_duration_s": 6.98,
-  "cycles": 470,
+  "cycle_duration_s": 8.06,
+  "cycles": 471,
   "day": "2026-12-31",
   "day_start_equity": 1032.5521,
-  "last_cycle_finished_et": "Dec 31 06:00:32 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T23:00:32+00:00",
-  "last_cycle_started_et": "Dec 31 06:00:25 PM ET",
-  "last_cycle_started_utc": "2026-12-31T23:00:25+00:00",
-  "last_cycle_utc": "2026-12-31T23:00:32+00:00",
+  "last_cycle_finished_et": "Dec 31 06:05:25 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T23:05:25+00:00",
+  "last_cycle_started_et": "Dec 31 06:05:17 PM ET",
+  "last_cycle_started_utc": "2026-12-31T23:05:17+00:00",
+  "last_cycle_utc": "2026-12-31T23:05:25+00:00",
   "open_orders": {
     "ORD-FBB-0046": {
       "book_count": 6,
@@ -1284,7 +1365,7 @@
       "estimate": 0.779,
       "game_start_utc": "2027-01-01T00:00:00.000Z",
       "group_key": "26DEC31CONNBUT",
-      "last_volume": 15674.58,
+      "last_volume": 15796.62,
       "limit_price": 0.77,
       "order_id": "ORD-FBB-0046",
       "placed_utc": "2026-12-31T13:20:20+00:00",
@@ -1422,7 +1503,7 @@
       "estimate": 0.8059,
       "game_start_utc": "2027-01-01T01:30:00.000Z",
       "group_key": "26DEC31TNSTUSI",
-      "last_volume": 344.83,
+      "last_volume": 350.83,
       "limit_price": 0.78,
       "order_id": "ORD-FBB-0060",
       "placed_utc": "2026-12-31T21:45:26+00:00",
@@ -1572,9 +1653,9 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2027-01-01T01:00:00.000Z",
       "group_key": "26DEC31LALNOP",
-      "mark_ask": 0.84,
-      "mark_bid": 0.83,
-      "mark_value": 34.03,
+      "mark_ask": 0.83,
+      "mark_bid": 0.82,
+      "mark_value": 33.62,
       "min_bid": 0.82,
       "opened_utc": "2026-12-31T18:56:45+00:00",
       "peak_bid": 0.85,
@@ -1586,83 +1667,8 @@
       "tier_pct": 0.0399,
       "title": "Los Angeles L wins",
       "trade_id": "FBB-0059",
-      "unrealized_pnl": 0.304,
+      "unrealized_pnl": -0.106,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec31lalnop"
-    },
-    "KXNCAAMBGAME-26DEC31CSBUVU-UVU": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.097,
-        "limit_c": 68.0,
-        "limit_queue_qty": 7.0,
-        "opp_top3_qty": 6367.0,
-        "opp_top_levels": [
-          [
-            30.0,
-            16.0
-          ],
-          [
-            29.0,
-            3222.0
-          ],
-          [
-            28.0,
-            3129.0
-          ]
-        ],
-        "opp_within2c_qty": 6367.0,
-        "side": "yes",
-        "side_top3_qty": 5239.0,
-        "side_top_levels": [
-          [
-            68.0,
-            7.0
-          ],
-          [
-            67.0,
-            2515.0
-          ],
-          [
-            66.0,
-            2717.0
-          ]
-        ],
-        "side_within2c_qty": 5239.0
-      },
-      "book_disagreement": 0.0124,
-      "clv_books_c": 2.29,
-      "clv_books_fair": 0.7029,
-      "clv_kalshi_c": 1.5,
-      "clv_kalshi_mid": 0.695,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.7,
-      "clv_ts_utc": "2026-12-31T20:45:16+00:00",
-      "contracts": 29,
-      "cost": 19.8305,
-      "entry_edge": 0.0096,
-      "estimate": 0.6934,
-      "event_ticker": "KXNCAAMBGAME-26DEC31CSBUVU",
-      "fee": 0.1105,
-      "fill_trigger": "ask_crossed",
-      "game_start_utc": "2026-12-31T21:00:00.000Z",
-      "group_key": "26DEC31CSBUVU",
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 28.71,
-      "min_bid": 0.58,
-      "opened_utc": "2026-12-31T13:00:21+00:00",
-      "peak_bid": 0.99,
-      "price": 0.68,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20261231T130021Z_FBB-0045_KXNCAAMBGAME-26DEC31CSBUVU-UVU.json",
-      "snapshot_sha256": "b979062b755ef0b1b908bde650d38dbc8dc8754ba47189026613f612021f17cf",
-      "ticker": "KXNCAAMBGAME-26DEC31CSBUVU-UVU",
-      "tier_pct": 0.02,
-      "title": "Utah Valley wins",
-      "trade_id": "FBB-0045",
-      "unrealized_pnl": 8.8795,
-      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31csbuvu"
     },
     "KXNCAAMBGAME-26DEC31SUUEWU-EWU": {
       "book_count": 5,
@@ -1876,7 +1882,7 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31utuidho"
     }
   },
-  "run_gap_s": 274.5,
+  "run_gap_s": 285.8,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,

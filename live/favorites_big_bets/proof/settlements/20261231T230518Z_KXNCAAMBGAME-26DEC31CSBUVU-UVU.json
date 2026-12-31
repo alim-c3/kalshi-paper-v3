@@ -1,0 +1,57 @@
+{
+  "fetched_utc": "2026-12-31T23:05:18+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-31T23:01:40Z",
+    "created_time": "2026-12-27T21:05:52.151011Z",
+    "custom_strike": {
+      "basketball_team": "7d80fa47-7b2c-46a5-a633-b6e31de456c2"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNCAAMBGAME-26DEC31CSBUVU",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T00:00:00Z",
+    "expiration_value": "Utah Valley",
+    "last_price_dollars": "0.9900",
+    "latest_expiration_time": "2027-01-02T21:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "1.0000",
+    "no_bid_dollars": "0.0000",
+    "no_sub_title": "Utah Valley",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T00:00:00Z",
+    "open_interest_fp": "34014.47",
+    "open_time": "2026-12-27T21:08:00Z",
+    "previous_price_dollars": "0.7100",
+    "previous_yes_ask_dollars": "0.7000",
+    "previous_yes_bid_dollars": "0.6900",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "yes",
+    "rules_primary": "If Utah Valley wins the Cal State Bakersfield vs Utah Valley men's college basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, both markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "settlement_ts": "2026-12-31T23:03:28.858482Z",
+    "settlement_value_dollars": "1.0000",
+    "status": "finalized",
+    "strike_type": "structured",
+    "ticker": "KXNCAAMBGAME-26DEC31CSBUVU-UVU",
+    "title": "Utah Valley wins",
+    "updated_time": "2026-12-31T23:03:29.315576Z",
+    "volume_24h_fp": "72262.57",
+    "volume_fp": "72447.72",
+    "yes_ask_dollars": "1.0000",
+    "yes_ask_size_fp": "0.00",
+    "yes_bid_dollars": "0.0000",
+    "yes_bid_size_fp": "0.00",
+    "yes_sub_title": "Utah Valley"
+  },
+  "request": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNCAAMBGAME-26DEC31CSBUVU-UVU"
+}
