@@ -1,6 +1,6 @@
 {
   "cash": 932.2923,
-  "checksum": "7a57ec7c21075739",
+  "checksum": "e9d36b30f904a0c5",
   "closed": [
     {
       "book_count": 6,
@@ -687,94 +687,16 @@
       "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec31flaneb"
     }
   ],
-  "cycle_duration_s": 10.24,
-  "cycles": 444,
+  "cycle_duration_s": 11.76,
+  "cycles": 445,
   "day": "2026-12-31",
   "day_start_equity": 1019.2099,
-  "last_cycle_finished_et": "Dec 31 03:50:40 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T20:50:40+00:00",
-  "last_cycle_started_et": "Dec 31 03:50:30 PM ET",
-  "last_cycle_started_utc": "2026-12-31T20:50:30+00:00",
-  "last_cycle_utc": "2026-12-31T20:50:40+00:00",
+  "last_cycle_finished_et": "Dec 31 03:55:40 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T20:55:40+00:00",
+  "last_cycle_started_et": "Dec 31 03:55:28 PM ET",
+  "last_cycle_started_utc": "2026-12-31T20:55:28+00:00",
+  "last_cycle_utc": "2026-12-31T20:55:40+00:00",
   "open_orders": {
-    "ORD-V5SH-0071": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.426,
-        "limit_c": 56.0,
-        "limit_queue_qty": 39148.0,
-        "opp_top3_qty": 20455.1,
-        "opp_top_levels": [
-          [
-            43.0,
-            100.0
-          ],
-          [
-            42.0,
-            15828.42
-          ],
-          [
-            41.0,
-            4526.68
-          ]
-        ],
-        "opp_within2c_qty": 20455.1,
-        "side": "no",
-        "side_top3_qty": 50832.38,
-        "side_top_levels": [
-          [
-            56.0,
-            39148.0
-          ],
-          [
-            55.0,
-            6910.36
-          ],
-          [
-            54.0,
-            4774.02
-          ]
-        ],
-        "side_within2c_qty": 50832.38
-      },
-      "book_disagreement": 0.0138,
-      "bucket": "us_pro",
-      "contracts": 23,
-      "cost_est": 12.9792,
-      "current_edge": 0.0574,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0456,
-      "estimate": 0.6099,
-      "game_start_utc": "2026-12-31T21:00:00+00:00",
-      "group_key": "26DEC31DENMIN",
-      "hrs_to_end": 5.99,
-      "last_volume": 3016.49,
-      "limit_price": 0.56,
-      "order_id": "ORD-V5SH-0071",
-      "placed_utc": "2026-12-31T18:00:23+00:00",
-      "queue_ahead": 38489.62,
-      "side": "no",
-      "sizing": {
-        "avg_clv_c": 0.0,
-        "clv_n_settled": 7,
-        "dd_halved": false,
-        "edge": 0.0456,
-        "fair_shrunk": 0.5871,
-        "frac": 0.01308,
-        "kelly_full_shrunk": 0.0523,
-        "kelly_mult": 0.25,
-        "ramp_stage": "fixed_quarter_kelly",
-        "raw_frac": 0.01308,
-        "rem_game_cap": 100.0,
-        "rem_open": 203.17,
-        "stake": 13.3318
-      },
-      "ticker": "KXNBASPREAD-26DEC31DENMIN-MIN2",
-      "tier_pct": 0.01308,
-      "title": "Minnesota wins by over 1.5 points",
-      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec31denmin"
-    },
     "ORD-V5SH-0085": {
       "book_count": 6,
       "book_depth": {
@@ -852,6 +774,83 @@
       "tier_pct": 0.01489,
       "title": "Kennesaw St. wins by over 1.5 points",
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31wkukenn"
+    },
+    "ORD-V5SH-0090": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.103,
+        "limit_c": 57.0,
+        "limit_queue_qty": 77334.9,
+        "opp_top3_qty": 129783.0,
+        "opp_top_levels": [
+          [
+            42.0,
+            111.0
+          ],
+          [
+            41.0,
+            12570.0
+          ],
+          [
+            40.0,
+            117102.0
+          ]
+        ],
+        "opp_within2c_qty": 129783.0,
+        "side": "no",
+        "side_top3_qty": 159509.29,
+        "side_top_levels": [
+          [
+            57.0,
+            77334.9
+          ],
+          [
+            56.0,
+            71599.23
+          ],
+          [
+            55.0,
+            10575.16
+          ]
+        ],
+        "side_within2c_qty": 159509.29
+      },
+      "book_disagreement": 0.0053,
+      "bucket": "us_pro",
+      "contracts": 24,
+      "cost_est": 13.783,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0474,
+      "estimate": 0.6217,
+      "game_start_utc": "2026-12-31T21:00:00+00:00",
+      "group_key": "26DEC31DENMIN",
+      "hrs_to_end": 3.08,
+      "last_volume": 3016.49,
+      "limit_price": 0.57,
+      "order_id": "ORD-V5SH-0090",
+      "placed_utc": "2026-12-31T20:55:29+00:00",
+      "queue_ahead": 77334.9,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": -0.188,
+        "clv_n_settled": 8,
+        "dd_halved": false,
+        "edge": 0.0474,
+        "fair_shrunk": 0.598,
+        "frac": 0.01392,
+        "kelly_full_shrunk": 0.0557,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.01392,
+        "rem_game_cap": 100.0,
+        "rem_open": 213.55,
+        "stake": 14.041
+      },
+      "ticker": "KXNBASPREAD-26DEC31DENMIN-MIN2",
+      "tier_pct": 0.01392,
+      "title": "Minnesota wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec31denmin"
     }
   },
   "peak_equity": 1026.1723,
@@ -918,9 +917,9 @@
       "group_key": "26DEC31ORLIND",
       "hrs_to_end": 5.98,
       "maker": true,
-      "mark_ask": 0.2,
-      "mark_bid": 0.19,
-      "mark_value": 3.99,
+      "mark_ask": 0.31,
+      "mark_bid": 0.3,
+      "mark_value": 6.3,
       "min_bid": 0.19,
       "opened_utc": "2026-12-31T19:00:21+00:00",
       "peak_bid": 0.57,
@@ -932,7 +931,7 @@
       "tier_pct": 0.01198,
       "title": "Orlando wins by over 1.5 points",
       "trade_id": "V5SH-0074",
-      "unrealized_pnl": -8.0701,
+      "unrealized_pnl": -5.7601,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec31orlind"
     },
     "KXNCAAFSPREAD-26DEC31USCMISS-MISS10": {
@@ -997,12 +996,12 @@
       "group_key": "26DEC31USCMISS",
       "hrs_to_end": 5.82,
       "maker": true,
-      "mark_ask": 0.55,
-      "mark_bid": 0.54,
-      "mark_value": 7.02,
+      "mark_ask": 0.64,
+      "mark_bid": 0.63,
+      "mark_value": 8.19,
       "min_bid": 0.53,
       "opened_utc": "2026-12-31T18:51:41+00:00",
-      "peak_bid": 0.54,
+      "peak_bid": 0.63,
       "price": 0.54,
       "side": "no",
       "snapshot_file": "proof/trades/20261231T185141Z_V5SH-0073_KXNCAAFSPREAD-26DEC31USCMISS-MISS10.json",
@@ -1011,7 +1010,7 @@
       "tier_pct": 0.00709,
       "title": "Ole Miss wins by over 9.5 points",
       "trade_id": "V5SH-0073",
-      "unrealized_pnl": -0.0566,
+      "unrealized_pnl": 1.1134,
       "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec31uscmiss"
     },
     "KXNCAAMBSPREAD-26DEC31CPUCRV-CP2": {
@@ -1228,8 +1227,8 @@
       "hrs_to_end": 5.98,
       "maker": true,
       "mark_ask": 0.99,
-      "mark_bid": 0.98,
-      "mark_value": 20.58,
+      "mark_bid": 0.97,
+      "mark_value": 20.37,
       "min_bid": 0.57,
       "opened_utc": "2026-12-31T17:05:25+00:00",
       "peak_bid": 0.98,
@@ -1241,7 +1240,7 @@
       "tier_pct": 0.01249,
       "title": "Coastal Carolina wins by over 2.5 points",
       "trade_id": "V5SH-0066",
-      "unrealized_pnl": 8.3104,
+      "unrealized_pnl": 8.1004,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31ltccar"
     },
     "KXNCAAMBSPREAD-26DEC31MARQCREI-MARQ3": {
@@ -1299,7 +1298,7 @@
       "group_key": "26DEC31MARQCREI",
       "hrs_to_end": 5.99,
       "maker": true,
-      "mark_ask": 0.62,
+      "mark_ask": 0.61,
       "mark_bid": 0.6,
       "mark_value": 13.2,
       "min_bid": 0.6,
@@ -1317,12 +1316,12 @@
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31marqcrei"
     }
   },
-  "run_gap_s": 297.1,
+  "run_gap_s": 288.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
   "strategy": "v5_spreads_hold",
-  "trade_seq": 89,
+  "trade_seq": 90,
   "traded_games": [
     "26DEC30CHATWCU",
     "26DEC30ARMYHC",
