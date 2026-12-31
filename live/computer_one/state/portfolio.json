@@ -1,6 +1,6 @@
 {
   "cash": 824.592,
-  "checksum": "9f3325ef0d308151",
+  "checksum": "1bd5ebdbf8fefe7f",
   "closed": [
     {
       "book_depth": {
@@ -2041,17 +2041,119 @@
       "trade_id": "C1-0022",
       "unrealized_pnl": -27.1269,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30wastor"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.619,
+        "limit_c": 70.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 143.1,
+        "opp_top_levels": [
+          [
+            29.0,
+            80.1
+          ],
+          [
+            28.0,
+            12.0
+          ],
+          [
+            27.0,
+            51.0
+          ]
+        ],
+        "opp_within2c_qty": 143.1,
+        "side": "no",
+        "side_top3_qty": 608.28,
+        "side_top_levels": [
+          [
+            69.0,
+            121.0
+          ],
+          [
+            68.0,
+            267.28
+          ],
+          [
+            67.0,
+            220.0
+          ]
+        ],
+        "side_within2c_qty": 608.28
+      },
+      "clv_kalshi_c": -12.0,
+      "clv_kalshi_mid": 0.58,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T01:45:02+00:00",
+      "contracts": 38,
+      "cost": 26.7397,
+      "early_exit": false,
+      "entry_edge": 0.1628,
+      "estimate": 0.8665,
+      "event_ticker": "KXNBAPTS-26DEC30PHIPHX",
+      "exit_reason": "settlement",
+      "fee": 0.1397,
+      "fill_reason": "fifo_queue_cleared",
+      "full_kelly": 0.549314,
+      "group_key": "26DEC30PHIPHX|PHIJBROWN7",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.07,
+      "opened_utc": "2026-12-30T15:40:03+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.7,
+      "player_name": "Jaylen Brown",
+      "pnl": -26.7397,
+      "price": 0.7,
+      "projection": {
+        "base_rate_pm": 0.5981,
+        "injury_status": "Day-To-Day",
+        "key_teammates_out": 1,
+        "matchup_factor": 1.0078,
+        "mu": 16.0944,
+        "n_games": 15,
+        "pace_factor": 0.9908,
+        "playable": true,
+        "position": "G",
+        "proj_min": 27.02,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 7.5584,
+        "stat": "pts",
+        "usage_factor": 1.0232,
+        "var": 57.1294
+      },
+      "queue_init": 0,
+      "result": "yes",
+      "settled_utc": "2026-12-31T04:25:01+00:00",
+      "side": "no",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261230T154003Z_C1-0019_KXNBAPTS-26DEC30PHIPHX-PHIJBROWN7-25.json",
+      "snapshot_sha256": "f29984656edf9afe38a216ef15d0c3a9ca70f7969c8fc20c794cb69debeed7b4",
+      "stat": "pts",
+      "threshold": 25,
+      "ticker": "KXNBAPTS-26DEC30PHIPHX-PHIJBROWN7-25",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-31T02:00:00+00:00",
+      "title": "Jaylen Brown: 25+ points",
+      "trade_id": "C1-0019",
+      "unrealized_pnl": -26.7397,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30phiphx"
     }
   ],
-  "cycle_duration_s": 4.8,
-  "cycles": 333,
+  "cycle_duration_s": 2.17,
+  "cycles": 334,
   "day": "2026-12-30",
   "day_start_equity": 1089.1922,
-  "last_cycle_finished_et": "Dec 30 11:20:06 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T04:20:06+00:00",
-  "last_cycle_started_et": "Dec 30 11:20:01 PM ET",
-  "last_cycle_started_utc": "2026-12-31T04:20:01+00:00",
-  "last_cycle_utc": "2026-12-31T04:20:06+00:00",
+  "last_cycle_finished_et": "Dec 30 11:25:03 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T04:25:03+00:00",
+  "last_cycle_started_et": "Dec 30 11:25:01 PM ET",
+  "last_cycle_started_utc": "2026-12-31T04:25:01+00:00",
+  "last_cycle_utc": "2026-12-31T04:25:03+00:00",
   "open_orders": {},
   "peak_equity": 1255.722,
   "positions": {
@@ -2110,9 +2212,9 @@
       "full_kelly": 0.317863,
       "group_key": "26DEC30HOUGSW|HOUMSMART36",
       "kelly_mult": 0.45,
-      "mark_ask": 0.39,
-      "mark_bid": 0.37,
-      "mark_value": 4.07,
+      "mark_ask": 0.54,
+      "mark_bid": 0.41,
+      "mark_value": 4.51,
       "min_bid": 0.36,
       "opened_utc": "2026-12-30T17:00:06+00:00",
       "peak_bid": 0.55,
@@ -2148,7 +2250,7 @@
       "tipoff_utc": "2026-12-31T03:00:00+00:00",
       "title": "Marcus Smart: 4+ assists",
       "trade_id": "C1-0023",
-      "unrealized_pnl": -1.4782,
+      "unrealized_pnl": -1.0382,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec30hougsw"
     },
     "KXNBAAST-26DEC30HOUGSW-HOURSHEPPARD15-4": {
@@ -2206,9 +2308,9 @@
       "full_kelly": 0.553076,
       "group_key": "26DEC30HOUGSW|HOURSHEPPARD15",
       "kelly_mult": 0.45,
-      "mark_ask": 0.45,
-      "mark_bid": 0.43,
-      "mark_value": 16.77,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
       "min_bid": 0.43,
       "opened_utc": "2026-12-30T17:55:02+00:00",
       "peak_bid": 0.69,
@@ -2244,7 +2346,7 @@
       "tipoff_utc": "2026-12-31T03:00:00+00:00",
       "title": "Reed Sheppard: 4+ assists",
       "trade_id": "C1-0026",
-      "unrealized_pnl": -10.286,
+      "unrealized_pnl": -27.056,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec30hougsw"
     },
     "KXNBAAST-26DEC30NYKUTA-NYKJHART3-6": {
@@ -2302,10 +2404,10 @@
       "full_kelly": 0.303465,
       "group_key": "26DEC30NYKUTA|NYKJHART3",
       "kelly_mult": 0.45,
-      "mark_ask": 0.29,
-      "mark_bid": 0.26,
-      "mark_value": 3.12,
-      "min_bid": 0.21,
+      "mark_ask": 0.25,
+      "mark_bid": 0.19,
+      "mark_value": 2.28,
+      "min_bid": 0.19,
       "opened_utc": "2026-12-30T16:45:02+00:00",
       "peak_bid": 0.83,
       "player_name": "Josh Hart",
@@ -2340,7 +2442,7 @@
       "tipoff_utc": "2026-12-31T02:00:00+00:00",
       "title": "Josh Hart: 6+ assists",
       "trade_id": "C1-0021",
-      "unrealized_pnl": -2.332,
+      "unrealized_pnl": -3.172,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec30nykuta"
     },
     "KXNBAPTS-26DEC30HOUGSW-HOUASENGUN28-20": {
@@ -2398,9 +2500,9 @@
       "full_kelly": 0.384028,
       "group_key": "26DEC30HOUGSW|HOUASENGUN28",
       "kelly_mult": 0.45,
-      "mark_ask": 0.42,
-      "mark_bid": 0.4,
-      "mark_value": 18.4,
+      "mark_ask": 0.38,
+      "mark_bid": 0.37,
+      "mark_value": 17.02,
       "min_bid": 0.3,
       "opened_utc": "2026-12-30T17:55:02+00:00",
       "peak_bid": 0.7,
@@ -2436,7 +2538,7 @@
       "tipoff_utc": "2026-12-31T03:00:00+00:00",
       "title": "Alperen Sengun: 20+ points",
       "trade_id": "C1-0027",
-      "unrealized_pnl": -8.4761,
+      "unrealized_pnl": -9.8561,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30hougsw"
     },
     "KXNBAPTS-26DEC30HOUGSW-HOUJSMITH10-20": {
@@ -2494,9 +2596,9 @@
       "full_kelly": 0.542326,
       "group_key": "26DEC30HOUGSW|HOUJSMITH10",
       "kelly_mult": 0.45,
-      "mark_ask": 0.08,
-      "mark_bid": 0.06,
-      "mark_value": 2.34,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
       "min_bid": 0.06,
       "opened_utc": "2026-12-31T01:45:03+00:00",
       "peak_bid": 0.76,
@@ -2532,7 +2634,7 @@
       "tipoff_utc": "2026-12-31T03:00:00+00:00",
       "title": "Jabari Smith Jr.: 20+ points",
       "trade_id": "C1-0032",
-      "unrealized_pnl": -24.3286,
+      "unrealized_pnl": -26.6686,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30hougsw"
     },
     "KXNBAPTS-26DEC30HOUGSW-HOURSHEPPARD15-10": {
@@ -2686,10 +2788,10 @@
       "full_kelly": 0.437994,
       "group_key": "26DEC30NYKUTA|NYKJBRUNSON11",
       "kelly_mult": 0.45,
-      "mark_ask": 0.32,
-      "mark_bid": 0.31,
-      "mark_value": 13.02,
-      "min_bid": 0.31,
+      "mark_ask": 0.27,
+      "mark_bid": 0.26,
+      "mark_value": 10.92,
+      "min_bid": 0.26,
       "opened_utc": "2026-12-30T18:45:02+00:00",
       "peak_bid": 0.75,
       "player_name": "Jalen Brunson",
@@ -2724,7 +2826,7 @@
       "tipoff_utc": "2026-12-31T02:00:00+00:00",
       "title": "Jalen Brunson: 25+ points",
       "trade_id": "C1-0030",
-      "unrealized_pnl": -13.6114,
+      "unrealized_pnl": -15.7114,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30nykuta"
     },
     "KXNBAPTS-26DEC30NYKUTA-UTABSENSABAUGH28-15": {
@@ -2782,9 +2884,9 @@
       "full_kelly": 0.185271,
       "group_key": "26DEC30NYKUTA|UTABSENSABAUGH28",
       "kelly_mult": 0.45,
-      "mark_ask": 0.46,
-      "mark_bid": 0.39,
-      "mark_value": 103.74,
+      "mark_ask": 0.31,
+      "mark_bid": 0.29,
+      "mark_value": 77.14,
       "min_bid": 0.09,
       "opened_utc": "2026-12-30T18:00:02+00:00",
       "peak_bid": 0.84,
@@ -2820,104 +2922,8 @@
       "tipoff_utc": "2026-12-31T02:00:00+00:00",
       "title": "Brice Sensabaugh: 15+ points",
       "trade_id": "C1-0028",
-      "unrealized_pnl": 76.721,
+      "unrealized_pnl": 50.121,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30nykuta"
-    },
-    "KXNBAPTS-26DEC30PHIPHX-PHIJBROWN7-25": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.619,
-        "limit_c": 70.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 143.1,
-        "opp_top_levels": [
-          [
-            29.0,
-            80.1
-          ],
-          [
-            28.0,
-            12.0
-          ],
-          [
-            27.0,
-            51.0
-          ]
-        ],
-        "opp_within2c_qty": 143.1,
-        "side": "no",
-        "side_top3_qty": 608.28,
-        "side_top_levels": [
-          [
-            69.0,
-            121.0
-          ],
-          [
-            68.0,
-            267.28
-          ],
-          [
-            67.0,
-            220.0
-          ]
-        ],
-        "side_within2c_qty": 608.28
-      },
-      "clv_kalshi_c": -12.0,
-      "clv_kalshi_mid": 0.58,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T01:45:02+00:00",
-      "contracts": 38,
-      "cost": 26.7397,
-      "entry_edge": 0.1628,
-      "estimate": 0.8665,
-      "event_ticker": "KXNBAPTS-26DEC30PHIPHX",
-      "fee": 0.1397,
-      "fill_reason": "fifo_queue_cleared",
-      "full_kelly": 0.549314,
-      "group_key": "26DEC30PHIPHX|PHIJBROWN7",
-      "kelly_mult": 0.45,
-      "mark_ask": 0.01,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.07,
-      "opened_utc": "2026-12-30T15:40:03+00:00",
-      "peak_bid": 0.7,
-      "player_name": "Jaylen Brown",
-      "price": 0.7,
-      "projection": {
-        "base_rate_pm": 0.5981,
-        "injury_status": "Day-To-Day",
-        "key_teammates_out": 1,
-        "matchup_factor": 1.0078,
-        "mu": 16.0944,
-        "n_games": 15,
-        "pace_factor": 0.9908,
-        "playable": true,
-        "position": "G",
-        "proj_min": 27.02,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 7.5584,
-        "stat": "pts",
-        "usage_factor": 1.0232,
-        "var": 57.1294
-      },
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261230T154003Z_C1-0019_KXNBAPTS-26DEC30PHIPHX-PHIJBROWN7-25.json",
-      "snapshot_sha256": "f29984656edf9afe38a216ef15d0c3a9ca70f7969c8fc20c794cb69debeed7b4",
-      "stat": "pts",
-      "threshold": 25,
-      "ticker": "KXNBAPTS-26DEC30PHIPHX-PHIJBROWN7-25",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-31T02:00:00+00:00",
-      "title": "Jaylen Brown: 25+ points",
-      "trade_id": "C1-0019",
-      "unrealized_pnl": -26.7397,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30phiphx"
     },
     "KXNBAPTS-26DEC30PHIPHX-PHXOIGHODARO11-10": {
       "book_depth": {
@@ -2975,11 +2981,11 @@
       "group_key": "26DEC30PHIPHX|PHXOIGHODARO11",
       "kelly_mult": 0.45,
       "mark_ask": 1.0,
-      "mark_bid": 0.97,
-      "mark_value": 32.01,
+      "mark_bid": 0.98,
+      "mark_value": 32.34,
       "min_bid": 0.63,
       "opened_utc": "2026-12-30T17:15:03+00:00",
-      "peak_bid": 0.97,
+      "peak_bid": 0.98,
       "player_name": "Oso Ighodaro",
       "price": 0.81,
       "projection": {
@@ -3012,7 +3018,7 @@
       "tipoff_utc": "2026-12-31T02:00:00+00:00",
       "title": "Oso Ighodaro: 10+ points",
       "trade_id": "C1-0024",
-      "unrealized_pnl": 5.1911,
+      "unrealized_pnl": 5.5211,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30phiphx"
     },
     "KXNBAREB-26DEC30PHIPHX-PHIVEDGECOMBE77-6": {
@@ -3070,12 +3076,12 @@
       "full_kelly": 0.349037,
       "group_key": "26DEC30PHIPHX|PHIVEDGECOMBE77",
       "kelly_mult": 0.45,
-      "mark_ask": 0.93,
-      "mark_bid": 0.8,
-      "mark_value": 22.4,
+      "mark_ask": 0.97,
+      "mark_bid": 0.9,
+      "mark_value": 25.2,
       "min_bid": 0.2,
       "opened_utc": "2026-12-30T19:00:04+00:00",
-      "peak_bid": 0.8,
+      "peak_bid": 0.9,
       "player_name": "VJ Edgecombe",
       "price": 0.54,
       "projection": {
@@ -3108,7 +3114,7 @@
       "tipoff_utc": "2026-12-31T02:00:00+00:00",
       "title": "VJ Edgecombe: 6+ rebounds",
       "trade_id": "C1-0031",
-      "unrealized_pnl": 7.1582,
+      "unrealized_pnl": 9.9582,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec30phiphx"
     },
     "KXNBAREB-26DEC30PHIPHX-PHXDMURRAY5-4": {
@@ -3166,12 +3172,12 @@
       "full_kelly": 0.302022,
       "group_key": "26DEC30PHIPHX|PHXDMURRAY5",
       "kelly_mult": 0.45,
-      "mark_ask": 0.98,
-      "mark_bid": 0.95,
-      "mark_value": 59.85,
+      "mark_ask": 1.0,
+      "mark_bid": 0.98,
+      "mark_value": 61.74,
       "min_bid": 0.28,
       "opened_utc": "2026-12-30T17:45:04+00:00",
-      "peak_bid": 0.95,
+      "peak_bid": 0.98,
       "player_name": "Dejounte Murray",
       "price": 0.42,
       "projection": {
@@ -3204,11 +3210,11 @@
       "tipoff_utc": "2026-12-31T02:00:00+00:00",
       "title": "Dejounte Murray: 4+ rebounds",
       "trade_id": "C1-0025",
-      "unrealized_pnl": 33.1214,
+      "unrealized_pnl": 35.0114,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec30phiphx"
     }
   },
-  "run_gap_s": 296.7,
+  "run_gap_s": 295.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
