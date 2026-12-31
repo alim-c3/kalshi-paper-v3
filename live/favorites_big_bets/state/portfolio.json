@@ -1,6 +1,6 @@
 {
-  "cash": 928.3821,
-  "checksum": "edea08dc6042f6d7",
+  "cash": 960.3821,
+  "checksum": "07228cee8d920903",
   "closed": [
     {
       "book_count": 6,
@@ -408,17 +408,98 @@
       "trade_id": "FBB-0011",
       "unrealized_pnl": 5.1749,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30richgmu"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.707,
+        "limit_c": 70.0,
+        "limit_queue_qty": 1749.0,
+        "opp_top3_qty": 47442.0,
+        "opp_top_levels": [
+          [
+            29.0,
+            11443.0
+          ],
+          [
+            28.0,
+            15967.0
+          ],
+          [
+            27.0,
+            20032.0
+          ]
+        ],
+        "opp_within2c_qty": 47442.0,
+        "side": "yes",
+        "side_top3_qty": 8143.01,
+        "side_top_levels": [
+          [
+            70.0,
+            1749.0
+          ],
+          [
+            69.0,
+            3030.01
+          ],
+          [
+            68.0,
+            3364.0
+          ]
+        ],
+        "side_within2c_qty": 8143.01
+      },
+      "book_disagreement": 0.0246,
+      "clv_books_c": 0.43,
+      "clv_books_fair": 0.7043,
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.695,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.6,
+      "clv_ts_utc": "2026-12-30T23:45:26+00:00",
+      "contracts": 32,
+      "cost": 22.5176,
+      "early_exit": false,
+      "entry_edge": 0.0146,
+      "estimate": 0.7183,
+      "event_ticker": "KXNCAAMBGAME-26DEC30URIJOES",
+      "exit_reason": "settlement",
+      "fee": 0.1176,
+      "fill_trigger": "ask_crossed",
+      "game_start_utc": "2026-12-31T00:00:00.000Z",
+      "group_key": "26DEC30URIJOES",
+      "mark_ask": 1.0,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.37,
+      "opened_utc": "2026-12-30T21:35:30+00:00",
+      "payout": 32.0,
+      "peak_bid": 0.99,
+      "pnl": 9.4824,
+      "price": 0.7,
+      "result": "yes",
+      "settled_utc": "2026-12-31T02:20:11+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261230T213530Z_FBB-0028_KXNCAAMBGAME-26DEC30URIJOES-JOES.json",
+      "snapshot_sha256": "21f241dd899d303b22f20b5de93cd8368a301ff435a1e6cffc023ba73a35c10a",
+      "ticker": "KXNCAAMBGAME-26DEC30URIJOES-JOES",
+      "tier_pct": 0.0231,
+      "title": "Saint Joseph's wins",
+      "trade_id": "FBB-0028",
+      "unrealized_pnl": -22.5176,
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30urijoes"
     }
   ],
-  "cycle_duration_s": 6.76,
-  "cycles": 220,
+  "cycle_duration_s": 3.94,
+  "cycles": 221,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 09:15:13 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T02:15:13+00:00",
-  "last_cycle_started_et": "Dec 30 09:15:07 PM ET",
-  "last_cycle_started_utc": "2026-12-31T02:15:07+00:00",
-  "last_cycle_utc": "2026-12-31T02:15:13+00:00",
+  "last_cycle_finished_et": "Dec 30 09:20:15 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T02:20:15+00:00",
+  "last_cycle_started_et": "Dec 30 09:20:11 PM ET",
+  "last_cycle_started_utc": "2026-12-31T02:20:11+00:00",
+  "last_cycle_utc": "2026-12-31T02:20:15+00:00",
   "open_orders": {},
   "peak_equity": 1051.4221,
   "positions": {
@@ -623,9 +704,9 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-31T00:30:00.000Z",
       "group_key": "26DEC30WASTOR",
-      "mark_ask": 0.9,
-      "mark_bid": 0.89,
-      "mark_value": 24.03,
+      "mark_ask": 0.92,
+      "mark_bid": 0.91,
+      "mark_value": 24.57,
       "min_bid": 0.66,
       "opened_utc": "2026-12-30T12:45:07+00:00",
       "peak_bid": 0.94,
@@ -637,7 +718,7 @@
       "tier_pct": 0.02,
       "title": "Toronto wins",
       "trade_id": "FBB-0012",
-      "unrealized_pnl": 4.4947,
+      "unrealized_pnl": 5.0347,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30wastor"
     },
     "KXNCAAMBGAME-26DEC30TULNUAB-UAB": {
@@ -698,10 +779,10 @@
       "fill_trigger": "ask_crossed",
       "game_start_utc": "2026-12-31T00:30:00.000Z",
       "group_key": "26DEC30TULNUAB",
-      "mark_ask": 0.62,
-      "mark_bid": 0.61,
-      "mark_value": 22.57,
-      "min_bid": 0.38,
+      "mark_ask": 0.36,
+      "mark_bid": 0.35,
+      "mark_value": 12.95,
+      "min_bid": 0.35,
       "opened_utc": "2026-12-30T17:55:17+00:00",
       "peak_bid": 0.7,
       "price": 0.64,
@@ -712,86 +793,11 @@
       "tier_pct": 0.0242,
       "title": "UAB wins",
       "trade_id": "FBB-0023",
-      "unrealized_pnl": -1.2592,
+      "unrealized_pnl": -10.8792,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30tulnuab"
-    },
-    "KXNCAAMBGAME-26DEC30URIJOES-JOES": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.707,
-        "limit_c": 70.0,
-        "limit_queue_qty": 1749.0,
-        "opp_top3_qty": 47442.0,
-        "opp_top_levels": [
-          [
-            29.0,
-            11443.0
-          ],
-          [
-            28.0,
-            15967.0
-          ],
-          [
-            27.0,
-            20032.0
-          ]
-        ],
-        "opp_within2c_qty": 47442.0,
-        "side": "yes",
-        "side_top3_qty": 8143.01,
-        "side_top_levels": [
-          [
-            70.0,
-            1749.0
-          ],
-          [
-            69.0,
-            3030.01
-          ],
-          [
-            68.0,
-            3364.0
-          ]
-        ],
-        "side_within2c_qty": 8143.01
-      },
-      "book_disagreement": 0.0246,
-      "clv_books_c": 0.43,
-      "clv_books_fair": 0.7043,
-      "clv_kalshi_c": -0.5,
-      "clv_kalshi_mid": 0.695,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.6,
-      "clv_ts_utc": "2026-12-30T23:45:26+00:00",
-      "contracts": 32,
-      "cost": 22.5176,
-      "entry_edge": 0.0146,
-      "estimate": 0.7183,
-      "event_ticker": "KXNCAAMBGAME-26DEC30URIJOES",
-      "fee": 0.1176,
-      "fill_trigger": "ask_crossed",
-      "game_start_utc": "2026-12-31T00:00:00.000Z",
-      "group_key": "26DEC30URIJOES",
-      "mark_ask": 1.0,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.37,
-      "opened_utc": "2026-12-30T21:35:30+00:00",
-      "peak_bid": 0.99,
-      "price": 0.7,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20261230T213530Z_FBB-0028_KXNCAAMBGAME-26DEC30URIJOES-JOES.json",
-      "snapshot_sha256": "21f241dd899d303b22f20b5de93cd8368a301ff435a1e6cffc023ba73a35c10a",
-      "ticker": "KXNCAAMBGAME-26DEC30URIJOES-JOES",
-      "tier_pct": 0.0231,
-      "title": "Saint Joseph's wins",
-      "trade_id": "FBB-0028",
-      "unrealized_pnl": -22.5176,
-      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30urijoes"
     }
   },
-  "run_gap_s": 293.0,
+  "run_gap_s": 298.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
