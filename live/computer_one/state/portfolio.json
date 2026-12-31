@@ -1,6 +1,6 @@
 {
   "cash": 960.592,
-  "checksum": "94b3667f925589d4",
+  "checksum": "b0da6886543bd403",
   "closed": [
     {
       "book_depth": {
@@ -2959,17 +2959,119 @@
       "trade_id": "C1-0020",
       "unrealized_pnl": -5.3281,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30hougsw"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.313,
+        "limit_c": 58.0,
+        "limit_queue_qty": 36.0,
+        "opp_top3_qty": 1203.0,
+        "opp_top_levels": [
+          [
+            41.0,
+            34.0
+          ],
+          [
+            40.0,
+            69.0
+          ],
+          [
+            39.0,
+            1100.0
+          ]
+        ],
+        "opp_within2c_qty": 1203.0,
+        "side": "yes",
+        "side_top3_qty": 628.92,
+        "side_top_levels": [
+          [
+            58.0,
+            36.0
+          ],
+          [
+            57.0,
+            219.92
+          ],
+          [
+            56.0,
+            373.0
+          ]
+        ],
+        "side_within2c_qty": 628.92
+      },
+      "clv_kalshi_c": 9.5,
+      "clv_kalshi_mid": 0.675,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T02:45:02+00:00",
+      "contracts": 46,
+      "cost": 26.8761,
+      "early_exit": false,
+      "entry_edge": 0.1596,
+      "estimate": 0.7439,
+      "event_ticker": "KXNBAPTS-26DEC30HOUGSW",
+      "exit_reason": "settlement",
+      "fee": 0.1961,
+      "fill_reason": "fifo_queue_cleared",
+      "full_kelly": 0.384028,
+      "group_key": "26DEC30HOUGSW|HOUASENGUN28",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.1,
+      "opened_utc": "2026-12-30T17:55:02+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.7,
+      "player_name": "Alperen Sengun",
+      "pnl": -26.8761,
+      "price": 0.58,
+      "projection": {
+        "base_rate_pm": 0.7297,
+        "injury_status": "active",
+        "key_teammates_out": 0,
+        "matchup_factor": 1.0053,
+        "mu": 24.0514,
+        "n_games": 15,
+        "pace_factor": 0.996,
+        "playable": true,
+        "position": "C",
+        "proj_min": 33.3,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 6.6071,
+        "stat": "pts",
+        "usage_factor": 1.0137,
+        "var": 43.6533
+      },
+      "queue_init": 36.0,
+      "result": "no",
+      "settled_utc": "2026-12-31T05:45:02+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261230T175502Z_C1-0027_KXNBAPTS-26DEC30HOUGSW-HOUASENGUN28-20.json",
+      "snapshot_sha256": "ae8f6ce1f120c87bcbfa03994d65ab7a608d11c2540ce27a67283f0b4c3165ea",
+      "stat": "pts",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-26DEC30HOUGSW-HOUASENGUN28-20",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-31T03:00:00+00:00",
+      "title": "Alperen Sengun: 20+ points",
+      "trade_id": "C1-0027",
+      "unrealized_pnl": -26.8761,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30hougsw"
     }
   ],
-  "cycle_duration_s": 0.48,
-  "cycles": 349,
+  "cycle_duration_s": 0.31,
+  "cycles": 350,
   "day": "2026-12-31",
   "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 12:40:02 AM ET",
-  "last_cycle_finished_utc": "2026-12-31T05:40:02+00:00",
-  "last_cycle_started_et": "Dec 31 12:40:01 AM ET",
-  "last_cycle_started_utc": "2026-12-31T05:40:01+00:00",
-  "last_cycle_utc": "2026-12-31T05:40:02+00:00",
+  "last_cycle_finished_et": "Dec 31 12:45:02 AM ET",
+  "last_cycle_finished_utc": "2026-12-31T05:45:02+00:00",
+  "last_cycle_started_et": "Dec 31 12:45:01 AM ET",
+  "last_cycle_started_utc": "2026-12-31T05:45:01+00:00",
+  "last_cycle_utc": "2026-12-31T05:45:02+00:00",
   "open_orders": {},
   "peak_equity": 1255.722,
   "positions": {
@@ -3164,105 +3266,9 @@
       "trade_id": "C1-0026",
       "unrealized_pnl": -27.056,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec30hougsw"
-    },
-    "KXNBAPTS-26DEC30HOUGSW-HOUASENGUN28-20": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.313,
-        "limit_c": 58.0,
-        "limit_queue_qty": 36.0,
-        "opp_top3_qty": 1203.0,
-        "opp_top_levels": [
-          [
-            41.0,
-            34.0
-          ],
-          [
-            40.0,
-            69.0
-          ],
-          [
-            39.0,
-            1100.0
-          ]
-        ],
-        "opp_within2c_qty": 1203.0,
-        "side": "yes",
-        "side_top3_qty": 628.92,
-        "side_top_levels": [
-          [
-            58.0,
-            36.0
-          ],
-          [
-            57.0,
-            219.92
-          ],
-          [
-            56.0,
-            373.0
-          ]
-        ],
-        "side_within2c_qty": 628.92
-      },
-      "clv_kalshi_c": 9.5,
-      "clv_kalshi_mid": 0.675,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T02:45:02+00:00",
-      "contracts": 46,
-      "cost": 26.8761,
-      "entry_edge": 0.1596,
-      "estimate": 0.7439,
-      "event_ticker": "KXNBAPTS-26DEC30HOUGSW",
-      "fee": 0.1961,
-      "fill_reason": "fifo_queue_cleared",
-      "full_kelly": 0.384028,
-      "group_key": "26DEC30HOUGSW|HOUASENGUN28",
-      "kelly_mult": 0.45,
-      "mark_ask": 0.01,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.1,
-      "opened_utc": "2026-12-30T17:55:02+00:00",
-      "peak_bid": 0.7,
-      "player_name": "Alperen Sengun",
-      "price": 0.58,
-      "projection": {
-        "base_rate_pm": 0.7297,
-        "injury_status": "active",
-        "key_teammates_out": 0,
-        "matchup_factor": 1.0053,
-        "mu": 24.0514,
-        "n_games": 15,
-        "pace_factor": 0.996,
-        "playable": true,
-        "position": "C",
-        "proj_min": 33.3,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 6.6071,
-        "stat": "pts",
-        "usage_factor": 1.0137,
-        "var": 43.6533
-      },
-      "queue_init": 36.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261230T175502Z_C1-0027_KXNBAPTS-26DEC30HOUGSW-HOUASENGUN28-20.json",
-      "snapshot_sha256": "ae8f6ce1f120c87bcbfa03994d65ab7a608d11c2540ce27a67283f0b4c3165ea",
-      "stat": "pts",
-      "threshold": 20,
-      "ticker": "KXNBAPTS-26DEC30HOUGSW-HOUASENGUN28-20",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-31T03:00:00+00:00",
-      "title": "Alperen Sengun: 20+ points",
-      "trade_id": "C1-0027",
-      "unrealized_pnl": -26.8761,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30hougsw"
     }
   },
-  "run_gap_s": 299.6,
+  "run_gap_s": 299.9,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,

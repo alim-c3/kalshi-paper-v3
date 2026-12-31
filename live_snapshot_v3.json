@@ -1,11 +1,11 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 31, 2026 12:41:49 AM ET",
-  "updated_at_iso": "2026-12-31T00:41:49-05:00",
-  "updated_at_utc": "2026-12-31T05:41:49+00:00",
-  "updatedAt": "2026-12-31T00:41:49-05:00",
-  "updatedAtLabel": "Dec 31, 2026 12:41 AM ET",
+  "updated_at_et": "Dec 31, 2026 12:46:51 AM ET",
+  "updated_at_iso": "2026-12-31T00:46:51-05:00",
+  "updated_at_utc": "2026-12-31T05:46:51+00:00",
+  "updatedAt": "2026-12-31T00:46:51-05:00",
+  "updatedAtLabel": "Dec 31, 2026 12:46 AM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
@@ -14,21 +14,21 @@
     "mtm_pnl": -285.57,
     "mtm_roi_pct": -4.08,
     "cash": 6477.82,
-    "open_cost": 613.19,
-    "realized": 91.01,
-    "open_count": 25,
+    "open_cost": 586.31,
+    "realized": 64.14,
+    "open_count": 24,
     "resting_count": 0,
-    "settled": 54,
+    "settled": 55,
     "wins": 34,
-    "losses": 20,
-    "win_rate_pct": 62.96,
+    "losses": 21,
+    "win_rate_pct": 61.82,
     "bots_running": 7,
     "bots_total": 7,
     "startingCapital": 7000.0,
     "mtmPnl": -285.57,
     "mtmRoiPct": -4.08,
-    "openCost": 613.19,
-    "openCount": 25,
+    "openCost": 586.31,
+    "openCount": 24,
     "pendingCount": 0
   },
   "accounts": [
@@ -2492,19 +2492,19 @@
       "peak_equity": 1255.72,
       "drawdown_pct": 22.64,
       "cash": 960.59,
-      "open_cost": 59.48,
-      "positions_cost": 59.48,
+      "open_cost": 32.6,
+      "positions_cost": 32.6,
       "positions_mark_value": 10.89,
-      "realized": 20.07,
+      "realized": -6.8,
       "wins": 17,
-      "losses": 12,
-      "win_rate_pct": 58.62,
-      "settled": 29,
-      "open_count": 3,
+      "losses": 13,
+      "win_rate_pct": 56.67,
+      "settled": 30,
+      "open_count": 2,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 12:40:02 AM ET",
-      "cycle_duration_s": 0.48,
-      "run_gap_s": 299.6,
+      "last_cycle_et": "Dec 31 12:45:02 AM ET",
+      "cycle_duration_s": 0.31,
+      "run_gap_s": 299.9,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [
@@ -2553,34 +2553,42 @@
           "orig_contracts": null,
           "clv_books_c": null,
           "opened_et": "Dec 30 12:55 PM ET"
-        },
-        {
-          "trade_id": "C1-0027",
-          "ticker": "KXNBAPTS-26DEC30HOUGSW-HOUASENGUN28-20",
-          "title": "Alperen Sengun: 20+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30hougsw",
-          "side": "YES",
-          "contracts": 46,
-          "entry_price": 0.58,
-          "tier_pct": 0.025,
-          "cost": 26.88,
-          "mark_bid": 0.0,
-          "peak_bid": 0.7,
-          "mark_value": 0.0,
-          "unrealized": -26.88,
-          "clv_kalshi_c": 9.5,
-          "entry_price_logged": 0.58,
-          "partial_exit_price": null,
-          "partial_exit_contracts": null,
-          "hold_to_settlement_pnl": null,
-          "orig_contracts": null,
-          "clv_books_c": null,
-          "opened_et": "Dec 30 12:55 PM ET"
         }
       ],
       "resting_orders": [],
       "pending_orders": [],
       "recent_settled": [
+        {
+          "clv_books_c": null,
+          "clv_kalshi_c": 9.5,
+          "clv_ts_utc": "2026-12-31T02:45:02+00:00",
+          "contracts": 46,
+          "cost_or_payout": 0.0,
+          "eastern": "2026-12-31T00:45:02-05:00",
+          "entry_cost": 26.8761,
+          "entry_price": 0.58,
+          "fee": 0.0,
+          "group_key": "26DEC30HOUGSW|HOUASENGUN28",
+          "min_bid": 0.1,
+          "peak_bid": 0.7,
+          "pnl": -26.8761,
+          "price": 0.0,
+          "result": "no",
+          "settlement_value_dollars": "0.0000",
+          "side": "yes",
+          "snapshot_file": "proof/settlements/20261231T054502Z_KXNBAPTS-26DEC30HOUGSW-HOUASENGUN28-20.json",
+          "snapshot_sha256": "5eef21ebad5e712fd3cdbca4ad202f9ed5d40207f2ce0198668c9e2616dddf6b",
+          "ticker": "KXNBAPTS-26DEC30HOUGSW-HOUASENGUN28-20",
+          "tier_pct": 0.025,
+          "title": "Alperen Sengun: 20+ points",
+          "trade_id": "C1-0027",
+          "type": "SETTLE",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30hougsw",
+          "utc": "2026-12-31T05:45:02+00:00",
+          "entry_utc": "2026-12-30T17:55:02+00:00",
+          "entry_eastern": "2026-12-30T12:55:02-05:00",
+          "entry_et": "Dec 30 12:55 PM ET"
+        },
         {
           "clv_books_c": null,
           "clv_kalshi_c": -24.5,
@@ -3834,12 +3842,16 @@
         {
           "t": "Dec 31 12:40 AM ET",
           "v": 971.48
+        },
+        {
+          "t": "Dec 31 12:45 AM ET",
+          "v": 971.48
         }
       ],
-      "openCost": 59.48,
-      "openCount": 3,
+      "openCost": 32.6,
+      "openCount": 2,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 12:40:02 AM ET",
+      "lastCycle": "Dec 31 12:45:02 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -3864,9 +3876,9 @@
       "settled": 8,
       "open_count": 14,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 12:40:21 AM ET",
-      "cycle_duration_s": 19.86,
-      "run_gap_s": 289.6,
+      "last_cycle_et": "Dec 31 12:45:22 AM ET",
+      "cycle_duration_s": 20.3,
+      "run_gap_s": 280.9,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -4804,14 +4816,14 @@
           "v": 894.28
         },
         {
-          "t": "Dec 31 12:40 AM ET",
+          "t": "Dec 31 12:45 AM ET",
           "v": 894.28
         }
       ],
       "openCost": 265.95,
       "openCount": 14,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 12:40:21 AM ET",
+      "lastCycle": "Dec 31 12:45:22 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -4836,9 +4848,9 @@
       "settled": 10,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 12:40:26 AM ET",
-      "cycle_duration_s": 4.63,
-      "run_gap_s": 305.5,
+      "last_cycle_et": "Dec 31 12:45:28 AM ET",
+      "cycle_duration_s": 6.02,
+      "run_gap_s": 296.2,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -5507,7 +5519,7 @@
           "v": 1018.22
         },
         {
-          "t": "Dec 31 12:40 AM ET",
+          "t": "Dec 31 12:45 AM ET",
           "v": 1018.22
         }
       ],
@@ -5517,7 +5529,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 12:40:26 AM ET",
+      "lastCycle": "Dec 31 12:45:28 AM ET",
       "archived": false
     },
     {
@@ -5541,9 +5553,9 @@
       "settled": 0,
       "open_count": 8,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 12:41:49 AM ET",
-      "cycle_duration_s": 87.64,
-      "run_gap_s": 274.5,
+      "last_cycle_et": "Dec 31 12:46:06 AM ET",
+      "cycle_duration_s": 44.43,
+      "run_gap_s": 213.2,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -6086,7 +6098,7 @@
           "v": 811.24
         },
         {
-          "t": "Dec 31 12:41 AM ET",
+          "t": "Dec 31 12:46 AM ET",
           "v": 811.24
         }
       ],
@@ -6096,7 +6108,7 @@
       "openCost": 287.76,
       "openCount": 8,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 12:41:49 AM ET",
+      "lastCycle": "Dec 31 12:46:06 AM ET",
       "archived": false
     },
     {
@@ -6120,9 +6132,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 12:40:58 AM ET",
-      "cycle_duration_s": 37.41,
-      "run_gap_s": 225.5,
+      "last_cycle_et": "Dec 31 12:46:51 AM ET",
+      "cycle_duration_s": 89.11,
+      "run_gap_s": 264.2,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -6480,7 +6492,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 31 12:40 AM ET",
+          "t": "Dec 31 12:46 AM ET",
           "v": 1000.0
         }
       ],
@@ -6490,7 +6502,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 12:40:58 AM ET",
+      "lastCycle": "Dec 31 12:46:51 AM ET",
       "archived": false
     },
     {
@@ -6514,9 +6526,9 @@
       "settled": 7,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 12:40:29 AM ET",
-      "cycle_duration_s": 3.53,
-      "run_gap_s": 310.1,
+      "last_cycle_et": "Dec 31 12:45:29 AM ET",
+      "cycle_duration_s": 1.08,
+      "run_gap_s": 299.2,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -7092,7 +7104,7 @@
           "v": 1019.21
         },
         {
-          "t": "Dec 31 12:40 AM ET",
+          "t": "Dec 31 12:45 AM ET",
           "v": 1019.21
         }
       ],
@@ -7102,7 +7114,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 12:40:29 AM ET",
+      "lastCycle": "Dec 31 12:45:29 AM ET",
       "archived": false
     },
     {
@@ -7126,9 +7138,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 12:40:31 AM ET",
-      "cycle_duration_s": 1.53,
-      "run_gap_s": 311.6,
+      "last_cycle_et": "Dec 31 12:45:30 AM ET",
+      "cycle_duration_s": 1.51,
+      "run_gap_s": 298.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -7486,7 +7498,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 31 12:40 AM ET",
+          "t": "Dec 31 12:45 AM ET",
           "v": 1000.0
         }
       ],
@@ -7496,7 +7508,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 12:40:31 AM ET",
+      "lastCycle": "Dec 31 12:45:30 AM ET",
       "archived": false
     }
   ]
