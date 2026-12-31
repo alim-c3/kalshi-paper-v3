@@ -1,6 +1,6 @@
 {
-  "cash": 904.3427,
-  "checksum": "4131290f959558e5",
+  "cash": 935.3427,
+  "checksum": "00d7ef7a6b43b5b5",
   "closed": [
     {
       "book_depth": {
@@ -5203,17 +5203,221 @@
       "trade_id": "C1-0038",
       "unrealized_pnl": -9.1558,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31sascha"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.06,
+        "limit_c": 30.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 142.0,
+        "opp_top_levels": [
+          [
+            69.0,
+            16.0
+          ],
+          [
+            68.0,
+            38.0
+          ],
+          [
+            67.0,
+            88.0
+          ]
+        ],
+        "opp_within2c_qty": 142.0,
+        "side": "yes",
+        "side_top3_qty": 126.0,
+        "side_top_levels": [
+          [
+            29.0,
+            31.0
+          ],
+          [
+            28.0,
+            40.0
+          ],
+          [
+            27.0,
+            55.0
+          ]
+        ],
+        "side_within2c_qty": 126.0
+      },
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.295,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
+      "contracts": 31,
+      "cost": 9.414,
+      "early_exit": false,
+      "entry_edge": 0.066,
+      "estimate": 0.3697,
+      "event_ticker": "KXNBAAST-26DEC31SASCHA",
+      "exit_reason": "settlement",
+      "fee": 0.114,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.09472,
+      "group_key": "26DEC31SASCHA|CHACANDERSON5",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.02,
+      "opened_utc": "2026-12-31T07:15:02+00:00",
+      "payout": 31.0,
+      "peak_bid": 0.83,
+      "player_name": "Christian Anderson Jr.",
+      "pnl": 21.586,
+      "price": 0.3,
+      "projection": {
+        "base_rate_pm": 0.1408,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9464,
+        "mu": 3.1206,
+        "n_games": 15,
+        "pace_factor": 0.9998,
+        "playable": true,
+        "position": "G",
+        "proj_min": 22.1,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.2528,
+        "stat": "ast",
+        "usage_factor": 1.0601,
+        "var": 5.0752
+      },
+      "queue_init": 0,
+      "result": "yes",
+      "settled_utc": "2026-12-31T21:00:02+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T071502Z_C1-0048_KXNBAAST-26DEC31SASCHA-CHACANDERSON5-4.json",
+      "snapshot_sha256": "33a4f781dfe2baee75e1b9aabd537d8daf993713ad5dccf245b81ebc7baac375",
+      "stat": "ast",
+      "threshold": 4,
+      "ticker": "KXNBAAST-26DEC31SASCHA-CHACANDERSON5-4",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T18:00:00+00:00",
+      "title": "Christian Anderson Jr.: 4+ assists",
+      "trade_id": "C1-0048",
+      "unrealized_pnl": -9.414,
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31sascha"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.227,
+        "limit_c": 34.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 386.0,
+        "opp_top_levels": [
+          [
+            65.0,
+            10.0
+          ],
+          [
+            61.0,
+            76.0
+          ],
+          [
+            60.0,
+            300.0
+          ]
+        ],
+        "opp_within2c_qty": 10.0,
+        "side": "yes",
+        "side_top3_qty": 243.0,
+        "side_top_levels": [
+          [
+            33.0,
+            45.0
+          ],
+          [
+            32.0,
+            95.0
+          ],
+          [
+            31.0,
+            103.0
+          ]
+        ],
+        "side_within2c_qty": 243.0
+      },
+      "clv_kalshi_c": -5.0,
+      "clv_kalshi_mid": 0.29,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
+      "contracts": 27,
+      "cost": 9.2861,
+      "early_exit": false,
+      "entry_edge": 0.1746,
+      "estimate": 0.5186,
+      "event_ticker": "KXNBAREB-26DEC31SASCHA",
+      "exit_reason": "settlement",
+      "fee": 0.1061,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.266157,
+      "group_key": "26DEC31SASCHA|CHANREID0",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.02,
+      "opened_utc": "2026-12-31T10:35:02+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.34,
+      "player_name": "Naz Reid",
+      "pnl": -9.2861,
+      "price": 0.34,
+      "projection": {
+        "base_rate_pm": 0.2739,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9477,
+        "mu": 9.902,
+        "n_games": 15,
+        "pace_factor": 0.9812,
+        "playable": true,
+        "position": "C",
+        "proj_min": 37.02,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 3.4736,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 12.0657
+      },
+      "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2026-12-31T21:00:02+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T103502Z_C1-0054_KXNBAREB-26DEC31SASCHA-CHANREID0-10.json",
+      "snapshot_sha256": "c32dbdb4b4e1a6aeb5224bd07744adfa7d50c68b795480b36a52280c7df9b664",
+      "stat": "reb",
+      "threshold": 10,
+      "ticker": "KXNBAREB-26DEC31SASCHA-CHANREID0-10",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T18:00:00+00:00",
+      "title": "Naz Reid: 10+ rebounds",
+      "trade_id": "C1-0054",
+      "unrealized_pnl": -9.2861,
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31sascha"
     }
   ],
-  "cycle_duration_s": 7.41,
-  "cycles": 533,
+  "cycle_duration_s": 7.47,
+  "cycles": 534,
   "day": "2026-12-31",
   "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 03:55:08 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T20:55:08+00:00",
-  "last_cycle_started_et": "Dec 31 03:55:01 PM ET",
-  "last_cycle_started_utc": "2026-12-31T20:55:01+00:00",
-  "last_cycle_utc": "2026-12-31T20:55:08+00:00",
+  "last_cycle_finished_et": "Dec 31 04:00:08 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T21:00:08+00:00",
+  "last_cycle_started_et": "Dec 31 04:00:01 PM ET",
+  "last_cycle_started_utc": "2026-12-31T21:00:01+00:00",
+  "last_cycle_utc": "2026-12-31T21:00:08+00:00",
   "open_orders": {
     "C1O-1798749309118-JGREEN4-20": {
       "book_depth": {
@@ -5264,7 +5468,7 @@
       "full_kelly": 0.441773,
       "group_key": "26DEC31LALNOP|NOPJGREEN4",
       "kelly_mult": 0.45,
-      "last_bid": 0.61,
+      "last_bid": 0.62,
       "last_volume": 740.51,
       "limit_price": 0.62,
       "order_id": "C1O-1798749309118-JGREEN4-20",
@@ -6455,7 +6659,7 @@
       "group_key": "26DEC31NYKPHX|PHXDMURRAY5",
       "kelly_mult": 0.45,
       "last_bid": 0.5,
-      "last_volume": 133.4,
+      "last_volume": 143.06,
       "limit_price": 0.5,
       "order_id": "C1O-1798750208584-DMURRAY5-4",
       "placed_utc": "2026-12-31T20:50:08+00:00",
@@ -6478,7 +6682,7 @@
         "usage_factor": 1.0724,
         "var": 3.5482
       },
-      "queue_ahead": 938.0,
+      "queue_ahead": 928.34,
       "queue_init": 938.0,
       "side": "no",
       "sleeve": "nba_props",
@@ -6999,6 +7203,176 @@
       "tipoff_utc": "2027-01-01T01:00:00+00:00",
       "title": "Bennett Stirtz: 5+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
+    },
+    "C1O-1798750808503-ZLAVINE8-6": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.157,
+        "limit_c": 14.0,
+        "limit_queue_qty": 64.0,
+        "opp_top3_qty": 803.5,
+        "opp_top_levels": [
+          [
+            85.0,
+            113.0
+          ],
+          [
+            84.0,
+            235.5
+          ],
+          [
+            83.0,
+            455.0
+          ]
+        ],
+        "opp_within2c_qty": 803.5,
+        "side": "yes",
+        "side_top3_qty": 586.0,
+        "side_top_levels": [
+          [
+            14.0,
+            64.0
+          ],
+          [
+            13.0,
+            21.0
+          ],
+          [
+            12.0,
+            501.0
+          ]
+        ],
+        "side_within2c_qty": 586.0
+      },
+      "contracts": 71,
+      "cost_est": 10.0896,
+      "entry_edge": 0.1619,
+      "estimate": 0.3041,
+      "event_ticker": "KXNBAREB-26DEC31BKNSAC",
+      "fee_est": 0.1496,
+      "full_kelly": 0.188761,
+      "group_key": "26DEC31BKNSAC|SACZLAVINE8",
+      "kelly_mult": 0.45,
+      "last_bid": 0.14,
+      "last_volume": 25.0,
+      "limit_price": 0.14,
+      "order_id": "C1O-1798750808503-ZLAVINE8-6",
+      "placed_utc": "2026-12-31T21:00:08+00:00",
+      "player_name": "Zach LaVine",
+      "projection": {
+        "base_rate_pm": 0.1361,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.011,
+        "mu": 4.5157,
+        "n_games": 15,
+        "pace_factor": 0.9997,
+        "playable": true,
+        "position": "G",
+        "proj_min": 31.26,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.2489,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 5.0576
+      },
+      "queue_ahead": 64.0,
+      "queue_init": 64.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 6,
+      "ticker": "KXNBAREB-26DEC31BKNSAC-SACZLAVINE8-6",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T23:00:00+00:00",
+      "title": "Zach LaVine: 6+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31bknsac"
+    },
+    "C1O-1798750808896-ALUACH10-5": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.83,
+        "limit_c": 28.0,
+        "limit_queue_qty": 1767.0,
+        "opp_top3_qty": 484.0,
+        "opp_top_levels": [
+          [
+            71.0,
+            25.0
+          ],
+          [
+            70.0,
+            128.0
+          ],
+          [
+            69.0,
+            331.0
+          ]
+        ],
+        "opp_within2c_qty": 484.0,
+        "side": "no",
+        "side_top3_qty": 5202.0,
+        "side_top_levels": [
+          [
+            28.0,
+            1767.0
+          ],
+          [
+            27.0,
+            1641.0
+          ],
+          [
+            26.0,
+            1794.0
+          ]
+        ],
+        "side_within2c_qty": 5202.0
+      },
+      "contracts": 36,
+      "cost_est": 10.2071,
+      "entry_edge": 0.1526,
+      "estimate": 0.4362,
+      "event_ticker": "KXNBAPTS-26DEC31NYKPHX",
+      "fee_est": 0.1271,
+      "full_kelly": 0.212971,
+      "group_key": "26DEC31NYKPHX|PHXKMALUACH10",
+      "kelly_mult": 0.45,
+      "last_bid": 0.28,
+      "last_volume": 0.0,
+      "limit_price": 0.28,
+      "order_id": "C1O-1798750808896-ALUACH10-5",
+      "placed_utc": "2026-12-31T21:00:08+00:00",
+      "player_name": "Khaman Maluach",
+      "projection": {
+        "base_rate_pm": 0.2805,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.968,
+        "mu": 6.0189,
+        "n_games": 15,
+        "pace_factor": 0.9806,
+        "playable": true,
+        "position": "C",
+        "proj_min": 22.72,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 4.3955,
+        "stat": "pts",
+        "usage_factor": 1.0207,
+        "var": 19.32
+      },
+      "queue_ahead": 1767.0,
+      "queue_init": 1767.0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 5,
+      "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXKMALUACH10-5",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T02:00:00+00:00",
+      "title": "Khaman Maluach: 5+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31nykphx"
     }
   },
   "peak_equity": 1255.722,
@@ -7190,102 +7564,6 @@
       "unrealized_pnl": -0.0569,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31lalnop"
     },
-    "KXNBAAST-26DEC31SASCHA-CHACANDERSON5-4": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.06,
-        "limit_c": 30.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 142.0,
-        "opp_top_levels": [
-          [
-            69.0,
-            16.0
-          ],
-          [
-            68.0,
-            38.0
-          ],
-          [
-            67.0,
-            88.0
-          ]
-        ],
-        "opp_within2c_qty": 142.0,
-        "side": "yes",
-        "side_top3_qty": 126.0,
-        "side_top_levels": [
-          [
-            29.0,
-            31.0
-          ],
-          [
-            28.0,
-            40.0
-          ],
-          [
-            27.0,
-            55.0
-          ]
-        ],
-        "side_within2c_qty": 126.0
-      },
-      "clv_kalshi_c": -0.5,
-      "clv_kalshi_mid": 0.295,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
-      "contracts": 31,
-      "cost": 9.414,
-      "entry_edge": 0.066,
-      "estimate": 0.3697,
-      "event_ticker": "KXNBAAST-26DEC31SASCHA",
-      "fee": 0.114,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.09472,
-      "group_key": "26DEC31SASCHA|CHACANDERSON5",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.02,
-      "opened_utc": "2026-12-31T07:15:02+00:00",
-      "peak_bid": 0.83,
-      "player_name": "Christian Anderson Jr.",
-      "price": 0.3,
-      "projection": {
-        "base_rate_pm": 0.1408,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9464,
-        "mu": 3.1206,
-        "n_games": 15,
-        "pace_factor": 0.9998,
-        "playable": true,
-        "position": "G",
-        "proj_min": 22.1,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 2.2528,
-        "stat": "ast",
-        "usage_factor": 1.0601,
-        "var": 5.0752
-      },
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T071502Z_C1-0048_KXNBAAST-26DEC31SASCHA-CHACANDERSON5-4.json",
-      "snapshot_sha256": "33a4f781dfe2baee75e1b9aabd537d8daf993713ad5dccf245b81ebc7baac375",
-      "stat": "ast",
-      "threshold": 4,
-      "ticker": "KXNBAAST-26DEC31SASCHA-CHACANDERSON5-4",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2026-12-31T18:00:00+00:00",
-      "title": "Christian Anderson Jr.: 4+ assists",
-      "trade_id": "C1-0048",
-      "unrealized_pnl": -9.414,
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31sascha"
-    },
     "KXNBAPTS-26DEC31DENMIN-DENJMURRAY27-25": {
       "book_depth": {
         "book_seen": true,
@@ -7437,7 +7715,7 @@
       "full_kelly": 0.165439,
       "group_key": "26DEC31DENMIN|DENJMURRAY27",
       "kelly_mult": 0.45,
-      "mark_ask": 0.19,
+      "mark_ask": 0.18,
       "mark_bid": 0.17,
       "mark_value": 10.71,
       "min_bid": 0.14,
@@ -7528,7 +7806,7 @@
       "full_kelly": 0.453757,
       "group_key": "26DEC31LALNOP|LALQGRIMES5",
       "kelly_mult": 0.45,
-      "mark_ask": 0.6,
+      "mark_ask": 0.61,
       "mark_bid": 0.59,
       "mark_value": 8.85,
       "min_bid": 0.58,
@@ -7620,8 +7898,8 @@
       "group_key": "26DEC31MIAOKC|OKCSGILGEOUSALEXANDER2",
       "kelly_mult": 0.45,
       "mark_ask": 0.61,
-      "mark_bid": 0.6,
-      "mark_value": 9.0,
+      "mark_bid": 0.59,
+      "mark_value": 8.85,
       "min_bid": 0.59,
       "opened_utc": "2026-12-31T16:05:08+00:00",
       "peak_bid": 0.6,
@@ -7657,7 +7935,7 @@
       "tipoff_utc": "2027-01-01T01:00:00+00:00",
       "title": "Shai Gilgeous-Alexander: 30+ points",
       "trade_id": "C1-0057",
-      "unrealized_pnl": -0.063,
+      "unrealized_pnl": -0.213,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
     },
     "KXNBAREB-26DEC31BKNSAC-SACKMURRAY13-4": {
@@ -7806,7 +8084,7 @@
       "full_kelly": 0.223962,
       "group_key": "26DEC31DENMIN|MINJMCDANIELS3",
       "kelly_mult": 0.45,
-      "mark_ask": 0.26,
+      "mark_ask": 0.25,
       "mark_bid": 0.23,
       "mark_value": 8.28,
       "min_bid": 0.23,
@@ -7903,8 +8181,8 @@
       "group_key": "26DEC31MILATL|ATLZEJIOFOR20",
       "kelly_mult": 0.45,
       "mark_ask": 1.0,
-      "mark_bid": 0.81,
-      "mark_value": 12.15,
+      "mark_bid": 0.74,
+      "mark_value": 11.1,
       "min_bid": 0.59,
       "opened_utc": "2026-12-31T11:35:04+00:00",
       "peak_bid": 0.87,
@@ -7940,7 +8218,7 @@
       "tipoff_utc": "2026-12-31T20:00:00+00:00",
       "title": "Zuby Ejiofor: 4+ rebounds",
       "trade_id": "C1-0055",
-      "unrealized_pnl": 3.087,
+      "unrealized_pnl": 2.037,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31milatl"
     },
     "KXNBAREB-26DEC31ORLIND-ORLWCARTER34-8": {
@@ -7998,10 +8276,10 @@
       "full_kelly": 0.353435,
       "group_key": "26DEC31ORLIND|ORLWCARTER34",
       "kelly_mult": 0.45,
-      "mark_ask": 0.54,
-      "mark_bid": 0.48,
-      "mark_value": 8.64,
-      "min_bid": 0.47,
+      "mark_ask": 0.49,
+      "mark_bid": 0.39,
+      "mark_value": 7.02,
+      "min_bid": 0.39,
       "opened_utc": "2026-12-31T18:30:05+00:00",
       "peak_bid": 0.71,
       "player_name": "Wendell Carter Jr.",
@@ -8036,104 +8314,8 @@
       "tipoff_utc": "2026-12-31T20:00:00+00:00",
       "title": "Wendell Carter Jr.: 8+ rebounds",
       "trade_id": "C1-0060",
-      "unrealized_pnl": -0.4388,
+      "unrealized_pnl": -2.0588,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31orlind"
-    },
-    "KXNBAREB-26DEC31SASCHA-CHANREID0-10": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.227,
-        "limit_c": 34.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 386.0,
-        "opp_top_levels": [
-          [
-            65.0,
-            10.0
-          ],
-          [
-            61.0,
-            76.0
-          ],
-          [
-            60.0,
-            300.0
-          ]
-        ],
-        "opp_within2c_qty": 10.0,
-        "side": "yes",
-        "side_top3_qty": 243.0,
-        "side_top_levels": [
-          [
-            33.0,
-            45.0
-          ],
-          [
-            32.0,
-            95.0
-          ],
-          [
-            31.0,
-            103.0
-          ]
-        ],
-        "side_within2c_qty": 243.0
-      },
-      "clv_kalshi_c": -5.0,
-      "clv_kalshi_mid": 0.29,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T17:45:02+00:00",
-      "contracts": 27,
-      "cost": 9.2861,
-      "entry_edge": 0.1746,
-      "estimate": 0.5186,
-      "event_ticker": "KXNBAREB-26DEC31SASCHA",
-      "fee": 0.1061,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.266157,
-      "group_key": "26DEC31SASCHA|CHANREID0",
-      "kelly_mult": 0.45,
-      "mark_ask": 0.01,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.02,
-      "opened_utc": "2026-12-31T10:35:02+00:00",
-      "peak_bid": 0.34,
-      "player_name": "Naz Reid",
-      "price": 0.34,
-      "projection": {
-        "base_rate_pm": 0.2739,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9477,
-        "mu": 9.902,
-        "n_games": 15,
-        "pace_factor": 0.9812,
-        "playable": true,
-        "position": "C",
-        "proj_min": 37.02,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 3.4736,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 12.0657
-      },
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T103502Z_C1-0054_KXNBAREB-26DEC31SASCHA-CHANREID0-10.json",
-      "snapshot_sha256": "c32dbdb4b4e1a6aeb5224bd07744adfa7d50c68b795480b36a52280c7df9b664",
-      "stat": "reb",
-      "threshold": 10,
-      "ticker": "KXNBAREB-26DEC31SASCHA-CHANREID0-10",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2026-12-31T18:00:00+00:00",
-      "title": "Naz Reid: 10+ rebounds",
-      "trade_id": "C1-0054",
-      "unrealized_pnl": -9.2861,
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31sascha"
     }
   },
   "run_gap_s": 293.4,
