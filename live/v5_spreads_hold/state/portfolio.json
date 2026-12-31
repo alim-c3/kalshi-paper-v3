@@ -1,6 +1,6 @@
 {
   "cash": 932.2923,
-  "checksum": "11867daa291c7b8e",
+  "checksum": "950c790808241baf",
   "closed": [
     {
       "book_count": 6,
@@ -602,15 +602,15 @@
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec30phiphx"
     }
   ],
-  "cycle_duration_s": 12.62,
-  "cycles": 433,
+  "cycle_duration_s": 9.53,
+  "cycles": 434,
   "day": "2026-12-31",
   "day_start_equity": 1019.2099,
-  "last_cycle_finished_et": "Dec 31 02:55:42 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T19:55:42+00:00",
-  "last_cycle_started_et": "Dec 31 02:55:29 PM ET",
-  "last_cycle_started_utc": "2026-12-31T19:55:29+00:00",
-  "last_cycle_utc": "2026-12-31T19:55:42+00:00",
+  "last_cycle_finished_et": "Dec 31 03:00:46 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T20:00:46+00:00",
+  "last_cycle_started_et": "Dec 31 03:00:37 PM ET",
+  "last_cycle_started_utc": "2026-12-31T20:00:37+00:00",
+  "last_cycle_utc": "2026-12-31T20:00:46+00:00",
   "open_orders": {
     "ORD-V5SH-0071": {
       "book_count": 5,
@@ -664,11 +664,11 @@
       "game_start_utc": "2026-12-31T21:00:00+00:00",
       "group_key": "26DEC31DENMIN",
       "hrs_to_end": 5.99,
-      "last_volume": 2038.01,
+      "last_volume": 2059.01,
       "limit_price": 0.56,
       "order_id": "ORD-V5SH-0071",
       "placed_utc": "2026-12-31T18:00:23+00:00",
-      "queue_ahead": 38825.57,
+      "queue_ahead": 38815.07,
       "side": "no",
       "sizing": {
         "avg_clv_c": 0.0,
@@ -690,46 +690,123 @@
       "title": "Minnesota wins by over 1.5 points",
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec31denmin"
     },
-    "ORD-V5SH-0084": {
-      "book_count": 5,
+    "ORD-V5SH-0085": {
+      "book_count": 6,
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": -0.075,
-        "limit_c": 57.0,
-        "limit_queue_qty": 4021.0,
-        "opp_top3_qty": 20497.19,
+        "imbalance_top3": 0.115,
+        "limit_c": 58.0,
+        "limit_queue_qty": 201.0,
+        "opp_top3_qty": 14247.64,
         "opp_top_levels": [
           [
-            42.0,
-            9121.0
-          ],
-          [
             41.0,
-            5327.19
+            6605.08
           ],
           [
             40.0,
-            6049.0
+            4158.9
+          ],
+          [
+            39.0,
+            3483.66
           ]
         ],
-        "opp_within2c_qty": 20497.19,
+        "opp_within2c_qty": 14247.64,
         "side": "no",
-        "side_top3_qty": 17641.74,
+        "side_top3_qty": 17963.34,
         "side_top_levels": [
           [
+            58.0,
+            201.0
+          ],
+          [
             57.0,
-            4021.0
+            14528.34
           ],
           [
             56.0,
-            7602.31
+            3234.0
+          ]
+        ],
+        "side_within2c_qty": 17963.34
+      },
+      "book_disagreement": 0.0146,
+      "bucket": "college",
+      "contracts": 26,
+      "cost_est": 15.1909,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0495,
+      "estimate": 0.6338,
+      "game_start_utc": "2026-12-31T23:00:00+00:00",
+      "group_key": "26DEC31WKUKENN",
+      "hrs_to_end": 5.99,
+      "last_volume": 3898.17,
+      "limit_price": 0.58,
+      "order_id": "ORD-V5SH-0085",
+      "placed_utc": "2026-12-31T20:00:37+00:00",
+      "queue_ahead": 201.0,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": 0.0,
+        "clv_n_settled": 7,
+        "dd_halved": false,
+        "edge": 0.0495,
+        "fair_shrunk": 0.609,
+        "frac": 0.01489,
+        "kelly_full_shrunk": 0.0596,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.01489,
+        "rem_game_cap": 100.0,
+        "rem_open": 177.43,
+        "stake": 15.2523
+      },
+      "ticker": "KXNCAAMBSPREAD-26DEC31WKUKENN-KENN2",
+      "tier_pct": 0.01489,
+      "title": "Kennesaw St. wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31wkukenn"
+    },
+    "ORD-V5SH-0086": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.063,
+        "limit_c": 57.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 2641.85,
+        "opp_top_levels": [
+          [
+            42.0,
+            1656.85
+          ],
+          [
+            41.0,
+            650.0
+          ],
+          [
+            40.0,
+            335.0
+          ]
+        ],
+        "opp_within2c_qty": 2641.85,
+        "side": "no",
+        "side_top3_qty": 2328.41,
+        "side_top_levels": [
+          [
+            56.0,
+            1627.41
           ],
           [
             55.0,
-            6018.43
+            700.0
+          ],
+          [
+            54.0,
+            1.0
           ]
         ],
-        "side_within2c_qty": 17641.74
+        "side_within2c_qty": 2328.41
       },
       "book_disagreement": 0.0069,
       "bucket": "college",
@@ -740,12 +817,12 @@
       "estimate": 0.62,
       "game_start_utc": "2026-12-31T20:00:00+00:00",
       "group_key": "26DEC31ULLGASO",
-      "hrs_to_end": 3.07,
+      "hrs_to_end": 2.99,
       "last_volume": 1650.22,
       "limit_price": 0.57,
-      "order_id": "ORD-V5SH-0084",
-      "placed_utc": "2026-12-31T19:55:30+00:00",
-      "queue_ahead": 4021.0,
+      "order_id": "ORD-V5SH-0086",
+      "placed_utc": "2026-12-31T20:00:37+00:00",
+      "queue_ahead": 0,
       "side": "no",
       "sizing": {
         "avg_clv_c": 0.0,
@@ -759,13 +836,90 @@
         "ramp_stage": "fixed_quarter_kelly",
         "raw_frac": 0.01342,
         "rem_game_cap": 100.0,
-        "rem_open": 207.89,
-        "stake": 13.77
+        "rem_open": 182.33,
+        "stake": 13.746
       },
       "ticker": "KXNCAAMBSPREAD-26DEC31ULLGASO-GASO3",
       "tier_pct": 0.01342,
       "title": "Georgia Southern wins by over 2.5 points",
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31ullgaso"
+    },
+    "ORD-V5SH-0087": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.427,
+        "limit_c": 61.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1272.0,
+        "opp_top_levels": [
+          [
+            35.0,
+            758.0
+          ],
+          [
+            34.0,
+            501.0
+          ],
+          [
+            33.0,
+            13.0
+          ]
+        ],
+        "opp_within2c_qty": 1272.0,
+        "side": "no",
+        "side_top3_qty": 3171.65,
+        "side_top_levels": [
+          [
+            60.0,
+            1791.82
+          ],
+          [
+            59.0,
+            1139.83
+          ],
+          [
+            58.0,
+            240.0
+          ]
+        ],
+        "side_within2c_qty": 3171.65
+      },
+      "book_disagreement": 0.0043,
+      "bucket": "college",
+      "contracts": 14,
+      "cost_est": 8.5983,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0277,
+      "estimate": 0.6419,
+      "game_start_utc": "2026-12-31T20:00:00+00:00",
+      "group_key": "26DEC31JACUTA",
+      "hrs_to_end": 2.99,
+      "last_volume": 187.86,
+      "limit_price": 0.61,
+      "order_id": "ORD-V5SH-0087",
+      "placed_utc": "2026-12-31T20:00:37+00:00",
+      "queue_ahead": 0,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": 0.0,
+        "clv_n_settled": 7,
+        "dd_halved": false,
+        "edge": 0.0277,
+        "fair_shrunk": 0.628,
+        "frac": 0.00898,
+        "kelly_full_shrunk": 0.0359,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.00898,
+        "rem_game_cap": 100.0,
+        "rem_open": 178.95,
+        "stake": 9.201
+      },
+      "ticker": "KXNCAAMBSPREAD-26DEC31JACUTA-UTA8",
+      "tier_pct": 0.00898,
+      "title": "UT Arlington wins by over 7.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31jacuta"
     }
   },
   "peak_equity": 1026.1723,
@@ -911,9 +1065,9 @@
       "group_key": "26DEC31FLANEB",
       "hrs_to_end": 5.99,
       "maker": true,
-      "mark_ask": 0.97,
-      "mark_bid": 0.96,
-      "mark_value": 21.12,
+      "mark_ask": 0.91,
+      "mark_bid": 0.9,
+      "mark_value": 19.8,
       "min_bid": 0.5,
       "opened_utc": "2026-12-31T14:05:15+00:00",
       "peak_bid": 0.97,
@@ -925,7 +1079,7 @@
       "tier_pct": 0.01286,
       "title": "Nebraska wins by over 2.5 points",
       "trade_id": "V5SH-0061",
-      "unrealized_pnl": 8.0468,
+      "unrealized_pnl": 6.7268,
       "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec31flaneb"
     },
     "KXNCAAFSPREAD-26DEC31USCMISS-MISS10": {
@@ -1128,8 +1282,8 @@
       "hrs_to_end": 5.99,
       "maker": true,
       "mark_ask": 0.62,
-      "mark_bid": 0.61,
-      "mark_value": 15.86,
+      "mark_bid": 0.6,
+      "mark_value": 15.6,
       "min_bid": 0.6,
       "opened_utc": "2026-12-31T18:05:16+00:00",
       "peak_bid": 0.61,
@@ -1141,7 +1295,7 @@
       "tier_pct": 0.01605,
       "title": "Florida International wins by over 2.5 points",
       "trade_id": "V5SH-0072",
-      "unrealized_pnl": -0.1083,
+      "unrealized_pnl": -0.3683,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31fiunmsu"
     },
     "KXNCAAMBSPREAD-26DEC31LTCCAR-CCAR3": {
@@ -1206,9 +1360,9 @@
       "group_key": "26DEC31LTCCAR",
       "hrs_to_end": 5.98,
       "maker": true,
-      "mark_ask": 0.59,
-      "mark_bid": 0.58,
-      "mark_value": 12.18,
+      "mark_ask": 0.58,
+      "mark_bid": 0.57,
+      "mark_value": 11.97,
       "min_bid": 0.57,
       "opened_utc": "2026-12-31T17:05:25+00:00",
       "peak_bid": 0.58,
@@ -1220,7 +1374,7 @@
       "tier_pct": 0.01249,
       "title": "Coastal Carolina wins by over 2.5 points",
       "trade_id": "V5SH-0066",
-      "unrealized_pnl": -0.0896,
+      "unrealized_pnl": -0.2996,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31ltccar"
     },
     "KXNCAAMBSPREAD-26DEC31MARQCREI-MARQ3": {
@@ -1296,12 +1450,12 @@
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31marqcrei"
     }
   },
-  "run_gap_s": 289.6,
+  "run_gap_s": 295.0,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
   "strategy": "v5_spreads_hold",
-  "trade_seq": 84,
+  "trade_seq": 87,
   "traded_games": [
     "26DEC30CHATWCU",
     "26DEC30ARMYHC",
