@@ -1,0 +1,139 @@
+{
+  "contracts": 20,
+  "cost": 9.287,
+  "extra": {
+    "fill_reason": "fifo_queue_cleared",
+    "order_id": "C1O-1798748405143-MURRAY13-4",
+    "queue_init": 0
+  },
+  "fee": 0.087,
+  "fetched_utc": "2026-12-31T20:35:06+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-02T23:00:00Z",
+    "created_time": "2026-12-31T19:01:27.543141Z",
+    "custom_strike": {
+      "basketball_player": "ab771c9f-a307-419b-a3d5-217074ab292c",
+      "basketball_team": "ab9e2e9a-3243-41b6-a291-95f4d9c6edf7"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAREB-26DEC31BKNSAC",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T02:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 3.5,
+    "last_price_dollars": "0.4900",
+    "latest_expiration_time": "2027-01-02T23:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5200",
+    "no_bid_dollars": "0.5100",
+    "no_sub_title": "Keegan Murray: 4+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T02:00:00Z",
+    "open_interest_fp": "1067.93",
+    "open_time": "2026-12-31T19:20:45Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "",
+    "rules_primary": "If Keegan Murray records 4+ rebounds in the Brooklyn vs Sacramento Pro Basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's rebounds recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBAREB-26DEC31BKNSAC-SACKMURRAY13-4",
+    "title": "Keegan Murray: 4+ rebounds",
+    "updated_time": "2026-12-31T19:20:45.491923Z",
+    "volume_24h_fp": "430.00",
+    "volume_fp": "1067.93",
+    "yes_ask_dollars": "0.4900",
+    "yes_ask_size_fp": "21.00",
+    "yes_bid_dollars": "0.4800",
+    "yes_bid_size_fp": "100.00",
+    "yes_sub_title": "Keegan Murray: 4+"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.261,
+      "limit_c": 46.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 3558.0,
+      "opp_top_levels": [
+        [
+          53.0,
+          239.0
+        ],
+        [
+          52.0,
+          849.0
+        ],
+        [
+          51.0,
+          2470.0
+        ]
+      ],
+      "opp_within2c_qty": 3558.0,
+      "side": "yes",
+      "side_top3_qty": 2083.04,
+      "side_top_levels": [
+        [
+          45.0,
+          1256.04
+        ],
+        [
+          44.0,
+          399.0
+        ],
+        [
+          43.0,
+          428.0
+        ]
+      ],
+      "side_within2c_qty": 2083.04
+    },
+    "entry_edge": 0.1726,
+    "estimate": 0.637,
+    "fill_reason": "fifo_queue_cleared",
+    "full_kelly": 0.322202,
+    "group_key": "26DEC31BKNSAC|SACKMURRAY13",
+    "kelly_mult": 0.45,
+    "player_name": "Keegan Murray",
+    "projection": {
+      "base_rate_pm": 0.1442,
+      "injury_status": "active",
+      "key_teammates_out": 2,
+      "matchup_factor": 1.0189,
+      "mu": 5.0208,
+      "n_games": 15,
+      "pace_factor": 1.0021,
+      "playable": true,
+      "position": "F",
+      "proj_min": 32.49,
+      "rest_days": 1,
+      "rest_factor": 1.0,
+      "sigma": 3.1947,
+      "stat": "reb",
+      "usage_factor": 1.05,
+      "var": 10.2059
+    },
+    "queue_init": 0,
+    "sleeve": "nba_props",
+    "stat": "reb",
+    "threshold": 4,
+    "tier_pct": 0.01,
+    "tipoff_utc": "2026-12-31T23:00:00+00:00"
+  },
+  "price": 0.46,
+  "side": "yes"
+}
