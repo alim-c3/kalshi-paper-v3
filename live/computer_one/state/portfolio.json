@@ -1,6 +1,6 @@
 {
-  "cash": 925.6251,
-  "checksum": "6af110bbde03e1ee",
+  "cash": 935.5709,
+  "checksum": "600339b6540e8f7f",
   "closed": [
     {
       "book_depth": {
@@ -5407,17 +5407,119 @@
       "trade_id": "C1-0054",
       "unrealized_pnl": -9.2861,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31sascha"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.274,
+        "limit_c": 60.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 232.13,
+        "opp_top_levels": [
+          [
+            39.0,
+            13.0
+          ],
+          [
+            38.0,
+            119.13
+          ],
+          [
+            37.0,
+            100.0
+          ]
+        ],
+        "opp_within2c_qty": 232.13,
+        "side": "yes",
+        "side_top3_qty": 132.2,
+        "side_top_levels": [
+          [
+            59.0,
+            20.0
+          ],
+          [
+            58.0,
+            35.0
+          ],
+          [
+            57.0,
+            77.2
+          ]
+        ],
+        "side_within2c_qty": 132.2
+      },
+      "clv_kalshi_c": 19.0,
+      "clv_kalshi_mid": 0.79,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T19:45:03+00:00",
+      "contracts": 15,
+      "cost": 9.063,
+      "early_exit": false,
+      "entry_edge": 0.1583,
+      "estimate": 0.7625,
+      "event_ticker": "KXNBAREB-26DEC31MILATL",
+      "exit_reason": "settlement",
+      "fee": 0.063,
+      "fill_reason": "fifo_queue_cleared",
+      "full_kelly": 0.399926,
+      "group_key": "26DEC31MILATL|ATLZEJIOFOR20",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 14.85,
+      "min_bid": 0.59,
+      "opened_utc": "2026-12-31T11:35:04+00:00",
+      "payout": 15.0,
+      "peak_bid": 0.99,
+      "player_name": "Zuby Ejiofor",
+      "pnl": 5.937,
+      "price": 0.6,
+      "projection": {
+        "base_rate_pm": 0.24,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0242,
+        "mu": 5.7804,
+        "n_games": 15,
+        "pace_factor": 1.0117,
+        "playable": true,
+        "position": "F",
+        "proj_min": 22.14,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 3.0087,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 9.0522
+      },
+      "queue_init": 0,
+      "result": "yes",
+      "settled_utc": "2026-12-31T22:00:02+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T113504Z_C1-0055_KXNBAREB-26DEC31MILATL-ATLZEJIOFOR20-4.json",
+      "snapshot_sha256": "82a8f76a00c490e515875b222732b0aceb22be4d9c5551f559651cb351504e1d",
+      "stat": "reb",
+      "threshold": 4,
+      "ticker": "KXNBAREB-26DEC31MILATL-ATLZEJIOFOR20-4",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T20:00:00+00:00",
+      "title": "Zuby Ejiofor: 4+ rebounds",
+      "trade_id": "C1-0055",
+      "unrealized_pnl": 5.787,
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31milatl"
     }
   ],
-  "cycle_duration_s": 4.99,
-  "cycles": 545,
+  "cycle_duration_s": 8.51,
+  "cycles": 546,
   "day": "2026-12-31",
   "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 04:55:06 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T21:55:06+00:00",
-  "last_cycle_started_et": "Dec 31 04:55:01 PM ET",
-  "last_cycle_started_utc": "2026-12-31T21:55:01+00:00",
-  "last_cycle_utc": "2026-12-31T21:55:06+00:00",
+  "last_cycle_finished_et": "Dec 31 05:00:09 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T22:00:09+00:00",
+  "last_cycle_started_et": "Dec 31 05:00:01 PM ET",
+  "last_cycle_started_utc": "2026-12-31T22:00:01+00:00",
+  "last_cycle_utc": "2026-12-31T22:00:09+00:00",
   "open_orders": {
     "C1O-1798752305899-VARADO5-15": {
       "book_depth": {
@@ -5808,7 +5910,7 @@
       "full_kelly": 0.212482,
       "group_key": "26DEC31LALNOP|LALQGRIMES5",
       "kelly_mult": 0.45,
-      "last_bid": 0.24,
+      "last_bid": 0.25,
       "last_volume": 1.0,
       "limit_price": 0.25,
       "order_id": "C1O-1798752910425-QGRIMES5-4",
@@ -5894,7 +5996,7 @@
       "group_key": "26DEC31BKNSAC|BKNJRANDLE30",
       "kelly_mult": 0.45,
       "last_bid": 0.65,
-      "last_volume": 45.32,
+      "last_volume": 46.77,
       "limit_price": 0.66,
       "order_id": "C1O-1798752910572-RANDLE30-6",
       "placed_utc": "2026-12-31T21:35:10+00:00",
@@ -5917,7 +6019,7 @@
         "usage_factor": 1.025,
         "var": 9.3223
       },
-      "queue_ahead": 0,
+      "queue_ahead": 0.0,
       "queue_init": 0,
       "side": "yes",
       "sleeve": "nba_props",
@@ -6319,7 +6421,7 @@
       "group_key": "26DEC31BKNSAC|BKNTMURPHY25",
       "kelly_mult": 0.45,
       "last_bid": 0.31,
-      "last_volume": 25.0,
+      "last_volume": 26.41,
       "limit_price": 0.31,
       "order_id": "C1O-1798752911520-MURPHY25-2",
       "placed_utc": "2026-12-31T21:35:11+00:00",
@@ -6342,7 +6444,7 @@
         "usage_factor": 1.0143,
         "var": 2.0815
       },
-      "queue_ahead": 384.0,
+      "queue_ahead": 382.59,
       "queue_init": 384.0,
       "side": "no",
       "sleeve": "nba_props",
@@ -6694,91 +6796,6 @@
       "title": "Khaman Maluach: 10+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31nykphx"
     },
-    "C1O-1798753209350-JFEARS0-25": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.919,
-        "limit_c": 84.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 288.0,
-        "opp_top_levels": [
-          [
-            15.0,
-            8.0
-          ],
-          [
-            14.0,
-            48.0
-          ],
-          [
-            13.0,
-            232.0
-          ]
-        ],
-        "opp_within2c_qty": 288.0,
-        "side": "no",
-        "side_top3_qty": 6825.0,
-        "side_top_levels": [
-          [
-            83.0,
-            2264.0
-          ],
-          [
-            82.0,
-            2131.0
-          ],
-          [
-            81.0,
-            2430.0
-          ]
-        ],
-        "side_within2c_qty": 6825.0
-      },
-      "contracts": 6,
-      "cost_est": 5.0542,
-      "entry_edge": 0.129,
-      "estimate": 0.9714,
-      "event_ticker": "KXNBAPTS-26DEC31LALNOP",
-      "fee_est": 0.0142,
-      "full_kelly": 0.818535,
-      "group_key": "26DEC31LALNOP|NOPJFEARS0",
-      "kelly_mult": 0.45,
-      "last_bid": 0.82,
-      "last_volume": 742.0,
-      "limit_price": 0.84,
-      "order_id": "C1O-1798753209350-JFEARS0-25",
-      "placed_utc": "2026-12-31T21:40:09+00:00",
-      "player_name": "Jeremiah Fears",
-      "projection": {
-        "base_rate_pm": 0.4233,
-        "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 0.9997,
-        "mu": 13.3491,
-        "n_games": 15,
-        "pace_factor": 1.0099,
-        "playable": true,
-        "position": "G",
-        "proj_min": 31.53,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 5.2125,
-        "stat": "pts",
-        "usage_factor": 1.0161,
-        "var": 27.1702
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 25,
-      "ticker": "KXNBAPTS-26DEC31LALNOP-NOPJFEARS0-25",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T01:00:00+00:00",
-      "title": "Jeremiah Fears: 25+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
-    },
     "C1O-1798753506407-DONCIC77-6": {
       "book_depth": {
         "book_seen": true,
@@ -6913,7 +6930,7 @@
       "full_kelly": 0.731763,
       "group_key": "26DEC31MIAOKC|OKCBSTIRTZ14",
       "kelly_mult": 0.45,
-      "last_bid": 0.78,
+      "last_bid": 0.77,
       "last_volume": 13.0,
       "limit_price": 0.79,
       "order_id": "C1O-1798753507045-STIRTZ14-5",
@@ -7288,6 +7305,91 @@
       "tipoff_utc": "2027-01-01T01:00:00+00:00",
       "title": "Jalen Green: 4+ assists",
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31lalnop"
+    },
+    "C1O-1798754409920-BONIS11-10": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.623,
+        "limit_c": 66.0,
+        "limit_queue_qty": 79.0,
+        "opp_top3_qty": 449.44,
+        "opp_top_levels": [
+          [
+            33.0,
+            0.58
+          ],
+          [
+            32.0,
+            88.86
+          ],
+          [
+            31.0,
+            360.0
+          ]
+        ],
+        "opp_within2c_qty": 449.44,
+        "side": "yes",
+        "side_top3_qty": 1938.0,
+        "side_top_levels": [
+          [
+            66.0,
+            79.0
+          ],
+          [
+            65.0,
+            809.0
+          ],
+          [
+            64.0,
+            1050.0
+          ]
+        ],
+        "side_within2c_qty": 1938.0
+      },
+      "contracts": 14,
+      "cost_est": 9.295,
+      "entry_edge": 0.1635,
+      "estimate": 0.8275,
+      "event_ticker": "KXNBAREB-26DEC31BKNSAC",
+      "fee_est": 0.055,
+      "full_kelly": 0.486668,
+      "group_key": "26DEC31BKNSAC|SACDSABONIS11",
+      "kelly_mult": 0.45,
+      "last_bid": 0.65,
+      "last_volume": 396.36,
+      "limit_price": 0.66,
+      "order_id": "C1O-1798754409920-BONIS11-10",
+      "placed_utc": "2026-12-31T22:00:09+00:00",
+      "player_name": "Domantas Sabonis",
+      "projection": {
+        "base_rate_pm": 0.4173,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0143,
+        "mu": 13.2385,
+        "n_games": 15,
+        "pace_factor": 1.0013,
+        "playable": true,
+        "position": "F",
+        "proj_min": 29.75,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 3.9507,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 15.6083
+      },
+      "queue_ahead": 79.0,
+      "queue_init": 79.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 10,
+      "ticker": "KXNBAREB-26DEC31BKNSAC-SACDSABONIS11-10",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T23:00:00+00:00",
+      "title": "Domantas Sabonis: 10+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31bknsac"
     }
   },
   "peak_equity": 1255.722,
@@ -7347,9 +7449,9 @@
       "full_kelly": 0.279053,
       "group_key": "26DEC31DENMIN|DENNJOKIC15",
       "kelly_mult": 0.45,
-      "mark_ask": 0.11,
-      "mark_bid": 0.09,
-      "mark_value": 1.8,
+      "mark_ask": 0.07,
+      "mark_bid": 0.05,
+      "mark_value": 1.0,
       "min_bid": 0.03,
       "opened_utc": "2026-12-31T20:40:07+00:00",
       "peak_bid": 0.37,
@@ -7385,7 +7487,7 @@
       "tipoff_utc": "2026-12-31T21:00:00+00:00",
       "title": "Nikola Joki\u0107: 10+ assists",
       "trade_id": "C1-0063",
-      "unrealized_pnl": -5.6816,
+      "unrealized_pnl": -6.4816,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31denmin"
     },
     "KXNBAAST-26DEC31LALNOP-NOPJFEARS0-6": {
@@ -7534,9 +7636,9 @@
       "full_kelly": 0.393854,
       "group_key": "26DEC31DENMIN|DENJMURRAY27",
       "kelly_mult": 0.45,
-      "mark_ask": 0.52,
-      "mark_bid": 0.51,
-      "mark_value": 8.16,
+      "mark_ask": 0.57,
+      "mark_bid": 0.56,
+      "mark_value": 8.96,
       "min_bid": 0.36,
       "opened_utc": "2026-12-31T10:05:02+00:00",
       "peak_bid": 0.6,
@@ -7572,7 +7674,7 @@
       "tipoff_utc": "2026-12-31T21:00:00+00:00",
       "title": "Jamal Murray: 25+ points",
       "trade_id": "C1-0052",
-      "unrealized_pnl": -0.7093,
+      "unrealized_pnl": 0.0907,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31denmin"
     },
     "KXNBAPTS-26DEC31DENMIN-DENJMURRAY27-35": {
@@ -7630,7 +7732,7 @@
       "full_kelly": 0.165439,
       "group_key": "26DEC31DENMIN|DENJMURRAY27",
       "kelly_mult": 0.45,
-      "mark_ask": 0.11,
+      "mark_ask": 0.12,
       "mark_bid": 0.1,
       "mark_value": 6.3,
       "min_bid": 0.06,
@@ -7760,6 +7862,96 @@
       "title": "Quentin Grimes: 10+ points",
       "trade_id": "C1-0059",
       "unrealized_pnl": -0.5119,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
+    },
+    "KXNBAPTS-26DEC31LALNOP-NOPJFEARS0-25": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.919,
+        "limit_c": 84.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 288.0,
+        "opp_top_levels": [
+          [
+            15.0,
+            8.0
+          ],
+          [
+            14.0,
+            48.0
+          ],
+          [
+            13.0,
+            232.0
+          ]
+        ],
+        "opp_within2c_qty": 288.0,
+        "side": "no",
+        "side_top3_qty": 6825.0,
+        "side_top_levels": [
+          [
+            83.0,
+            2264.0
+          ],
+          [
+            82.0,
+            2131.0
+          ],
+          [
+            81.0,
+            2430.0
+          ]
+        ],
+        "side_within2c_qty": 6825.0
+      },
+      "contracts": 6,
+      "cost": 5.0542,
+      "entry_edge": 0.129,
+      "estimate": 0.9714,
+      "event_ticker": "KXNBAPTS-26DEC31LALNOP",
+      "fee": 0.0142,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.818535,
+      "group_key": "26DEC31LALNOP|NOPJFEARS0",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.84,
+      "mark_bid": 0.82,
+      "mark_value": 4.92,
+      "min_bid": 0.82,
+      "opened_utc": "2026-12-31T22:00:08+00:00",
+      "peak_bid": 0.84,
+      "player_name": "Jeremiah Fears",
+      "price": 0.84,
+      "projection": {
+        "base_rate_pm": 0.4233,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 0.9997,
+        "mu": 13.3491,
+        "n_games": 15,
+        "pace_factor": 1.0099,
+        "playable": true,
+        "position": "G",
+        "proj_min": 31.53,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 5.2125,
+        "stat": "pts",
+        "usage_factor": 1.0161,
+        "var": 27.1702
+      },
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T220008Z_C1-0065_KXNBAPTS-26DEC31LALNOP-NOPJFEARS0-25.json",
+      "snapshot_sha256": "1778de1086378723a8587d2c955662fba878d15cd847555ed411180cf83ed3ce",
+      "stat": "pts",
+      "threshold": 25,
+      "ticker": "KXNBAPTS-26DEC31LALNOP-NOPJFEARS0-25",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Jeremiah Fears: 25+ points",
+      "trade_id": "C1-0065",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
     },
     "KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-30": {
@@ -8090,9 +8282,9 @@
       "full_kelly": 0.223962,
       "group_key": "26DEC31DENMIN|MINJMCDANIELS3",
       "kelly_mult": 0.45,
-      "mark_ask": 0.12,
-      "mark_bid": 0.1,
-      "mark_value": 3.6,
+      "mark_ask": 0.41,
+      "mark_bid": 0.18,
+      "mark_value": 6.48,
       "min_bid": 0.02,
       "opened_utc": "2026-12-31T13:05:03+00:00",
       "peak_bid": 0.25,
@@ -8128,104 +8320,8 @@
       "tipoff_utc": "2026-12-31T21:00:00+00:00",
       "title": "Jaden McDaniels: 8+ rebounds",
       "trade_id": "C1-0056",
-      "unrealized_pnl": -5.5182,
+      "unrealized_pnl": -2.6382,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31denmin"
-    },
-    "KXNBAREB-26DEC31MILATL-ATLZEJIOFOR20-4": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.274,
-        "limit_c": 60.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 232.13,
-        "opp_top_levels": [
-          [
-            39.0,
-            13.0
-          ],
-          [
-            38.0,
-            119.13
-          ],
-          [
-            37.0,
-            100.0
-          ]
-        ],
-        "opp_within2c_qty": 232.13,
-        "side": "yes",
-        "side_top3_qty": 132.2,
-        "side_top_levels": [
-          [
-            59.0,
-            20.0
-          ],
-          [
-            58.0,
-            35.0
-          ],
-          [
-            57.0,
-            77.2
-          ]
-        ],
-        "side_within2c_qty": 132.2
-      },
-      "clv_kalshi_c": 19.0,
-      "clv_kalshi_mid": 0.79,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T19:45:03+00:00",
-      "contracts": 15,
-      "cost": 9.063,
-      "entry_edge": 0.1583,
-      "estimate": 0.7625,
-      "event_ticker": "KXNBAREB-26DEC31MILATL",
-      "fee": 0.063,
-      "fill_reason": "fifo_queue_cleared",
-      "full_kelly": 0.399926,
-      "group_key": "26DEC31MILATL|ATLZEJIOFOR20",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 14.85,
-      "min_bid": 0.59,
-      "opened_utc": "2026-12-31T11:35:04+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Zuby Ejiofor",
-      "price": 0.6,
-      "projection": {
-        "base_rate_pm": 0.24,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.0242,
-        "mu": 5.7804,
-        "n_games": 15,
-        "pace_factor": 1.0117,
-        "playable": true,
-        "position": "F",
-        "proj_min": 22.14,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 3.0087,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 9.0522
-      },
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T113504Z_C1-0055_KXNBAREB-26DEC31MILATL-ATLZEJIOFOR20-4.json",
-      "snapshot_sha256": "82a8f76a00c490e515875b222732b0aceb22be4d9c5551f559651cb351504e1d",
-      "stat": "reb",
-      "threshold": 4,
-      "ticker": "KXNBAREB-26DEC31MILATL-ATLZEJIOFOR20-4",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2026-12-31T20:00:00+00:00",
-      "title": "Zuby Ejiofor: 4+ rebounds",
-      "trade_id": "C1-0055",
-      "unrealized_pnl": 5.787,
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31milatl"
     },
     "KXNBAREB-26DEC31ORLIND-ORLWCARTER34-8": {
       "book_depth": {
@@ -8282,9 +8378,9 @@
       "full_kelly": 0.353435,
       "group_key": "26DEC31ORLIND|ORLWCARTER34",
       "kelly_mult": 0.45,
-      "mark_ask": 0.21,
-      "mark_bid": 0.19,
-      "mark_value": 3.42,
+      "mark_ask": 0.32,
+      "mark_bid": 0.2,
+      "mark_value": 3.6,
       "min_bid": 0.1,
       "opened_utc": "2026-12-31T18:30:05+00:00",
       "peak_bid": 0.71,
@@ -8320,15 +8416,15 @@
       "tipoff_utc": "2026-12-31T20:00:00+00:00",
       "title": "Wendell Carter Jr.: 8+ rebounds",
       "trade_id": "C1-0060",
-      "unrealized_pnl": -5.6588,
+      "unrealized_pnl": -5.4788,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31orlind"
     }
   },
-  "run_gap_s": 290.3,
+  "run_gap_s": 295.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
   "strategy": "computer_one",
-  "trade_seq": 64,
-  "trades_today": 32
+  "trade_seq": 65,
+  "trades_today": 33
 }
