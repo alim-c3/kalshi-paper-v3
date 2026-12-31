@@ -1,0 +1,121 @@
+{
+  "contracts": 25,
+  "cost": 8.5982,
+  "extra": {
+    "fill_reason": "ask_crossed_limit",
+    "order_id": "C2O-1798730714724-EC31-B71.5",
+    "queue_init": 0
+  },
+  "fee": 0.0982,
+  "fetched_utc": "2026-12-31T15:45:13+00:00",
+  "market": {
+    "can_close_early": true,
+    "cap_strike": 72,
+    "close_time": "2027-01-01T05:59:00Z",
+    "created_time": "2026-12-30T10:31:02.281016Z",
+    "custom_strike": {
+      "City": "Houston",
+      "structured_city_id": "182648e1-de0b-45b5-8cea-e46ba711f3ac"
+    },
+    "early_close_condition": "The Last Trading Time will be 11:59 PM local time on December 31, 2026 regardless of any data releases or events occurring. Expiration will occur on the sooner of the first 7:00 or 8:00\nAM ET following the release of the data for December 31, 2026, or one week after December 31, 2026.",
+    "event_ticker": "KXHIGHTHOU-26DEC31",
+    "exchange_index": 0,
+    "expected_expiration_time": "2027-01-01T20:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 71,
+    "last_price_dollars": "0.3300",
+    "latest_expiration_time": "2027-01-07T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.6700",
+    "no_bid_dollars": "0.6600",
+    "no_sub_title": "71\u00b0 to 72\u00b0",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T15:00:00Z",
+    "open_interest_fp": "593.56",
+    "open_time": "2026-12-30T15:00:00Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.3800",
+    "previous_yes_bid_dollars": "0.3400",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If the maximum temperature recorded at Houston (CLIHOU) for Dec 31, 2026, is between 71-72\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 300,
+    "status": "active",
+    "strike_type": "between",
+    "ticker": "KXHIGHTHOU-26DEC31-B71.5",
+    "title": "Will the maximum temperature be 71-72\u00b0 on Dec 31, 2026?",
+    "updated_time": "2026-12-30T15:00:00.528511Z",
+    "volume_24h_fp": "769.83",
+    "volume_fp": "787.83",
+    "yes_ask_dollars": "0.3400",
+    "yes_ask_size_fp": "1.00",
+    "yes_bid_dollars": "0.3300",
+    "yes_bid_size_fp": "2.00",
+    "yes_sub_title": "71\u00b0 to 72\u00b0"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.176,
+      "limit_c": 34.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 140.0,
+      "opp_top_levels": [
+        [
+          64.0,
+          17.0
+        ],
+        [
+          63.0,
+          17.0
+        ],
+        [
+          62.0,
+          106.0
+        ]
+      ],
+      "opp_within2c_qty": 140.0,
+      "side": "yes",
+      "side_top3_qty": 98.0,
+      "side_top_levels": [
+        [
+          33.0,
+          9.0
+        ],
+        [
+          32.0,
+          83.0
+        ],
+        [
+          31.0,
+          6.0
+        ]
+      ],
+      "side_within2c_qty": 98.0
+    },
+    "entry_edge": 0.0639,
+    "estimate": 0.4079,
+    "fill_reason": "ask_crossed_limit",
+    "full_kelly": 0.097396,
+    "group_key": "KXHIGHTHOU|2026-12-31",
+    "implied_temp": 72.78,
+    "queue_init": 0,
+    "sigma": 1.7,
+    "sigma_penalty": 1.0,
+    "sleeve": "main",
+    "t_peak_local": 14.0,
+    "tier_pct": 0.01,
+    "unit": "F"
+  },
+  "price": 0.34,
+  "side": "yes"
+}
