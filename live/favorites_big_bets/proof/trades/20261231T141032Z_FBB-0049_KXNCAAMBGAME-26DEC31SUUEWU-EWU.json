@@ -1,0 +1,179 @@
+{
+  "contracts": 29,
+  "cost": 19.8305,
+  "extra": {
+    "order": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.04,
+        "limit_c": 68.0,
+        "limit_queue_qty": 356.0,
+        "opp_top3_qty": 8148.31,
+        "opp_top_levels": [
+          [
+            31.0,
+            1394.83
+          ],
+          [
+            30.0,
+            2435.48
+          ],
+          [
+            29.0,
+            4318.0
+          ]
+        ],
+        "opp_within2c_qty": 8148.31,
+        "side": "yes",
+        "side_top3_qty": 8819.25,
+        "side_top_levels": [
+          [
+            68.0,
+            356.0
+          ],
+          [
+            67.0,
+            3347.31
+          ],
+          [
+            66.0,
+            5115.94
+          ]
+        ],
+        "side_within2c_qty": 8819.25
+      },
+      "book_disagreement": 0.0223,
+      "contracts": 29,
+      "cost_est": 19.8305,
+      "entry_edge": 0.0113,
+      "estimate": 0.6951,
+      "game_start_utc": "2026-12-31T22:00:00.000Z",
+      "group_key": "26DEC31SUUEWU",
+      "last_volume": 515.29,
+      "limit_price": 0.68,
+      "order_id": "ORD-FBB-0042",
+      "placed_utc": "2026-12-31T10:05:08+00:00",
+      "queue_ahead": 351.58,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 3.18,
+        "kelly_full": 0.0357,
+        "kelly_raw_frac": 0.0172,
+        "q_agree": 0.628,
+        "q_books": 1.05,
+        "q_fav": 0.973,
+        "rem_game_cap": 100.0,
+        "rem_open": 120.63
+      },
+      "ticker": "KXNCAAMBGAME-26DEC31SUUEWU-EWU",
+      "tier_pct": 0.02,
+      "title": "Eastern Washington wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31suuewu"
+    }
+  },
+  "fee": 0.1105,
+  "fetched_utc": "2026-12-31T14:10:32+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-02T22:00:00Z",
+    "created_time": "2026-12-27T22:05:21.128208Z",
+    "custom_strike": {
+      "basketball_team": "614c78ad-8734-4d18-a135-d8258b6df83e"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNCAAMBGAME-26DEC31SUUEWU",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T01:00:00Z",
+    "expiration_value": "",
+    "last_price_dollars": "0.6800",
+    "latest_expiration_time": "2027-01-02T22:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.3300",
+    "no_bid_dollars": "0.3200",
+    "no_sub_title": "Eastern Washington",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T01:00:00Z",
+    "open_interest_fp": "515.29",
+    "open_time": "2026-12-27T22:07:00Z",
+    "previous_price_dollars": "0.7200",
+    "previous_yes_ask_dollars": "0.7500",
+    "previous_yes_bid_dollars": "0.7300",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Eastern Washington wins the Southern Utah vs Eastern Washington men's college basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, both markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "status": "active",
+    "strike_type": "structured",
+    "ticker": "KXNCAAMBGAME-26DEC31SUUEWU-EWU",
+    "title": "Eastern Washington wins",
+    "updated_time": "2026-12-27T22:07:00.476398Z",
+    "volume_24h_fp": "117.29",
+    "volume_fp": "515.29",
+    "yes_ask_dollars": "0.6800",
+    "yes_ask_size_fp": "861.00",
+    "yes_bid_dollars": "0.6700",
+    "yes_bid_size_fp": "3868.31",
+    "yes_sub_title": "Eastern Washington"
+  },
+  "meta": {
+    "book_count": 5,
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.04,
+      "limit_c": 68.0,
+      "limit_queue_qty": 356.0,
+      "opp_top3_qty": 8148.31,
+      "opp_top_levels": [
+        [
+          31.0,
+          1394.83
+        ],
+        [
+          30.0,
+          2435.48
+        ],
+        [
+          29.0,
+          4318.0
+        ]
+      ],
+      "opp_within2c_qty": 8148.31,
+      "side": "yes",
+      "side_top3_qty": 8819.25,
+      "side_top_levels": [
+        [
+          68.0,
+          356.0
+        ],
+        [
+          67.0,
+          3347.31
+        ],
+        [
+          66.0,
+          5115.94
+        ]
+      ],
+      "side_within2c_qty": 8819.25
+    },
+    "book_disagreement": 0.0223,
+    "entry_edge": 0.0113,
+    "estimate": 0.6951,
+    "fill_trigger": "ask_crossed",
+    "game_start_utc": "2026-12-31T22:00:00.000Z",
+    "group_key": "26DEC31SUUEWU",
+    "tier_pct": 0.02
+  },
+  "price": 0.68,
+  "side": "yes"
+}
