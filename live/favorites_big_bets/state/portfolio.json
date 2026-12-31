@@ -1,6 +1,6 @@
 {
   "cash": 1018.2212,
-  "checksum": "7920787da1143fbe",
+  "checksum": "95ff3b2eb9ed67c5",
   "closed": [
     {
       "book_count": 6,
@@ -817,15 +817,15 @@
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30hougsw"
     }
   ],
-  "cycle_duration_s": 4.69,
-  "cycles": 276,
+  "cycle_duration_s": 4.01,
+  "cycles": 277,
   "day": "2026-12-31",
   "day_start_equity": 1032.5521,
-  "last_cycle_finished_et": "Dec 31 01:55:22 AM ET",
-  "last_cycle_finished_utc": "2026-12-31T06:55:22+00:00",
-  "last_cycle_started_et": "Dec 31 01:55:18 AM ET",
-  "last_cycle_started_utc": "2026-12-31T06:55:18+00:00",
-  "last_cycle_utc": "2026-12-31T06:55:22+00:00",
+  "last_cycle_finished_et": "Dec 31 02:00:18 AM ET",
+  "last_cycle_finished_utc": "2026-12-31T07:00:18+00:00",
+  "last_cycle_started_et": "Dec 31 02:00:13 AM ET",
+  "last_cycle_started_utc": "2026-12-31T07:00:13+00:00",
+  "last_cycle_utc": "2026-12-31T07:00:18+00:00",
   "open_orders": {
     "ORD-FBB-0029": {
       "book_count": 5,
@@ -875,7 +875,7 @@
       "estimate": 0.7699,
       "game_start_utc": "2026-12-31T18:00:00.000Z",
       "group_key": "26DEC31SASCHA",
-      "last_volume": 199155.01,
+      "last_volume": 200078.46,
       "limit_price": 0.76,
       "order_id": "ORD-FBB-0029",
       "placed_utc": "2026-12-31T06:00:27+00:00",
@@ -1033,16 +1033,154 @@
       "tier_pct": 0.02,
       "title": "Stony Brook wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31monmston"
+    },
+    "ORD-FBB-0032": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.102,
+        "limit_c": 77.0,
+        "limit_queue_qty": 509.24,
+        "opp_top3_qty": 17612.53,
+        "opp_top_levels": [
+          [
+            22.0,
+            399.0
+          ],
+          [
+            21.0,
+            7452.53
+          ],
+          [
+            20.0,
+            9761.0
+          ]
+        ],
+        "opp_within2c_qty": 17612.53,
+        "side": "yes",
+        "side_top3_qty": 14358.11,
+        "side_top_levels": [
+          [
+            77.0,
+            509.24
+          ],
+          [
+            76.0,
+            5124.01
+          ],
+          [
+            75.0,
+            8724.86
+          ]
+        ],
+        "side_within2c_qty": 14358.11
+      },
+      "book_disagreement": 0.0084,
+      "contracts": 38,
+      "cost_est": 29.3778,
+      "entry_edge": 0.0093,
+      "estimate": 0.7824,
+      "game_start_utc": "2026-12-31T19:00:00.000Z",
+      "group_key": "26DEC31CAMPUNCW",
+      "last_volume": 2026.32,
+      "limit_price": 0.77,
+      "order_id": "ORD-FBB-0032",
+      "placed_utc": "2026-12-31T07:00:16+00:00",
+      "queue_ahead": 509.24,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 3.16,
+        "kelly_full": 0.041,
+        "kelly_raw_frac": 0.0293,
+        "q_agree": 0.86,
+        "q_books": 1.05,
+        "q_fav": 1.055,
+        "rem_game_cap": 100.0,
+        "rem_open": 347.3
+      },
+      "ticker": "KXNCAAMBGAME-26DEC31CAMPUNCW-UNCW",
+      "tier_pct": 0.0293,
+      "title": "UNC Wilmington wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31campuncw"
+    },
+    "ORD-FBB-0033": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.193,
+        "limit_c": 70.0,
+        "limit_queue_qty": 3482.0,
+        "opp_top3_qty": 9459.79,
+        "opp_top_levels": [
+          [
+            29.0,
+            197.0
+          ],
+          [
+            28.0,
+            2193.35
+          ],
+          [
+            27.0,
+            7069.44
+          ]
+        ],
+        "opp_within2c_qty": 9459.79,
+        "side": "yes",
+        "side_top3_qty": 13988.71,
+        "side_top_levels": [
+          [
+            70.0,
+            3482.0
+          ],
+          [
+            69.0,
+            7877.71
+          ],
+          [
+            68.0,
+            2629.0
+          ]
+        ],
+        "side_within2c_qty": 13988.71
+      },
+      "book_disagreement": 0.0221,
+      "contracts": 59,
+      "cost_est": 41.5171,
+      "entry_edge": 0.0248,
+      "estimate": 0.7285,
+      "game_start_utc": "2026-12-31T19:00:00.000Z",
+      "group_key": "26DEC31NCATELON",
+      "last_volume": 1045.2,
+      "limit_price": 0.7,
+      "order_id": "ORD-FBB-0033",
+      "placed_utc": "2026-12-31T07:00:16+00:00",
+      "queue_ahead": 3482.0,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 3.16,
+        "kelly_full": 0.0838,
+        "kelly_raw_frac": 0.0413,
+        "q_agree": 0.632,
+        "q_books": 1.05,
+        "q_fav": 0.991,
+        "rem_game_cap": 100.0,
+        "rem_open": 317.93
+      },
+      "ticker": "KXNCAAMBGAME-26DEC31NCATELON-ELON",
+      "tier_pct": 0.0413,
+      "title": "Elon wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31ncatelon"
     }
   },
   "peak_equity": 1051.4221,
   "positions": {},
-  "run_gap_s": 290.1,
+  "run_gap_s": 292.0,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 31,
+  "trade_seq": 33,
   "traded_games": [
     "26DEC30NOPDET",
     "26DEC30RICHGMU",
