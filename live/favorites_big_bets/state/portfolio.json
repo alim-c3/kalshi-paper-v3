@@ -1,6 +1,6 @@
 {
   "cash": 943.7964,
-  "checksum": "8acaf5a63e64d5a8",
+  "checksum": "ffc03800cc2299de",
   "closed": [
     {
       "book_count": 6,
@@ -817,15 +817,15 @@
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30hougsw"
     }
   ],
-  "cycle_duration_s": 6.8,
-  "cycles": 353,
+  "cycle_duration_s": 3.62,
+  "cycles": 354,
   "day": "2026-12-31",
   "day_start_equity": 1032.5521,
-  "last_cycle_finished_et": "Dec 31 08:15:20 AM ET",
-  "last_cycle_finished_utc": "2026-12-31T13:15:20+00:00",
-  "last_cycle_started_et": "Dec 31 08:15:13 AM ET",
-  "last_cycle_started_utc": "2026-12-31T13:15:13+00:00",
-  "last_cycle_utc": "2026-12-31T13:15:20+00:00",
+  "last_cycle_finished_et": "Dec 31 08:20:21 AM ET",
+  "last_cycle_finished_utc": "2026-12-31T13:20:21+00:00",
+  "last_cycle_started_et": "Dec 31 08:20:17 AM ET",
+  "last_cycle_started_utc": "2026-12-31T13:20:17+00:00",
+  "last_cycle_utc": "2026-12-31T13:20:21+00:00",
   "open_orders": {
     "ORD-FBB-0029": {
       "book_count": 5,
@@ -875,7 +875,7 @@
       "estimate": 0.7699,
       "game_start_utc": "2026-12-31T18:00:00.000Z",
       "group_key": "26DEC31SASCHA",
-      "last_volume": 239900.56,
+      "last_volume": 240415.05,
       "limit_price": 0.76,
       "order_id": "ORD-FBB-0029",
       "placed_utc": "2026-12-31T06:00:27+00:00",
@@ -944,7 +944,7 @@
       "estimate": 0.752,
       "game_start_utc": "2026-12-31T18:00:00.000Z",
       "group_key": "26DEC31MONMSTON",
-      "last_volume": 1133.64,
+      "last_volume": 1139.64,
       "limit_price": 0.74,
       "order_id": "ORD-FBB-0031",
       "placed_utc": "2026-12-31T06:05:12+00:00",
@@ -1358,7 +1358,7 @@
       "estimate": 0.8001,
       "game_start_utc": "2026-12-31T20:00:00.000Z",
       "group_key": "26DEC31MILATL",
-      "last_volume": 41818.85,
+      "last_volume": 42452.66,
       "limit_price": 0.79,
       "order_id": "ORD-FBB-0039",
       "placed_utc": "2026-12-31T08:10:13+00:00",
@@ -1565,11 +1565,11 @@
       "estimate": 0.6542,
       "game_start_utc": "2026-12-31T23:00:00.000Z",
       "group_key": "26DEC31BKNSAC",
-      "last_volume": 12522.38,
+      "last_volume": 12604.96,
       "limit_price": 0.64,
       "order_id": "ORD-FBB-0043",
       "placed_utc": "2026-12-31T11:20:19+00:00",
-      "queue_ahead": 5021.22,
+      "queue_ahead": 4979.93,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 3.13,
@@ -1585,6 +1585,75 @@
       "tier_pct": 0.02,
       "title": "Brooklyn wins",
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec31bknsac"
+    },
+    "ORD-FBB-0046": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.002,
+        "limit_c": 77.0,
+        "limit_queue_qty": 1746.92,
+        "opp_top3_qty": 20483.7,
+        "opp_top_levels": [
+          [
+            22.0,
+            1000.0
+          ],
+          [
+            21.0,
+            11320.1
+          ],
+          [
+            20.0,
+            8163.6
+          ]
+        ],
+        "opp_within2c_qty": 20483.7,
+        "side": "yes",
+        "side_top3_qty": 20389.96,
+        "side_top_levels": [
+          [
+            77.0,
+            1746.92
+          ],
+          [
+            76.0,
+            10098.04
+          ],
+          [
+            75.0,
+            8545.0
+          ]
+        ],
+        "side_within2c_qty": 20389.96
+      },
+      "book_disagreement": 0.0302,
+      "contracts": 26,
+      "cost_est": 20.1006,
+      "entry_edge": 0.0059,
+      "estimate": 0.779,
+      "game_start_utc": "2027-01-01T00:00:00.000Z",
+      "group_key": "26DEC31CONNBUT",
+      "last_volume": 7117.91,
+      "limit_price": 0.77,
+      "order_id": "ORD-FBB-0046",
+      "placed_utc": "2026-12-31T13:20:20+00:00",
+      "queue_ahead": 1746.92,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 3.17,
+        "kelly_full": 0.026,
+        "kelly_raw_frac": 0.013,
+        "q_agree": 0.6,
+        "q_books": 1.05,
+        "q_fav": 1.055,
+        "rem_game_cap": 100.0,
+        "rem_open": 80.86
+      },
+      "ticker": "KXNCAAMBGAME-26DEC31CONNBUT-CONN",
+      "tier_pct": 0.02,
+      "title": "UConn wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31connbut"
     }
   },
   "peak_equity": 1051.4221,
@@ -1794,12 +1863,12 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31uwgalip"
     }
   },
-  "run_gap_s": 273.3,
+  "run_gap_s": 297.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 45,
+  "trade_seq": 46,
   "traded_games": [
     "26DEC30NOPDET",
     "26DEC30RICHGMU",
