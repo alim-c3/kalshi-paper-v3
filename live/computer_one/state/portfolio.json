@@ -1,6 +1,6 @@
 {
-  "cash": 960.592,
-  "checksum": "b0da6886543bd403",
+  "cash": 971.592,
+  "checksum": "649489e77232ac54",
   "closed": [
     {
       "book_depth": {
@@ -3061,21 +3061,8 @@
       "trade_id": "C1-0027",
       "unrealized_pnl": -26.8761,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30hougsw"
-    }
-  ],
-  "cycle_duration_s": 0.31,
-  "cycles": 350,
-  "day": "2026-12-31",
-  "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 12:45:02 AM ET",
-  "last_cycle_finished_utc": "2026-12-31T05:45:02+00:00",
-  "last_cycle_started_et": "Dec 31 12:45:01 AM ET",
-  "last_cycle_started_utc": "2026-12-31T05:45:01+00:00",
-  "last_cycle_utc": "2026-12-31T05:45:02+00:00",
-  "open_orders": {},
-  "peak_equity": 1255.722,
-  "positions": {
-    "KXNBAAST-26DEC30HOUGSW-HOUMSMART36-4": {
+    },
+    {
       "book_depth": {
         "book_seen": true,
         "imbalance_top3": -0.115,
@@ -3122,9 +3109,11 @@
       "clv_ts_utc": "2026-12-31T02:45:02+00:00",
       "contracts": 11,
       "cost": 5.5482,
+      "early_exit": false,
       "entry_edge": 0.1575,
       "estimate": 0.6619,
       "event_ticker": "KXNBAAST-26DEC30HOUGSW",
+      "exit_reason": "settlement",
       "fee": 0.0482,
       "fill_reason": "ask_crossed_limit",
       "full_kelly": 0.317863,
@@ -3135,8 +3124,10 @@
       "mark_value": 10.89,
       "min_bid": 0.36,
       "opened_utc": "2026-12-30T17:00:06+00:00",
+      "payout": 11.0,
       "peak_bid": 0.99,
       "player_name": "Marcus Smart",
+      "pnl": 5.4518,
       "price": 0.5,
       "projection": {
         "base_rate_pm": 0.141,
@@ -3157,6 +3148,8 @@
         "var": 3.2835
       },
       "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2026-12-31T05:50:01+00:00",
       "side": "no",
       "sleeve": "nba_props",
       "snapshot_file": "proof/trades/20261230T170006Z_C1-0023_KXNBAAST-26DEC30HOUGSW-HOUMSMART36-4.json",
@@ -3171,7 +3164,7 @@
       "unrealized_pnl": 5.3418,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec30hougsw"
     },
-    "KXNBAAST-26DEC30HOUGSW-HOURSHEPPARD15-4": {
+    {
       "book_depth": {
         "book_seen": true,
         "imbalance_top3": 0.517,
@@ -3218,9 +3211,11 @@
       "clv_ts_utc": "2026-12-31T02:45:02+00:00",
       "contracts": 39,
       "cost": 27.056,
+      "early_exit": false,
       "entry_edge": 0.1694,
       "estimate": 0.8632,
       "event_ticker": "KXNBAAST-26DEC30HOUGSW",
+      "exit_reason": "settlement",
       "fee": 0.146,
       "fill_reason": "ask_crossed_limit",
       "full_kelly": 0.553076,
@@ -3231,8 +3226,10 @@
       "mark_value": 0.0,
       "min_bid": 0.43,
       "opened_utc": "2026-12-30T17:55:02+00:00",
+      "payout": 0.0,
       "peak_bid": 0.69,
       "player_name": "Reed Sheppard",
+      "pnl": -27.056,
       "price": 0.69,
       "projection": {
         "base_rate_pm": 0.0991,
@@ -3253,6 +3250,8 @@
         "var": 2.5922
       },
       "queue_init": 16.0,
+      "result": "yes",
+      "settled_utc": "2026-12-31T05:50:01+00:00",
       "side": "no",
       "sleeve": "nba_props",
       "snapshot_file": "proof/trades/20261230T175502Z_C1-0026_KXNBAAST-26DEC30HOUGSW-HOURSHEPPARD15-4.json",
@@ -3267,8 +3266,20 @@
       "unrealized_pnl": -27.056,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec30hougsw"
     }
-  },
-  "run_gap_s": 299.9,
+  ],
+  "cycle_duration_s": 2.73,
+  "cycles": 351,
+  "day": "2026-12-31",
+  "day_start_equity": 911.012,
+  "last_cycle_finished_et": "Dec 31 12:50:04 AM ET",
+  "last_cycle_finished_utc": "2026-12-31T05:50:04+00:00",
+  "last_cycle_started_et": "Dec 31 12:50:01 AM ET",
+  "last_cycle_started_utc": "2026-12-31T05:50:01+00:00",
+  "last_cycle_utc": "2026-12-31T05:50:04+00:00",
+  "open_orders": {},
+  "peak_equity": 1255.722,
+  "positions": {},
+  "run_gap_s": 299.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
