@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 31, 2026 2:55:21 AM ET",
-  "updated_at_iso": "2026-12-31T02:55:21-05:00",
-  "updated_at_utc": "2026-12-31T07:55:21+00:00",
-  "updatedAt": "2026-12-31T02:55:21-05:00",
-  "updatedAtLabel": "Dec 31, 2026 2:55 AM ET",
+  "updated_at_et": "Dec 31, 2026 3:00:20 AM ET",
+  "updated_at_iso": "2026-12-31T03:00:20-05:00",
+  "updated_at_utc": "2026-12-31T08:00:20+00:00",
+  "updatedAt": "2026-12-31T03:00:20-05:00",
+  "updatedAtLabel": "Dec 31, 2026 3:00 AM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 7000.0,
-    "equity": 6545.48,
-    "mtm_pnl": -454.52,
-    "mtm_roi_pct": -6.49,
+    "equity": 6480.1,
+    "mtm_pnl": -519.9,
+    "mtm_roi_pct": -7.43,
     "cash": 6311.0,
-    "open_cost": 1033.81,
+    "open_cost": 1068.14,
     "realized": 42.53,
     "open_count": 41,
-    "resting_count": 20,
+    "resting_count": 21,
     "settled": 57,
     "wins": 35,
     "losses": 22,
@@ -25,11 +25,11 @@
     "bots_running": 7,
     "bots_total": 7,
     "startingCapital": 7000.0,
-    "mtmPnl": -454.52,
-    "mtmRoiPct": -6.49,
-    "openCost": 1033.81,
+    "mtmPnl": -519.9,
+    "mtmRoiPct": -7.43,
+    "openCost": 1068.14,
     "openCount": 41,
-    "pendingCount": 20
+    "pendingCount": 21
   },
   "accounts": [
     {
@@ -2486,15 +2486,15 @@
       "name": "Computer One — NBA Player Props",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 963.9,
-      "mtm_pnl": -36.1,
-      "mtm_roi_pct": -3.61,
+      "equity": 962.87,
+      "mtm_pnl": -37.13,
+      "mtm_roi_pct": -3.71,
       "peak_equity": 1255.72,
-      "drawdown_pct": 23.24,
+      "drawdown_pct": 23.32,
       "cash": 793.77,
-      "open_cost": 288.9,
+      "open_cost": 288.71,
       "positions_cost": 177.82,
-      "positions_mark_value": 170.13,
+      "positions_mark_value": 169.1,
       "realized": -28.41,
       "wins": 18,
       "losses": 14,
@@ -2502,9 +2502,9 @@
       "settled": 32,
       "open_count": 19,
       "resting_count": 12,
-      "last_cycle_et": "Dec 31 02:55:02 AM ET",
-      "cycle_duration_s": 1.6,
-      "run_gap_s": 299.4,
+      "last_cycle_et": "Dec 31 03:00:03 AM ET",
+      "cycle_duration_s": 2.5,
+      "run_gap_s": 299.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [
@@ -2702,10 +2702,10 @@
           "entry_price": 0.38,
           "tier_pct": 0.01,
           "cost": 9.6,
-          "mark_bid": 0.38,
+          "mark_bid": 0.37,
           "peak_bid": 0.38,
-          "mark_value": 9.5,
-          "unrealized": -0.1,
+          "mark_value": 9.25,
+          "unrealized": -0.35,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.38,
           "partial_exit_price": null,
@@ -2794,10 +2794,10 @@
           "entry_price": 0.24,
           "tier_pct": 0.01,
           "cost": 9.48,
-          "mark_bid": 0.22,
+          "mark_bid": 0.2,
           "peak_bid": 0.24,
-          "mark_value": 8.58,
-          "unrealized": -0.9,
+          "mark_value": 7.8,
+          "unrealized": -1.68,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.24,
           "partial_exit_price": null,
@@ -2949,20 +2949,6 @@
       "resting_orders": [
         {
           "kind": "entry",
-          "order_id": "C1O-1798702504152-ANREID0-12",
-          "ticker": "KXNBAREB-26DEC31SASCHA-CHANREID0-12",
-          "title": "Naz Reid: 12+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31sascha",
-          "side": "YES",
-          "contracts": 55,
-          "limit_price": 0.17,
-          "tier_pct": 0.01,
-          "cost_est": 9.49,
-          "queue_ahead": 24.0,
-          "placed_et": "Dec 31 2:35 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798702504243-MILLER24-8",
           "ticker": "KXNBAREB-26DEC31SASCHA-CHABMILLER24-8",
           "title": "Brandon Miller: 8+ rebounds",
@@ -3114,25 +3100,25 @@
           "cost_est": 8.89,
           "queue_ahead": 21.0,
           "placed_et": "Dec 31 2:55 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798704003778-HANREID0-4",
+          "ticker": "KXNBAAST-26DEC31SASCHA-CHANREID0-4",
+          "title": "Naz Reid: 4+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31sascha",
+          "side": "YES",
+          "contracts": 34,
+          "limit_price": 0.27,
+          "tier_pct": 0.01,
+          "cost_est": 9.3,
+          "queue_ahead": 0,
+          "placed_et": "Dec 31 3:00 AM ET"
         }
       ],
       "pending_orders": [
         {
           "kind": "entry",
-          "order_id": "C1O-1798702504152-ANREID0-12",
-          "ticker": "KXNBAREB-26DEC31SASCHA-CHANREID0-12",
-          "title": "Naz Reid: 12+ rebounds",
-          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31sascha",
-          "side": "YES",
-          "contracts": 55,
-          "limit_price": 0.17,
-          "tier_pct": 0.01,
-          "cost_est": 9.49,
-          "queue_ahead": 24.0,
-          "placed_et": "Dec 31 2:35 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798702504243-MILLER24-8",
           "ticker": "KXNBAREB-26DEC31SASCHA-CHABMILLER24-8",
           "title": "Brandon Miller: 8+ rebounds",
@@ -3284,6 +3270,20 @@
           "cost_est": 8.89,
           "queue_ahead": 21.0,
           "placed_et": "Dec 31 2:55 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798704003778-HANREID0-4",
+          "ticker": "KXNBAAST-26DEC31SASCHA-CHANREID0-4",
+          "title": "Naz Reid: 4+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31sascha",
+          "side": "YES",
+          "contracts": 34,
+          "limit_price": 0.27,
+          "tier_pct": 0.01,
+          "cost_est": 9.3,
+          "queue_ahead": 0,
+          "placed_et": "Dec 31 3:00 AM ET"
         }
       ],
       "recent_settled": [
@@ -4661,12 +4661,16 @@
         {
           "t": "Dec 31 2:55 AM ET",
           "v": 963.9
+        },
+        {
+          "t": "Dec 31 3:00 AM ET",
+          "v": 962.87
         }
       ],
-      "openCost": 288.9,
+      "openCost": 288.71,
       "openCount": 19,
       "pendingCount": 12,
-      "lastCycle": "Dec 31 02:55:02 AM ET",
+      "lastCycle": "Dec 31 03:00:03 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -4675,15 +4679,15 @@
       "name": "Computer Two — Weather Physics + Microstructure",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 797.26,
-      "mtm_pnl": -202.74,
-      "mtm_roi_pct": -20.27,
+      "equity": 767.56,
+      "mtm_pnl": -232.44,
+      "mtm_roi_pct": -23.24,
       "peak_equity": 1036.48,
-      "drawdown_pct": 23.08,
+      "drawdown_pct": 25.95,
       "cash": 767.56,
       "open_cost": 265.95,
       "positions_cost": 265.95,
-      "positions_mark_value": 29.7,
+      "positions_mark_value": 0.0,
       "realized": 33.51,
       "wins": 5,
       "losses": 3,
@@ -4691,9 +4695,9 @@
       "settled": 8,
       "open_count": 14,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:55:12 AM ET",
-      "cycle_duration_s": 10.89,
-      "run_gap_s": 291.4,
+      "last_cycle_et": "Dec 31 03:00:15 AM ET",
+      "cycle_duration_s": 13.76,
+      "run_gap_s": 289.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -5006,10 +5010,10 @@
           "entry_price": 0.82,
           "tier_pct": 0.025,
           "cost": 24.68,
-          "mark_bid": 0.99,
+          "mark_bid": 0.0,
           "peak_bid": 0.99,
-          "mark_value": 29.7,
-          "unrealized": 5.02,
+          "mark_value": 0.0,
+          "unrealized": -24.68,
           "clv_kalshi_c": 17.5,
           "entry_price_logged": 0.82,
           "partial_exit_price": null,
@@ -5659,14 +5663,14 @@
           "v": 797.26
         },
         {
-          "t": "Dec 31 2:55 AM ET",
-          "v": 797.26
+          "t": "Dec 31 3:00 AM ET",
+          "v": 767.56
         }
       ],
       "openCost": 265.95,
       "openCount": 14,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:55:12 AM ET",
+      "lastCycle": "Dec 31 03:00:15 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -5681,7 +5685,7 @@
       "peak_equity": 1051.42,
       "drawdown_pct": 3.16,
       "cash": 1018.22,
-      "open_cost": 191.2,
+      "open_cost": 225.72,
       "positions_cost": 0.0,
       "positions_mark_value": 0.0,
       "realized": 18.22,
@@ -5690,10 +5694,10 @@
       "win_rate_pct": 70.0,
       "settled": 10,
       "open_count": 0,
-      "resting_count": 8,
-      "last_cycle_et": "Dec 31 02:55:15 AM ET",
-      "cycle_duration_s": 3.25,
-      "run_gap_s": 297.3,
+      "resting_count": 9,
+      "last_cycle_et": "Dec 31 03:00:19 AM ET",
+      "cycle_duration_s": 4.85,
+      "run_gap_s": 300.1,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -5809,6 +5813,20 @@
           "cost_est": 20.26,
           "queue_ahead": 1185.0,
           "placed_et": "Dec 31 2:50 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FBB-0037",
+          "ticker": "KXNCAAMBGAME-26DEC31UWGALIP-LIP",
+          "title": "Lipscomb wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31uwgalip",
+          "side": "YES",
+          "contracts": 52,
+          "limit_price": 0.66,
+          "tier_pct": 0.0345,
+          "cost_est": 34.52,
+          "queue_ahead": 0,
+          "placed_et": "Dec 31 3:00 AM ET"
         }
       ],
       "pending_orders": [
@@ -5923,6 +5941,20 @@
           "cost_est": 20.26,
           "queue_ahead": 1185.0,
           "placed_et": "Dec 31 2:50 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "ORD-FBB-0037",
+          "ticker": "KXNCAAMBGAME-26DEC31UWGALIP-LIP",
+          "title": "Lipscomb wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31uwgalip",
+          "side": "YES",
+          "contracts": 52,
+          "limit_price": 0.66,
+          "tier_pct": 0.0345,
+          "cost_est": 34.52,
+          "queue_ahead": 0,
+          "placed_et": "Dec 31 3:00 AM ET"
         }
       ],
       "recent_settled": [
@@ -6626,15 +6658,19 @@
         {
           "t": "Dec 31 2:55 AM ET",
           "v": 1018.22
+        },
+        {
+          "t": "Dec 31 3:00 AM ET",
+          "v": 1018.22
         }
       ],
       "clv_n": 10,
       "avg_clv_kalshi_c": -0.7,
       "clv_positive_share": 0.3,
-      "openCost": 191.2,
+      "openCost": 225.72,
       "openCount": 0,
-      "pendingCount": 8,
-      "lastCycle": "Dec 31 02:55:15 AM ET",
+      "pendingCount": 9,
+      "lastCycle": "Dec 31 03:00:19 AM ET",
       "archived": false
     },
     {
@@ -6642,15 +6678,15 @@
       "name": "V5 Weather NO — NO on model <10% brackets priced ≥25% YES · evening next-day",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 746.89,
-      "mtm_pnl": -253.11,
-      "mtm_roi_pct": -25.31,
+      "equity": 712.24,
+      "mtm_pnl": -287.76,
+      "mtm_roi_pct": -28.78,
       "peak_equity": 1000.14,
-      "drawdown_pct": 25.32,
+      "drawdown_pct": 28.79,
       "cash": 712.24,
       "open_cost": 287.76,
       "positions_cost": 287.76,
-      "positions_mark_value": 34.65,
+      "positions_mark_value": 0.0,
       "realized": 0.0,
       "wins": 0,
       "losses": 0,
@@ -6658,9 +6694,9 @@
       "settled": 0,
       "open_count": 8,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:55:16 AM ET",
-      "cycle_duration_s": 4.02,
-      "run_gap_s": 300.3,
+      "last_cycle_et": "Dec 31 03:00:18 AM ET",
+      "cycle_duration_s": 3.31,
+      "run_gap_s": 299.1,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -6812,10 +6848,10 @@
           "entry_price": 0.86,
           "tier_pct": 0.0491,
           "cost": 30.17,
-          "mark_bid": 0.99,
+          "mark_bid": 0.0,
           "peak_bid": 0.99,
-          "mark_value": 34.65,
-          "unrealized": 4.48,
+          "mark_value": 0.0,
+          "unrealized": -30.17,
           "clv_kalshi_c": 13.5,
           "entry_price_logged": 0.86,
           "partial_exit_price": null,
@@ -7241,6 +7277,10 @@
         {
           "t": "Dec 31 2:55 AM ET",
           "v": 746.89
+        },
+        {
+          "t": "Dec 31 3:00 AM ET",
+          "v": 712.24
         }
       ],
       "clv_n": 8,
@@ -7249,7 +7289,7 @@
       "openCost": 287.76,
       "openCount": 8,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:55:16 AM ET",
+      "lastCycle": "Dec 31 03:00:18 AM ET",
       "archived": false
     },
     {
@@ -7273,9 +7313,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:55:21 AM ET",
-      "cycle_duration_s": 8.74,
-      "run_gap_s": 301.3,
+      "last_cycle_et": "Dec 31 03:00:17 AM ET",
+      "cycle_duration_s": 2.92,
+      "run_gap_s": 294.1,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -7671,6 +7711,10 @@
         {
           "t": "Dec 31 2:55 AM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 31 3:00 AM ET",
+          "v": 1000.0
         }
       ],
       "clv_n": 0,
@@ -7679,7 +7723,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:55:21 AM ET",
+      "lastCycle": "Dec 31 03:00:17 AM ET",
       "archived": false
     },
     {
@@ -7703,9 +7747,9 @@
       "settled": 7,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:55:17 AM ET",
-      "cycle_duration_s": 1.95,
-      "run_gap_s": 300.5,
+      "last_cycle_et": "Dec 31 03:00:20 AM ET",
+      "cycle_duration_s": 2.87,
+      "run_gap_s": 301.0,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -8319,6 +8363,10 @@
         {
           "t": "Dec 31 2:55 AM ET",
           "v": 1019.21
+        },
+        {
+          "t": "Dec 31 3:00 AM ET",
+          "v": 1019.21
         }
       ],
       "clv_n": 7,
@@ -8327,7 +8375,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:55:17 AM ET",
+      "lastCycle": "Dec 31 03:00:20 AM ET",
       "archived": false
     },
     {
@@ -8351,9 +8399,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:55:17 AM ET",
-      "cycle_duration_s": 1.63,
-      "run_gap_s": 299.3,
+      "last_cycle_et": "Dec 31 03:00:20 AM ET",
+      "cycle_duration_s": 1.8,
+      "run_gap_s": 301.4,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -8749,6 +8797,10 @@
         {
           "t": "Dec 31 2:55 AM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Dec 31 3:00 AM ET",
+          "v": 1000.0
         }
       ],
       "clv_n": 0,
@@ -8757,7 +8809,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:55:17 AM ET",
+      "lastCycle": "Dec 31 03:00:20 AM ET",
       "archived": false
     }
   ]
