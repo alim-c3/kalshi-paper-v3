@@ -1,6 +1,6 @@
 {
-  "cash": 901.8634,
-  "checksum": "d2187517d7d5e114",
+  "cash": 917.8634,
+  "checksum": "68aae17d3a72aa86",
   "closed": [
     {
       "book_depth": {
@@ -5611,17 +5611,119 @@
       "trade_id": "C1-0060",
       "unrealized_pnl": -9.0788,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31orlind"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.054,
+        "limit_c": 55.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 644.0,
+        "opp_top_levels": [
+          [
+            42.0,
+            1.0
+          ],
+          [
+            41.0,
+            1.0
+          ],
+          [
+            28.0,
+            642.0
+          ]
+        ],
+        "opp_within2c_qty": 2.0,
+        "side": "yes",
+        "side_top3_qty": 717.0,
+        "side_top_levels": [
+          [
+            43.0,
+            126.0
+          ],
+          [
+            42.0,
+            540.0
+          ],
+          [
+            41.0,
+            51.0
+          ]
+        ],
+        "side_within2c_qty": 717.0
+      },
+      "clv_kalshi_c": 4.5,
+      "clv_kalshi_mid": 0.595,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T20:45:02+00:00",
+      "contracts": 16,
+      "cost": 8.8693,
+      "early_exit": false,
+      "entry_edge": 0.1755,
+      "estimate": 0.7299,
+      "event_ticker": "KXNBAPTS-26DEC31DENMIN",
+      "exit_reason": "settlement",
+      "fee": 0.0693,
+      "fill_reason": "fifo_queue_cleared",
+      "full_kelly": 0.393854,
+      "group_key": "26DEC31DENMIN|DENJMURRAY27",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 15.84,
+      "min_bid": 0.36,
+      "opened_utc": "2026-12-31T10:05:02+00:00",
+      "payout": 16.0,
+      "peak_bid": 0.99,
+      "player_name": "Jamal Murray",
+      "pnl": 7.1307,
+      "price": 0.55,
+      "projection": {
+        "base_rate_pm": 0.7754,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9686,
+        "mu": 30.1865,
+        "n_games": 15,
+        "pace_factor": 1.0071,
+        "playable": true,
+        "position": "G",
+        "proj_min": 37.18,
+        "rest_days": 2,
+        "rest_factor": 1.012,
+        "sigma": 8.6881,
+        "stat": "pts",
+        "usage_factor": 1.0607,
+        "var": 75.4825
+      },
+      "queue_init": 0,
+      "result": "yes",
+      "settled_utc": "2026-12-31T22:55:01+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T100502Z_C1-0052_KXNBAPTS-26DEC31DENMIN-DENJMURRAY27-25.json",
+      "snapshot_sha256": "3b349ae5e6c38bdfff39a38c51ba8af7788adea5bd9c824b0c65fa75a71699b3",
+      "stat": "pts",
+      "threshold": 25,
+      "ticker": "KXNBAPTS-26DEC31DENMIN-DENJMURRAY27-25",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T21:00:00+00:00",
+      "title": "Jamal Murray: 25+ points",
+      "trade_id": "C1-0052",
+      "unrealized_pnl": 6.9707,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31denmin"
     }
   ],
-  "cycle_duration_s": 9.5,
-  "cycles": 556,
+  "cycle_duration_s": 5.65,
+  "cycles": 557,
   "day": "2026-12-31",
   "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 05:50:10 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T22:50:10+00:00",
-  "last_cycle_started_et": "Dec 31 05:50:01 PM ET",
-  "last_cycle_started_utc": "2026-12-31T22:50:01+00:00",
-  "last_cycle_utc": "2026-12-31T22:50:10+00:00",
+  "last_cycle_finished_et": "Dec 31 05:55:06 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T22:55:06+00:00",
+  "last_cycle_started_et": "Dec 31 05:55:01 PM ET",
+  "last_cycle_started_utc": "2026-12-31T22:55:01+00:00",
+  "last_cycle_utc": "2026-12-31T22:55:06+00:00",
   "open_orders": {
     "C1O-1798755009662-TCHELL2-15": {
       "book_depth": {
@@ -5842,7 +5944,7 @@
       "full_kelly": 0.201899,
       "group_key": "26DEC31MIAOKC|OKCAMARA15",
       "kelly_mult": 0.45,
-      "last_bid": 0.17,
+      "last_bid": 0.18,
       "last_volume": 3.0,
       "limit_price": 0.18,
       "order_id": "C1O-1798756208759-AMARA15-12",
@@ -6353,7 +6455,7 @@
       "group_key": "26DEC31MIAOKC|MIAGANTETOKOUNMPO7",
       "kelly_mult": 0.45,
       "last_bid": 0.46,
-      "last_volume": 3152.44,
+      "last_volume": 3170.38,
       "limit_price": 0.46,
       "order_id": "C1O-1798756209912-OUNMPO7-12",
       "placed_utc": "2026-12-31T22:30:09+00:00",
@@ -6376,7 +6478,7 @@
         "usage_factor": 1.0,
         "var": 17.0716
       },
-      "queue_ahead": 1533.6,
+      "queue_ahead": 1515.66,
       "queue_init": 1533.6,
       "side": "no",
       "sleeve": "nba_props",
@@ -6693,7 +6795,7 @@
       "group_key": "26DEC31LALNOP|LALWKESSLER14",
       "kelly_mult": 0.45,
       "last_bid": 0.4,
-      "last_volume": 445.85,
+      "last_volume": 526.91,
       "limit_price": 0.4,
       "order_id": "C1O-1798756506154-SSLER14-10",
       "placed_utc": "2026-12-31T22:35:06+00:00",
@@ -6716,7 +6818,7 @@
         "usage_factor": 0.9962,
         "var": 16.5168
       },
-      "queue_ahead": 608.6,
+      "queue_ahead": 527.54,
       "queue_init": 608.6,
       "side": "no",
       "sleeve": "nba_props",
@@ -7237,6 +7339,91 @@
       "tipoff_utc": "2027-01-01T01:00:00+00:00",
       "title": "Ryan Conwell: 5+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
+    },
+    "C1O-1798757706937-UNSON11-30": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.962,
+        "limit_c": 66.0,
+        "limit_queue_qty": 1209.95,
+        "opp_top3_qty": 60.57,
+        "opp_top_levels": [
+          [
+            33.0,
+            10.18
+          ],
+          [
+            32.0,
+            26.0
+          ],
+          [
+            31.0,
+            24.39
+          ]
+        ],
+        "opp_within2c_qty": 60.57,
+        "side": "no",
+        "side_top3_qty": 3148.41,
+        "side_top_levels": [
+          [
+            66.0,
+            1209.95
+          ],
+          [
+            65.0,
+            1068.0
+          ],
+          [
+            64.0,
+            870.46
+          ]
+        ],
+        "side_within2c_qty": 3148.41
+      },
+      "contracts": 13,
+      "cost_est": 8.6311,
+      "entry_edge": 0.1482,
+      "estimate": 0.8122,
+      "event_ticker": "KXNBAPTS-26DEC31NYKPHX",
+      "fee_est": 0.0511,
+      "full_kelly": 0.441058,
+      "group_key": "26DEC31NYKPHX|NYKJBRUNSON11",
+      "kelly_mult": 0.45,
+      "last_bid": 0.66,
+      "last_volume": 1098.75,
+      "limit_price": 0.66,
+      "order_id": "C1O-1798757706937-UNSON11-30",
+      "placed_utc": "2026-12-31T22:55:06+00:00",
+      "player_name": "Jalen Brunson",
+      "projection": {
+        "base_rate_pm": 0.6794,
+        "injury_status": "Day-To-Day",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0084,
+        "mu": 24.1225,
+        "n_games": 15,
+        "pace_factor": 0.9799,
+        "playable": true,
+        "position": "G",
+        "proj_min": 34.87,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 6.1899,
+        "stat": "pts",
+        "usage_factor": 1.0567,
+        "var": 38.3148
+      },
+      "queue_ahead": 1209.95,
+      "queue_init": 1209.95,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 30,
+      "ticker": "KXNBAPTS-26DEC31NYKPHX-NYKJBRUNSON11-30",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T02:00:00+00:00",
+      "title": "Jalen Brunson: 30+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31nykphx"
     }
   },
   "peak_equity": 1255.722,
@@ -7671,8 +7858,8 @@
       "group_key": "26DEC31BKNSAC|SACMRAYNAUD42",
       "kelly_mult": 0.377,
       "mark_ask": 0.69,
-      "mark_bid": 0.67,
-      "mark_value": 9.38,
+      "mark_bid": 0.68,
+      "mark_value": 9.52,
       "min_bid": 0.67,
       "opened_utc": "2026-12-31T22:15:07+00:00",
       "peak_bid": 0.69,
@@ -7708,104 +7895,8 @@
       "tipoff_utc": "2026-12-31T23:00:00+00:00",
       "title": "Maxime Raynaud: 5+ points",
       "trade_id": "C1-0067",
-      "unrealized_pnl": -0.3325,
+      "unrealized_pnl": -0.1925,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31bknsac"
-    },
-    "KXNBAPTS-26DEC31DENMIN-DENJMURRAY27-25": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.054,
-        "limit_c": 55.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 644.0,
-        "opp_top_levels": [
-          [
-            42.0,
-            1.0
-          ],
-          [
-            41.0,
-            1.0
-          ],
-          [
-            28.0,
-            642.0
-          ]
-        ],
-        "opp_within2c_qty": 2.0,
-        "side": "yes",
-        "side_top3_qty": 717.0,
-        "side_top_levels": [
-          [
-            43.0,
-            126.0
-          ],
-          [
-            42.0,
-            540.0
-          ],
-          [
-            41.0,
-            51.0
-          ]
-        ],
-        "side_within2c_qty": 717.0
-      },
-      "clv_kalshi_c": 4.5,
-      "clv_kalshi_mid": 0.595,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T20:45:02+00:00",
-      "contracts": 16,
-      "cost": 8.8693,
-      "entry_edge": 0.1755,
-      "estimate": 0.7299,
-      "event_ticker": "KXNBAPTS-26DEC31DENMIN",
-      "fee": 0.0693,
-      "fill_reason": "fifo_queue_cleared",
-      "full_kelly": 0.393854,
-      "group_key": "26DEC31DENMIN|DENJMURRAY27",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 15.84,
-      "min_bid": 0.36,
-      "opened_utc": "2026-12-31T10:05:02+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Jamal Murray",
-      "price": 0.55,
-      "projection": {
-        "base_rate_pm": 0.7754,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9686,
-        "mu": 30.1865,
-        "n_games": 15,
-        "pace_factor": 1.0071,
-        "playable": true,
-        "position": "G",
-        "proj_min": 37.18,
-        "rest_days": 2,
-        "rest_factor": 1.012,
-        "sigma": 8.6881,
-        "stat": "pts",
-        "usage_factor": 1.0607,
-        "var": 75.4825
-      },
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T100502Z_C1-0052_KXNBAPTS-26DEC31DENMIN-DENJMURRAY27-25.json",
-      "snapshot_sha256": "3b349ae5e6c38bdfff39a38c51ba8af7788adea5bd9c824b0c65fa75a71699b3",
-      "stat": "pts",
-      "threshold": 25,
-      "ticker": "KXNBAPTS-26DEC31DENMIN-DENJMURRAY27-25",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2026-12-31T21:00:00+00:00",
-      "title": "Jamal Murray: 25+ points",
-      "trade_id": "C1-0052",
-      "unrealized_pnl": 6.9707,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31denmin"
     },
     "KXNBAPTS-26DEC31DENMIN-DENJMURRAY27-35": {
       "book_depth": {
@@ -7862,12 +7953,12 @@
       "full_kelly": 0.165439,
       "group_key": "26DEC31DENMIN|DENJMURRAY27",
       "kelly_mult": 0.45,
-      "mark_ask": 0.61,
-      "mark_bid": 0.59,
-      "mark_value": 37.17,
+      "mark_ask": 0.7,
+      "mark_bid": 0.69,
+      "mark_value": 43.47,
       "min_bid": 0.06,
       "opened_utc": "2026-12-31T10:20:04+00:00",
-      "peak_bid": 0.62,
+      "peak_bid": 0.69,
       "player_name": "Jamal Murray",
       "price": 0.15,
       "projection": {
@@ -7900,7 +7991,7 @@
       "tipoff_utc": "2026-12-31T21:00:00+00:00",
       "title": "Jamal Murray: 35+ points",
       "trade_id": "C1-0053",
-      "unrealized_pnl": 27.5794,
+      "unrealized_pnl": 33.8794,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31denmin"
     },
     "KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-10": {
@@ -7953,7 +8044,7 @@
       "full_kelly": 0.453757,
       "group_key": "26DEC31LALNOP|LALQGRIMES5",
       "kelly_mult": 0.45,
-      "mark_ask": 0.6,
+      "mark_ask": 0.61,
       "mark_bid": 0.59,
       "mark_value": 8.85,
       "min_bid": 0.58,
@@ -8418,7 +8509,7 @@
       "full_kelly": 0.322202,
       "group_key": "26DEC31BKNSAC|SACKMURRAY13",
       "kelly_mult": 0.45,
-      "mark_ask": 0.6,
+      "mark_ask": 0.61,
       "mark_bid": 0.59,
       "mark_value": 11.8,
       "min_bid": 0.48,
@@ -8514,7 +8605,7 @@
       "full_kelly": 0.223962,
       "group_key": "26DEC31DENMIN|MINJMCDANIELS3",
       "kelly_mult": 0.45,
-      "mark_ask": 0.1,
+      "mark_ask": 0.09,
       "mark_bid": 0.07,
       "mark_value": 2.52,
       "min_bid": 0.02,
@@ -8556,7 +8647,7 @@
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31denmin"
     }
   },
-  "run_gap_s": 296.4,
+  "run_gap_s": 291.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
