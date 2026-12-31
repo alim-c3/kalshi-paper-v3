@@ -1,18 +1,18 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 31, 2026 7:05:24 AM ET",
-  "updated_at_iso": "2026-12-31T07:05:24-05:00",
-  "updated_at_utc": "2026-12-31T12:05:24+00:00",
-  "updatedAt": "2026-12-31T07:05:24-05:00",
-  "updatedAtLabel": "Dec 31, 2026 7:05 AM ET",
+  "updated_at_et": "Dec 31, 2026 7:10:18 AM ET",
+  "updated_at_iso": "2026-12-31T07:10:18-05:00",
+  "updated_at_utc": "2026-12-31T12:10:18+00:00",
+  "updatedAt": "2026-12-31T07:10:18-05:00",
+  "updatedAtLabel": "Dec 31, 2026 7:10 AM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 7000.0,
-    "equity": 6479.03,
-    "mtm_pnl": -520.97,
-    "mtm_roi_pct": -7.44,
+    "equity": 6478.5,
+    "mtm_pnl": -521.5,
+    "mtm_roi_pct": -7.45,
     "cash": 6239.67,
     "open_cost": 1168.59,
     "realized": 42.53,
@@ -25,8 +25,8 @@
     "bots_running": 7,
     "bots_total": 7,
     "startingCapital": 7000.0,
-    "mtmPnl": -520.97,
-    "mtmRoiPct": -7.44,
+    "mtmPnl": -521.5,
+    "mtmRoiPct": -7.45,
     "openCost": 1168.59,
     "openCount": 46,
     "pendingCount": 21
@@ -2486,15 +2486,15 @@
       "name": "Computer One — NBA Player Props",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 961.48,
-      "mtm_pnl": -38.52,
-      "mtm_roi_pct": -3.85,
+      "equity": 960.95,
+      "mtm_pnl": -39.05,
+      "mtm_roi_pct": -3.9,
       "peak_equity": 1255.72,
-      "drawdown_pct": 23.43,
+      "drawdown_pct": 23.47,
       "cash": 756.96,
       "open_cost": 288.51,
       "positions_cost": 214.63,
-      "positions_mark_value": 204.52,
+      "positions_mark_value": 203.99,
       "realized": -28.41,
       "wins": 18,
       "losses": 14,
@@ -2502,9 +2502,9 @@
       "settled": 32,
       "open_count": 23,
       "resting_count": 8,
-      "last_cycle_et": "Dec 31 07:05:04 AM ET",
-      "cycle_duration_s": 3.5,
-      "run_gap_s": 295.3,
+      "last_cycle_et": "Dec 31 07:10:06 AM ET",
+      "cycle_duration_s": 5.52,
+      "run_gap_s": 297.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [
@@ -2656,10 +2656,10 @@
           "entry_price": 0.38,
           "tier_pct": 0.01,
           "cost": 9.6,
-          "mark_bid": 0.37,
+          "mark_bid": 0.36,
           "peak_bid": 0.38,
-          "mark_value": 9.25,
-          "unrealized": -0.35,
+          "mark_value": 9.0,
+          "unrealized": -0.6,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.38,
           "partial_exit_price": null,
@@ -2702,10 +2702,10 @@
           "entry_price": 0.56,
           "tier_pct": 0.01,
           "cost": 7.9,
-          "mark_bid": 0.56,
+          "mark_bid": 0.54,
           "peak_bid": 0.56,
-          "mark_value": 7.84,
-          "unrealized": -0.06,
+          "mark_value": 7.56,
+          "unrealized": -0.34,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.56,
           "partial_exit_price": null,
@@ -4607,14 +4607,14 @@
           "v": 963.03
         },
         {
-          "t": "Dec 31 7:05 AM ET",
-          "v": 961.48
+          "t": "Dec 31 7:10 AM ET",
+          "v": 960.95
         }
       ],
       "openCost": 288.51,
       "openCount": 23,
       "pendingCount": 8,
-      "lastCycle": "Dec 31 07:05:04 AM ET",
+      "lastCycle": "Dec 31 07:10:06 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -4639,9 +4639,9 @@
       "settled": 8,
       "open_count": 14,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 07:05:13 AM ET",
-      "cycle_duration_s": 11.9,
-      "run_gap_s": 286.3,
+      "last_cycle_et": "Dec 31 07:10:11 AM ET",
+      "cycle_duration_s": 10.56,
+      "run_gap_s": 288.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -5573,12 +5573,16 @@
         {
           "t": "Dec 31 7:05 AM ET",
           "v": 767.56
+        },
+        {
+          "t": "Dec 31 7:10 AM ET",
+          "v": 767.56
         }
       ],
       "openCost": 265.95,
       "openCount": 14,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 07:05:13 AM ET",
+      "lastCycle": "Dec 31 07:10:11 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -5603,9 +5607,9 @@
       "settled": 10,
       "open_count": 1,
       "resting_count": 13,
-      "last_cycle_et": "Dec 31 07:05:17 AM ET",
-      "cycle_duration_s": 3.84,
-      "run_gap_s": 292.2,
+      "last_cycle_et": "Dec 31 07:10:16 AM ET",
+      "cycle_duration_s": 4.83,
+      "run_gap_s": 294.9,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -5813,7 +5817,7 @@
           "limit_price": 0.64,
           "tier_pct": 0.02,
           "cost_est": 19.97,
-          "queue_ahead": 5204.46,
+          "queue_ahead": 5189.45,
           "placed_et": "Dec 31 6:20 AM ET"
         }
       ],
@@ -5997,7 +6001,7 @@
           "limit_price": 0.64,
           "tier_pct": 0.02,
           "cost_est": 19.97,
-          "queue_ahead": 5204.46,
+          "queue_ahead": 5189.45,
           "placed_et": "Dec 31 6:20 AM ET"
         }
       ],
@@ -6656,7 +6660,7 @@
           "v": 1018.54
         },
         {
-          "t": "Dec 31 7:05 AM ET",
+          "t": "Dec 31 7:10 AM ET",
           "v": 1018.54
         }
       ],
@@ -6666,7 +6670,7 @@
       "openCost": 326.37,
       "openCount": 1,
       "pendingCount": 13,
-      "lastCycle": "Dec 31 07:05:17 AM ET",
+      "lastCycle": "Dec 31 07:10:16 AM ET",
       "archived": false
     },
     {
@@ -6690,9 +6694,9 @@
       "settled": 0,
       "open_count": 8,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 07:05:23 AM ET",
-      "cycle_duration_s": 9.84,
-      "run_gap_s": 293.2,
+      "last_cycle_et": "Dec 31 07:10:14 AM ET",
+      "cycle_duration_s": 2.54,
+      "run_gap_s": 288.9,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -7227,7 +7231,7 @@
           "v": 712.24
         },
         {
-          "t": "Dec 31 7:05 AM ET",
+          "t": "Dec 31 7:10 AM ET",
           "v": 712.24
         }
       ],
@@ -7237,7 +7241,7 @@
       "openCost": 287.76,
       "openCount": 8,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 07:05:23 AM ET",
+      "lastCycle": "Dec 31 07:10:14 AM ET",
       "archived": false
     },
     {
@@ -7261,9 +7265,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 07:05:22 AM ET",
-      "cycle_duration_s": 9.57,
-      "run_gap_s": 290.2,
+      "last_cycle_et": "Dec 31 07:10:17 AM ET",
+      "cycle_duration_s": 6.07,
+      "run_gap_s": 289.9,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -7613,7 +7617,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 31 7:05 AM ET",
+          "t": "Dec 31 7:10 AM ET",
           "v": 1000.0
         }
       ],
@@ -7623,7 +7627,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 07:05:22 AM ET",
+      "lastCycle": "Dec 31 07:10:17 AM ET",
       "archived": false
     },
     {
@@ -7647,9 +7651,9 @@
       "settled": 7,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 07:05:23 AM ET",
-      "cycle_duration_s": 6.1,
-      "run_gap_s": 293.0,
+      "last_cycle_et": "Dec 31 07:10:18 AM ET",
+      "cycle_duration_s": 4.49,
+      "run_gap_s": 291.4,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -8217,7 +8221,7 @@
           "v": 1019.21
         },
         {
-          "t": "Dec 31 7:05 AM ET",
+          "t": "Dec 31 7:10 AM ET",
           "v": 1019.21
         }
       ],
@@ -8227,7 +8231,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 07:05:23 AM ET",
+      "lastCycle": "Dec 31 07:10:18 AM ET",
       "archived": false
     },
     {
@@ -8251,9 +8255,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 07:05:24 AM ET",
-      "cycle_duration_s": 1.77,
-      "run_gap_s": 300.8,
+      "last_cycle_et": "Dec 31 07:10:18 AM ET",
+      "cycle_duration_s": 1.74,
+      "run_gap_s": 292.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -8603,7 +8607,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 31 7:05 AM ET",
+          "t": "Dec 31 7:10 AM ET",
           "v": 1000.0
         }
       ],
@@ -8613,7 +8617,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 07:05:24 AM ET",
+      "lastCycle": "Dec 31 07:10:18 AM ET",
       "archived": false
     }
   ]
