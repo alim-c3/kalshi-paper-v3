@@ -1,6 +1,6 @@
 {
-  "cash": 828.5889,
-  "checksum": "d56ef4119f2f1451",
+  "cash": 880.5889,
+  "checksum": "f6d5e4c3e193647a",
   "closed": [
     {
       "book_count": 6,
@@ -1143,17 +1143,98 @@
       "trade_id": "FBB-0048",
       "unrealized_pnl": 8.2422,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31campuncw"
+    },
+    {
+      "book_count": 4,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.67,
+        "limit_c": 66.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1273.0,
+        "opp_top_levels": [
+          [
+            30.0,
+            40.0
+          ],
+          [
+            29.0,
+            581.0
+          ],
+          [
+            28.0,
+            652.0
+          ]
+        ],
+        "opp_within2c_qty": 1273.0,
+        "side": "yes",
+        "side_top3_qty": 6441.0,
+        "side_top_levels": [
+          [
+            63.0,
+            2011.0
+          ],
+          [
+            62.0,
+            2135.0
+          ],
+          [
+            61.0,
+            2295.0
+          ]
+        ],
+        "side_within2c_qty": 6441.0
+      },
+      "book_disagreement": 0.0232,
+      "clv_books_c": 0.89,
+      "clv_books_fair": 0.6689,
+      "clv_kalshi_c": 0.0,
+      "clv_kalshi_mid": 0.66,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.8,
+      "clv_ts_utc": "2026-12-31T19:45:13+00:00",
+      "contracts": 52,
+      "cost": 34.5243,
+      "early_exit": false,
+      "entry_edge": 0.0264,
+      "estimate": 0.6903,
+      "event_ticker": "KXNCAAMBGAME-26DEC31UWGALIP",
+      "exit_reason": "settlement",
+      "fee": 0.2043,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-31T20:00:00.000Z",
+      "group_key": "26DEC31UWGALIP",
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 51.48,
+      "min_bid": 0.58,
+      "opened_utc": "2026-12-31T08:05:11+00:00",
+      "payout": 52.0,
+      "peak_bid": 0.99,
+      "pnl": 17.4757,
+      "price": 0.66,
+      "result": "yes",
+      "settled_utc": "2026-12-31T22:30:35+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261231T080511Z_FBB-0038_KXNCAAMBGAME-26DEC31UWGALIP-LIP.json",
+      "snapshot_sha256": "e2ce93575e3c3184c0c458963fc1050fa122afd44ad5abf8874d5717848f9c34",
+      "ticker": "KXNCAAMBGAME-26DEC31UWGALIP-LIP",
+      "tier_pct": 0.0345,
+      "title": "Lipscomb wins",
+      "trade_id": "FBB-0038",
+      "unrealized_pnl": 16.9557,
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31uwgalip"
     }
   ],
-  "cycle_duration_s": 7.93,
-  "cycles": 463,
+  "cycle_duration_s": 6.93,
+  "cycles": 464,
   "day": "2026-12-31",
   "day_start_equity": 1032.5521,
-  "last_cycle_finished_et": "Dec 31 05:25:33 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T22:25:33+00:00",
-  "last_cycle_started_et": "Dec 31 05:25:25 PM ET",
-  "last_cycle_started_utc": "2026-12-31T22:25:25+00:00",
-  "last_cycle_utc": "2026-12-31T22:25:33+00:00",
+  "last_cycle_finished_et": "Dec 31 05:30:42 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T22:30:42+00:00",
+  "last_cycle_started_et": "Dec 31 05:30:35 PM ET",
+  "last_cycle_started_utc": "2026-12-31T22:30:35+00:00",
+  "last_cycle_utc": "2026-12-31T22:30:42+00:00",
   "open_orders": {
     "ORD-FBB-0046": {
       "book_count": 6,
@@ -1203,7 +1284,7 @@
       "estimate": 0.779,
       "game_start_utc": "2027-01-01T00:00:00.000Z",
       "group_key": "26DEC31CONNBUT",
-      "last_volume": 13814.87,
+      "last_volume": 13927.87,
       "limit_price": 0.77,
       "order_id": "ORD-FBB-0046",
       "placed_utc": "2026-12-31T13:20:20+00:00",
@@ -1341,7 +1422,7 @@
       "estimate": 0.8216,
       "game_start_utc": "2026-12-31T23:00:00.000Z",
       "group_key": "26DEC31UCILBSU",
-      "last_volume": 1840.05,
+      "last_volume": 6060.05,
       "limit_price": 0.81,
       "order_id": "ORD-FBB-0054",
       "placed_utc": "2026-12-31T16:45:16+00:00",
@@ -1410,7 +1491,7 @@
       "estimate": 0.8059,
       "game_start_utc": "2027-01-01T01:30:00.000Z",
       "group_key": "26DEC31TNSTUSI",
-      "last_volume": 269.81,
+      "last_volume": 343.77,
       "limit_price": 0.78,
       "order_id": "ORD-FBB-0060",
       "placed_utc": "2026-12-31T21:45:26+00:00",
@@ -1703,9 +1784,9 @@
       "fill_trigger": "ask_crossed",
       "game_start_utc": "2026-12-31T22:00:00.000Z",
       "group_key": "26DEC31SUUEWU",
-      "mark_ask": 0.6,
-      "mark_bid": 0.59,
-      "mark_value": 17.11,
+      "mark_ask": 0.63,
+      "mark_bid": 0.62,
+      "mark_value": 17.98,
       "min_bid": 0.5,
       "opened_utc": "2026-12-31T14:10:32+00:00",
       "peak_bid": 0.73,
@@ -1717,7 +1798,7 @@
       "tier_pct": 0.02,
       "title": "Eastern Washington wins",
       "trade_id": "FBB-0049",
-      "unrealized_pnl": -2.7205,
+      "unrealized_pnl": -1.8505,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31suuewu"
     },
     "KXNCAAMBGAME-26DEC31UNTWICH-WICH": {
@@ -1855,84 +1936,9 @@
       "trade_id": "FBB-0053",
       "unrealized_pnl": -0.449,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31utuidho"
-    },
-    "KXNCAAMBGAME-26DEC31UWGALIP-LIP": {
-      "book_count": 4,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.67,
-        "limit_c": 66.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 1273.0,
-        "opp_top_levels": [
-          [
-            30.0,
-            40.0
-          ],
-          [
-            29.0,
-            581.0
-          ],
-          [
-            28.0,
-            652.0
-          ]
-        ],
-        "opp_within2c_qty": 1273.0,
-        "side": "yes",
-        "side_top3_qty": 6441.0,
-        "side_top_levels": [
-          [
-            63.0,
-            2011.0
-          ],
-          [
-            62.0,
-            2135.0
-          ],
-          [
-            61.0,
-            2295.0
-          ]
-        ],
-        "side_within2c_qty": 6441.0
-      },
-      "book_disagreement": 0.0232,
-      "clv_books_c": 0.89,
-      "clv_books_fair": 0.6689,
-      "clv_kalshi_c": 0.0,
-      "clv_kalshi_mid": 0.66,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.8,
-      "clv_ts_utc": "2026-12-31T19:45:13+00:00",
-      "contracts": 52,
-      "cost": 34.5243,
-      "entry_edge": 0.0264,
-      "estimate": 0.6903,
-      "event_ticker": "KXNCAAMBGAME-26DEC31UWGALIP",
-      "fee": 0.2043,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2026-12-31T20:00:00.000Z",
-      "group_key": "26DEC31UWGALIP",
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 51.48,
-      "min_bid": 0.58,
-      "opened_utc": "2026-12-31T08:05:11+00:00",
-      "peak_bid": 0.99,
-      "price": 0.66,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20261231T080511Z_FBB-0038_KXNCAAMBGAME-26DEC31UWGALIP-LIP.json",
-      "snapshot_sha256": "e2ce93575e3c3184c0c458963fc1050fa122afd44ad5abf8874d5717848f9c34",
-      "ticker": "KXNCAAMBGAME-26DEC31UWGALIP-LIP",
-      "tier_pct": 0.0345,
-      "title": "Lipscomb wins",
-      "trade_id": "FBB-0038",
-      "unrealized_pnl": 16.9557,
-      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31uwgalip"
     }
   },
-  "run_gap_s": 295.9,
+  "run_gap_s": 302.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
