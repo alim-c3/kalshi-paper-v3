@@ -1,6 +1,6 @@
 {
   "cash": 848.9063,
-  "checksum": "432899479f0375f6",
+  "checksum": "8323b9fb02d4a1ce",
   "closed": [
     {
       "book_count": 6,
@@ -1145,15 +1145,15 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31campuncw"
     }
   ],
-  "cycle_duration_s": 8.29,
-  "cycles": 459,
+  "cycle_duration_s": 6.52,
+  "cycles": 460,
   "day": "2026-12-31",
   "day_start_equity": 1032.5521,
-  "last_cycle_finished_et": "Dec 31 05:05:32 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T22:05:32+00:00",
-  "last_cycle_started_et": "Dec 31 05:05:24 PM ET",
-  "last_cycle_started_utc": "2026-12-31T22:05:24+00:00",
-  "last_cycle_utc": "2026-12-31T22:05:32+00:00",
+  "last_cycle_finished_et": "Dec 31 05:10:34 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T22:10:34+00:00",
+  "last_cycle_started_et": "Dec 31 05:10:27 PM ET",
+  "last_cycle_started_utc": "2026-12-31T22:10:27+00:00",
+  "last_cycle_utc": "2026-12-31T22:10:34+00:00",
   "open_orders": {
     "ORD-FBB-0046": {
       "book_count": 6,
@@ -1203,7 +1203,7 @@
       "estimate": 0.779,
       "game_start_utc": "2027-01-01T00:00:00.000Z",
       "group_key": "26DEC31CONNBUT",
-      "last_volume": 12633.76,
+      "last_volume": 13255.59,
       "limit_price": 0.77,
       "order_id": "ORD-FBB-0046",
       "placed_utc": "2026-12-31T13:20:20+00:00",
@@ -1272,11 +1272,11 @@
       "estimate": 0.8002,
       "game_start_utc": "2027-01-01T02:00:00.000Z",
       "group_key": "26DEC31UCSBCBU",
-      "last_volume": 1301.96,
+      "last_volume": 1547.17,
       "limit_price": 0.79,
       "order_id": "ORD-FBB-0051",
       "placed_utc": "2026-12-31T14:40:24+00:00",
-      "queue_ahead": 317.4,
+      "queue_ahead": 194.79,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 3.25,
@@ -1341,7 +1341,7 @@
       "estimate": 0.8216,
       "game_start_utc": "2026-12-31T23:00:00.000Z",
       "group_key": "26DEC31UCILBSU",
-      "last_volume": 1400.05,
+      "last_volume": 1660.27,
       "limit_price": 0.81,
       "order_id": "ORD-FBB-0054",
       "placed_utc": "2026-12-31T16:45:16+00:00",
@@ -1430,6 +1430,75 @@
       "tier_pct": 0.053,
       "title": "Tennessee St. wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31tnstusi"
+    },
+    "ORD-FBB-0061": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.844,
+        "limit_c": 81.0,
+        "limit_queue_qty": 1.05,
+        "opp_top3_qty": 102480.29,
+        "opp_top_levels": [
+          [
+            18.0,
+            6579.49
+          ],
+          [
+            17.0,
+            40769.8
+          ],
+          [
+            16.0,
+            55131.0
+          ]
+        ],
+        "opp_within2c_qty": 102480.29,
+        "side": "yes",
+        "side_top3_qty": 8678.53,
+        "side_top_levels": [
+          [
+            81.0,
+            1.05
+          ],
+          [
+            80.0,
+            2540.02
+          ],
+          [
+            79.0,
+            6137.46
+          ]
+        ],
+        "side_within2c_qty": 8678.53
+      },
+      "book_disagreement": 0.0192,
+      "contracts": 25,
+      "cost_est": 20.3175,
+      "entry_edge": 0.0055,
+      "estimate": 0.8182,
+      "game_start_utc": "2027-01-01T01:00:00.000Z",
+      "group_key": "26DEC31UNTWICH",
+      "last_volume": 1627.36,
+      "limit_price": 0.81,
+      "order_id": "ORD-FBB-0061",
+      "placed_utc": "2026-12-31T22:10:30+00:00",
+      "queue_ahead": 1.05,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 3.35,
+        "kelly_full": 0.0294,
+        "kelly_raw_frac": 0.0172,
+        "q_agree": 0.68,
+        "q_books": 1.05,
+        "q_fav": 1.091,
+        "rem_game_cap": 100.0,
+        "rem_open": 139.9
+      },
+      "ticker": "KXNCAAMBGAME-26DEC31UNTWICH-WICH",
+      "tier_pct": 0.02,
+      "title": "Wichita St. wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31untwich"
     }
   },
   "peak_equity": 1051.4221,
@@ -1628,9 +1697,9 @@
       "fill_trigger": "ask_crossed",
       "game_start_utc": "2026-12-31T21:00:00.000Z",
       "group_key": "26DEC31CSBUVU",
-      "mark_ask": 0.77,
-      "mark_bid": 0.76,
-      "mark_value": 22.04,
+      "mark_ask": 0.75,
+      "mark_bid": 0.74,
+      "mark_value": 21.46,
       "min_bid": 0.58,
       "opened_utc": "2026-12-31T13:00:21+00:00",
       "peak_bid": 0.84,
@@ -1642,7 +1711,7 @@
       "tier_pct": 0.02,
       "title": "Utah Valley wins",
       "trade_id": "FBB-0045",
-      "unrealized_pnl": 2.2095,
+      "unrealized_pnl": 1.6295,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31csbuvu"
     },
     "KXNCAAMBGAME-26DEC31SUUEWU-EWU": {
@@ -1703,10 +1772,10 @@
       "fill_trigger": "ask_crossed",
       "game_start_utc": "2026-12-31T22:00:00.000Z",
       "group_key": "26DEC31SUUEWU",
-      "mark_ask": 0.74,
-      "mark_bid": 0.73,
-      "mark_value": 21.17,
-      "min_bid": 0.67,
+      "mark_ask": 0.61,
+      "mark_bid": 0.6,
+      "mark_value": 17.4,
+      "min_bid": 0.6,
       "opened_utc": "2026-12-31T14:10:32+00:00",
       "peak_bid": 0.73,
       "price": 0.68,
@@ -1717,7 +1786,7 @@
       "tier_pct": 0.02,
       "title": "Eastern Washington wins",
       "trade_id": "FBB-0049",
-      "unrealized_pnl": 1.3395,
+      "unrealized_pnl": -2.4305,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31suuewu"
     },
     "KXNCAAMBGAME-26DEC31UTUIDHO-IDHO": {
@@ -1864,12 +1933,12 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31uwgalip"
     }
   },
-  "run_gap_s": 292.0,
+  "run_gap_s": 295.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 60,
+  "trade_seq": 61,
   "traded_games": [
     "26DEC30NOPDET",
     "26DEC30RICHGMU",
