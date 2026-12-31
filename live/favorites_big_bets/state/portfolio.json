@@ -1,6 +1,6 @@
 {
   "cash": 1018.2212,
-  "checksum": "1989cece0aa0fbef",
+  "checksum": "4c5c9f2225d02a6d",
   "closed": [
     {
       "book_count": 6,
@@ -817,15 +817,15 @@
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30hougsw"
     }
   ],
-  "cycle_duration_s": 5.02,
-  "cycles": 287,
+  "cycle_duration_s": 5.25,
+  "cycles": 288,
   "day": "2026-12-31",
   "day_start_equity": 1032.5521,
-  "last_cycle_finished_et": "Dec 31 02:46:02 AM ET",
-  "last_cycle_finished_utc": "2026-12-31T07:46:02+00:00",
-  "last_cycle_started_et": "Dec 31 02:45:57 AM ET",
-  "last_cycle_started_utc": "2026-12-31T07:45:57+00:00",
-  "last_cycle_utc": "2026-12-31T07:46:02+00:00",
+  "last_cycle_finished_et": "Dec 31 02:50:15 AM ET",
+  "last_cycle_finished_utc": "2026-12-31T07:50:15+00:00",
+  "last_cycle_started_et": "Dec 31 02:50:10 AM ET",
+  "last_cycle_started_utc": "2026-12-31T07:50:10+00:00",
+  "last_cycle_utc": "2026-12-31T07:50:15+00:00",
   "open_orders": {
     "ORD-FBB-0029": {
       "book_count": 5,
@@ -875,7 +875,7 @@
       "estimate": 0.7699,
       "game_start_utc": "2026-12-31T18:00:00.000Z",
       "group_key": "26DEC31SASCHA",
-      "last_volume": 209610.62,
+      "last_volume": 210888.93,
       "limit_price": 0.76,
       "order_id": "ORD-FBB-0029",
       "placed_utc": "2026-12-31T06:00:27+00:00",
@@ -944,11 +944,11 @@
       "estimate": 0.8111,
       "game_start_utc": "2026-12-31T18:00:00.000Z",
       "group_key": "26DEC31TROYAPP",
-      "last_volume": 8840.51,
+      "last_volume": 8842.32,
       "limit_price": 0.8,
       "order_id": "ORD-FBB-0030",
       "placed_utc": "2026-12-31T06:00:27+00:00",
-      "queue_ahead": 2207.38,
+      "queue_ahead": 2206.48,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 3.16,
@@ -1309,16 +1309,85 @@
       "tier_pct": 0.02,
       "title": "Queens University wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31peayquc"
+    },
+    "ORD-FBB-0036": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.195,
+        "limit_c": 72.0,
+        "limit_queue_qty": 1185.0,
+        "opp_top3_qty": 3502.46,
+        "opp_top_levels": [
+          [
+            26.0,
+            37.0
+          ],
+          [
+            25.0,
+            2741.46
+          ],
+          [
+            24.0,
+            724.0
+          ]
+        ],
+        "opp_within2c_qty": 3502.46,
+        "side": "yes",
+        "side_top3_qty": 5198.86,
+        "side_top_levels": [
+          [
+            72.0,
+            1185.0
+          ],
+          [
+            71.0,
+            3191.85
+          ],
+          [
+            70.0,
+            822.01
+          ]
+        ],
+        "side_within2c_qty": 5198.86
+      },
+      "book_disagreement": 0.0179,
+      "contracts": 28,
+      "cost_est": 20.2588,
+      "entry_edge": 0.0096,
+      "estimate": 0.7331,
+      "game_start_utc": "2026-12-31T19:00:00.000Z",
+      "group_key": "26DEC31FGCUCARK",
+      "last_volume": 538.18,
+      "limit_price": 0.72,
+      "order_id": "ORD-FBB-0036",
+      "placed_utc": "2026-12-31T07:50:13+00:00",
+      "queue_ahead": 1185.0,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 3.16,
+        "kelly_full": 0.0346,
+        "kelly_raw_frac": 0.0193,
+        "q_agree": 0.702,
+        "q_books": 1.05,
+        "q_fav": 1.009,
+        "rem_game_cap": 100.0,
+        "rem_open": 236.35
+      },
+      "ticker": "KXNCAAMBGAME-26DEC31FGCUCARK-CARK",
+      "tier_pct": 0.02,
+      "title": "Central Arkansas wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31fgcucark"
     }
   },
   "peak_equity": 1051.4221,
   "positions": {},
-  "run_gap_s": 80.1,
+  "run_gap_s": 248.1,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 35,
+  "trade_seq": 36,
   "traded_games": [
     "26DEC30NOPDET",
     "26DEC30RICHGMU",
