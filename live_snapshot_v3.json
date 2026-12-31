@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Dec 31, 2026 2:36:04 AM ET",
-  "updated_at_iso": "2026-12-31T02:36:04-05:00",
-  "updated_at_utc": "2026-12-31T07:36:04+00:00",
-  "updatedAt": "2026-12-31T02:36:04-05:00",
-  "updatedAtLabel": "Dec 31, 2026 2:36 AM ET",
+  "updated_at_et": "Dec 31, 2026 2:41:38 AM ET",
+  "updated_at_iso": "2026-12-31T02:41:38-05:00",
+  "updated_at_utc": "2026-12-31T07:41:38+00:00",
+  "updatedAt": "2026-12-31T02:41:38-05:00",
+  "updatedAtLabel": "Dec 31, 2026 2:41 AM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 7000.0,
-    "equity": 6546.13,
-    "mtm_pnl": -453.87,
-    "mtm_roi_pct": -6.48,
-    "cash": 6320.48,
+    "equity": 6545.75,
+    "mtm_pnl": -454.25,
+    "mtm_roi_pct": -6.49,
+    "cash": 6311.0,
     "open_cost": 1013.5,
     "realized": 42.53,
-    "open_count": 40,
-    "resting_count": 20,
+    "open_count": 41,
+    "resting_count": 19,
     "settled": 57,
     "wins": 35,
     "losses": 22,
@@ -25,11 +25,11 @@
     "bots_running": 7,
     "bots_total": 7,
     "startingCapital": 7000.0,
-    "mtmPnl": -453.87,
-    "mtmRoiPct": -6.48,
+    "mtmPnl": -454.25,
+    "mtmRoiPct": -6.49,
     "openCost": 1013.5,
-    "openCount": 40,
-    "pendingCount": 20
+    "openCount": 41,
+    "pendingCount": 19
   },
   "accounts": [
     {
@@ -2486,25 +2486,25 @@
       "name": "Computer One — NBA Player Props",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 964.55,
-      "mtm_pnl": -35.45,
-      "mtm_roi_pct": -3.54,
+      "equity": 964.17,
+      "mtm_pnl": -35.83,
+      "mtm_roi_pct": -3.58,
       "peak_equity": 1255.72,
-      "drawdown_pct": 23.19,
-      "cash": 803.25,
+      "drawdown_pct": 23.22,
+      "cash": 793.77,
       "open_cost": 288.85,
-      "positions_cost": 168.34,
-      "positions_mark_value": 161.3,
+      "positions_cost": 177.82,
+      "positions_mark_value": 170.4,
       "realized": -28.41,
       "wins": 18,
       "losses": 14,
       "win_rate_pct": 56.25,
       "settled": 32,
-      "open_count": 18,
-      "resting_count": 13,
-      "last_cycle_et": "Dec 31 02:35:04 AM ET",
-      "cycle_duration_s": 3.29,
-      "run_gap_s": 296.2,
+      "open_count": 19,
+      "resting_count": 12,
+      "last_cycle_et": "Dec 31 02:40:05 AM ET",
+      "cycle_duration_s": 3.83,
+      "run_gap_s": 297.2,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [
@@ -2633,10 +2633,10 @@
           "entry_price": 0.7,
           "tier_pct": 0.01,
           "cost": 9.15,
-          "mark_bid": 0.68,
+          "mark_bid": 0.69,
           "peak_bid": 0.7,
-          "mark_value": 8.84,
-          "unrealized": -0.31,
+          "mark_value": 8.97,
+          "unrealized": -0.18,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.7,
           "partial_exit_price": null,
@@ -2783,6 +2783,29 @@
           "orig_contracts": null,
           "clv_books_c": null,
           "opened_et": "Dec 31 2:05 AM ET"
+        },
+        {
+          "trade_id": "C1-0051",
+          "ticker": "KXNBAPTS-26DEC31SASCHA-SASDVASSELL24-15",
+          "title": "Devin Vassell: 15+ points",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
+          "side": "YES",
+          "contracts": 39,
+          "entry_price": 0.24,
+          "tier_pct": 0.01,
+          "cost": 9.48,
+          "mark_bid": 0.23,
+          "peak_bid": 0.24,
+          "mark_value": 8.97,
+          "unrealized": -0.51,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.24,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Dec 31 2:40 AM ET"
         },
         {
           "trade_id": "C1-0049",
@@ -2936,20 +2959,6 @@
           "tier_pct": 0.01,
           "cost_est": 9.46,
           "queue_ahead": 28.0,
-          "placed_et": "Dec 31 1:55 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798700105520-SSELL24-15",
-          "ticker": "KXNBAPTS-26DEC31SASCHA-SASDVASSELL24-15",
-          "title": "Devin Vassell: 15+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
-          "side": "YES",
-          "contracts": 39,
-          "limit_price": 0.24,
-          "tier_pct": 0.01,
-          "cost_est": 9.48,
-          "queue_ahead": 5.0,
           "placed_et": "Dec 31 1:55 AM ET"
         },
         {
@@ -3120,20 +3129,6 @@
           "tier_pct": 0.01,
           "cost_est": 9.46,
           "queue_ahead": 28.0,
-          "placed_et": "Dec 31 1:55 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798700105520-SSELL24-15",
-          "ticker": "KXNBAPTS-26DEC31SASCHA-SASDVASSELL24-15",
-          "title": "Devin Vassell: 15+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31sascha",
-          "side": "YES",
-          "contracts": 39,
-          "limit_price": 0.24,
-          "tier_pct": 0.01,
-          "cost_est": 9.48,
-          "queue_ahead": 5.0,
           "placed_et": "Dec 31 1:55 AM ET"
         },
         {
@@ -4660,14 +4655,14 @@
           "v": 964.87
         },
         {
-          "t": "Dec 31 2:35 AM ET",
-          "v": 964.55
+          "t": "Dec 31 2:40 AM ET",
+          "v": 964.17
         }
       ],
       "openCost": 288.85,
-      "openCount": 18,
-      "pendingCount": 13,
-      "lastCycle": "Dec 31 02:35:04 AM ET",
+      "openCount": 19,
+      "pendingCount": 12,
+      "lastCycle": "Dec 31 02:40:05 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -4692,8 +4687,8 @@
       "settled": 8,
       "open_count": 14,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:35:09 AM ET",
-      "cycle_duration_s": 8.31,
+      "last_cycle_et": "Dec 31 02:40:11 AM ET",
+      "cycle_duration_s": 10.69,
       "run_gap_s": 292.2,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
@@ -5656,14 +5651,14 @@
           "v": 797.26
         },
         {
-          "t": "Dec 31 2:35 AM ET",
+          "t": "Dec 31 2:40 AM ET",
           "v": 797.26
         }
       ],
       "openCost": 265.95,
       "openCount": 14,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:35:09 AM ET",
+      "lastCycle": "Dec 31 02:40:11 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -5688,9 +5683,9 @@
       "settled": 10,
       "open_count": 0,
       "resting_count": 7,
-      "last_cycle_et": "Dec 31 02:35:15 AM ET",
-      "cycle_duration_s": 5.87,
-      "run_gap_s": 296.5,
+      "last_cycle_et": "Dec 31 02:40:16 AM ET",
+      "cycle_duration_s": 4.83,
+      "run_gap_s": 296.9,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -6589,7 +6584,7 @@
           "v": 1018.22
         },
         {
-          "t": "Dec 31 2:35 AM ET",
+          "t": "Dec 31 2:40 AM ET",
           "v": 1018.22
         }
       ],
@@ -6599,7 +6594,7 @@
       "openCost": 170.94,
       "openCount": 0,
       "pendingCount": 7,
-      "lastCycle": "Dec 31 02:35:15 AM ET",
+      "lastCycle": "Dec 31 02:40:16 AM ET",
       "archived": false
     },
     {
@@ -6623,9 +6618,9 @@
       "settled": 0,
       "open_count": 8,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:36:04 AM ET",
-      "cycle_duration_s": 54.78,
-      "run_gap_s": 294.5,
+      "last_cycle_et": "Dec 31 02:40:43 AM ET",
+      "cycle_duration_s": 31.33,
+      "run_gap_s": 247.9,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -7200,7 +7195,7 @@
           "v": 746.89
         },
         {
-          "t": "Dec 31 2:36 AM ET",
+          "t": "Dec 31 2:40 AM ET",
           "v": 746.89
         }
       ],
@@ -7210,7 +7205,7 @@
       "openCost": 287.76,
       "openCount": 8,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:36:04 AM ET",
+      "lastCycle": "Dec 31 02:40:43 AM ET",
       "archived": false
     },
     {
@@ -7234,9 +7229,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:35:15 AM ET",
-      "cycle_duration_s": 5.48,
-      "run_gap_s": 294.5,
+      "last_cycle_et": "Dec 31 02:41:38 AM ET",
+      "cycle_duration_s": 86.87,
+      "run_gap_s": 296.9,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -7626,7 +7621,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 31 2:35 AM ET",
+          "t": "Dec 31 2:41 AM ET",
           "v": 1000.0
         }
       ],
@@ -7636,7 +7631,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:35:15 AM ET",
+      "lastCycle": "Dec 31 02:41:38 AM ET",
       "archived": false
     },
     {
@@ -7660,9 +7655,9 @@
       "settled": 7,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:35:17 AM ET",
-      "cycle_duration_s": 2.63,
-      "run_gap_s": 301.0,
+      "last_cycle_et": "Dec 31 02:40:19 AM ET",
+      "cycle_duration_s": 2.62,
+      "run_gap_s": 299.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -8270,7 +8265,7 @@
           "v": 1019.21
         },
         {
-          "t": "Dec 31 2:35 AM ET",
+          "t": "Dec 31 2:40 AM ET",
           "v": 1019.21
         }
       ],
@@ -8280,7 +8275,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:35:17 AM ET",
+      "lastCycle": "Dec 31 02:40:19 AM ET",
       "archived": false
     },
     {
@@ -8304,9 +8299,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Dec 31 02:35:16 AM ET",
-      "cycle_duration_s": 1.49,
-      "run_gap_s": 300.4,
+      "last_cycle_et": "Dec 31 02:40:20 AM ET",
+      "cycle_duration_s": 1.51,
+      "run_gap_s": 303.4,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -8696,7 +8691,7 @@
           "v": 1000.0
         },
         {
-          "t": "Dec 31 2:35 AM ET",
+          "t": "Dec 31 2:40 AM ET",
           "v": 1000.0
         }
       ],
@@ -8706,7 +8701,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Dec 31 02:35:16 AM ET",
+      "lastCycle": "Dec 31 02:40:20 AM ET",
       "archived": false
     }
   ]
