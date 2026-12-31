@@ -1,6 +1,6 @@
 {
-  "cash": 903.3821,
-  "checksum": "ec569ef3d35f185e",
+  "cash": 928.3821,
+  "checksum": "edea08dc6042f6d7",
   "closed": [
     {
       "book_count": 6,
@@ -327,17 +327,98 @@
       "trade_id": "FBB-0014",
       "unrealized_pnl": 12.7314,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30milwdet"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.646,
+        "limit_c": 78.0,
+        "limit_queue_qty": 2.04,
+        "opp_top3_qty": 42367.18,
+        "opp_top_levels": [
+          [
+            21.0,
+            13367.25
+          ],
+          [
+            20.0,
+            13105.0
+          ],
+          [
+            19.0,
+            15894.93
+          ]
+        ],
+        "opp_within2c_qty": 42367.18,
+        "side": "yes",
+        "side_top3_qty": 9104.14,
+        "side_top_levels": [
+          [
+            78.0,
+            2.04
+          ],
+          [
+            77.0,
+            1552.65
+          ],
+          [
+            76.0,
+            7549.45
+          ]
+        ],
+        "side_within2c_qty": 9104.14
+      },
+      "book_disagreement": 0.0407,
+      "clv_books_c": 1.24,
+      "clv_books_fair": 0.7924,
+      "clv_kalshi_c": 0.5,
+      "clv_kalshi_mid": 0.785,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.6,
+      "clv_ts_utc": "2026-12-30T23:45:26+00:00",
+      "contracts": 25,
+      "cost": 19.5751,
+      "early_exit": false,
+      "entry_edge": 0.0078,
+      "estimate": 0.7908,
+      "event_ticker": "KXNCAAMBGAME-26DEC30RICHGMU",
+      "exit_reason": "settlement",
+      "fee": 0.0751,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-31T00:00:00.000Z",
+      "group_key": "26DEC30RICHGMU",
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 24.75,
+      "min_bid": 0.73,
+      "opened_utc": "2026-12-30T12:35:03+00:00",
+      "payout": 25.0,
+      "peak_bid": 0.99,
+      "pnl": 5.4249,
+      "price": 0.78,
+      "result": "yes",
+      "settled_utc": "2026-12-31T02:15:07+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20261230T123503Z_FBB-0011_KXNCAAMBGAME-26DEC30RICHGMU-GMU.json",
+      "snapshot_sha256": "e35285d4101334c66af56c506f94d896a3bc839f5270e6872a9e2383bcbe7381",
+      "ticker": "KXNCAAMBGAME-26DEC30RICHGMU-GMU",
+      "tier_pct": 0.02,
+      "title": "George Mason wins",
+      "trade_id": "FBB-0011",
+      "unrealized_pnl": 5.1749,
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30richgmu"
     }
   ],
-  "cycle_duration_s": 4.58,
-  "cycles": 219,
+  "cycle_duration_s": 6.76,
+  "cycles": 220,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 09:10:14 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T02:10:14+00:00",
-  "last_cycle_started_et": "Dec 30 09:10:09 PM ET",
-  "last_cycle_started_utc": "2026-12-31T02:10:09+00:00",
-  "last_cycle_utc": "2026-12-31T02:10:14+00:00",
+  "last_cycle_finished_et": "Dec 30 09:15:13 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T02:15:13+00:00",
+  "last_cycle_started_et": "Dec 30 09:15:07 PM ET",
+  "last_cycle_started_utc": "2026-12-31T02:15:07+00:00",
+  "last_cycle_utc": "2026-12-31T02:15:13+00:00",
   "open_orders": {},
   "peak_equity": 1051.4221,
   "positions": {
@@ -467,12 +548,12 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-31T00:00:00.000Z",
       "group_key": "26DEC30NOPDET",
-      "mark_ask": 0.99,
-      "mark_bid": 0.98,
-      "mark_value": 25.48,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 25.74,
       "min_bid": 0.67,
       "opened_utc": "2026-12-30T12:30:05+00:00",
-      "peak_bid": 0.98,
+      "peak_bid": 0.99,
       "price": 0.76,
       "side": "yes",
       "snapshot_file": "proof/trades/20261230T123005Z_FBB-0008_KXNBAGAME-26DEC30NOPDET-DET.json",
@@ -481,7 +562,7 @@
       "tier_pct": 0.0203,
       "title": "Detroit wins",
       "trade_id": "FBB-0008",
-      "unrealized_pnl": 5.637,
+      "unrealized_pnl": 5.897,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30nopdet"
     },
     "KXNBAGAME-26DEC30WASTOR-TOR": {
@@ -542,9 +623,9 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2026-12-31T00:30:00.000Z",
       "group_key": "26DEC30WASTOR",
-      "mark_ask": 0.87,
-      "mark_bid": 0.86,
-      "mark_value": 23.22,
+      "mark_ask": 0.9,
+      "mark_bid": 0.89,
+      "mark_value": 24.03,
       "min_bid": 0.66,
       "opened_utc": "2026-12-30T12:45:07+00:00",
       "peak_bid": 0.94,
@@ -556,83 +637,8 @@
       "tier_pct": 0.02,
       "title": "Toronto wins",
       "trade_id": "FBB-0012",
-      "unrealized_pnl": 3.6847,
+      "unrealized_pnl": 4.4947,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec30wastor"
-    },
-    "KXNCAAMBGAME-26DEC30RICHGMU-GMU": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.646,
-        "limit_c": 78.0,
-        "limit_queue_qty": 2.04,
-        "opp_top3_qty": 42367.18,
-        "opp_top_levels": [
-          [
-            21.0,
-            13367.25
-          ],
-          [
-            20.0,
-            13105.0
-          ],
-          [
-            19.0,
-            15894.93
-          ]
-        ],
-        "opp_within2c_qty": 42367.18,
-        "side": "yes",
-        "side_top3_qty": 9104.14,
-        "side_top_levels": [
-          [
-            78.0,
-            2.04
-          ],
-          [
-            77.0,
-            1552.65
-          ],
-          [
-            76.0,
-            7549.45
-          ]
-        ],
-        "side_within2c_qty": 9104.14
-      },
-      "book_disagreement": 0.0407,
-      "clv_books_c": 1.24,
-      "clv_books_fair": 0.7924,
-      "clv_kalshi_c": 0.5,
-      "clv_kalshi_mid": 0.785,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.6,
-      "clv_ts_utc": "2026-12-30T23:45:26+00:00",
-      "contracts": 25,
-      "cost": 19.5751,
-      "entry_edge": 0.0078,
-      "estimate": 0.7908,
-      "event_ticker": "KXNCAAMBGAME-26DEC30RICHGMU",
-      "fee": 0.0751,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2026-12-31T00:00:00.000Z",
-      "group_key": "26DEC30RICHGMU",
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 24.75,
-      "min_bid": 0.73,
-      "opened_utc": "2026-12-30T12:35:03+00:00",
-      "peak_bid": 0.99,
-      "price": 0.78,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20261230T123503Z_FBB-0011_KXNCAAMBGAME-26DEC30RICHGMU-GMU.json",
-      "snapshot_sha256": "e35285d4101334c66af56c506f94d896a3bc839f5270e6872a9e2383bcbe7381",
-      "ticker": "KXNCAAMBGAME-26DEC30RICHGMU-GMU",
-      "tier_pct": 0.02,
-      "title": "George Mason wins",
-      "trade_id": "FBB-0011",
-      "unrealized_pnl": 5.1749,
-      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30richgmu"
     },
     "KXNCAAMBGAME-26DEC30TULNUAB-UAB": {
       "book_count": 6,
@@ -692,9 +698,9 @@
       "fill_trigger": "ask_crossed",
       "game_start_utc": "2026-12-31T00:30:00.000Z",
       "group_key": "26DEC30TULNUAB",
-      "mark_ask": 0.72,
-      "mark_bid": 0.7,
-      "mark_value": 25.9,
+      "mark_ask": 0.62,
+      "mark_bid": 0.61,
+      "mark_value": 22.57,
       "min_bid": 0.38,
       "opened_utc": "2026-12-30T17:55:17+00:00",
       "peak_bid": 0.7,
@@ -706,7 +712,7 @@
       "tier_pct": 0.0242,
       "title": "UAB wins",
       "trade_id": "FBB-0023",
-      "unrealized_pnl": 2.0708,
+      "unrealized_pnl": -1.2592,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30tulnuab"
     },
     "KXNCAAMBGAME-26DEC30URIJOES-JOES": {
@@ -768,8 +774,8 @@
       "game_start_utc": "2026-12-31T00:00:00.000Z",
       "group_key": "26DEC30URIJOES",
       "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 31.68,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
       "min_bid": 0.37,
       "opened_utc": "2026-12-30T21:35:30+00:00",
       "peak_bid": 0.99,
@@ -781,7 +787,7 @@
       "tier_pct": 0.0231,
       "title": "Saint Joseph's wins",
       "trade_id": "FBB-0028",
-      "unrealized_pnl": 9.1624,
+      "unrealized_pnl": -22.5176,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec30urijoes"
     }
   },
