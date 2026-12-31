@@ -1,6 +1,6 @@
 {
-  "cash": 844.4799,
-  "checksum": "8c49b4b355684a1f",
+  "cash": 834.651,
+  "checksum": "db12b7cdcadd3b67",
   "closed": [
     {
       "book_depth": {
@@ -5917,17 +5917,119 @@
       "trade_id": "C1-0056",
       "unrealized_pnl": -9.1182,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31denmin"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.321,
+        "limit_c": 37.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 4653.0,
+        "opp_top_levels": [
+          [
+            61.0,
+            414.0
+          ],
+          [
+            60.0,
+            1101.0
+          ],
+          [
+            59.0,
+            3138.0
+          ]
+        ],
+        "opp_within2c_qty": 4653.0,
+        "side": "yes",
+        "side_top3_qty": 2393.5,
+        "side_top_levels": [
+          [
+            36.0,
+            338.5
+          ],
+          [
+            35.0,
+            767.0
+          ],
+          [
+            34.0,
+            1288.0
+          ]
+        ],
+        "side_within2c_qty": 2393.5
+      },
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.365,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T20:45:02+00:00",
+      "contracts": 20,
+      "cost": 7.4816,
+      "early_exit": false,
+      "entry_edge": 0.1747,
+      "estimate": 0.5488,
+      "event_ticker": "KXNBAAST-26DEC31DENMIN",
+      "exit_reason": "settlement",
+      "fee": 0.0816,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.279053,
+      "group_key": "26DEC31DENMIN|DENNJOKIC15",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.01,
+      "opened_utc": "2026-12-31T20:40:07+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.37,
+      "player_name": "Nikola Joki\u0107",
+      "pnl": -7.4816,
+      "price": 0.37,
+      "projection": {
+        "base_rate_pm": 0.2668,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9779,
+        "mu": 10.2862,
+        "n_games": 15,
+        "pace_factor": 1.0095,
+        "playable": true,
+        "position": "C",
+        "proj_min": 36.48,
+        "rest_days": 2,
+        "rest_factor": 1.012,
+        "sigma": 3.8736,
+        "stat": "ast",
+        "usage_factor": 1.0581,
+        "var": 15.0051
+      },
+      "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2026-12-31T23:55:02+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T204007Z_C1-0063_KXNBAAST-26DEC31DENMIN-DENNJOKIC15-10.json",
+      "snapshot_sha256": "cefefd875a093ae21bcd3ffa79a15d9a19899a7c4bf58c58c63ec961d634ad4e",
+      "stat": "ast",
+      "threshold": 10,
+      "ticker": "KXNBAAST-26DEC31DENMIN-DENNJOKIC15-10",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2026-12-31T21:00:00+00:00",
+      "title": "Nikola Joki\u0107: 10+ assists",
+      "trade_id": "C1-0063",
+      "unrealized_pnl": -7.4816,
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31denmin"
     }
   ],
-  "cycle_duration_s": 8.58,
-  "cycles": 568,
+  "cycle_duration_s": 7.59,
+  "cycles": 569,
   "day": "2026-12-31",
   "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 06:50:10 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T23:50:10+00:00",
-  "last_cycle_started_et": "Dec 31 06:50:01 PM ET",
-  "last_cycle_started_utc": "2026-12-31T23:50:01+00:00",
-  "last_cycle_utc": "2026-12-31T23:50:10+00:00",
+  "last_cycle_finished_et": "Dec 31 06:55:08 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T23:55:08+00:00",
+  "last_cycle_started_et": "Dec 31 06:55:01 PM ET",
+  "last_cycle_started_utc": "2026-12-31T23:55:01+00:00",
+  "last_cycle_utc": "2026-12-31T23:55:08+00:00",
   "open_orders": {
     "C1O-1798758608017-QGRIMES5-2": {
       "book_depth": {
@@ -6063,7 +6165,7 @@
       "full_kelly": 0.411169,
       "group_key": "26DEC31NYKPHX|PHXKMALUACH10",
       "kelly_mult": 0.45,
-      "last_bid": 0.68,
+      "last_bid": 0.69,
       "last_volume": 3.03,
       "limit_price": 0.68,
       "order_id": "C1O-1798758608083-LUACH10-10",
@@ -6403,7 +6505,7 @@
       "full_kelly": 0.640007,
       "group_key": "26DEC31NYKPHX|PHXDMURRAY5",
       "kelly_mult": 0.45,
-      "last_bid": 0.82,
+      "last_bid": 0.83,
       "last_volume": 0.0,
       "limit_price": 0.83,
       "order_id": "C1O-1798759208178-DMURRAY5-6",
@@ -6828,7 +6930,7 @@
       "full_kelly": 0.433798,
       "group_key": "26DEC31MIAOKC|MIADMITCHELL2",
       "kelly_mult": 0.45,
-      "last_bid": 0.61,
+      "last_bid": 0.62,
       "last_volume": 1113.08,
       "limit_price": 0.61,
       "order_id": "C1O-1798760705497-TCHELL2-15",
@@ -6862,91 +6964,6 @@
       "tier_pct": 0.01,
       "tipoff_utc": "2027-01-01T01:00:00+00:00",
       "title": "Davion Mitchell: 15+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
-    },
-    "C1O-1798760705705-XANDER2-35": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.541,
-        "limit_c": 36.0,
-        "limit_queue_qty": 8.0,
-        "opp_top3_qty": 1225.92,
-        "opp_top_levels": [
-          [
-            63.0,
-            829.78
-          ],
-          [
-            62.0,
-            53.0
-          ],
-          [
-            61.0,
-            343.14
-          ]
-        ],
-        "opp_within2c_qty": 1225.92,
-        "side": "yes",
-        "side_top3_qty": 4112.32,
-        "side_top_levels": [
-          [
-            36.0,
-            8.0
-          ],
-          [
-            35.0,
-            2008.0
-          ],
-          [
-            34.0,
-            2096.32
-          ]
-        ],
-        "side_within2c_qty": 4112.32
-      },
-      "contracts": 27,
-      "cost_est": 9.8289,
-      "entry_edge": 0.1591,
-      "estimate": 0.5232,
-      "event_ticker": "KXNBAPTS-26DEC31MIAOKC",
-      "fee_est": 0.1089,
-      "full_kelly": 0.250147,
-      "group_key": "26DEC31MIAOKC|OKCSGILGEOUSALEXANDER2",
-      "kelly_mult": 0.45,
-      "last_bid": 0.36,
-      "last_volume": 5219.23,
-      "limit_price": 0.36,
-      "order_id": "C1O-1798760705705-XANDER2-35",
-      "placed_utc": "2026-12-31T23:45:05+00:00",
-      "player_name": "Shai Gilgeous-Alexander",
-      "projection": {
-        "base_rate_pm": 0.8592,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.0378,
-        "mu": 35.3444,
-        "n_games": 15,
-        "pace_factor": 1.0053,
-        "playable": true,
-        "position": "G",
-        "proj_min": 37.84,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 7.7364,
-        "stat": "pts",
-        "usage_factor": 1.042,
-        "var": 59.8513
-      },
-      "queue_ahead": 8.0,
-      "queue_init": 8.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 35,
-      "ticker": "KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-35",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T01:00:00+00:00",
-      "title": "Shai Gilgeous-Alexander: 35+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
     },
     "C1O-1798760705774-SEXTON10-5": {
@@ -7118,106 +7135,95 @@
       "tipoff_utc": "2027-01-01T02:00:00+00:00",
       "title": "Khaman Maluach: 5+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31nykphx"
+    },
+    "C1O-1798761308973-ONWELL4-10": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.116,
+        "limit_c": 24.0,
+        "limit_queue_qty": 1219.0,
+        "opp_top3_qty": 4421.0,
+        "opp_top_levels": [
+          [
+            75.0,
+            36.0
+          ],
+          [
+            74.0,
+            3640.0
+          ],
+          [
+            73.0,
+            745.0
+          ]
+        ],
+        "opp_within2c_qty": 4421.0,
+        "side": "yes",
+        "side_top3_qty": 3505.0,
+        "side_top_levels": [
+          [
+            24.0,
+            1219.0
+          ],
+          [
+            23.0,
+            1116.0
+          ],
+          [
+            22.0,
+            1170.0
+          ]
+        ],
+        "side_within2c_qty": 3505.0
+      },
+      "contracts": 31,
+      "cost_est": 7.539,
+      "entry_edge": 0.1354,
+      "estimate": 0.3786,
+      "event_ticker": "KXNBAPTS-26DEC31MIAOKC",
+      "fee_est": 0.099,
+      "full_kelly": 0.178866,
+      "group_key": "26DEC31MIAOKC|MIARCONWELL4",
+      "kelly_mult": 0.45,
+      "last_bid": 0.24,
+      "last_volume": 114.03,
+      "limit_price": 0.24,
+      "order_id": "C1O-1798761308973-ONWELL4-10",
+      "placed_utc": "2026-12-31T23:55:08+00:00",
+      "player_name": "Ryan Conwell",
+      "projection": {
+        "base_rate_pm": 0.3937,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 0.9829,
+        "mu": 8.7043,
+        "n_games": 15,
+        "pace_factor": 1.007,
+        "playable": true,
+        "position": "G",
+        "proj_min": 21.7,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.6146,
+        "stat": "pts",
+        "usage_factor": 1.0297,
+        "var": 21.2944
+      },
+      "queue_ahead": 1219.0,
+      "queue_init": 1219.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 10,
+      "ticker": "KXNBAPTS-26DEC31MIAOKC-MIARCONWELL4-10",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Ryan Conwell: 10+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
     }
   },
   "peak_equity": 1255.722,
   "positions": {
-    "KXNBAAST-26DEC31DENMIN-DENNJOKIC15-10": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.321,
-        "limit_c": 37.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 4653.0,
-        "opp_top_levels": [
-          [
-            61.0,
-            414.0
-          ],
-          [
-            60.0,
-            1101.0
-          ],
-          [
-            59.0,
-            3138.0
-          ]
-        ],
-        "opp_within2c_qty": 4653.0,
-        "side": "yes",
-        "side_top3_qty": 2393.5,
-        "side_top_levels": [
-          [
-            36.0,
-            338.5
-          ],
-          [
-            35.0,
-            767.0
-          ],
-          [
-            34.0,
-            1288.0
-          ]
-        ],
-        "side_within2c_qty": 2393.5
-      },
-      "clv_kalshi_c": -0.5,
-      "clv_kalshi_mid": 0.365,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T20:45:02+00:00",
-      "contracts": 20,
-      "cost": 7.4816,
-      "entry_edge": 0.1747,
-      "estimate": 0.5488,
-      "event_ticker": "KXNBAAST-26DEC31DENMIN",
-      "fee": 0.0816,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.279053,
-      "group_key": "26DEC31DENMIN|DENNJOKIC15",
-      "kelly_mult": 0.45,
-      "mark_ask": 0.01,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.01,
-      "opened_utc": "2026-12-31T20:40:07+00:00",
-      "peak_bid": 0.37,
-      "player_name": "Nikola Joki\u0107",
-      "price": 0.37,
-      "projection": {
-        "base_rate_pm": 0.2668,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9779,
-        "mu": 10.2862,
-        "n_games": 15,
-        "pace_factor": 1.0095,
-        "playable": true,
-        "position": "C",
-        "proj_min": 36.48,
-        "rest_days": 2,
-        "rest_factor": 1.012,
-        "sigma": 3.8736,
-        "stat": "ast",
-        "usage_factor": 1.0581,
-        "var": 15.0051
-      },
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T204007Z_C1-0063_KXNBAAST-26DEC31DENMIN-DENNJOKIC15-10.json",
-      "snapshot_sha256": "cefefd875a093ae21bcd3ffa79a15d9a19899a7c4bf58c58c63ec961d634ad4e",
-      "stat": "ast",
-      "threshold": 10,
-      "ticker": "KXNBAAST-26DEC31DENMIN-DENNJOKIC15-10",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2026-12-31T21:00:00+00:00",
-      "title": "Nikola Joki\u0107: 10+ assists",
-      "trade_id": "C1-0063",
-      "unrealized_pnl": -7.4816,
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31denmin"
-    },
     "KXNBAAST-26DEC31LALNOP-LALAREAVES15-6": {
       "book_depth": {
         "book_seen": true,
@@ -7637,10 +7643,10 @@
       "full_kelly": 0.445621,
       "group_key": "26DEC31BKNSAC|BKNJRANDLE30",
       "kelly_mult": 0.45,
-      "mark_ask": 0.55,
-      "mark_bid": 0.54,
-      "mark_value": 3.78,
-      "min_bid": 0.54,
+      "mark_ask": 0.47,
+      "mark_bid": 0.45,
+      "mark_value": 3.15,
+      "min_bid": 0.45,
       "opened_utc": "2026-12-31T22:20:06+00:00",
       "peak_bid": 0.69,
       "player_name": "Julius Randle",
@@ -7675,7 +7681,7 @@
       "tipoff_utc": "2026-12-31T23:00:00+00:00",
       "title": "Julius Randle: 20+ points",
       "trade_id": "C1-0068",
-      "unrealized_pnl": -0.9371,
+      "unrealized_pnl": -1.5671,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31bknsac"
     },
     "KXNBAPTS-26DEC31BKNSAC-SACMRAYNAUD42-5": {
@@ -7733,9 +7739,9 @@
       "full_kelly": 0.569766,
       "group_key": "26DEC31BKNSAC|SACMRAYNAUD42",
       "kelly_mult": 0.377,
-      "mark_ask": 0.8,
-      "mark_bid": 0.78,
-      "mark_value": 10.92,
+      "mark_ask": 0.86,
+      "mark_bid": 0.84,
+      "mark_value": 11.76,
       "min_bid": 0.65,
       "opened_utc": "2026-12-31T22:15:07+00:00",
       "peak_bid": 0.93,
@@ -7771,7 +7777,7 @@
       "tipoff_utc": "2026-12-31T23:00:00+00:00",
       "title": "Maxime Raynaud: 5+ points",
       "trade_id": "C1-0067",
-      "unrealized_pnl": 1.2075,
+      "unrealized_pnl": 2.0475,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31bknsac"
     },
     "KXNBAPTS-26DEC31LALNOP-LALAREAVES15-25": {
@@ -8097,12 +8103,12 @@
       "full_kelly": 0.818535,
       "group_key": "26DEC31LALNOP|NOPJFEARS0",
       "kelly_mult": 0.45,
-      "mark_ask": 0.86,
-      "mark_bid": 0.84,
-      "mark_value": 5.04,
+      "mark_ask": 0.87,
+      "mark_bid": 0.85,
+      "mark_value": 5.1,
       "min_bid": 0.82,
       "opened_utc": "2026-12-31T22:00:08+00:00",
-      "peak_bid": 0.84,
+      "peak_bid": 0.85,
       "player_name": "Jeremiah Fears",
       "price": 0.84,
       "projection": {
@@ -8135,7 +8141,7 @@
       "tipoff_utc": "2027-01-01T01:00:00+00:00",
       "title": "Jeremiah Fears: 25+ points",
       "trade_id": "C1-0065",
-      "unrealized_pnl": -0.0142,
+      "unrealized_pnl": 0.0458,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
     },
     "KXNBAPTS-26DEC31LALNOP-NOPJGREEN4-20": {
@@ -8188,9 +8194,9 @@
       "full_kelly": 0.434569,
       "group_key": "26DEC31LALNOP|NOPJGREEN4",
       "kelly_mult": 0.45,
-      "mark_ask": 0.62,
-      "mark_bid": 0.61,
-      "mark_value": 7.93,
+      "mark_ask": 0.63,
+      "mark_bid": 0.62,
+      "mark_value": 8.06,
       "min_bid": 0.61,
       "opened_utc": "2026-12-31T23:05:03+00:00",
       "peak_bid": 0.63,
@@ -8226,7 +8232,7 @@
       "tipoff_utc": "2027-01-01T01:00:00+00:00",
       "title": "Jalen Green: 20+ points",
       "trade_id": "C1-0070",
-      "unrealized_pnl": -0.3131,
+      "unrealized_pnl": -0.1831,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
     },
     "KXNBAPTS-26DEC31MIAOKC-MIARCONWELL4-5": {
@@ -8280,8 +8286,8 @@
       "group_key": "26DEC31MIAOKC|MIARCONWELL4",
       "kelly_mult": 0.45,
       "mark_ask": 0.63,
-      "mark_bid": 0.61,
-      "mark_value": 9.15,
+      "mark_bid": 0.62,
+      "mark_value": 9.3,
       "min_bid": 0.61,
       "opened_utc": "2026-12-31T23:25:06+00:00",
       "peak_bid": 0.63,
@@ -8317,7 +8323,7 @@
       "tipoff_utc": "2027-01-01T01:00:00+00:00",
       "title": "Ryan Conwell: 5+ points",
       "trade_id": "C1-0075",
-      "unrealized_pnl": -0.3612,
+      "unrealized_pnl": -0.2112,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
     },
     "KXNBAPTS-26DEC31MIAOKC-OKCBSTIRTZ14-5": {
@@ -8461,9 +8467,9 @@
       "full_kelly": 0.426831,
       "group_key": "26DEC31MIAOKC|OKCSGILGEOUSALEXANDER2",
       "kelly_mult": 0.45,
-      "mark_ask": 0.64,
-      "mark_bid": 0.63,
-      "mark_value": 9.45,
+      "mark_ask": 0.63,
+      "mark_bid": 0.62,
+      "mark_value": 9.3,
       "min_bid": 0.59,
       "opened_utc": "2026-12-31T16:05:08+00:00",
       "peak_bid": 0.63,
@@ -8499,7 +8505,97 @@
       "tipoff_utc": "2027-01-01T01:00:00+00:00",
       "title": "Shai Gilgeous-Alexander: 30+ points",
       "trade_id": "C1-0057",
-      "unrealized_pnl": 0.387,
+      "unrealized_pnl": 0.237,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
+    },
+    "KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-35": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.541,
+        "limit_c": 36.0,
+        "limit_queue_qty": 8.0,
+        "opp_top3_qty": 1225.92,
+        "opp_top_levels": [
+          [
+            63.0,
+            829.78
+          ],
+          [
+            62.0,
+            53.0
+          ],
+          [
+            61.0,
+            343.14
+          ]
+        ],
+        "opp_within2c_qty": 1225.92,
+        "side": "yes",
+        "side_top3_qty": 4112.32,
+        "side_top_levels": [
+          [
+            36.0,
+            8.0
+          ],
+          [
+            35.0,
+            2008.0
+          ],
+          [
+            34.0,
+            2096.32
+          ]
+        ],
+        "side_within2c_qty": 4112.32
+      },
+      "contracts": 27,
+      "cost": 9.8289,
+      "entry_edge": 0.1591,
+      "estimate": 0.5232,
+      "event_ticker": "KXNBAPTS-26DEC31MIAOKC",
+      "fee": 0.1089,
+      "fill_reason": "fifo_queue_cleared",
+      "full_kelly": 0.250147,
+      "group_key": "26DEC31MIAOKC|OKCSGILGEOUSALEXANDER2",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.37,
+      "mark_bid": 0.36,
+      "mark_value": 9.72,
+      "min_bid": 0.36,
+      "opened_utc": "2026-12-31T23:55:07+00:00",
+      "peak_bid": 0.36,
+      "player_name": "Shai Gilgeous-Alexander",
+      "price": 0.36,
+      "projection": {
+        "base_rate_pm": 0.8592,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0378,
+        "mu": 35.3444,
+        "n_games": 15,
+        "pace_factor": 1.0053,
+        "playable": true,
+        "position": "G",
+        "proj_min": 37.84,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.7364,
+        "stat": "pts",
+        "usage_factor": 1.042,
+        "var": 59.8513
+      },
+      "queue_init": 8.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T235507Z_C1-0078_KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-35.json",
+      "snapshot_sha256": "0b0c1f56ae51d574f36e5bb87f6db2f602042ba7fd71f4194c35819e8a271f78",
+      "stat": "pts",
+      "threshold": 35,
+      "ticker": "KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-35",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Shai Gilgeous-Alexander: 35+ points",
+      "trade_id": "C1-0078",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
     },
     "KXNBAREB-26DEC31BKNSAC-SACDSABONIS11-14": {
@@ -8557,10 +8653,10 @@
       "full_kelly": 0.221668,
       "group_key": "26DEC31BKNSAC|SACDSABONIS11",
       "kelly_mult": 0.45,
-      "mark_ask": 0.46,
-      "mark_bid": 0.44,
-      "mark_value": 14.08,
-      "min_bid": 0.29,
+      "mark_ask": 0.22,
+      "mark_bid": 0.2,
+      "mark_value": 6.4,
+      "min_bid": 0.2,
       "opened_utc": "2026-12-31T21:25:04+00:00",
       "peak_bid": 0.48,
       "player_name": "Domantas Sabonis",
@@ -8595,7 +8691,7 @@
       "tipoff_utc": "2026-12-31T23:00:00+00:00",
       "title": "Domantas Sabonis: 14+ rebounds",
       "trade_id": "C1-0064",
-      "unrealized_pnl": 4.3624,
+      "unrealized_pnl": -3.3176,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31bknsac"
     },
     "KXNBAREB-26DEC31BKNSAC-SACKMURRAY13-4": {
@@ -8653,9 +8749,9 @@
       "full_kelly": 0.322202,
       "group_key": "26DEC31BKNSAC|SACKMURRAY13",
       "kelly_mult": 0.45,
-      "mark_ask": 0.81,
-      "mark_bid": 0.79,
-      "mark_value": 15.8,
+      "mark_ask": 0.78,
+      "mark_bid": 0.76,
+      "mark_value": 15.2,
       "min_bid": 0.48,
       "opened_utc": "2026-12-31T20:35:06+00:00",
       "peak_bid": 0.81,
@@ -8691,7 +8787,7 @@
       "tipoff_utc": "2026-12-31T23:00:00+00:00",
       "title": "Keegan Murray: 4+ rebounds",
       "trade_id": "C1-0062",
-      "unrealized_pnl": 6.513,
+      "unrealized_pnl": 5.913,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31bknsac"
     },
     "KXNBAREB-26DEC31LALNOP-LALLDONCIC77-4": {
@@ -8877,11 +8973,11 @@
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31lalnop"
     }
   },
-  "run_gap_s": 296.6,
+  "run_gap_s": 291.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
   "strategy": "computer_one",
-  "trade_seq": 77,
-  "trades_today": 45
+  "trade_seq": 78,
+  "trades_today": 46
 }
