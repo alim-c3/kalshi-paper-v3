@@ -1,6 +1,6 @@
 {
-  "cash": 979.2099,
-  "checksum": "a8ebc4af142e7e04",
+  "cash": 994.2099,
+  "checksum": "565cac37877b27a6",
   "closed": [
     {
       "book_count": 6,
@@ -430,17 +430,102 @@
       "trade_id": "V5SH-0039",
       "unrealized_pnl": -13.3157,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30sjuprov"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.022,
+        "limit_c": 66.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 15703.12,
+        "opp_top_levels": [
+          [
+            33.0,
+            4865.02
+          ],
+          [
+            32.0,
+            2295.0
+          ],
+          [
+            31.0,
+            8543.1
+          ]
+        ],
+        "opp_within2c_qty": 15703.12,
+        "side": "no",
+        "side_top3_qty": 15016.35,
+        "side_top_levels": [
+          [
+            65.0,
+            6418.35
+          ],
+          [
+            64.0,
+            6620.0
+          ],
+          [
+            63.0,
+            1978.0
+          ]
+        ],
+        "side_within2c_qty": 15016.35
+      },
+      "book_disagreement": 0.024,
+      "bucket": "college",
+      "clv_books_c": 2.36,
+      "clv_books_fair": 0.6836,
+      "clv_kalshi_c": -1.5,
+      "clv_kalshi_mid": 0.645,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.7,
+      "clv_ts_utc": "2026-12-30T22:45:15+00:00",
+      "contracts": 15,
+      "cost": 9.959,
+      "early_exit": false,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.028,
+      "estimate": 0.6919,
+      "event_ticker": "KXNCAAMBSPREAD-26DEC30USCPUR",
+      "exit_reason": "settlement",
+      "fee": 0.059,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2026-12-30T23:00:00+00:00",
+      "group_key": "26DEC30USCPUR",
+      "hrs_to_end": 5.99,
+      "maker": true,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 14.85,
+      "min_bid": 0.6,
+      "opened_utc": "2026-12-30T20:05:41+00:00",
+      "payout": 15.0,
+      "peak_bid": 0.99,
+      "pnl": 5.041,
+      "price": 0.66,
+      "result": "no",
+      "settled_utc": "2026-12-31T01:35:12+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261230T200541Z_V5SH-0027_KXNCAAMBSPREAD-26DEC30USCPUR-USC3.json",
+      "snapshot_sha256": "9f53b37051fdd3ca5095b9d452a48ea4719228cb6fb156db526a5aacdd09cc36",
+      "ticker": "KXNCAAMBSPREAD-26DEC30USCPUR-USC3",
+      "tier_pct": 0.0104,
+      "title": "USC wins by over 2.5 points",
+      "trade_id": "V5SH-0027",
+      "unrealized_pnl": 4.891,
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30uscpur"
     }
   ],
-  "cycle_duration_s": 3.4,
-  "cycles": 211,
+  "cycle_duration_s": 4.47,
+  "cycles": 212,
   "day": "2026-12-30",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Dec 30 08:30:20 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T01:30:20+00:00",
-  "last_cycle_started_et": "Dec 30 08:30:17 PM ET",
-  "last_cycle_started_utc": "2026-12-31T01:30:17+00:00",
-  "last_cycle_utc": "2026-12-31T01:30:20+00:00",
+  "last_cycle_finished_et": "Dec 30 08:35:16 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T01:35:16+00:00",
+  "last_cycle_started_et": "Dec 30 08:35:12 PM ET",
+  "last_cycle_started_utc": "2026-12-31T01:35:12+00:00",
+  "last_cycle_utc": "2026-12-31T01:35:16+00:00",
   "open_orders": {
     "ORD-V5SH-0049": {
       "book_count": 5,
@@ -494,11 +579,11 @@
       "game_start_utc": "2026-12-31T03:00:00+00:00",
       "group_key": "26DEC30TORLA",
       "hrs_to_end": 5.99,
-      "last_volume": 26197.14,
+      "last_volume": 26461.98,
       "limit_price": 0.61,
       "order_id": "ORD-V5SH-0049",
       "placed_utc": "2026-12-31T00:00:22+00:00",
-      "queue_ahead": 54082.2,
+      "queue_ahead": 53949.78,
       "side": "no",
       "sizing": {
         "avg_clv_c": 1.167,
@@ -578,7 +663,7 @@
       "group_key": "26DEC30PHIPHX",
       "hrs_to_end": 4.74,
       "maker": true,
-      "mark_ask": 0.64,
+      "mark_ask": 0.62,
       "mark_bid": 0.61,
       "mark_value": 15.25,
       "min_bid": 0.61,
@@ -594,88 +679,9 @@
       "trade_id": "V5SH-0056",
       "unrealized_pnl": -0.3531,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec30phiphx"
-    },
-    "KXNCAAMBSPREAD-26DEC30USCPUR-USC3": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.022,
-        "limit_c": 66.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 15703.12,
-        "opp_top_levels": [
-          [
-            33.0,
-            4865.02
-          ],
-          [
-            32.0,
-            2295.0
-          ],
-          [
-            31.0,
-            8543.1
-          ]
-        ],
-        "opp_within2c_qty": 15703.12,
-        "side": "no",
-        "side_top3_qty": 15016.35,
-        "side_top_levels": [
-          [
-            65.0,
-            6418.35
-          ],
-          [
-            64.0,
-            6620.0
-          ],
-          [
-            63.0,
-            1978.0
-          ]
-        ],
-        "side_within2c_qty": 15016.35
-      },
-      "book_disagreement": 0.024,
-      "bucket": "college",
-      "clv_books_c": 2.36,
-      "clv_books_fair": 0.6836,
-      "clv_kalshi_c": -1.5,
-      "clv_kalshi_mid": 0.645,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.7,
-      "clv_ts_utc": "2026-12-30T22:45:15+00:00",
-      "contracts": 15,
-      "cost": 9.959,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.028,
-      "estimate": 0.6919,
-      "event_ticker": "KXNCAAMBSPREAD-26DEC30USCPUR",
-      "fee": 0.059,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2026-12-30T23:00:00+00:00",
-      "group_key": "26DEC30USCPUR",
-      "hrs_to_end": 5.99,
-      "maker": true,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 14.85,
-      "min_bid": 0.6,
-      "opened_utc": "2026-12-30T20:05:41+00:00",
-      "peak_bid": 0.99,
-      "price": 0.66,
-      "side": "no",
-      "snapshot_file": "proof/trades/20261230T200541Z_V5SH-0027_KXNCAAMBSPREAD-26DEC30USCPUR-USC3.json",
-      "snapshot_sha256": "9f53b37051fdd3ca5095b9d452a48ea4719228cb6fb156db526a5aacdd09cc36",
-      "ticker": "KXNCAAMBSPREAD-26DEC30USCPUR-USC3",
-      "tier_pct": 0.0104,
-      "title": "USC wins by over 2.5 points",
-      "trade_id": "V5SH-0027",
-      "unrealized_pnl": 4.891,
-      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec30uscpur"
     }
   },
-  "run_gap_s": 300.1,
+  "run_gap_s": 292.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
