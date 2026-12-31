@@ -1,6 +1,6 @@
 {
-  "cash": 789.592,
-  "checksum": "fd24006a5decfa81",
+  "cash": 824.592,
+  "checksum": "376a18bfe2320bc0",
   "closed": [
     {
       "book_depth": {
@@ -1837,17 +1837,119 @@
       "trade_id": "C1-0011",
       "unrealized_pnl": 4.5619,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec28minden"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.712,
+        "limit_c": 75.0,
+        "limit_queue_qty": 515.0,
+        "opp_top3_qty": 270.91,
+        "opp_top_levels": [
+          [
+            24.0,
+            33.0
+          ],
+          [
+            23.0,
+            72.0
+          ],
+          [
+            22.0,
+            165.91
+          ]
+        ],
+        "opp_within2c_qty": 270.91,
+        "side": "no",
+        "side_top3_qty": 1609.76,
+        "side_top_levels": [
+          [
+            75.0,
+            515.0
+          ],
+          [
+            74.0,
+            418.71
+          ],
+          [
+            73.0,
+            676.05
+          ]
+        ],
+        "side_within2c_qty": 1609.76
+      },
+      "clv_kalshi_c": -1.5,
+      "clv_kalshi_mid": 0.735,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2026-12-31T00:15:02+00:00",
+      "contracts": 35,
+      "cost": 26.3649,
+      "early_exit": false,
+      "entry_edge": 0.1733,
+      "estimate": 0.9266,
+      "event_ticker": "KXNBAREB-26DEC30WASTOR",
+      "exit_reason": "settlement",
+      "fee": 0.1149,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.70231,
+      "group_key": "26DEC30WASTOR|WASBCOULIBALY0",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 34.65,
+      "min_bid": 0.34,
+      "opened_utc": "2026-12-30T18:45:02+00:00",
+      "payout": 35.0,
+      "peak_bid": 0.99,
+      "player_name": "Bilal Coulibaly",
+      "pnl": 8.6351,
+      "price": 0.75,
+      "projection": {
+        "base_rate_pm": 0.1122,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0066,
+        "mu": 2.7455,
+        "n_games": 15,
+        "pace_factor": 0.9975,
+        "playable": true,
+        "position": "G",
+        "proj_min": 22.94,
+        "rest_days": 2,
+        "rest_factor": 1.012,
+        "sigma": 1.7756,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 3.1528
+      },
+      "queue_init": 515.0,
+      "result": "no",
+      "settled_utc": "2026-12-31T03:20:02+00:00",
+      "side": "no",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261230T184502Z_C1-0029_KXNBAREB-26DEC30WASTOR-WASBCOULIBALY0-6.json",
+      "snapshot_sha256": "4b0eb8dbfc72c1d967fa89ad648d8ff6299d383e95c02f890f9dcbbac53aec1a",
+      "stat": "reb",
+      "threshold": 6,
+      "ticker": "KXNBAREB-26DEC30WASTOR-WASBCOULIBALY0-6",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2026-12-31T00:30:00+00:00",
+      "title": "Bilal Coulibaly: 6+ rebounds",
+      "trade_id": "C1-0029",
+      "unrealized_pnl": 8.2851,
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec30wastor"
     }
   ],
-  "cycle_duration_s": 4.11,
-  "cycles": 320,
+  "cycle_duration_s": 3.48,
+  "cycles": 321,
   "day": "2026-12-30",
   "day_start_equity": 1089.1922,
-  "last_cycle_finished_et": "Dec 30 10:15:05 PM ET",
-  "last_cycle_finished_utc": "2026-12-31T03:15:05+00:00",
-  "last_cycle_started_et": "Dec 30 10:15:01 PM ET",
-  "last_cycle_started_utc": "2026-12-31T03:15:01+00:00",
-  "last_cycle_utc": "2026-12-31T03:15:05+00:00",
+  "last_cycle_finished_et": "Dec 30 10:20:05 PM ET",
+  "last_cycle_finished_utc": "2026-12-31T03:20:05+00:00",
+  "last_cycle_started_et": "Dec 30 10:20:01 PM ET",
+  "last_cycle_started_utc": "2026-12-31T03:20:01+00:00",
+  "last_cycle_utc": "2026-12-31T03:20:05+00:00",
   "open_orders": {},
   "peak_equity": 1255.722,
   "positions": {
@@ -1906,12 +2008,12 @@
       "full_kelly": 0.317863,
       "group_key": "26DEC30HOUGSW|HOUMSMART36",
       "kelly_mult": 0.45,
-      "mark_ask": 0.48,
-      "mark_bid": 0.46,
-      "mark_value": 5.06,
+      "mark_ask": 0.54,
+      "mark_bid": 0.51,
+      "mark_value": 5.61,
       "min_bid": 0.41,
       "opened_utc": "2026-12-30T17:00:06+00:00",
-      "peak_bid": 0.5,
+      "peak_bid": 0.51,
       "player_name": "Marcus Smart",
       "price": 0.5,
       "projection": {
@@ -1944,7 +2046,7 @@
       "tipoff_utc": "2026-12-31T03:00:00+00:00",
       "title": "Marcus Smart: 4+ assists",
       "trade_id": "C1-0023",
-      "unrealized_pnl": -0.4882,
+      "unrealized_pnl": 0.0618,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec30hougsw"
     },
     "KXNBAAST-26DEC30HOUGSW-HOURSHEPPARD15-4": {
@@ -2002,10 +2104,10 @@
       "full_kelly": 0.553076,
       "group_key": "26DEC30HOUGSW|HOURSHEPPARD15",
       "kelly_mult": 0.45,
-      "mark_ask": 0.59,
-      "mark_bid": 0.57,
-      "mark_value": 22.23,
-      "min_bid": 0.51,
+      "mark_ask": 0.47,
+      "mark_bid": 0.45,
+      "mark_value": 17.55,
+      "min_bid": 0.45,
       "opened_utc": "2026-12-30T17:55:02+00:00",
       "peak_bid": 0.69,
       "player_name": "Reed Sheppard",
@@ -2040,7 +2142,7 @@
       "tipoff_utc": "2026-12-31T03:00:00+00:00",
       "title": "Reed Sheppard: 4+ assists",
       "trade_id": "C1-0026",
-      "unrealized_pnl": -4.826,
+      "unrealized_pnl": -9.506,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec30hougsw"
     },
     "KXNBAAST-26DEC30NYKUTA-NYKJHART3-6": {
@@ -2098,9 +2200,9 @@
       "full_kelly": 0.303465,
       "group_key": "26DEC30NYKUTA|NYKJHART3",
       "kelly_mult": 0.45,
-      "mark_ask": 0.68,
-      "mark_bid": 0.66,
-      "mark_value": 7.92,
+      "mark_ask": 0.65,
+      "mark_bid": 0.52,
+      "mark_value": 6.24,
       "min_bid": 0.26,
       "opened_utc": "2026-12-30T16:45:02+00:00",
       "peak_bid": 0.69,
@@ -2136,7 +2238,7 @@
       "tipoff_utc": "2026-12-31T02:00:00+00:00",
       "title": "Josh Hart: 6+ assists",
       "trade_id": "C1-0021",
-      "unrealized_pnl": 2.468,
+      "unrealized_pnl": 0.788,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec30nykuta"
     },
     "KXNBAPTS-26DEC30HOUGSW-HOUASENGUN28-20": {
@@ -2194,12 +2296,12 @@
       "full_kelly": 0.384028,
       "group_key": "26DEC30HOUGSW|HOUASENGUN28",
       "kelly_mult": 0.45,
-      "mark_ask": 0.64,
-      "mark_bid": 0.62,
-      "mark_value": 28.52,
+      "mark_ask": 0.73,
+      "mark_bid": 0.7,
+      "mark_value": 32.2,
       "min_bid": 0.58,
       "opened_utc": "2026-12-30T17:55:02+00:00",
-      "peak_bid": 0.69,
+      "peak_bid": 0.7,
       "player_name": "Alperen Sengun",
       "price": 0.58,
       "projection": {
@@ -2232,7 +2334,7 @@
       "tipoff_utc": "2026-12-31T03:00:00+00:00",
       "title": "Alperen Sengun: 20+ points",
       "trade_id": "C1-0027",
-      "unrealized_pnl": 1.6439,
+      "unrealized_pnl": 5.3239,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30hougsw"
     },
     "KXNBAPTS-26DEC30HOUGSW-HOUJSMITH10-20": {
@@ -2290,12 +2392,12 @@
       "full_kelly": 0.542326,
       "group_key": "26DEC30HOUGSW|HOUJSMITH10",
       "kelly_mult": 0.45,
-      "mark_ask": 0.65,
-      "mark_bid": 0.63,
-      "mark_value": 24.57,
+      "mark_ask": 0.74,
+      "mark_bid": 0.71,
+      "mark_value": 27.69,
       "min_bid": 0.6,
       "opened_utc": "2026-12-31T01:45:03+00:00",
-      "peak_bid": 0.68,
+      "peak_bid": 0.71,
       "player_name": "Jabari Smith Jr.",
       "price": 0.68,
       "projection": {
@@ -2328,7 +2430,7 @@
       "tipoff_utc": "2026-12-31T03:00:00+00:00",
       "title": "Jabari Smith Jr.: 20+ points",
       "trade_id": "C1-0032",
-      "unrealized_pnl": -2.0986,
+      "unrealized_pnl": 1.0214,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30hougsw"
     },
     "KXNBAPTS-26DEC30HOUGSW-HOURSHEPPARD15-10": {
@@ -2386,10 +2488,10 @@
       "full_kelly": 0.303093,
       "group_key": "26DEC30HOUGSW|HOURSHEPPARD15",
       "kelly_mult": 0.45,
-      "mark_ask": 0.14,
-      "mark_bid": 0.12,
-      "mark_value": 1.32,
-      "min_bid": 0.12,
+      "mark_ask": 0.07,
+      "mark_bid": 0.05,
+      "mark_value": 0.55,
+      "min_bid": 0.05,
       "opened_utc": "2026-12-30T16:00:06+00:00",
       "peak_bid": 0.48,
       "player_name": "Reed Sheppard",
@@ -2424,7 +2526,7 @@
       "tipoff_utc": "2026-12-31T03:00:00+00:00",
       "title": "Reed Sheppard: 10+ points",
       "trade_id": "C1-0020",
-      "unrealized_pnl": -4.0081,
+      "unrealized_pnl": -4.7781,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30hougsw"
     },
     "KXNBAPTS-26DEC30NYKUTA-NYKJBRUNSON11-25": {
@@ -2482,9 +2584,9 @@
       "full_kelly": 0.437994,
       "group_key": "26DEC30NYKUTA|NYKJBRUNSON11",
       "kelly_mult": 0.45,
-      "mark_ask": 0.73,
-      "mark_bid": 0.71,
-      "mark_value": 29.82,
+      "mark_ask": 0.67,
+      "mark_bid": 0.65,
+      "mark_value": 27.3,
       "min_bid": 0.48,
       "opened_utc": "2026-12-30T18:45:02+00:00",
       "peak_bid": 0.74,
@@ -2520,7 +2622,7 @@
       "tipoff_utc": "2026-12-31T02:00:00+00:00",
       "title": "Jalen Brunson: 25+ points",
       "trade_id": "C1-0030",
-      "unrealized_pnl": 3.1886,
+      "unrealized_pnl": 0.6686,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30nykuta"
     },
     "KXNBAPTS-26DEC30NYKUTA-UTABSENSABAUGH28-15": {
@@ -2578,9 +2680,9 @@
       "full_kelly": 0.185271,
       "group_key": "26DEC30NYKUTA|UTABSENSABAUGH28",
       "kelly_mult": 0.45,
-      "mark_ask": 0.85,
-      "mark_bid": 0.82,
-      "mark_value": 218.12,
+      "mark_ask": 0.83,
+      "mark_bid": 0.81,
+      "mark_value": 215.46,
       "min_bid": 0.09,
       "opened_utc": "2026-12-30T18:00:02+00:00",
       "peak_bid": 0.82,
@@ -2616,7 +2718,7 @@
       "tipoff_utc": "2026-12-31T02:00:00+00:00",
       "title": "Brice Sensabaugh: 15+ points",
       "trade_id": "C1-0028",
-      "unrealized_pnl": 191.101,
+      "unrealized_pnl": 188.441,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec30nykuta"
     },
     "KXNBAPTS-26DEC30PHIPHX-PHIJBROWN7-25": {
@@ -3058,12 +3160,12 @@
       "full_kelly": 0.302022,
       "group_key": "26DEC30PHIPHX|PHXDMURRAY5",
       "kelly_mult": 0.45,
-      "mark_ask": 0.66,
-      "mark_bid": 0.63,
-      "mark_value": 39.69,
+      "mark_ask": 0.67,
+      "mark_bid": 0.65,
+      "mark_value": 40.95,
       "min_bid": 0.28,
       "opened_utc": "2026-12-30T17:45:04+00:00",
-      "peak_bid": 0.63,
+      "peak_bid": 0.65,
       "player_name": "Dejounte Murray",
       "price": 0.42,
       "projection": {
@@ -3096,107 +3198,11 @@
       "tipoff_utc": "2026-12-31T02:00:00+00:00",
       "title": "Dejounte Murray: 4+ rebounds",
       "trade_id": "C1-0025",
-      "unrealized_pnl": 12.9614,
+      "unrealized_pnl": 14.2214,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec30phiphx"
-    },
-    "KXNBAREB-26DEC30WASTOR-WASBCOULIBALY0-6": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.712,
-        "limit_c": 75.0,
-        "limit_queue_qty": 515.0,
-        "opp_top3_qty": 270.91,
-        "opp_top_levels": [
-          [
-            24.0,
-            33.0
-          ],
-          [
-            23.0,
-            72.0
-          ],
-          [
-            22.0,
-            165.91
-          ]
-        ],
-        "opp_within2c_qty": 270.91,
-        "side": "no",
-        "side_top3_qty": 1609.76,
-        "side_top_levels": [
-          [
-            75.0,
-            515.0
-          ],
-          [
-            74.0,
-            418.71
-          ],
-          [
-            73.0,
-            676.05
-          ]
-        ],
-        "side_within2c_qty": 1609.76
-      },
-      "clv_kalshi_c": -1.5,
-      "clv_kalshi_mid": 0.735,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2026-12-31T00:15:02+00:00",
-      "contracts": 35,
-      "cost": 26.3649,
-      "entry_edge": 0.1733,
-      "estimate": 0.9266,
-      "event_ticker": "KXNBAREB-26DEC30WASTOR",
-      "fee": 0.1149,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.70231,
-      "group_key": "26DEC30WASTOR|WASBCOULIBALY0",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 34.65,
-      "min_bid": 0.34,
-      "opened_utc": "2026-12-30T18:45:02+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Bilal Coulibaly",
-      "price": 0.75,
-      "projection": {
-        "base_rate_pm": 0.1122,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.0066,
-        "mu": 2.7455,
-        "n_games": 15,
-        "pace_factor": 0.9975,
-        "playable": true,
-        "position": "G",
-        "proj_min": 22.94,
-        "rest_days": 2,
-        "rest_factor": 1.012,
-        "sigma": 1.7756,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 3.1528
-      },
-      "queue_init": 515.0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261230T184502Z_C1-0029_KXNBAREB-26DEC30WASTOR-WASBCOULIBALY0-6.json",
-      "snapshot_sha256": "4b0eb8dbfc72c1d967fa89ad648d8ff6299d383e95c02f890f9dcbbac53aec1a",
-      "stat": "reb",
-      "threshold": 6,
-      "ticker": "KXNBAREB-26DEC30WASTOR-WASBCOULIBALY0-6",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2026-12-31T00:30:00+00:00",
-      "title": "Bilal Coulibaly: 6+ rebounds",
-      "trade_id": "C1-0029",
-      "unrealized_pnl": 8.2851,
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec30wastor"
     }
   },
-  "run_gap_s": 296.3,
+  "run_gap_s": 296.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
