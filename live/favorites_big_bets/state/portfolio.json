@@ -1,6 +1,6 @@
 {
-  "cash": 1004.146,
-  "checksum": "8cff190096f13965",
+  "cash": 1031.146,
+  "checksum": "da202d2f271b00f9",
   "closed": [
     {
       "book_count": 6,
@@ -1710,17 +1710,98 @@
       "trade_id": "FBB-0053",
       "unrealized_pnl": 9.121,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31utuidho"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.55,
+        "limit_c": 77.0,
+        "limit_queue_qty": 550.0,
+        "opp_top3_qty": 49325.06,
+        "opp_top_levels": [
+          [
+            22.0,
+            18650.37
+          ],
+          [
+            21.0,
+            21951.69
+          ],
+          [
+            20.0,
+            8723.0
+          ]
+        ],
+        "opp_within2c_qty": 49325.06,
+        "side": "yes",
+        "side_top3_qty": 14334.39,
+        "side_top_levels": [
+          [
+            77.0,
+            550.0
+          ],
+          [
+            76.0,
+            4857.89
+          ],
+          [
+            75.0,
+            8926.5
+          ]
+        ],
+        "side_within2c_qty": 14334.39
+      },
+      "book_disagreement": 0.029,
+      "clv_books_c": -0.85,
+      "clv_books_fair": 0.7615,
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.765,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.4,
+      "clv_ts_utc": "2027-01-01T19:45:36+00:00",
+      "contracts": 27,
+      "cost": 20.8737,
+      "early_exit": false,
+      "entry_edge": 0.0054,
+      "estimate": 0.7785,
+      "event_ticker": "KXNCAAMBGAME-27JAN01IONASIE",
+      "exit_reason": "settlement",
+      "fee": 0.0837,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2027-01-01T20:00:00.000Z",
+      "group_key": "27JAN01IONASIE",
+      "mark_ask": 1.0,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.68,
+      "opened_utc": "2027-01-01T14:30:16+00:00",
+      "payout": 27.0,
+      "peak_bid": 0.99,
+      "pnl": 6.1263,
+      "price": 0.77,
+      "result": "yes",
+      "settled_utc": "2027-01-01T22:00:35+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20270101T143016Z_FBB-0069_KXNCAAMBGAME-27JAN01IONASIE-SIE.json",
+      "snapshot_sha256": "8b5597f609ae7162a5f80b72234dc29473bcf08f6ee0dbdecd2b4f4e5ae00c87",
+      "ticker": "KXNCAAMBGAME-27JAN01IONASIE-SIE",
+      "tier_pct": 0.02,
+      "title": "Siena wins",
+      "trade_id": "FBB-0069",
+      "unrealized_pnl": -20.8737,
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan01ionasie"
     }
   ],
-  "cycle_duration_s": 3.45,
-  "cycles": 745,
+  "cycle_duration_s": 4.75,
+  "cycles": 746,
   "day": "2027-01-01",
   "day_start_equity": 1068.5889,
-  "last_cycle_finished_et": "Jan 01 04:55:25 PM ET",
-  "last_cycle_finished_utc": "2027-01-01T21:55:25+00:00",
-  "last_cycle_started_et": "Jan 01 04:55:22 PM ET",
-  "last_cycle_started_utc": "2027-01-01T21:55:22+00:00",
-  "last_cycle_utc": "2027-01-01T21:55:25+00:00",
+  "last_cycle_finished_et": "Jan 01 05:00:40 PM ET",
+  "last_cycle_finished_utc": "2027-01-01T22:00:40+00:00",
+  "last_cycle_started_et": "Jan 01 05:00:35 PM ET",
+  "last_cycle_started_utc": "2027-01-01T22:00:35+00:00",
+  "last_cycle_utc": "2027-01-01T22:00:40+00:00",
   "open_orders": {
     "ORD-FBB-0063": {
       "book_count": 5,
@@ -1770,7 +1851,7 @@
       "estimate": 0.8099,
       "game_start_utc": "2027-01-02T00:00:00.000Z",
       "group_key": "27JAN01FAIRRID",
-      "last_volume": 3912.54,
+      "last_volume": 3995.75,
       "limit_price": 0.8,
       "order_id": "ORD-FBB-0063",
       "placed_utc": "2027-01-01T12:00:16+00:00",
@@ -1839,7 +1920,7 @@
       "estimate": 0.7603,
       "game_start_utc": "2027-01-02T00:30:00.000Z",
       "group_key": "27JAN01LACTOR",
-      "last_volume": 30869.07,
+      "last_volume": 31799.2,
       "limit_price": 0.75,
       "order_id": "ORD-FBB-0066",
       "placed_utc": "2027-01-01T12:50:24+00:00",
@@ -1908,11 +1989,11 @@
       "estimate": 0.7339,
       "game_start_utc": "2027-01-02T21:30:00.000Z",
       "group_key": "27JAN02WASJAC",
-      "last_volume": 138380.97,
+      "last_volume": 139290.62,
       "limit_price": 0.72,
       "order_id": "ORD-FBB-0076",
       "placed_utc": "2027-01-01T21:30:21+00:00",
-      "queue_ahead": 404974.78,
+      "queue_ahead": 404519.96,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.03,
@@ -1930,7 +2011,7 @@
       "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-27jan02wasjac"
     }
   },
-  "peak_equity": 1073.396,
+  "peak_equity": 1073.946,
   "positions": {
     "KXNBAGAME-27JAN01BOSUTA-BOS": {
       "book_count": 5,
@@ -2067,84 +2148,9 @@
       "trade_id": "FBB-0075",
       "unrealized_pnl": -0.1198,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-27jan01orldet"
-    },
-    "KXNCAAMBGAME-27JAN01IONASIE-SIE": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.55,
-        "limit_c": 77.0,
-        "limit_queue_qty": 550.0,
-        "opp_top3_qty": 49325.06,
-        "opp_top_levels": [
-          [
-            22.0,
-            18650.37
-          ],
-          [
-            21.0,
-            21951.69
-          ],
-          [
-            20.0,
-            8723.0
-          ]
-        ],
-        "opp_within2c_qty": 49325.06,
-        "side": "yes",
-        "side_top3_qty": 14334.39,
-        "side_top_levels": [
-          [
-            77.0,
-            550.0
-          ],
-          [
-            76.0,
-            4857.89
-          ],
-          [
-            75.0,
-            8926.5
-          ]
-        ],
-        "side_within2c_qty": 14334.39
-      },
-      "book_disagreement": 0.029,
-      "clv_books_c": -0.85,
-      "clv_books_fair": 0.7615,
-      "clv_kalshi_c": -0.5,
-      "clv_kalshi_mid": 0.765,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.4,
-      "clv_ts_utc": "2027-01-01T19:45:36+00:00",
-      "contracts": 27,
-      "cost": 20.8737,
-      "entry_edge": 0.0054,
-      "estimate": 0.7785,
-      "event_ticker": "KXNCAAMBGAME-27JAN01IONASIE",
-      "fee": 0.0837,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2027-01-01T20:00:00.000Z",
-      "group_key": "27JAN01IONASIE",
-      "mark_ask": 1.0,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.68,
-      "opened_utc": "2027-01-01T14:30:16+00:00",
-      "peak_bid": 0.99,
-      "price": 0.77,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20270101T143016Z_FBB-0069_KXNCAAMBGAME-27JAN01IONASIE-SIE.json",
-      "snapshot_sha256": "8b5597f609ae7162a5f80b72234dc29473bcf08f6ee0dbdecd2b4f4e5ae00c87",
-      "ticker": "KXNCAAMBGAME-27JAN01IONASIE-SIE",
-      "tier_pct": 0.02,
-      "title": "Siena wins",
-      "trade_id": "FBB-0069",
-      "unrealized_pnl": -20.8737,
-      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan01ionasie"
     }
   },
-  "run_gap_s": 293.0,
+  "run_gap_s": 310.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
