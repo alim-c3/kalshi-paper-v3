@@ -1,6 +1,6 @@
 {
-  "cash": 835.4182,
-  "checksum": "cbc5be6612f8b1d1",
+  "cash": 825.3307,
+  "checksum": "801bc0f68fdd1cf1",
   "closed": [
     {
       "book_depth": {
@@ -9285,15 +9285,15 @@
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31nykphx"
     }
   ],
-  "cycle_duration_s": 4.39,
-  "cycles": 746,
+  "cycle_duration_s": 2.97,
+  "cycles": 747,
   "day": "2027-01-01",
   "day_start_equity": 1025.5277,
-  "last_cycle_finished_et": "Jan 01 09:40:05 AM ET",
-  "last_cycle_finished_utc": "2027-01-01T14:40:05+00:00",
-  "last_cycle_started_et": "Jan 01 09:40:01 AM ET",
-  "last_cycle_started_utc": "2027-01-01T14:40:01+00:00",
-  "last_cycle_utc": "2027-01-01T14:40:05+00:00",
+  "last_cycle_finished_et": "Jan 01 09:45:04 AM ET",
+  "last_cycle_finished_utc": "2027-01-01T14:45:04+00:00",
+  "last_cycle_started_et": "Jan 01 09:45:01 AM ET",
+  "last_cycle_started_utc": "2027-01-01T14:45:01+00:00",
+  "last_cycle_utc": "2027-01-01T14:45:04+00:00",
   "open_orders": {
     "C1O-1798812006287-SACHER10-2": {
       "book_depth": {
@@ -10144,8 +10144,11 @@
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Josh Okogie: 4+ rebounds",
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01bosuta"
-    },
-    "C1O-1798814405685-KGEORGE3-8": {
+    }
+  },
+  "peak_equity": 1255.722,
+  "positions": {
+    "KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8": {
       "book_depth": {
         "book_seen": true,
         "imbalance_top3": 0.555,
@@ -10186,20 +10189,23 @@
         "side_within2c_qty": 4354.97
       },
       "contracts": 20,
-      "cost_est": 10.0875,
+      "cost": 10.0875,
       "entry_edge": 0.1711,
       "estimate": 0.6755,
       "event_ticker": "KXNBAAST-27JAN01BOSUTA",
-      "fee_est": 0.0875,
+      "fee": 0.0875,
+      "fill_reason": "ask_crossed_limit",
       "full_kelly": 0.34528,
       "group_key": "27JAN01BOSUTA|UTAKGEORGE3",
       "kelly_mult": 0.45,
-      "last_bid": 0.49,
-      "last_volume": 926.51,
-      "limit_price": 0.5,
-      "order_id": "C1O-1798814405685-KGEORGE3-8",
-      "placed_utc": "2027-01-01T14:40:05+00:00",
+      "mark_ask": 0.5,
+      "mark_bid": 0.49,
+      "mark_value": 9.8,
+      "min_bid": 0.49,
+      "opened_utc": "2027-01-01T14:45:03+00:00",
+      "peak_bid": 0.5,
       "player_name": "Keyonte George",
+      "price": 0.5,
       "projection": {
         "base_rate_pm": 0.2546,
         "injury_status": "active",
@@ -10218,21 +10224,20 @@
         "usage_factor": 1.0636,
         "var": 17.3949
       },
-      "queue_ahead": 0,
       "queue_init": 0,
       "side": "yes",
       "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270101T144503Z_C1-0111_KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8.json",
+      "snapshot_sha256": "af50682fd55a222b6640b38dd8b8cca04c0f94cd84bfdd43210f4f37e4aa6494",
       "stat": "ast",
       "threshold": 8,
       "ticker": "KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8",
       "tier_pct": 0.01,
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Keyonte George: 8+ assists",
+      "trade_id": "C1-0111",
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01bosuta"
-    }
-  },
-  "peak_equity": 1255.722,
-  "positions": {
+    },
     "KXNBAAST-27JAN01DALHOU-DALSALDAMA34-4": {
       "book_depth": {
         "book_seen": true,
@@ -10465,7 +10470,7 @@
       "full_kelly": 0.447467,
       "group_key": "27JAN01PHIMIL|PHILJAMES23",
       "kelly_mult": 0.45,
-      "mark_ask": 0.63,
+      "mark_ask": 0.64,
       "mark_bid": 0.62,
       "mark_value": 9.92,
       "min_bid": 0.62,
@@ -11963,11 +11968,11 @@
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
     }
   },
-  "run_gap_s": 298.3,
+  "run_gap_s": 296.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
   "strategy": "computer_one",
-  "trade_seq": 110,
-  "trades_today": 19
+  "trade_seq": 111,
+  "trades_today": 20
 }

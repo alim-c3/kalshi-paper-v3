@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Jan 1, 2027 9:40:29 AM ET",
-  "updated_at_iso": "2027-01-01T09:40:29-05:00",
-  "updated_at_utc": "2027-01-01T14:40:29+00:00",
-  "updatedAt": "2027-01-01T09:40:29-05:00",
-  "updatedAtLabel": "Jan 1, 2027 9:40 AM ET",
+  "updated_at_et": "Jan 1, 2027 9:45:18 AM ET",
+  "updated_at_iso": "2027-01-01T09:45:18-05:00",
+  "updated_at_utc": "2027-01-01T14:45:18+00:00",
+  "updatedAt": "2027-01-01T09:45:18-05:00",
+  "updatedAtLabel": "Jan 1, 2027 9:45 AM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 7000.0,
-    "equity": 6691.33,
-    "mtm_pnl": -308.67,
-    "mtm_roi_pct": -4.41,
-    "cash": 6319.34,
-    "open_cost": 713.91,
+    "equity": 6692.3,
+    "mtm_pnl": -307.7,
+    "mtm_roi_pct": -4.4,
+    "cash": 6289.2,
+    "open_cost": 714.19,
     "realized": -245.51,
-    "open_count": 42,
-    "resting_count": 22,
+    "open_count": 44,
+    "resting_count": 20,
     "settled": 194,
     "wins": 108,
     "losses": 86,
@@ -25,11 +25,11 @@
     "bots_running": 7,
     "bots_total": 7,
     "startingCapital": 7000.0,
-    "mtmPnl": -308.67,
-    "mtmRoiPct": -4.41,
-    "openCost": 713.91,
-    "openCount": 42,
-    "pendingCount": 22
+    "mtmPnl": -307.7,
+    "mtmRoiPct": -4.4,
+    "openCost": 714.19,
+    "openCount": 44,
+    "pendingCount": 20
   },
   "accounts": [
     {
@@ -2486,28 +2486,51 @@
       "name": "Computer One — NBA Player Props",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1023.68,
-      "mtm_pnl": 23.68,
-      "mtm_roi_pct": 2.37,
+      "equity": 1023.39,
+      "mtm_pnl": 23.39,
+      "mtm_roi_pct": 2.34,
       "peak_equity": 1255.72,
-      "drawdown_pct": 18.48,
-      "cash": 835.42,
+      "drawdown_pct": 18.5,
+      "cash": 825.33,
       "open_cost": 299.84,
-      "positions_cost": 190.11,
-      "positions_mark_value": 188.26,
+      "positions_cost": 200.2,
+      "positions_mark_value": 198.06,
       "realized": 25.53,
       "wins": 50,
       "losses": 41,
       "win_rate_pct": 54.95,
       "settled": 91,
-      "open_count": 19,
-      "resting_count": 11,
-      "last_cycle_et": "Jan 01 09:40:05 AM ET",
-      "cycle_duration_s": 4.39,
-      "run_gap_s": 298.3,
+      "open_count": 20,
+      "resting_count": 10,
+      "last_cycle_et": "Jan 01 09:45:04 AM ET",
+      "cycle_duration_s": 2.97,
+      "run_gap_s": 296.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [
+        {
+          "trade_id": "C1-0111",
+          "ticker": "KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8",
+          "title": "Keyonte George: 8+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01bosuta",
+          "side": "YES",
+          "contracts": 20,
+          "entry_price": 0.5,
+          "tier_pct": 0.01,
+          "cost": 10.09,
+          "mark_bid": 0.49,
+          "peak_bid": 0.5,
+          "mark_value": 9.8,
+          "unrealized": -0.29,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.5,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Jan 1 9:45 AM ET"
+        },
         {
           "trade_id": "C1-0108",
           "ticker": "KXNBAAST-27JAN01DALHOU-DALSALDAMA34-4",
@@ -3086,20 +3109,6 @@
           "cost_est": 10.09,
           "queue_ahead": 0,
           "placed_et": "Jan 1 9:40 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798814405685-KGEORGE3-8",
-          "ticker": "KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8",
-          "title": "Keyonte George: 8+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01bosuta",
-          "side": "YES",
-          "contracts": 20,
-          "limit_price": 0.5,
-          "tier_pct": 0.01,
-          "cost_est": 10.09,
-          "queue_ahead": 0,
-          "placed_et": "Jan 1 9:40 AM ET"
         }
       ],
       "pending_orders": [
@@ -3236,20 +3245,6 @@
           "title": "Josh Okogie: 4+ rebounds",
           "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01bosuta",
           "side": "NO",
-          "contracts": 20,
-          "limit_price": 0.5,
-          "tier_pct": 0.01,
-          "cost_est": 10.09,
-          "queue_ahead": 0,
-          "placed_et": "Jan 1 9:40 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798814405685-KGEORGE3-8",
-          "ticker": "KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8",
-          "title": "Keyonte George: 8+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01bosuta",
-          "side": "YES",
           "contracts": 20,
           "limit_price": 0.5,
           "tier_pct": 0.01,
@@ -6416,14 +6411,14 @@
           "v": 1024.22
         },
         {
-          "t": "Jan 1 9:40 AM ET",
-          "v": 1023.68
+          "t": "Jan 1 9:45 AM ET",
+          "v": 1023.39
         }
       ],
       "openCost": 299.84,
-      "openCount": 19,
-      "pendingCount": 11,
-      "lastCycle": "Jan 01 09:40:05 AM ET",
+      "openCount": 20,
+      "pendingCount": 10,
+      "lastCycle": "Jan 01 09:45:04 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -6432,15 +6427,15 @@
       "name": "Computer Two — Weather Physics + Microstructure",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 767.54,
-      "mtm_pnl": -232.46,
-      "mtm_roi_pct": -23.25,
+      "equity": 767.9,
+      "mtm_pnl": -232.1,
+      "mtm_roi_pct": -23.21,
       "peak_equity": 1036.48,
-      "drawdown_pct": 25.95,
+      "drawdown_pct": 25.91,
       "cash": 715.94,
-      "open_cost": 116.23,
+      "open_cost": 116.51,
       "positions_cost": 93.64,
-      "positions_mark_value": 51.6,
+      "positions_mark_value": 51.96,
       "realized": -190.42,
       "wins": 20,
       "losses": 27,
@@ -6448,9 +6443,9 @@
       "settled": 47,
       "open_count": 12,
       "resting_count": 3,
-      "last_cycle_et": "Jan 01 09:40:10 AM ET",
-      "cycle_duration_s": 9.11,
-      "run_gap_s": 293.3,
+      "last_cycle_et": "Jan 01 09:45:10 AM ET",
+      "cycle_duration_s": 9.38,
+      "run_gap_s": 291.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -6510,10 +6505,10 @@
           "entry_price": 0.73,
           "tier_pct": 0.01,
           "cost": 7.33,
-          "mark_bid": 0.76,
+          "mark_bid": 0.75,
           "peak_bid": 0.76,
-          "mark_value": 7.6,
-          "unrealized": 0.27,
+          "mark_value": 7.5,
+          "unrealized": 0.17,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.73,
           "partial_exit_price": null,
@@ -6579,10 +6574,10 @@
           "entry_price": 0.29,
           "tier_pct": 0.01,
           "cost": 6.75,
-          "mark_bid": 0.36,
-          "peak_bid": 0.36,
-          "mark_value": 8.28,
-          "unrealized": 1.53,
+          "mark_bid": 0.38,
+          "peak_bid": 0.38,
+          "mark_value": 8.74,
+          "unrealized": 1.99,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.29,
           "partial_exit_price": null,
@@ -6748,20 +6743,6 @@
         },
         {
           "kind": "entry",
-          "order_id": "C2O-1798814410385-AN01-B76.5",
-          "ticker": "KXHIGHTHOU-27JAN01-B76.5",
-          "title": "Will the maximum temperature be 76-77° on Jan 1, 2027?",
-          "url": "https://kalshi.com/markets/kxhighthou/kxhighthou-27jan01",
-          "side": "NO",
-          "contracts": 13,
-          "limit_price": 0.56,
-          "tier_pct": 0.01,
-          "cost_est": 7.34,
-          "queue_ahead": 6.0,
-          "placed_et": "Jan 1 9:40 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C2O-1798814410404-7JAN01-T76",
           "ticker": "KXHIGHAUS-27JAN01-T76",
           "title": "Will the maximum temperature be <76° on Jan 1, 2027?",
@@ -6773,6 +6754,20 @@
           "cost_est": 7.62,
           "queue_ahead": 92.0,
           "placed_et": "Jan 1 9:40 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C2O-1798814710697-AN01-B76.5",
+          "ticker": "KXHIGHTHOU-27JAN01-B76.5",
+          "title": "Will the maximum temperature be 76-77° on Jan 1, 2027?",
+          "url": "https://kalshi.com/markets/kxhighthou/kxhighthou-27jan01",
+          "side": "NO",
+          "contracts": 14,
+          "limit_price": 0.54,
+          "tier_pct": 0.01,
+          "cost_est": 7.62,
+          "queue_ahead": 0,
+          "placed_et": "Jan 1 9:45 AM ET"
         }
       ],
       "pending_orders": [
@@ -6792,20 +6787,6 @@
         },
         {
           "kind": "entry",
-          "order_id": "C2O-1798814410385-AN01-B76.5",
-          "ticker": "KXHIGHTHOU-27JAN01-B76.5",
-          "title": "Will the maximum temperature be 76-77° on Jan 1, 2027?",
-          "url": "https://kalshi.com/markets/kxhighthou/kxhighthou-27jan01",
-          "side": "NO",
-          "contracts": 13,
-          "limit_price": 0.56,
-          "tier_pct": 0.01,
-          "cost_est": 7.34,
-          "queue_ahead": 6.0,
-          "placed_et": "Jan 1 9:40 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C2O-1798814410404-7JAN01-T76",
           "ticker": "KXHIGHAUS-27JAN01-T76",
           "title": "Will the maximum temperature be <76° on Jan 1, 2027?",
@@ -6817,6 +6798,20 @@
           "cost_est": 7.62,
           "queue_ahead": 92.0,
           "placed_et": "Jan 1 9:40 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C2O-1798814710697-AN01-B76.5",
+          "ticker": "KXHIGHTHOU-27JAN01-B76.5",
+          "title": "Will the maximum temperature be 76-77° on Jan 1, 2027?",
+          "url": "https://kalshi.com/markets/kxhighthou/kxhighthou-27jan01",
+          "side": "NO",
+          "contracts": 14,
+          "limit_price": 0.54,
+          "tier_pct": 0.01,
+          "cost_est": 7.62,
+          "queue_ahead": 0,
+          "placed_et": "Jan 1 9:45 AM ET"
         }
       ],
       "recent_settled": [
@@ -8621,14 +8616,14 @@
           "v": 766.21
         },
         {
-          "t": "Jan 1 9:40 AM ET",
-          "v": 767.54
+          "t": "Jan 1 9:45 AM ET",
+          "v": 767.9
         }
       ],
-      "openCost": 116.23,
+      "openCost": 116.51,
       "openCount": 12,
       "pendingCount": 3,
-      "lastCycle": "Jan 01 09:40:10 AM ET",
+      "lastCycle": "Jan 01 09:45:10 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -8653,9 +8648,9 @@
       "settled": 21,
       "open_count": 2,
       "resting_count": 5,
-      "last_cycle_et": "Jan 01 09:40:13 AM ET",
-      "cycle_duration_s": 3.32,
-      "run_gap_s": 299.4,
+      "last_cycle_et": "Jan 01 09:45:14 AM ET",
+      "cycle_duration_s": 4.15,
+      "run_gap_s": 297.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -8718,7 +8713,7 @@
           "limit_price": 0.8,
           "tier_pct": 0.02,
           "cost_est": 20.87,
-          "queue_ahead": 971.94,
+          "queue_ahead": 965.85,
           "placed_et": "Jan 1 7:00 AM ET"
         },
         {
@@ -8760,7 +8755,7 @@
           "limit_price": 0.75,
           "tier_pct": 0.02,
           "cost_est": 21.09,
-          "queue_ahead": 5579.82,
+          "queue_ahead": 5545.7,
           "placed_et": "Jan 1 7:50 AM ET"
         },
         {
@@ -8790,7 +8785,7 @@
           "limit_price": 0.8,
           "tier_pct": 0.02,
           "cost_est": 20.87,
-          "queue_ahead": 971.94,
+          "queue_ahead": 965.85,
           "placed_et": "Jan 1 7:00 AM ET"
         },
         {
@@ -8832,7 +8827,7 @@
           "limit_price": 0.75,
           "tier_pct": 0.02,
           "cost_est": 21.09,
-          "queue_ahead": 5579.82,
+          "queue_ahead": 5545.7,
           "placed_et": "Jan 1 7:50 AM ET"
         },
         {
@@ -9838,7 +9833,7 @@
           "v": 1068.42
         },
         {
-          "t": "Jan 1 9:40 AM ET",
+          "t": "Jan 1 9:45 AM ET",
           "v": 1068.42
         }
       ],
@@ -9848,7 +9843,7 @@
       "openCost": 148.8,
       "openCount": 2,
       "pendingCount": 5,
-      "lastCycle": "Jan 01 09:40:13 AM ET",
+      "lastCycle": "Jan 01 09:45:14 AM ET",
       "archived": false
     },
     {
@@ -9856,25 +9851,25 @@
       "name": "V5 Weather NO — NO on model <10% brackets priced ≥25% YES · evening next-day",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 830.18,
-      "mtm_pnl": -169.82,
-      "mtm_roi_pct": -16.98,
+      "equity": 831.08,
+      "mtm_pnl": -168.92,
+      "mtm_roi_pct": -16.89,
       "peak_equity": 1000.14,
-      "drawdown_pct": 16.99,
-      "cash": 740.12,
+      "drawdown_pct": 16.9,
+      "cash": 720.07,
       "open_cost": 141.7,
-      "positions_cost": 109.16,
-      "positions_mark_value": 90.06,
+      "positions_cost": 129.22,
+      "positions_mark_value": 111.01,
       "realized": -150.72,
       "wins": 12,
       "losses": 6,
       "win_rate_pct": 66.67,
       "settled": 18,
-      "open_count": 9,
-      "resting_count": 2,
-      "last_cycle_et": "Jan 01 09:40:15 AM ET",
-      "cycle_duration_s": 4.86,
-      "run_gap_s": 299.4,
+      "open_count": 10,
+      "resting_count": 1,
+      "last_cycle_et": "Jan 01 09:45:11 AM ET",
+      "cycle_duration_s": 0.43,
+      "run_gap_s": 295.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -9888,10 +9883,10 @@
           "entry_price": 0.78,
           "tier_pct": 0.00682,
           "cost": 2.35,
-          "mark_bid": 0.8,
+          "mark_bid": 0.77,
           "peak_bid": 0.87,
-          "mark_value": 2.4,
-          "unrealized": 0.05,
+          "mark_value": 2.31,
+          "unrealized": -0.04,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.78,
           "partial_exit_price": null,
@@ -9911,10 +9906,10 @@
           "entry_price": 0.78,
           "tier_pct": 0.02046,
           "cost": 0.78,
-          "mark_bid": 0.82,
+          "mark_bid": 0.84,
           "peak_bid": 0.85,
-          "mark_value": 0.82,
-          "unrealized": 0.04,
+          "mark_value": 0.84,
+          "unrealized": 0.06,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.78,
           "partial_exit_price": null,
@@ -9957,10 +9952,10 @@
           "entry_price": 0.76,
           "tier_pct": 0.01699,
           "cost": 14.5,
-          "mark_bid": 0.76,
+          "mark_bid": 0.75,
           "peak_bid": 0.77,
-          "mark_value": 14.44,
-          "unrealized": -0.06,
+          "mark_value": 14.25,
+          "unrealized": -0.25,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.76,
           "partial_exit_price": null,
@@ -10026,10 +10021,10 @@
           "entry_price": 0.86,
           "tier_pct": 0.01577,
           "cost": 12.07,
-          "mark_bid": 0.86,
-          "peak_bid": 0.86,
-          "mark_value": 12.04,
-          "unrealized": -0.03,
+          "mark_bid": 0.88,
+          "peak_bid": 0.88,
+          "mark_value": 12.32,
+          "unrealized": 0.25,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.86,
           "partial_exit_price": null,
@@ -10063,6 +10058,29 @@
           "opened_et": "Dec 31 11:56 AM ET"
         },
         {
+          "trade_id": "V5WN-0028",
+          "ticker": "KXHIGHTOKC-27JAN01-B67.5",
+          "title": "Will the maximum temperature be 67-68° on Jan 1, 2027?",
+          "url": "https://kalshi.com/markets/kxhightokc/kxhightokc-27jan01",
+          "side": "NO",
+          "contracts": 23,
+          "entry_price": 0.87,
+          "tier_pct": 0.025,
+          "cost": 20.06,
+          "mark_bid": 0.91,
+          "peak_bid": 0.91,
+          "mark_value": 20.93,
+          "unrealized": 0.87,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.87,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Jan 1 9:45 AM ET"
+        },
+        {
           "trade_id": "V5WN-0022",
           "ticker": "KXHIGHTSDF-27JAN01-T55",
           "title": "Will the maximum temperature be >55° on Jan 1, 2027?",
@@ -10089,20 +10107,6 @@
       "resting_orders": [
         {
           "kind": "entry",
-          "order_id": "V5WNO-1798812034451-AN01-B67.5",
-          "ticker": "KXHIGHTOKC-27JAN01-B67.5",
-          "title": "Will the maximum temperature be 67-68° on Jan 1, 2027?",
-          "url": "https://kalshi.com/markets/kxhightokc/kxhightokc-27jan01",
-          "side": "NO",
-          "contracts": 23,
-          "limit_price": 0.87,
-          "tier_pct": 0.025,
-          "cost_est": 20.06,
-          "queue_ahead": 0,
-          "placed_et": "Jan 1 9:00 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "V5WNO-1798814415282-AN01-B80.5",
           "ticker": "KXHIGHTHOU-27JAN01-B80.5",
           "title": "Will the maximum temperature be 80-81° on Jan 1, 2027?",
@@ -10112,27 +10116,13 @@
           "limit_price": 0.89,
           "tier_pct": 0.01525,
           "cost_est": 12.48,
-          "queue_ahead": 0,
+          "queue_ahead": 0.0,
           "placed_et": "Jan 1 9:40 AM ET"
         }
       ],
       "pending_orders": [
         {
           "kind": "entry",
-          "order_id": "V5WNO-1798812034451-AN01-B67.5",
-          "ticker": "KXHIGHTOKC-27JAN01-B67.5",
-          "title": "Will the maximum temperature be 67-68° on Jan 1, 2027?",
-          "url": "https://kalshi.com/markets/kxhightokc/kxhightokc-27jan01",
-          "side": "NO",
-          "contracts": 23,
-          "limit_price": 0.87,
-          "tier_pct": 0.025,
-          "cost_est": 20.06,
-          "queue_ahead": 0,
-          "placed_et": "Jan 1 9:00 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "V5WNO-1798814415282-AN01-B80.5",
           "ticker": "KXHIGHTHOU-27JAN01-B80.5",
           "title": "Will the maximum temperature be 80-81° on Jan 1, 2027?",
@@ -10142,7 +10132,7 @@
           "limit_price": 0.89,
           "tier_pct": 0.01525,
           "cost_est": 12.48,
-          "queue_ahead": 0,
+          "queue_ahead": 0.0,
           "placed_et": "Jan 1 9:40 AM ET"
         }
       ],
@@ -11041,17 +11031,17 @@
           "v": 829.98
         },
         {
-          "t": "Jan 1 9:40 AM ET",
-          "v": 830.18
+          "t": "Jan 1 9:45 AM ET",
+          "v": 831.08
         }
       ],
       "clv_n": 19,
       "avg_clv_kalshi_c": -11.32,
       "clv_positive_share": 0.474,
       "openCost": 141.7,
-      "openCount": 9,
-      "pendingCount": 2,
-      "lastCycle": "Jan 01 09:40:15 AM ET",
+      "openCount": 10,
+      "pendingCount": 1,
+      "lastCycle": "Jan 01 09:45:11 AM ET",
       "archived": false
     },
     {
@@ -11075,9 +11065,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Jan 01 09:40:29 AM ET",
-      "cycle_duration_s": 19.32,
-      "run_gap_s": 296.4,
+      "last_cycle_et": "Jan 01 09:45:18 AM ET",
+      "cycle_duration_s": 7.35,
+      "run_gap_s": 281.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -11419,7 +11409,7 @@
           "v": 1000.0
         },
         {
-          "t": "Jan 1 9:40 AM ET",
+          "t": "Jan 1 9:45 AM ET",
           "v": 1000.0
         }
       ],
@@ -11429,7 +11419,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Jan 01 09:40:29 AM ET",
+      "lastCycle": "Jan 01 09:45:18 AM ET",
       "archived": false
     },
     {
@@ -11453,9 +11443,9 @@
       "settled": 17,
       "open_count": 0,
       "resting_count": 1,
-      "last_cycle_et": "Jan 01 09:40:18 AM ET",
-      "cycle_duration_s": 4.37,
-      "run_gap_s": 299.7,
+      "last_cycle_et": "Jan 01 09:45:14 AM ET",
+      "cycle_duration_s": 2.87,
+      "run_gap_s": 293.2,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -12355,7 +12345,7 @@
           "v": 1001.51
         },
         {
-          "t": "Jan 1 9:40 AM ET",
+          "t": "Jan 1 9:45 AM ET",
           "v": 1001.51
         }
       ],
@@ -12365,7 +12355,7 @@
       "openCost": 7.34,
       "openCount": 0,
       "pendingCount": 1,
-      "lastCycle": "Jan 01 09:40:18 AM ET",
+      "lastCycle": "Jan 01 09:45:14 AM ET",
       "archived": false
     },
     {
@@ -12389,9 +12379,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Jan 01 09:40:16 AM ET",
-      "cycle_duration_s": 1.64,
-      "run_gap_s": 302.3,
+      "last_cycle_et": "Jan 01 09:45:15 AM ET",
+      "cycle_duration_s": 1.51,
+      "run_gap_s": 298.0,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -12733,7 +12723,7 @@
           "v": 1000.0
         },
         {
-          "t": "Jan 1 9:40 AM ET",
+          "t": "Jan 1 9:45 AM ET",
           "v": 1000.0
         }
       ],
@@ -12743,7 +12733,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Jan 01 09:40:16 AM ET",
+      "lastCycle": "Jan 01 09:45:15 AM ET",
       "archived": false
     }
   ]
