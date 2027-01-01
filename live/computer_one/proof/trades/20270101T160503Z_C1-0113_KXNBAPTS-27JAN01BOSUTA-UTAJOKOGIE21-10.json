@@ -1,0 +1,139 @@
+{
+  "contracts": 12,
+  "cost": 9.6336,
+  "extra": {
+    "fill_reason": "fifo_queue_cleared",
+    "order_id": "C1O-1798817706028-KOGIE21-10",
+    "queue_init": 50.0
+  },
+  "fee": 0.0336,
+  "fetched_utc": "2027-01-01T16:05:03+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-04T02:30:00Z",
+    "created_time": "2027-01-01T05:40:57.531069Z",
+    "custom_strike": {
+      "basketball_player": "23ef2bb4-e11a-46ed-bc4f-5314321de04d",
+      "basketball_team": "6f60dfb1-fda1-423f-b76f-67e9d24b9644"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAPTS-27JAN01BOSUTA",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-02T05:30:00Z",
+    "expiration_value": "",
+    "floor_strike": 9.5,
+    "last_price_dollars": "0.1800",
+    "latest_expiration_time": "2027-01-04T02:30:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.8100",
+    "no_bid_dollars": "0.7900",
+    "no_sub_title": "Josh Okogie: 10+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-02T05:30:00Z",
+    "open_interest_fp": "195.65",
+    "open_time": "2027-01-01T05:45:48.517809Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "",
+    "rules_primary": "If Josh Okogie records 10+ points in the Boston vs Utah Pro Basketball game originally scheduled for Jan 1, 2027, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's points recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBAPTS-27JAN01BOSUTA-UTAJOKOGIE21-10",
+    "title": "Josh Okogie: 10+ points",
+    "updated_time": "2027-01-01T06:41:14.932464Z",
+    "volume_24h_fp": "30.00",
+    "volume_fp": "210.63",
+    "yes_ask_dollars": "0.2100",
+    "yes_ask_size_fp": "151.00",
+    "yes_bid_dollars": "0.1900",
+    "yes_bid_size_fp": "8.00",
+    "yes_sub_title": "Josh Okogie: 10+"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.481,
+      "limit_c": 80.0,
+      "limit_queue_qty": 50.0,
+      "opp_top3_qty": 55.0,
+      "opp_top_levels": [
+        [
+          19.0,
+          5.0
+        ],
+        [
+          18.0,
+          20.0
+        ],
+        [
+          17.0,
+          30.0
+        ]
+      ],
+      "opp_within2c_qty": 55.0,
+      "side": "no",
+      "side_top3_qty": 157.0,
+      "side_top_levels": [
+        [
+          80.0,
+          50.0
+        ],
+        [
+          79.0,
+          50.0
+        ],
+        [
+          78.0,
+          57.0
+        ]
+      ],
+      "side_within2c_qty": 157.0
+    },
+    "entry_edge": 0.1638,
+    "estimate": 0.9666,
+    "fill_reason": "fifo_queue_cleared",
+    "full_kelly": 0.830382,
+    "group_key": "27JAN01BOSUTA|UTAJOKOGIE21",
+    "kelly_mult": 0.45,
+    "player_name": "Josh Okogie",
+    "projection": {
+      "base_rate_pm": 0.2237,
+      "injury_status": "active",
+      "key_teammates_out": 2,
+      "matchup_factor": 0.9376,
+      "mu": 3.2537,
+      "n_games": 15,
+      "pace_factor": 1.0099,
+      "playable": true,
+      "position": "G",
+      "proj_min": 14.93,
+      "rest_days": 1,
+      "rest_factor": 1.0,
+      "sigma": 2.7658,
+      "stat": "pts",
+      "usage_factor": 1.0291,
+      "var": 7.6494
+    },
+    "queue_init": 50.0,
+    "sleeve": "nba_props",
+    "stat": "pts",
+    "threshold": 10,
+    "tier_pct": 0.01,
+    "tipoff_utc": "2027-01-02T02:30:00+00:00"
+  },
+  "price": 0.8,
+  "side": "no"
+}
