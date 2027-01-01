@@ -1,0 +1,60 @@
+{
+  "fetched_utc": "2027-01-01T03:20:02+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T03:15:20Z",
+    "created_time": "2026-12-31T07:21:29.606762Z",
+    "custom_strike": {
+      "basketball_player": "5bd1435d-e77a-4202-bff3-6977979e10c1",
+      "basketball_team": "d3c8c2ac-c4a0-4d67-8b16-53cb91118dfc"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAPTS-26DEC31LALNOP",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T04:00:00Z",
+    "expiration_value": "24",
+    "floor_strike": 19.5,
+    "last_price_dollars": "0.9900",
+    "latest_expiration_time": "2027-01-03T01:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "1.0000",
+    "no_bid_dollars": "0.0000",
+    "no_sub_title": "Jalen Green: 20+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T04:00:00Z",
+    "open_interest_fp": "5070.23",
+    "open_time": "2026-12-31T07:26:23.754843Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "yes",
+    "rules_primary": "If Jalen Green records 20+ points in the Los Angeles L vs New Orleans Pro Basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's points recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "settlement_ts": "2027-01-01T03:17:23.751114Z",
+    "settlement_value_dollars": "1.0000",
+    "status": "finalized",
+    "strike_type": "greater",
+    "ticker": "KXNBAPTS-26DEC31LALNOP-NOPJGREEN4-20",
+    "title": "Jalen Green: 20+ points",
+    "updated_time": "2027-01-01T03:17:23.816065Z",
+    "volume_24h_fp": "6985.02",
+    "volume_fp": "7252.50",
+    "yes_ask_dollars": "1.0000",
+    "yes_ask_size_fp": "0.00",
+    "yes_bid_dollars": "0.0000",
+    "yes_bid_size_fp": "0.00",
+    "yes_sub_title": "Jalen Green: 20+"
+  },
+  "request": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC31LALNOP-NOPJGREEN4-20"
+}
