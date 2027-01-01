@@ -1,0 +1,121 @@
+{
+  "contracts": 13,
+  "cost": 7.8546,
+  "extra": {
+    "fill_reason": "fifo_queue_cleared",
+    "order_id": "C2O-1798822536576-AN01-B52.5",
+    "queue_init": 0
+  },
+  "fee": 0.0546,
+  "fetched_utc": "2027-01-01T17:00:35+00:00",
+  "market": {
+    "can_close_early": true,
+    "cap_strike": 53,
+    "close_time": "2027-01-02T04:59:00Z",
+    "created_time": "2026-12-31T10:31:53.637037Z",
+    "custom_strike": {
+      "City": "Louisville",
+      "structured_city_id": "8fbdb1f5-32ef-4819-baa7-255dbc48169f"
+    },
+    "early_close_condition": "The Last Trading Time will be 11:59 PM local time on January 01, 2027 regardless of any data releases or events occurring. Expiration will occur on the sooner of the first 7:00 or 8:00\nAM ET following the release of the data for January 01, 2027, or one week after January 01, 2027.",
+    "event_ticker": "KXHIGHTSDF-27JAN01",
+    "exchange_index": 0,
+    "expected_expiration_time": "2027-01-02T20:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 52,
+    "last_price_dollars": "0.4100",
+    "latest_expiration_time": "2027-01-08T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.6100",
+    "no_bid_dollars": "0.5900",
+    "no_sub_title": "52\u00b0 to 53\u00b0",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-02T15:00:00Z",
+    "open_interest_fp": "241.46",
+    "open_time": "2026-12-31T15:00:00Z",
+    "previous_price_dollars": "0.3000",
+    "previous_yes_ask_dollars": "0.3000",
+    "previous_yes_bid_dollars": "0.2100",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If the maximum temperature recorded at Louisville (CLISDF) for Jan 1, 2027, is between 52-53\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 300,
+    "status": "active",
+    "strike_type": "between",
+    "ticker": "KXHIGHTSDF-27JAN01-B52.5",
+    "title": "Will the maximum temperature be 52-53\u00b0 on Jan 1, 2027?",
+    "updated_time": "2026-12-31T15:00:00.947389Z",
+    "volume_24h_fp": "244.30",
+    "volume_fp": "247.46",
+    "yes_ask_dollars": "0.4100",
+    "yes_ask_size_fp": "27.00",
+    "yes_bid_dollars": "0.3900",
+    "yes_bid_size_fp": "3.00",
+    "yes_sub_title": "52\u00b0 to 53\u00b0"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.506,
+      "limit_c": 60.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 14.05,
+      "opp_top_levels": [
+        [
+          37.0,
+          0.05
+        ],
+        [
+          36.0,
+          8.0
+        ],
+        [
+          35.0,
+          6.0
+        ]
+      ],
+      "opp_within2c_qty": 14.05,
+      "side": "no",
+      "side_top3_qty": 42.81,
+      "side_top_levels": [
+        [
+          59.0,
+          17.0
+        ],
+        [
+          58.0,
+          9.81
+        ],
+        [
+          57.0,
+          16.0
+        ]
+      ],
+      "side_within2c_qty": 42.81
+    },
+    "entry_edge": 0.0856,
+    "estimate": 0.6898,
+    "fill_reason": "fifo_queue_cleared",
+    "full_kelly": 0.21629,
+    "group_key": "KXHIGHTSDF|2027-01-01",
+    "implied_temp": 53.19,
+    "queue_init": 0,
+    "sigma": 2.21,
+    "sigma_penalty": 0.905,
+    "sleeve": "main",
+    "t_peak_local": 16.0,
+    "tier_pct": 0.01,
+    "unit": "F"
+  },
+  "price": 0.6,
+  "side": "no"
+}
