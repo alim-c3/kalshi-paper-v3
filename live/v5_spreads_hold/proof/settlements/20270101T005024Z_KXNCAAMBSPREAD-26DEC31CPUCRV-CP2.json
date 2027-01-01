@@ -1,0 +1,58 @@
+{
+  "fetched_utc": "2027-01-01T00:50:24+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T00:47:42Z",
+    "created_time": "2026-12-30T21:19:52.717212Z",
+    "custom_strike": {
+      "basketball_team": "1be28ec6-a1bd-42c2-8958-989f875d1636"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNCAAMBSPREAD-26DEC31CPUCRV",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T01:00:00Z",
+    "expiration_value": "3",
+    "floor_strike": 1.5,
+    "last_price_dollars": "0.9900",
+    "latest_expiration_time": "2027-01-02T22:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "1.0000",
+    "no_bid_dollars": "0.0000",
+    "no_sub_title": "Cal Poly wins by over 1.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T01:00:00Z",
+    "open_interest_fp": "6822.97",
+    "open_time": "2026-12-30T21:20:00Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.4800",
+    "previous_yes_bid_dollars": "0.4200",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "yes",
+    "rules_primary": "If Cal Poly wins by more than 1.5 points in the Cal Poly vs UC Riverside men's college basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "settlement_ts": "2027-01-01T00:49:28.801741Z",
+    "settlement_value_dollars": "1.0000",
+    "status": "finalized",
+    "strike_type": "greater",
+    "ticker": "KXNCAAMBSPREAD-26DEC31CPUCRV-CP2",
+    "title": "Cal Poly wins by over 1.5 points",
+    "updated_time": "2027-01-01T00:49:28.813674Z",
+    "volume_24h_fp": "14121.49",
+    "volume_fp": "14386.27",
+    "yes_ask_dollars": "1.0000",
+    "yes_ask_size_fp": "0.00",
+    "yes_bid_dollars": "0.0000",
+    "yes_bid_size_fp": "0.00",
+    "yes_sub_title": "Cal Poly wins by over 1.5 points"
+  },
+  "request": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNCAAMBSPREAD-26DEC31CPUCRV-CP2"
+}
