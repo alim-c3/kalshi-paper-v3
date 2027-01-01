@@ -1,6 +1,6 @@
 {
   "cash": 1025.5277,
-  "checksum": "02587edf6be47bbc",
+  "checksum": "042030209bcdf65e",
   "closed": [
     {
       "book_depth": {
@@ -9285,19 +9285,2315 @@
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31nykphx"
     }
   ],
-  "cycle_duration_s": 0.5,
-  "cycles": 689,
+  "cycle_duration_s": 2.3,
+  "cycles": 690,
   "day": "2027-01-01",
   "day_start_equity": 1025.5277,
-  "last_cycle_finished_et": "Jan 01 04:55:01 AM ET",
-  "last_cycle_finished_utc": "2027-01-01T09:55:01+00:00",
-  "last_cycle_started_et": "Jan 01 04:55:01 AM ET",
-  "last_cycle_started_utc": "2027-01-01T09:55:01+00:00",
-  "last_cycle_utc": "2027-01-01T09:55:01+00:00",
-  "open_orders": {},
+  "last_cycle_finished_et": "Jan 01 05:00:03 AM ET",
+  "last_cycle_finished_utc": "2027-01-01T10:00:03+00:00",
+  "last_cycle_started_et": "Jan 01 05:00:01 AM ET",
+  "last_cycle_started_utc": "2027-01-01T10:00:01+00:00",
+  "last_cycle_utc": "2027-01-01T10:00:03+00:00",
+  "open_orders": {
+    "C1O-1798797602901-HNSON12-10": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.964,
+        "limit_c": 37.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 60.0,
+        "opp_top_levels": [
+          [
+            61.0,
+            24.0
+          ],
+          [
+            60.0,
+            13.0
+          ],
+          [
+            59.0,
+            23.0
+          ]
+        ],
+        "opp_within2c_qty": 60.0,
+        "side": "no",
+        "side_top3_qty": 3245.55,
+        "side_top_levels": [
+          [
+            36.0,
+            45.0
+          ],
+          [
+            35.0,
+            1243.55
+          ],
+          [
+            34.0,
+            1957.0
+          ]
+        ],
+        "side_within2c_qty": 3245.55
+      },
+      "contracts": 27,
+      "cost_est": 10.1002,
+      "entry_edge": 0.1749,
+      "estimate": 0.549,
+      "event_ticker": "KXNBAPTS-27JAN01SASWAS",
+      "fee_est": 0.1102,
+      "full_kelly": 0.279472,
+      "group_key": "27JAN01SASWAS|WASTJOHNSON12",
+      "kelly_mult": 0.45,
+      "last_bid": 0.36,
+      "last_volume": 7.0,
+      "limit_price": 0.37,
+      "order_id": "C1O-1798797602901-HNSON12-10",
+      "placed_utc": "2027-01-01T10:00:02+00:00",
+      "player_name": "Tre Johnson",
+      "projection": {
+        "base_rate_pm": 0.4681,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9402,
+        "mu": 9.5592,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 20.57,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.8379,
+        "stat": "pts",
+        "usage_factor": 1.0561,
+        "var": 23.4049
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 10,
+      "ticker": "KXNBAPTS-27JAN01SASWAS-WASTJOHNSON12-10",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Tre Johnson: 10+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01saswas"
+    },
+    "C1O-1798797602922-ANYAMA1-35": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.696,
+        "limit_c": 29.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 400.0,
+        "opp_top_levels": [
+          [
+            70.0,
+            6.0
+          ],
+          [
+            69.0,
+            13.0
+          ],
+          [
+            68.0,
+            381.0
+          ]
+        ],
+        "opp_within2c_qty": 400.0,
+        "side": "yes",
+        "side_top3_qty": 2233.0,
+        "side_top_levels": [
+          [
+            28.0,
+            3.0
+          ],
+          [
+            27.0,
+            1262.0
+          ],
+          [
+            26.0,
+            968.0
+          ]
+        ],
+        "side_within2c_qty": 2233.0
+      },
+      "contracts": 34,
+      "cost_est": 9.9826,
+      "entry_edge": 0.1694,
+      "estimate": 0.4631,
+      "event_ticker": "KXNBAPTS-27JAN01SASWAS",
+      "fee_est": 0.1226,
+      "full_kelly": 0.239807,
+      "group_key": "27JAN01SASWAS|SASVWEMBANYAMA1",
+      "kelly_mult": 0.45,
+      "last_bid": 0.28,
+      "last_volume": 88.1,
+      "limit_price": 0.29,
+      "order_id": "C1O-1798797602922-ANYAMA1-35",
+      "placed_utc": "2027-01-01T10:00:02+00:00",
+      "player_name": "Victor Wembanyama",
+      "projection": {
+        "base_rate_pm": 0.9785,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0178,
+        "mu": 34.1907,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "F",
+        "proj_min": 33.33,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 7.5759,
+        "stat": "pts",
+        "usage_factor": 1.0564,
+        "var": 57.3941
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 35,
+      "ticker": "KXNBAPTS-27JAN01SASWAS-SASVWEMBANYAMA1-35",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Victor Wembanyama: 35+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01saswas"
+    },
+    "C1O-1798797602968-ANYAMA1-10": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.504,
+        "limit_c": 71.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 599.0,
+        "opp_top_levels": [
+          [
+            27.0,
+            125.0
+          ],
+          [
+            26.0,
+            404.0
+          ],
+          [
+            25.0,
+            70.0
+          ]
+        ],
+        "opp_within2c_qty": 599.0,
+        "side": "yes",
+        "side_top3_qty": 1814.02,
+        "side_top_levels": [
+          [
+            70.0,
+            8.0
+          ],
+          [
+            69.0,
+            1006.02
+          ],
+          [
+            68.0,
+            800.0
+          ]
+        ],
+        "side_within2c_qty": 1814.02
+      },
+      "contracts": 14,
+      "cost_est": 9.9905,
+      "entry_edge": 0.1502,
+      "estimate": 0.8639,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.0505,
+      "full_kelly": 0.524516,
+      "group_key": "27JAN01SASWAS|SASVWEMBANYAMA1",
+      "kelly_mult": 0.45,
+      "last_bid": 0.7,
+      "last_volume": 17.61,
+      "limit_price": 0.71,
+      "order_id": "C1O-1798797602968-ANYAMA1-10",
+      "placed_utc": "2027-01-01T10:00:02+00:00",
+      "player_name": "Victor Wembanyama",
+      "projection": {
+        "base_rate_pm": 0.3919,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0281,
+        "mu": 13.7477,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "F",
+        "proj_min": 33.33,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 3.924,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 15.3975
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 10,
+      "ticker": "KXNBAREB-27JAN01SASWAS-SASVWEMBANYAMA1-10",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Victor Wembanyama: 10+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
+    },
+    "C1O-1798797603015-ANYAMA1-16": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.721,
+        "limit_c": 16.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 306.0,
+        "opp_top_levels": [
+          [
+            82.0,
+            6.0
+          ],
+          [
+            81.0,
+            159.0
+          ],
+          [
+            80.0,
+            141.0
+          ]
+        ],
+        "opp_within2c_qty": 306.0,
+        "side": "yes",
+        "side_top3_qty": 1890.0,
+        "side_top_levels": [
+          [
+            15.0,
+            30.0
+          ],
+          [
+            14.0,
+            1030.0
+          ],
+          [
+            13.0,
+            830.0
+          ]
+        ],
+        "side_within2c_qty": 1890.0
+      },
+      "contracts": 63,
+      "cost_est": 10.2282,
+      "entry_edge": 0.1501,
+      "estimate": 0.3125,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.1482,
+      "full_kelly": 0.179219,
+      "group_key": "27JAN01SASWAS|SASVWEMBANYAMA1",
+      "kelly_mult": 0.45,
+      "last_bid": 0.15,
+      "last_volume": 0.0,
+      "limit_price": 0.16,
+      "order_id": "C1O-1798797603015-ANYAMA1-16",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Victor Wembanyama",
+      "projection": {
+        "base_rate_pm": 0.3919,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0281,
+        "mu": 13.7477,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "F",
+        "proj_min": 33.33,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 3.924,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 15.3975
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 16,
+      "ticker": "KXNBAREB-27JAN01SASWAS-SASVWEMBANYAMA1-16",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Victor Wembanyama: 16+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
+    },
+    "C1O-1798797603103-ASSELL24-4": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.721,
+        "limit_c": 55.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 212.0,
+        "opp_top_levels": [
+          [
+            43.0,
+            2.0
+          ],
+          [
+            42.0,
+            18.0
+          ],
+          [
+            41.0,
+            192.0
+          ]
+        ],
+        "opp_within2c_qty": 212.0,
+        "side": "yes",
+        "side_top3_qty": 1309.0,
+        "side_top_levels": [
+          [
+            54.0,
+            164.0
+          ],
+          [
+            53.0,
+            103.0
+          ],
+          [
+            52.0,
+            1042.0
+          ]
+        ],
+        "side_within2c_qty": 1309.0
+      },
+      "contracts": 18,
+      "cost_est": 9.978,
+      "entry_edge": 0.1184,
+      "estimate": 0.6728,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.078,
+      "full_kelly": 0.265723,
+      "group_key": "27JAN01SASWAS|SASDVASSELL24",
+      "kelly_mult": 0.45,
+      "last_bid": 0.54,
+      "last_volume": 0.0,
+      "limit_price": 0.55,
+      "order_id": "C1O-1798797603103-ASSELL24-4",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Devin Vassell",
+      "projection": {
+        "base_rate_pm": 0.1369,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0194,
+        "mu": 4.6847,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 32.8,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 2.2906,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 5.2469
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 4,
+      "ticker": "KXNBAREB-27JAN01SASWAS-SASDVASSELL24-4",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Devin Vassell: 4+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
+    },
+    "C1O-1798797603125-SCASTLE5-6": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.762,
+        "limit_c": 59.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 164.0,
+        "opp_top_levels": [
+          [
+            39.0,
+            10.0
+          ],
+          [
+            38.0,
+            23.0
+          ],
+          [
+            37.0,
+            131.0
+          ]
+        ],
+        "opp_within2c_qty": 164.0,
+        "side": "no",
+        "side_top3_qty": 1216.0,
+        "side_top_levels": [
+          [
+            58.0,
+            8.0
+          ],
+          [
+            57.0,
+            33.0
+          ],
+          [
+            56.0,
+            1175.0
+          ]
+        ],
+        "side_within2c_qty": 1216.0
+      },
+      "contracts": 17,
+      "cost_est": 10.102,
+      "entry_edge": 0.1141,
+      "estimate": 0.7084,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.072,
+      "full_kelly": 0.281149,
+      "group_key": "27JAN01SASWAS|SASSCASTLE5",
+      "kelly_mult": 0.45,
+      "last_bid": 0.58,
+      "last_volume": 0.0,
+      "limit_price": 0.59,
+      "order_id": "C1O-1798797603125-SCASTLE5-6",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Stephon Castle",
+      "projection": {
+        "base_rate_pm": 0.1263,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0194,
+        "mu": 4.4111,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 33.47,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 2.3463,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 5.5051
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 6,
+      "ticker": "KXNBAREB-27JAN01SASWAS-SASSCASTLE5-6",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Stephon Castle: 6+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
+    },
+    "C1O-1798797603147-HARPER2-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.717,
+        "limit_c": 23.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 992.0,
+        "opp_top_levels": [
+          [
+            76.0,
+            7.0
+          ],
+          [
+            75.0,
+            24.0
+          ],
+          [
+            71.0,
+            961.0
+          ]
+        ],
+        "opp_within2c_qty": 31.0,
+        "side": "no",
+        "side_top3_qty": 6007.05,
+        "side_top_levels": [
+          [
+            22.0,
+            2904.0
+          ],
+          [
+            21.0,
+            1471.0
+          ],
+          [
+            20.0,
+            1632.05
+          ]
+        ],
+        "side_within2c_qty": 6007.05
+      },
+      "contracts": 43,
+      "cost_est": 10.0233,
+      "entry_edge": 0.1135,
+      "estimate": 0.3466,
+      "event_ticker": "KXNBAPTS-27JAN01SASWAS",
+      "fee_est": 0.1333,
+      "full_kelly": 0.14804,
+      "group_key": "27JAN01SASWAS|SASDHARPER2",
+      "kelly_mult": 0.45,
+      "last_bid": 0.22,
+      "last_volume": 0.0,
+      "limit_price": 0.23,
+      "order_id": "C1O-1798797603147-HARPER2-15",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Dylan Harper",
+      "projection": {
+        "base_rate_pm": 0.5774,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0202,
+        "mu": 18.5834,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 31.29,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 8.311,
+        "stat": "pts",
+        "usage_factor": 1.0339,
+        "var": 69.073
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-27JAN01SASWAS-SASDHARPER2-15",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Dylan Harper: 15+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01saswas"
+    },
+    "C1O-1798797603169-RINGTON7-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.2,
+        "limit_c": 33.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1819.0,
+        "opp_top_levels": [
+          [
+            62.0,
+            7.0
+          ],
+          [
+            61.0,
+            1012.0
+          ],
+          [
+            60.0,
+            800.0
+          ]
+        ],
+        "opp_within2c_qty": 1819.0,
+        "side": "no",
+        "side_top3_qty": 1212.1,
+        "side_top_levels": [
+          [
+            32.0,
+            1.1
+          ],
+          [
+            31.0,
+            961.0
+          ],
+          [
+            30.0,
+            250.0
+          ]
+        ],
+        "side_within2c_qty": 1212.1
+      },
+      "contracts": 30,
+      "cost_est": 10.0161,
+      "entry_edge": 0.1134,
+      "estimate": 0.4473,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.1161,
+      "full_kelly": 0.170188,
+      "group_key": "27JAN01SASWAS|WASBCARRINGTON7",
+      "kelly_mult": 0.45,
+      "last_bid": 0.32,
+      "last_volume": 0.0,
+      "limit_price": 0.33,
+      "order_id": "C1O-1798797603169-RINGTON7-2",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Bub Carrington",
+      "projection": {
+        "base_rate_pm": 0.0988,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9716,
+        "mu": 2.0422,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 20.26,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 1.7282,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 2.9867
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 2,
+      "ticker": "KXNBAREB-27JAN01SASWAS-WASBCARRINGTON7-2",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Bub Carrington: 2+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
+    },
+    "C1O-1798797603190-PAGNIE30-6": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.965,
+        "limit_c": 44.0,
+        "limit_queue_qty": 26.0,
+        "opp_top3_qty": 4.39,
+        "opp_top_levels": [
+          [
+            55.0,
+            1.0
+          ],
+          [
+            54.0,
+            3.33
+          ],
+          [
+            51.0,
+            0.06
+          ]
+        ],
+        "opp_within2c_qty": 4.33,
+        "side": "yes",
+        "side_top3_qty": 245.25,
+        "side_top_levels": [
+          [
+            44.0,
+            26.0
+          ],
+          [
+            43.0,
+            85.05
+          ],
+          [
+            42.0,
+            134.2
+          ]
+        ],
+        "side_within2c_qty": 245.25
+      },
+      "contracts": 23,
+      "cost_est": 10.2192,
+      "entry_edge": 0.1102,
+      "estimate": 0.5546,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.0992,
+      "full_kelly": 0.198403,
+      "group_key": "27JAN01SASWAS|SASJCHAMPAGNIE30",
+      "kelly_mult": 0.45,
+      "last_bid": 0.44,
+      "last_volume": 2.0,
+      "limit_price": 0.44,
+      "order_id": "C1O-1798797603190-PAGNIE30-6",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Julian Champagnie",
+      "projection": {
+        "base_rate_pm": 0.1833,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0281,
+        "mu": 6.0614,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "F",
+        "proj_min": 31.42,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 2.6055,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 6.7888
+      },
+      "queue_ahead": 26.0,
+      "queue_init": 26.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 6,
+      "ticker": "KXNBAREB-27JAN01SASWAS-SASJCHAMPAGNIE30-6",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Julian Champagnie: 6+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
+    },
+    "C1O-1798797603234-HARPER2-20": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.698,
+        "limit_c": 49.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 770.05,
+        "opp_top_levels": [
+          [
+            49.0,
+            12.05
+          ],
+          [
+            48.0,
+            229.0
+          ],
+          [
+            47.0,
+            529.0
+          ]
+        ],
+        "opp_within2c_qty": 770.05,
+        "side": "no",
+        "side_top3_qty": 4333.76,
+        "side_top_levels": [
+          [
+            48.0,
+            223.7
+          ],
+          [
+            47.0,
+            2920.06
+          ],
+          [
+            46.0,
+            1190.0
+          ]
+        ],
+        "side_within2c_qty": 4333.76
+      },
+      "contracts": 20,
+      "cost_est": 9.8875,
+      "entry_edge": 0.0996,
+      "estimate": 0.594,
+      "event_ticker": "KXNBAPTS-27JAN01SASWAS",
+      "fee_est": 0.0875,
+      "full_kelly": 0.197056,
+      "group_key": "27JAN01SASWAS|SASDHARPER2",
+      "kelly_mult": 0.45,
+      "last_bid": 0.48,
+      "last_volume": 47.66,
+      "limit_price": 0.49,
+      "order_id": "C1O-1798797603234-HARPER2-20",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Dylan Harper",
+      "projection": {
+        "base_rate_pm": 0.5774,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0202,
+        "mu": 18.5834,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 31.29,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 8.311,
+        "stat": "pts",
+        "usage_factor": 1.0339,
+        "var": 69.073
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-27JAN01SASWAS-SASDHARPER2-20",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Dylan Harper: 20+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01saswas"
+    },
+    "C1O-1798797603297-CASTLE5-10": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.672,
+        "limit_c": 25.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 295.37,
+        "opp_top_levels": [
+          [
+            73.0,
+            17.0
+          ],
+          [
+            72.0,
+            102.37
+          ],
+          [
+            71.0,
+            176.0
+          ]
+        ],
+        "opp_within2c_qty": 295.37,
+        "side": "yes",
+        "side_top3_qty": 1503.1,
+        "side_top_levels": [
+          [
+            24.0,
+            40.1
+          ],
+          [
+            23.0,
+            88.0
+          ],
+          [
+            22.0,
+            1375.0
+          ]
+        ],
+        "side_within2c_qty": 1503.1
+      },
+      "contracts": 40,
+      "cost_est": 10.1313,
+      "entry_edge": 0.0927,
+      "estimate": 0.346,
+      "event_ticker": "KXNBAAST-27JAN01SASWAS",
+      "fee_est": 0.1313,
+      "full_kelly": 0.124204,
+      "group_key": "27JAN01SASWAS|SASSCASTLE5",
+      "kelly_mult": 0.45,
+      "last_bid": 0.24,
+      "last_volume": 1.0,
+      "limit_price": 0.25,
+      "order_id": "C1O-1798797603297-CASTLE5-10",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Stephon Castle",
+      "projection": {
+        "base_rate_pm": 0.2418,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.019,
+        "mu": 8.4202,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 33.47,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 3.3674,
+        "stat": "ast",
+        "usage_factor": 1.0474,
+        "var": 11.3393
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 10,
+      "ticker": "KXNBAAST-27JAN01SASWAS-SASSCASTLE5-10",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Stephon Castle: 10+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01saswas"
+    },
+    "C1O-1798797603368-YBANTSA4-4": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.341,
+        "limit_c": 40.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 571.0,
+        "opp_top_levels": [
+          [
+            57.0,
+            7.0
+          ],
+          [
+            56.0,
+            533.0
+          ],
+          [
+            55.0,
+            31.0
+          ]
+        ],
+        "opp_within2c_qty": 571.0,
+        "side": "yes",
+        "side_top3_qty": 1163.05,
+        "side_top_levels": [
+          [
+            39.0,
+            1.0
+          ],
+          [
+            38.0,
+            201.0
+          ],
+          [
+            37.0,
+            961.05
+          ]
+        ],
+        "side_within2c_qty": 1163.05
+      },
+      "contracts": 25,
+      "cost_est": 10.105,
+      "entry_edge": 0.0883,
+      "estimate": 0.4925,
+      "event_ticker": "KXNBAAST-27JAN01SASWAS",
+      "fee_est": 0.105,
+      "full_kelly": 0.148229,
+      "group_key": "27JAN01SASWAS|WASADYBANTSA4",
+      "kelly_mult": 0.45,
+      "last_bid": 0.39,
+      "last_volume": 0.0,
+      "limit_price": 0.4,
+      "order_id": "C1O-1798797603368-YBANTSA4-4",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "AJ Dybantsa",
+      "projection": {
+        "base_rate_pm": 0.1009,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9578,
+        "mu": 3.6746,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "F",
+        "proj_min": 36.0,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.0287,
+        "stat": "ast",
+        "usage_factor": 1.0567,
+        "var": 4.1155
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 4,
+      "ticker": "KXNBAAST-27JAN01SASWAS-WASADYBANTSA4-4",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "AJ Dybantsa: 4+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01saswas"
+    },
+    "C1O-1798797603415-RINGTON7-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.16,
+        "limit_c": 33.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 2109.05,
+        "opp_top_levels": [
+          [
+            56.0,
+            897.05
+          ],
+          [
+            55.0,
+            12.0
+          ],
+          [
+            54.0,
+            1200.0
+          ]
+        ],
+        "opp_within2c_qty": 2109.05,
+        "side": "no",
+        "side_top3_qty": 1526.05,
+        "side_top_levels": [
+          [
+            32.0,
+            0.05
+          ],
+          [
+            31.0,
+            400.0
+          ],
+          [
+            30.0,
+            1126.0
+          ]
+        ],
+        "side_within2c_qty": 1526.05
+      },
+      "contracts": 30,
+      "cost_est": 10.0161,
+      "entry_edge": 0.0868,
+      "estimate": 0.4207,
+      "event_ticker": "KXNBAAST-27JAN01SASWAS",
+      "fee_est": 0.1161,
+      "full_kelly": 0.130361,
+      "group_key": "27JAN01SASWAS|WASBCARRINGTON7",
+      "kelly_mult": 0.45,
+      "last_bid": 0.32,
+      "last_volume": 0.0,
+      "limit_price": 0.33,
+      "order_id": "C1O-1798797603415-RINGTON7-2",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Bub Carrington",
+      "projection": {
+        "base_rate_pm": 0.1029,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9437,
+        "mu": 2.1149,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 20.26,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 1.7023,
+        "stat": "ast",
+        "usage_factor": 1.0748,
+        "var": 2.8979
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 2,
+      "ticker": "KXNBAAST-27JAN01SASWAS-WASBCARRINGTON7-2",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Bub Carrington: 2+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01saswas"
+    },
+    "C1O-1798797603480-BANTSA4-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.143,
+        "limit_c": 70.0,
+        "limit_queue_qty": 1.0,
+        "opp_top3_qty": 942.1,
+        "opp_top_levels": [
+          [
+            29.0,
+            137.1
+          ],
+          [
+            28.0,
+            799.0
+          ],
+          [
+            27.0,
+            6.0
+          ]
+        ],
+        "opp_within2c_qty": 942.1,
+        "side": "yes",
+        "side_top3_qty": 1257.0,
+        "side_top_levels": [
+          [
+            70.0,
+            1.0
+          ],
+          [
+            68.0,
+            50.0
+          ],
+          [
+            67.0,
+            1206.0
+          ]
+        ],
+        "side_within2c_qty": 51.0
+      },
+      "contracts": 14,
+      "cost_est": 9.8515,
+      "entry_edge": 0.0837,
+      "estimate": 0.7874,
+      "event_ticker": "KXNBAPTS-27JAN01SASWAS",
+      "fee_est": 0.0515,
+      "full_kelly": 0.282538,
+      "group_key": "27JAN01SASWAS|WASADYBANTSA4",
+      "kelly_mult": 0.45,
+      "last_bid": 0.7,
+      "last_volume": 0.01,
+      "limit_price": 0.7,
+      "order_id": "C1O-1798797603480-BANTSA4-15",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "AJ Dybantsa",
+      "projection": {
+        "base_rate_pm": 0.5257,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9472,
+        "mu": 18.9419,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "F",
+        "proj_min": 36.0,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 5.4425,
+        "stat": "pts",
+        "usage_factor": 1.0567,
+        "var": 29.6204
+      },
+      "queue_ahead": 1.0,
+      "queue_init": 1.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-27JAN01SASWAS-WASADYBANTSA4-15",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "AJ Dybantsa: 15+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01saswas"
+    },
+    "C1O-1798797603502-STYOUNG3-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.01,
+        "limit_c": 73.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1981.0,
+        "opp_top_levels": [
+          [
+            24.0,
+            25.0
+          ],
+          [
+            23.0,
+            277.0
+          ],
+          [
+            22.0,
+            1679.0
+          ]
+        ],
+        "opp_within2c_qty": 1981.0,
+        "side": "yes",
+        "side_top3_qty": 1943.0,
+        "side_top_levels": [
+          [
+            72.0,
+            25.0
+          ],
+          [
+            71.0,
+            1056.0
+          ],
+          [
+            70.0,
+            862.0
+          ]
+        ],
+        "side_within2c_qty": 1943.0
+      },
+      "contracts": 13,
+      "cost_est": 9.5349,
+      "entry_edge": 0.0829,
+      "estimate": 0.8164,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.0449,
+      "full_kelly": 0.311072,
+      "group_key": "27JAN01SASWAS|WASTYOUNG3",
+      "kelly_mult": 0.45,
+      "last_bid": 0.72,
+      "last_volume": 0.0,
+      "limit_price": 0.73,
+      "order_id": "C1O-1798797603502-STYOUNG3-2",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Trae Young",
+      "projection": {
+        "base_rate_pm": 0.0895,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9716,
+        "mu": 3.232,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 35.4,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 1.9026,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 3.6199
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 2,
+      "ticker": "KXNBAREB-27JAN01SASWAS-WASTYOUNG3-2",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Trae Young: 2+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
+    },
+    "C1O-1798797603569-LIBALY0-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.86,
+        "limit_c": 88.0,
+        "limit_queue_qty": 0.02,
+        "opp_top3_qty": 78.0,
+        "opp_top_levels": [
+          [
+            11.0,
+            6.0
+          ],
+          [
+            10.0,
+            12.0
+          ],
+          [
+            9.0,
+            60.0
+          ]
+        ],
+        "opp_within2c_qty": 78.0,
+        "side": "no",
+        "side_top3_qty": 1034.52,
+        "side_top_levels": [
+          [
+            88.0,
+            0.02
+          ],
+          [
+            87.0,
+            73.5
+          ],
+          [
+            86.0,
+            961.0
+          ]
+        ],
+        "side_within2c_qty": 1034.52
+      },
+      "contracts": 11,
+      "cost_est": 9.7004,
+      "entry_edge": 0.0756,
+      "estimate": 0.9575,
+      "event_ticker": "KXNBAPTS-27JAN01SASWAS",
+      "fee_est": 0.0204,
+      "full_kelly": 0.640548,
+      "group_key": "27JAN01SASWAS|WASBCOULIBALY0",
+      "kelly_mult": 0.45,
+      "last_bid": 0.88,
+      "last_volume": 0.01,
+      "limit_price": 0.88,
+      "order_id": "C1O-1798797603569-LIBALY0-15",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Bilal Coulibaly",
+      "projection": {
+        "base_rate_pm": 0.2324,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9402,
+        "mu": 5.4677,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 23.83,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.3633,
+        "stat": "pts",
+        "usage_factor": 1.0503,
+        "var": 19.0382
+      },
+      "queue_ahead": 0.02,
+      "queue_init": 0.02,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-27JAN01SASWAS-WASBCOULIBALY0-15",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Bilal Coulibaly: 15+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01saswas"
+    },
+    "C1O-1798797603610-YBANTSA4-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.989,
+        "limit_c": 79.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 17.5,
+        "opp_top_levels": [
+          [
+            19.0,
+            0.5
+          ],
+          [
+            18.0,
+            1.0
+          ],
+          [
+            17.0,
+            16.0
+          ]
+        ],
+        "opp_within2c_qty": 17.5,
+        "side": "yes",
+        "side_top3_qty": 3153.94,
+        "side_top_levels": [
+          [
+            78.0,
+            960.0
+          ],
+          [
+            77.0,
+            1221.94
+          ],
+          [
+            76.0,
+            972.0
+          ]
+        ],
+        "side_within2c_qty": 3153.94
+      },
+      "contracts": 12,
+      "cost_est": 9.5149,
+      "entry_edge": 0.0738,
+      "estimate": 0.8668,
+      "event_ticker": "KXNBAAST-27JAN01SASWAS",
+      "fee_est": 0.0349,
+      "full_kelly": 0.35669,
+      "group_key": "27JAN01SASWAS|WASADYBANTSA4",
+      "kelly_mult": 0.45,
+      "last_bid": 0.78,
+      "last_volume": 0.01,
+      "limit_price": 0.79,
+      "order_id": "C1O-1798797603610-YBANTSA4-2",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "AJ Dybantsa",
+      "projection": {
+        "base_rate_pm": 0.1009,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9578,
+        "mu": 3.6746,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "F",
+        "proj_min": 36.0,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.0287,
+        "stat": "ast",
+        "usage_factor": 1.0567,
+        "var": 4.1155
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 2,
+      "ticker": "KXNBAAST-27JAN01SASWAS-WASADYBANTSA4-2",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "AJ Dybantsa: 2+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01saswas"
+    },
+    "C1O-1798797603633-CASTLE5-12": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.681,
+        "limit_c": 10.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 302.0,
+        "opp_top_levels": [
+          [
+            89.0,
+            1.0
+          ],
+          [
+            88.0,
+            26.0
+          ],
+          [
+            87.0,
+            275.0
+          ]
+        ],
+        "opp_within2c_qty": 302.0,
+        "side": "yes",
+        "side_top3_qty": 1593.0,
+        "side_top_levels": [
+          [
+            9.0,
+            36.0
+          ],
+          [
+            8.0,
+            55.0
+          ],
+          [
+            7.0,
+            1502.0
+          ]
+        ],
+        "side_within2c_qty": 1593.0
+      },
+      "contracts": 100,
+      "cost_est": 10.1575,
+      "entry_edge": 0.0733,
+      "estimate": 0.1749,
+      "event_ticker": "KXNBAAST-27JAN01SASWAS",
+      "fee_est": 0.1575,
+      "full_kelly": 0.081538,
+      "group_key": "27JAN01SASWAS|SASSCASTLE5",
+      "kelly_mult": 0.45,
+      "last_bid": 0.09,
+      "last_volume": 0.0,
+      "limit_price": 0.1,
+      "order_id": "C1O-1798797603633-CASTLE5-12",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Stephon Castle",
+      "projection": {
+        "base_rate_pm": 0.2418,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.019,
+        "mu": 8.4202,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 33.47,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 3.3674,
+        "stat": "ast",
+        "usage_factor": 1.0474,
+        "var": 11.3393
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 12,
+      "ticker": "KXNBAAST-27JAN01SASWAS-SASSCASTLE5-12",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Stephon Castle: 12+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01saswas"
+    },
+    "C1O-1798797603655-OHNSON12-4": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.843,
+        "limit_c": 74.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 130.0,
+        "opp_top_levels": [
+          [
+            24.0,
+            25.0
+          ],
+          [
+            23.0,
+            48.0
+          ],
+          [
+            22.0,
+            57.0
+          ]
+        ],
+        "opp_within2c_qty": 130.0,
+        "side": "no",
+        "side_top3_qty": 1526.04,
+        "side_top_levels": [
+          [
+            73.0,
+            40.0
+          ],
+          [
+            72.0,
+            134.0
+          ],
+          [
+            71.0,
+            1352.04
+          ]
+        ],
+        "side_within2c_qty": 1526.04
+      },
+      "contracts": 13,
+      "cost_est": 9.6638,
+      "entry_edge": 0.0727,
+      "estimate": 0.8161,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.0438,
+      "full_kelly": 0.283167,
+      "group_key": "27JAN01SASWAS|WASTJOHNSON12",
+      "kelly_mult": 0.45,
+      "last_bid": 0.73,
+      "last_volume": 0.01,
+      "limit_price": 0.74,
+      "order_id": "C1O-1798797603655-OHNSON12-4",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Tre Johnson",
+      "projection": {
+        "base_rate_pm": 0.1035,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9716,
+        "mu": 2.1727,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 20.57,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 1.56,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 2.4335
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 4,
+      "ticker": "KXNBAREB-27JAN01SASWAS-WASTJOHNSON12-4",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Tre Johnson: 4+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
+    },
+    "C1O-1798797603678-AGNIE30-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.023,
+        "limit_c": 75.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1460.0,
+        "opp_top_levels": [
+          [
+            23.0,
+            47.0
+          ],
+          [
+            22.0,
+            130.0
+          ],
+          [
+            21.0,
+            1283.0
+          ]
+        ],
+        "opp_within2c_qty": 1460.0,
+        "side": "no",
+        "side_top3_qty": 1395.47,
+        "side_top_levels": [
+          [
+            74.0,
+            33.0
+          ],
+          [
+            73.0,
+            325.47
+          ],
+          [
+            72.0,
+            1037.0
+          ]
+        ],
+        "side_within2c_qty": 1395.47
+      },
+      "contracts": 13,
+      "cost_est": 9.7927,
+      "entry_edge": 0.0706,
+      "estimate": 0.8239,
+      "event_ticker": "KXNBAPTS-27JAN01SASWAS",
+      "fee_est": 0.0427,
+      "full_kelly": 0.286365,
+      "group_key": "27JAN01SASWAS|SASJCHAMPAGNIE30",
+      "kelly_mult": 0.45,
+      "last_bid": 0.74,
+      "last_volume": 7.0,
+      "limit_price": 0.75,
+      "order_id": "C1O-1798797603678-AGNIE30-15",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Julian Champagnie",
+      "projection": {
+        "base_rate_pm": 0.3074,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0178,
+        "mu": 10.1242,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "F",
+        "proj_min": 31.42,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 4.9148,
+        "stat": "pts",
+        "usage_factor": 1.0562,
+        "var": 24.1549
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-27JAN01SASWAS-SASJCHAMPAGNIE30-15",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Julian Champagnie: 15+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01saswas"
+    },
+    "C1O-1798797603697-ULIBALY0-8": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.98,
+        "limit_c": 92.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 31.0,
+        "opp_top_levels": [
+          [
+            7.0,
+            6.0
+          ],
+          [
+            6.0,
+            15.0
+          ],
+          [
+            5.0,
+            10.0
+          ]
+        ],
+        "opp_within2c_qty": 31.0,
+        "side": "no",
+        "side_top3_qty": 3068.0,
+        "side_top_levels": [
+          [
+            91.0,
+            294.0
+          ],
+          [
+            90.0,
+            1000.0
+          ],
+          [
+            89.0,
+            1774.0
+          ]
+        ],
+        "side_within2c_qty": 3068.0
+      },
+      "contracts": 11,
+      "cost_est": 10.1342,
+      "entry_edge": 0.0703,
+      "estimate": 0.9916,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.0142,
+      "full_kelly": 0.893758,
+      "group_key": "27JAN01SASWAS|WASBCOULIBALY0",
+      "kelly_mult": 0.45,
+      "last_bid": 0.91,
+      "last_volume": 0.0,
+      "limit_price": 0.92,
+      "order_id": "C1O-1798797603697-ULIBALY0-8",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Bilal Coulibaly",
+      "projection": {
+        "base_rate_pm": 0.1056,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9716,
+        "mu": 2.5667,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 23.83,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 1.6994,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 2.8879
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 8,
+      "ticker": "KXNBAREB-27JAN01SASWAS-WASBCOULIBALY0-8",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Bilal Coulibaly: 8+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
+    },
+    "C1O-1798797603717-STYOUNG3-6": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.66,
+        "limit_c": 5.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 3585.0,
+        "opp_top_levels": [
+          [
+            91.0,
+            31.0
+          ],
+          [
+            90.0,
+            1972.0
+          ],
+          [
+            89.0,
+            1582.0
+          ]
+        ],
+        "opp_within2c_qty": 3585.0,
+        "side": "yes",
+        "side_top3_qty": 17477.05,
+        "side_top_levels": [
+          [
+            4.0,
+            26.05
+          ],
+          [
+            3.0,
+            1337.0
+          ],
+          [
+            2.0,
+            16114.0
+          ]
+        ],
+        "side_within2c_qty": 17477.05
+      },
+      "contracts": 201,
+      "cost_est": 10.2171,
+      "entry_edge": 0.0695,
+      "estimate": 0.1204,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.1671,
+      "full_kelly": 0.073266,
+      "group_key": "27JAN01SASWAS|WASTYOUNG3",
+      "kelly_mult": 0.45,
+      "last_bid": 0.04,
+      "last_volume": 0.0,
+      "limit_price": 0.05,
+      "order_id": "C1O-1798797603717-STYOUNG3-6",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Trae Young",
+      "projection": {
+        "base_rate_pm": 0.0895,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9716,
+        "mu": 3.232,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 35.4,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 1.9026,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 3.6199
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 6,
+      "ticker": "KXNBAREB-27JAN01SASWAS-WASTYOUNG3-6",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Trae Young: 6+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
+    },
+    "C1O-1798797603740-RINGTON7-4": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.125,
+        "limit_c": 75.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 878.1,
+        "opp_top_levels": [
+          [
+            21.0,
+            6.0
+          ],
+          [
+            20.0,
+            42.1
+          ],
+          [
+            19.0,
+            830.0
+          ]
+        ],
+        "opp_within2c_qty": 878.1,
+        "side": "no",
+        "side_top3_qty": 1129.0,
+        "side_top_levels": [
+          [
+            74.0,
+            1.0
+          ],
+          [
+            73.0,
+            868.0
+          ],
+          [
+            72.0,
+            260.0
+          ]
+        ],
+        "side_within2c_qty": 1129.0
+      },
+      "contracts": 13,
+      "cost_est": 9.7927,
+      "entry_edge": 0.0681,
+      "estimate": 0.8214,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.0427,
+      "full_kelly": 0.275897,
+      "group_key": "27JAN01SASWAS|WASBCARRINGTON7",
+      "kelly_mult": 0.45,
+      "last_bid": 0.74,
+      "last_volume": 0.0,
+      "limit_price": 0.75,
+      "order_id": "C1O-1798797603740-RINGTON7-4",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Bub Carrington",
+      "projection": {
+        "base_rate_pm": 0.0988,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9716,
+        "mu": 2.0422,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 20.26,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 1.7282,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 2.9867
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 4,
+      "ticker": "KXNBAREB-27JAN01SASWAS-WASBCARRINGTON7-4",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Bub Carrington: 4+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
+    },
+    "C1O-1798797603761-ASSELL24-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.77,
+        "limit_c": 87.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 316.0,
+        "opp_top_levels": [
+          [
+            11.0,
+            30.0
+          ],
+          [
+            10.0,
+            60.0
+          ],
+          [
+            9.0,
+            226.0
+          ]
+        ],
+        "opp_within2c_qty": 316.0,
+        "side": "yes",
+        "side_top3_qty": 2435.0,
+        "side_top_levels": [
+          [
+            86.0,
+            31.0
+          ],
+          [
+            85.0,
+            1308.0
+          ],
+          [
+            84.0,
+            1096.0
+          ]
+        ],
+        "side_within2c_qty": 2435.0
+      },
+      "contracts": 11,
+      "cost_est": 9.5918,
+      "entry_edge": 0.0659,
+      "estimate": 0.9379,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.0218,
+      "full_kelly": 0.514795,
+      "group_key": "27JAN01SASWAS|SASDVASSELL24",
+      "kelly_mult": 0.45,
+      "last_bid": 0.86,
+      "last_volume": 0.0,
+      "limit_price": 0.87,
+      "order_id": "C1O-1798797603761-ASSELL24-2",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Devin Vassell",
+      "projection": {
+        "base_rate_pm": 0.1369,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0194,
+        "mu": 4.6847,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 32.8,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 2.2906,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 5.2469
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 2,
+      "ticker": "KXNBAREB-27JAN01SASWAS-SASDVASSELL24-2",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Devin Vassell: 2+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
+    },
+    "C1O-1798797603799-HARPER2-10": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.994,
+        "limit_c": 6.0,
+        "limit_queue_qty": 1081.0,
+        "opp_top3_qty": 62.0,
+        "opp_top_levels": [
+          [
+            93.0,
+            25.0
+          ],
+          [
+            92.0,
+            12.0
+          ],
+          [
+            91.0,
+            25.0
+          ]
+        ],
+        "opp_within2c_qty": 62.0,
+        "side": "no",
+        "side_top3_qty": 20576.0,
+        "side_top_levels": [
+          [
+            6.0,
+            1081.0
+          ],
+          [
+            5.0,
+            3354.0
+          ],
+          [
+            4.0,
+            16141.0
+          ]
+        ],
+        "side_within2c_qty": 20576.0
+      },
+      "contracts": 168,
+      "cost_est": 10.2459,
+      "entry_edge": 0.0606,
+      "estimate": 0.1216,
+      "event_ticker": "KXNBAPTS-27JAN01SASWAS",
+      "fee_est": 0.1659,
+      "full_kelly": 0.064505,
+      "group_key": "27JAN01SASWAS|SASDHARPER2",
+      "kelly_mult": 0.45,
+      "last_bid": 0.06,
+      "last_volume": 0.01,
+      "limit_price": 0.06,
+      "order_id": "C1O-1798797603799-HARPER2-10",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Dylan Harper",
+      "projection": {
+        "base_rate_pm": 0.5774,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0202,
+        "mu": 18.5834,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 31.29,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 8.311,
+        "stat": "pts",
+        "usage_factor": 1.0339,
+        "var": 69.073
+      },
+      "queue_ahead": 1081.0,
+      "queue_init": 1081.0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 10,
+      "ticker": "KXNBAPTS-27JAN01SASWAS-SASDHARPER2-10",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Dylan Harper: 10+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01saswas"
+    },
+    "C1O-1798797603863-OHNSON12-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.463,
+        "limit_c": 33.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 83.0,
+        "opp_top_levels": [
+          [
+            65.0,
+            25.0
+          ],
+          [
+            64.0,
+            23.0
+          ],
+          [
+            63.0,
+            35.0
+          ]
+        ],
+        "opp_within2c_qty": 83.0,
+        "side": "no",
+        "side_top3_qty": 226.05,
+        "side_top_levels": [
+          [
+            32.0,
+            1.05
+          ],
+          [
+            31.0,
+            183.0
+          ],
+          [
+            30.0,
+            42.0
+          ]
+        ],
+        "side_within2c_qty": 226.05
+      },
+      "contracts": 30,
+      "cost_est": 10.0161,
+      "entry_edge": 0.0439,
+      "estimate": 0.3778,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.1161,
+      "full_kelly": 0.065833,
+      "group_key": "27JAN01SASWAS|WASTJOHNSON12",
+      "kelly_mult": 0.45,
+      "last_bid": 0.32,
+      "last_volume": 0.0,
+      "limit_price": 0.33,
+      "order_id": "C1O-1798797603863-OHNSON12-2",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Tre Johnson",
+      "projection": {
+        "base_rate_pm": 0.1035,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9716,
+        "mu": 2.1727,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 20.57,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 1.56,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 2.4335
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 2,
+      "ticker": "KXNBAREB-27JAN01SASWAS-WASTJOHNSON12-2",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Tre Johnson: 2+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
+    },
+    "C1O-1798797603906-PAGNIE30-5": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.043,
+        "limit_c": 85.0,
+        "limit_queue_qty": 24.0,
+        "opp_top3_qty": 159.05,
+        "opp_top_levels": [
+          [
+            14.0,
+            11.0
+          ],
+          [
+            13.0,
+            28.0
+          ],
+          [
+            12.0,
+            120.05
+          ]
+        ],
+        "opp_within2c_qty": 159.05,
+        "side": "yes",
+        "side_top3_qty": 146.0,
+        "side_top_levels": [
+          [
+            85.0,
+            24.0
+          ],
+          [
+            84.0,
+            37.0
+          ],
+          [
+            83.0,
+            85.0
+          ]
+        ],
+        "side_within2c_qty": 146.0
+      },
+      "contracts": 12,
+      "cost_est": 10.2268,
+      "entry_edge": 0.0405,
+      "estimate": 0.8928,
+      "event_ticker": "KXNBAPTS-27JAN01SASWAS",
+      "fee_est": 0.0268,
+      "full_kelly": 0.274229,
+      "group_key": "27JAN01SASWAS|SASJCHAMPAGNIE30",
+      "kelly_mult": 0.45,
+      "last_bid": 0.85,
+      "last_volume": 0.01,
+      "limit_price": 0.85,
+      "order_id": "C1O-1798797603906-PAGNIE30-5",
+      "placed_utc": "2027-01-01T10:00:03+00:00",
+      "player_name": "Julian Champagnie",
+      "projection": {
+        "base_rate_pm": 0.3074,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0178,
+        "mu": 10.1242,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "F",
+        "proj_min": 31.42,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 4.9148,
+        "stat": "pts",
+        "usage_factor": 1.0562,
+        "var": 24.1549
+      },
+      "queue_ahead": 24.0,
+      "queue_init": 24.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 5,
+      "ticker": "KXNBAPTS-27JAN01SASWAS-SASJCHAMPAGNIE30-5",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Julian Champagnie: 5+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01saswas"
+    }
+  },
   "peak_equity": 1255.722,
   "positions": {},
-  "run_gap_s": 300.3,
+  "run_gap_s": 300.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
