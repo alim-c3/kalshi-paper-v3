@@ -1,0 +1,58 @@
+{
+  "fetched_utc": "2027-01-01T00:35:18+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T00:30:04Z",
+    "created_time": "2026-12-24T20:50:58.645833Z",
+    "custom_strike": {
+      "football_team": "9ecd9d0a-0772-409a-9715-711518f3f134"
+    },
+    "early_close_condition": "This market will close and expire after the event occurs.",
+    "event_ticker": "KXNCAAFSPREAD-26DEC31USCMISS",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-31T23:45:00Z",
+    "expiration_value": "11",
+    "floor_strike": 9.5,
+    "last_price_dollars": "0.9900",
+    "latest_expiration_time": "2027-01-02T20:45:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "1.0000",
+    "no_bid_dollars": "0.0000",
+    "no_sub_title": "Ole Miss wins by over 9.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-31T23:45:00Z",
+    "open_interest_fp": "183244.72",
+    "open_time": "2026-12-24T20:55:00Z",
+    "previous_price_dollars": "0.3200",
+    "previous_yes_ask_dollars": "0.3300",
+    "previous_yes_bid_dollars": "0.3200",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "yes",
+    "rules_primary": "If Ole Miss wins by more than 9.5 points in the USC vs Ole Miss college football game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 180,
+    "settlement_ts": "2027-01-01T00:34:03.838151Z",
+    "settlement_value_dollars": "1.0000",
+    "status": "finalized",
+    "strike_type": "greater",
+    "ticker": "KXNCAAFSPREAD-26DEC31USCMISS-MISS10",
+    "title": "Ole Miss wins by over 9.5 points",
+    "updated_time": "2027-01-01T00:34:04.320547Z",
+    "volume_24h_fp": "504071.92",
+    "volume_fp": "505816.13",
+    "yes_ask_dollars": "1.0000",
+    "yes_ask_size_fp": "0.00",
+    "yes_bid_dollars": "0.0000",
+    "yes_bid_size_fp": "0.00",
+    "yes_sub_title": "Ole Miss wins by over 9.5 points"
+  },
+  "request": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNCAAFSPREAD-26DEC31USCMISS-MISS10"
+}
