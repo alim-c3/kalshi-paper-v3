@@ -1,6 +1,6 @@
 {
   "cash": 745.6902,
-  "checksum": "7045562c7163c438",
+  "checksum": "e6cdf8799b4e7494",
   "closed": [
     {
       "book_depth": {
@@ -4378,15 +4378,15 @@
       "url": "https://kalshi.com/markets/kxhightsea/kxhightsea-26dec31"
     }
   ],
-  "cycle_duration_s": 12.53,
-  "cycles": 751,
+  "cycle_duration_s": 10.91,
+  "cycles": 752,
   "day": "2027-01-01",
   "day_start_equity": 810.1378,
-  "last_cycle_finished_et": "Jan 01 10:10:13 AM ET",
-  "last_cycle_finished_utc": "2027-01-01T15:10:13+00:00",
-  "last_cycle_started_et": "Jan 01 10:10:01 AM ET",
-  "last_cycle_started_utc": "2027-01-01T15:10:01+00:00",
-  "last_cycle_utc": "2027-01-01T15:10:13+00:00",
+  "last_cycle_finished_et": "Jan 01 10:15:12 AM ET",
+  "last_cycle_finished_utc": "2027-01-01T15:15:12+00:00",
+  "last_cycle_started_et": "Jan 01 10:15:01 AM ET",
+  "last_cycle_started_utc": "2027-01-01T15:15:01+00:00",
+  "last_cycle_utc": "2027-01-01T15:15:12+00:00",
   "open_orders": {
     "C2O-1798815912374-AN01-B43.5": {
       "book_depth": {
@@ -4504,12 +4504,12 @@
       "full_kelly": 0.102655,
       "group_key": "KXHIGHTDAL|2027-01-01",
       "implied_temp": 76.48,
-      "last_bid": 0.04,
-      "last_volume": 1933.03,
+      "last_bid": 0.05,
+      "last_volume": 1959.03,
       "limit_price": 0.05,
       "order_id": "C2O-1798816213864-AN01-B73.5",
       "placed_utc": "2027-01-01T15:10:13+00:00",
-      "queue_ahead": 0,
+      "queue_ahead": 0.0,
       "queue_init": 0,
       "side": "yes",
       "sigma": 1.66,
@@ -4572,11 +4572,11 @@
       "group_key": "KXHIGHPHIL|2027-01-01",
       "implied_temp": 46.99,
       "last_bid": 0.3,
-      "last_volume": 713.93,
+      "last_volume": 718.89,
       "limit_price": 0.31,
       "order_id": "C2O-1798816213882-AN01-B45.5",
       "placed_utc": "2027-01-01T15:10:13+00:00",
-      "queue_ahead": 0,
+      "queue_ahead": 0.0,
       "queue_init": 0,
       "side": "yes",
       "sigma": 1.82,
@@ -4588,6 +4588,73 @@
       "title": "Will the maximum temperature be 45-46\u00b0 on Jan 1, 2027?",
       "unit": "F",
       "url": "https://kalshi.com/markets/kxhighphil/kxhighphil-27jan01"
+    },
+    "C2O-1798816512196-AN01-B52.5": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.74,
+        "limit_c": 62.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 10.0,
+        "opp_top_levels": [
+          [
+            33.0,
+            1.0
+          ],
+          [
+            30.0,
+            7.0
+          ],
+          [
+            29.0,
+            2.0
+          ]
+        ],
+        "opp_within2c_qty": 1.0,
+        "side": "no",
+        "side_top3_qty": 67.0,
+        "side_top_levels": [
+          [
+            61.0,
+            63.0
+          ],
+          [
+            58.0,
+            2.0
+          ],
+          [
+            57.0,
+            2.0
+          ]
+        ],
+        "side_within2c_qty": 63.0
+      },
+      "contracts": 12,
+      "cost_est": 7.4895,
+      "entry_edge": 0.0945,
+      "estimate": 0.7187,
+      "event_ticker": "KXHIGHTSDF-27JAN01",
+      "fee_est": 0.0495,
+      "full_kelly": 0.25145,
+      "group_key": "KXHIGHTSDF|2027-01-01",
+      "implied_temp": 53.06,
+      "last_bid": 0.61,
+      "last_volume": 226.73,
+      "limit_price": 0.62,
+      "order_id": "C2O-1798816512196-AN01-B52.5",
+      "placed_utc": "2027-01-01T15:15:12+00:00",
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sigma": 2.62,
+      "sigma_penalty": 0.7634,
+      "sleeve": "main",
+      "t_peak_local": 16.0,
+      "ticker": "KXHIGHTSDF-27JAN01-B52.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 52-53\u00b0 on Jan 1, 2027?",
+      "unit": "F",
+      "url": "https://kalshi.com/markets/kxhightsdf/kxhightsdf-27jan01"
     }
   },
   "peak_equity": 1036.4784,
@@ -4789,8 +4856,8 @@
       "group_key": "KXHIGHMIA|2027-01-01",
       "implied_temp": 74.82,
       "mark_ask": 0.77,
-      "mark_bid": 0.74,
-      "mark_value": 7.4,
+      "mark_bid": 0.76,
+      "mark_value": 7.6,
       "min_bid": 0.73,
       "opened_utc": "2027-01-01T14:15:06+00:00",
       "peak_bid": 0.76,
@@ -4808,7 +4875,7 @@
       "title": "Will the maximum temperature be 76-77\u00b0 on Jan 1, 2027?",
       "trade_id": "C2-0057",
       "unit": "F",
-      "unrealized_pnl": 0.0655,
+      "unrealized_pnl": 0.2655,
       "url": "https://kalshi.com/markets/kxhighmia/kxhighmia-27jan01"
     },
     "KXHIGHTBOS-27JAN01-B39.5": {
@@ -4861,7 +4928,7 @@
       "full_kelly": 0.151252,
       "group_key": "KXHIGHTBOS|2027-01-01",
       "implied_temp": 41.38,
-      "mark_ask": 0.19,
+      "mark_ask": 0.2,
       "mark_bid": 0.16,
       "mark_value": 5.12,
       "min_bid": 0.16,
@@ -4934,9 +5001,9 @@
       "full_kelly": 0.16059,
       "group_key": "KXHIGHTDAL|2027-01-01",
       "implied_temp": 76.13,
-      "mark_ask": 0.51,
-      "mark_bid": 0.5,
-      "mark_value": 6.5,
+      "mark_ask": 0.53,
+      "mark_bid": 0.52,
+      "mark_value": 6.76,
       "min_bid": 0.5,
       "opened_utc": "2027-01-01T14:10:14+00:00",
       "peak_bid": 0.56,
@@ -4954,7 +5021,7 @@
       "title": "Will the maximum temperature be 77-78\u00b0 on Jan 1, 2027?",
       "trade_id": "C2-0056",
       "unit": "F",
-      "unrealized_pnl": -0.8361,
+      "unrealized_pnl": -0.5761,
       "url": "https://kalshi.com/markets/kxhightdal/kxhightdal-27jan01"
     },
     "KXHIGHTDC-27JAN01-B47.5": {
@@ -5008,8 +5075,8 @@
       "group_key": "KXHIGHTDC|2027-01-01",
       "implied_temp": 49.03,
       "mark_ask": 0.34,
-      "mark_bid": 0.28,
-      "mark_value": 6.44,
+      "mark_bid": 0.31,
+      "mark_value": 7.13,
       "min_bid": 0.28,
       "opened_utc": "2027-01-01T13:20:18+00:00",
       "peak_bid": 0.41,
@@ -5027,7 +5094,7 @@
       "title": "Will the maximum temperature be 47-48\u00b0 on Jan 1, 2027?",
       "trade_id": "C2-0053",
       "unit": "F",
-      "unrealized_pnl": -0.3129,
+      "unrealized_pnl": 0.3771,
       "url": "https://kalshi.com/markets/kxhightdc/kxhightdc-27jan01"
     },
     "KXHIGHTHOU-27JAN01-B76.5": {
@@ -5080,12 +5147,12 @@
       "full_kelly": 0.176965,
       "group_key": "KXHIGHTHOU|2027-01-01",
       "implied_temp": 77.72,
-      "mark_ask": 0.55,
-      "mark_bid": 0.53,
-      "mark_value": 7.42,
+      "mark_ask": 0.6,
+      "mark_bid": 0.56,
+      "mark_value": 7.84,
       "min_bid": 0.53,
       "opened_utc": "2027-01-01T14:55:06+00:00",
-      "peak_bid": 0.54,
+      "peak_bid": 0.56,
       "price": 0.54,
       "queue_init": 0,
       "side": "no",
@@ -5100,7 +5167,7 @@
       "title": "Will the maximum temperature be 76-77\u00b0 on Jan 1, 2027?",
       "trade_id": "C2-0060",
       "unit": "F",
-      "unrealized_pnl": -0.2009,
+      "unrealized_pnl": 0.2191,
       "url": "https://kalshi.com/markets/kxhighthou/kxhighthou-27jan01"
     },
     "KXHIGHTNOLA-27JAN01-B70.5": {
@@ -5153,12 +5220,12 @@
       "full_kelly": 0.188377,
       "group_key": "KXHIGHTNOLA|2027-01-01",
       "implied_temp": 71.13,
-      "mark_ask": 0.57,
-      "mark_bid": 0.53,
-      "mark_value": 7.42,
+      "mark_ask": 0.59,
+      "mark_bid": 0.54,
+      "mark_value": 7.56,
       "min_bid": 0.52,
       "opened_utc": "2027-01-01T14:30:13+00:00",
-      "peak_bid": 0.53,
+      "peak_bid": 0.54,
       "price": 0.53,
       "queue_init": 9.0,
       "side": "no",
@@ -5173,7 +5240,7 @@
       "title": "Will the maximum temperature be 70-71\u00b0 on Jan 1, 2027?",
       "trade_id": "C2-0059",
       "unit": "F",
-      "unrealized_pnl": -0.0611,
+      "unrealized_pnl": 0.0789,
       "url": "https://kalshi.com/markets/kxhightnola/kxhightnola-27jan01"
     },
     "KXHIGHTOKC-27JAN01-B65.5": {
@@ -5227,9 +5294,9 @@
       "group_key": "KXHIGHTOKC|2027-01-01",
       "implied_temp": 64.67,
       "mark_ask": 0.8,
-      "mark_bid": 0.78,
-      "mark_value": 7.02,
-      "min_bid": 0.78,
+      "mark_bid": 0.77,
+      "mark_value": 6.93,
+      "min_bid": 0.77,
       "opened_utc": "2027-01-01T14:25:08+00:00",
       "peak_bid": 0.8,
       "price": 0.78,
@@ -5246,11 +5313,11 @@
       "title": "Will the maximum temperature be 65-66\u00b0 on Jan 1, 2027?",
       "trade_id": "C2-0058",
       "unit": "F",
-      "unrealized_pnl": -0.0271,
+      "unrealized_pnl": -0.1171,
       "url": "https://kalshi.com/markets/kxhightokc/kxhightokc-27jan01"
     }
   },
-  "run_gap_s": 289.4,
+  "run_gap_s": 288.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:23:49+00:00",
   "state_version": 3,
