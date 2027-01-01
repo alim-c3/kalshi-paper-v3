@@ -1,6 +1,6 @@
 {
   "cash": 634.7185,
-  "checksum": "37de45d131b8f1d2",
+  "checksum": "19e5735bfac94969",
   "closed": [
     {
       "book_depth": {
@@ -779,16 +779,97 @@
       "yes_mid": 0.125
     }
   ],
-  "cycle_duration_s": 7.2,
-  "cycles": 506,
+  "cycle_duration_s": 0.87,
+  "cycles": 507,
   "day": "2026-12-31",
   "day_start_equity": 888.4637,
-  "last_cycle_finished_et": "Dec 31 09:00:21 PM ET",
-  "last_cycle_finished_utc": "2027-01-01T02:00:21+00:00",
-  "last_cycle_started_et": "Dec 31 09:00:13 PM ET",
-  "last_cycle_started_utc": "2027-01-01T02:00:13+00:00",
-  "last_cycle_utc": "2027-01-01T02:00:21+00:00",
-  "open_orders": {},
+  "last_cycle_finished_et": "Dec 31 09:05:09 PM ET",
+  "last_cycle_finished_utc": "2027-01-01T02:05:09+00:00",
+  "last_cycle_started_et": "Dec 31 09:05:08 PM ET",
+  "last_cycle_started_utc": "2027-01-01T02:05:08+00:00",
+  "last_cycle_utc": "2027-01-01T02:05:09+00:00",
+  "open_orders": {
+    "V5WNO-1798769109494-AN01-B63.5": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.123,
+        "limit_c": 77.0,
+        "limit_queue_qty": 37.0,
+        "opp_top3_qty": 33.55,
+        "opp_top_levels": [
+          [
+            22.0,
+            6.0
+          ],
+          [
+            21.0,
+            26.55
+          ],
+          [
+            20.0,
+            1.0
+          ]
+        ],
+        "opp_within2c_qty": 33.55,
+        "side": "no",
+        "side_top3_qty": 43.0,
+        "side_top_levels": [
+          [
+            77.0,
+            37.0
+          ],
+          [
+            76.0,
+            1.0
+          ],
+          [
+            74.0,
+            5.0
+          ]
+        ],
+        "side_within2c_qty": 38.0
+      },
+      "contracts": 1,
+      "cost_est": 0.7731,
+      "entry_edge": 0.0405,
+      "estimate": 0.8136,
+      "event_ticker": "KXHIGHDEN-27JAN01",
+      "fee_est": 0.0031,
+      "group_key": "KXHIGHDEN|2027-01-01",
+      "last_bid": 0.77,
+      "last_volume": 200.0,
+      "limit_price": 0.77,
+      "min_edge": 0.02,
+      "model_p_yes": 0.1864,
+      "order_id": "V5WNO-1798769109494-AN01-B63.5",
+      "placed_utc": "2027-01-01T02:05:09+00:00",
+      "queue_ahead": 37.0,
+      "queue_init": 37.0,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": -17.25,
+        "clv_n_settled": 8,
+        "dd_halved": true,
+        "edge": 0.0405,
+        "fair_shrunk": 0.7934,
+        "frac": 0.01116,
+        "kelly_full_shrunk": 0.0893,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.02232,
+        "rem_game_cap": 100.0,
+        "rem_open": 0.83,
+        "stake": 0.8274
+      },
+      "sleeve": "no_evening_next_day",
+      "t_peak_local": 14.0,
+      "ticker": "KXHIGHDEN-27JAN01-B63.5",
+      "tier_pct": 0.01116,
+      "title": "Will the maximum temperature be 63-64\u00b0 on Jan 1, 2027?",
+      "url": "https://kalshi.com/markets/kxhighden/kxhighden-27jan01",
+      "yes_mid": 0.225
+    }
+  },
   "peak_equity": 1000.1388,
   "positions": {
     "KXHIGHAUS-26DEC31-B75.5": {
@@ -2098,14 +2179,14 @@
       "fee": 0.0755,
       "fill_reason": "fifo_queue_cleared",
       "group_key": "KXHIGHTSDF|2027-01-01",
-      "mark_ask": 0.82,
-      "mark_bid": 0.8,
-      "mark_value": 20.8,
+      "mark_ask": 0.85,
+      "mark_bid": 0.84,
+      "mark_value": 21.84,
       "min_bid": 0.78,
       "min_edge": 0.02,
       "model_p_yes": 0.0101,
       "opened_utc": "2027-01-01T00:05:31+00:00",
-      "peak_bid": 0.82,
+      "peak_bid": 0.84,
       "price": 0.79,
       "queue_init": 0,
       "side": "no",
@@ -2132,12 +2213,12 @@
       "tier_pct": 0.025,
       "title": "Will the maximum temperature be >55\u00b0 on Jan 1, 2027?",
       "trade_id": "V5WN-0022",
-      "unrealized_pnl": 0.1845,
+      "unrealized_pnl": 1.2245,
       "url": "https://kalshi.com/markets/kxhightsdf/kxhightsdf-27jan01",
       "yes_mid": 0.19
     }
   },
-  "run_gap_s": 304.9,
+  "run_gap_s": 287.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
