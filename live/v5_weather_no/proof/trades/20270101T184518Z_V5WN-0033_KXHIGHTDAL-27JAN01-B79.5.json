@@ -1,0 +1,134 @@
+{
+  "contracts": 25,
+  "cost": 20.5646,
+  "extra": {
+    "fill_reason": "fifo_queue_cleared",
+    "order_id": "V5WNO-1798828811363-AN01-B79.5",
+    "queue_init": 0
+  },
+  "fee": 0.0646,
+  "fetched_utc": "2027-01-01T18:45:18+00:00",
+  "market": {
+    "can_close_early": true,
+    "cap_strike": 80,
+    "close_time": "2027-01-02T05:59:00Z",
+    "created_time": "2026-12-31T10:31:46.380122Z",
+    "custom_strike": {
+      "City": "Dallas",
+      "structured_city_id": "9b17c733-f51f-4475-b619-d50405fde5b0"
+    },
+    "early_close_condition": "The Last Trading Time will be 11:59 PM local time on January 01, 2027 regardless of any data releases or events occurring. Expiration will occur on the sooner of the first 7:00 or 8:00\nAM ET following the release of the data for January 01, 2027, or one week after January 01, 2027.",
+    "event_ticker": "KXHIGHTDAL-27JAN01",
+    "exchange_index": 0,
+    "expected_expiration_time": "2027-01-02T20:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 79,
+    "last_price_dollars": "0.1400",
+    "latest_expiration_time": "2027-01-08T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.8700",
+    "no_bid_dollars": "0.8600",
+    "no_sub_title": "79\u00b0 to 80\u00b0",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-02T15:00:00Z",
+    "open_interest_fp": "2481.72",
+    "open_time": "2026-12-31T15:00:00Z",
+    "previous_price_dollars": "0.0200",
+    "previous_yes_ask_dollars": "0.0200",
+    "previous_yes_bid_dollars": "0.0100",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If the maximum temperature recorded at Dallas (CLIDFW) for Jan 1, 2027, is between 79-80\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 300,
+    "status": "active",
+    "strike_type": "between",
+    "ticker": "KXHIGHTDAL-27JAN01-B79.5",
+    "title": "Will the maximum temperature be 79-80\u00b0 on Jan 1, 2027?",
+    "updated_time": "2026-12-31T15:00:00.947389Z",
+    "volume_24h_fp": "2601.72",
+    "volume_fp": "2663.72",
+    "yes_ask_dollars": "0.1400",
+    "yes_ask_size_fp": "33.00",
+    "yes_bid_dollars": "0.1300",
+    "yes_bid_size_fp": "32.00",
+    "yes_sub_title": "79\u00b0 to 80\u00b0"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.714,
+      "limit_c": 82.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 54.0,
+      "opp_top_levels": [
+        [
+          17.0,
+          14.0
+        ],
+        [
+          16.0,
+          37.0
+        ],
+        [
+          13.0,
+          3.0
+        ]
+      ],
+      "opp_within2c_qty": 51.0,
+      "side": "no",
+      "side_top3_qty": 9.01,
+      "side_top_levels": [
+        [
+          81.0,
+          3.0
+        ],
+        [
+          77.0,
+          5.0
+        ],
+        [
+          76.0,
+          1.01
+        ]
+      ],
+      "side_within2c_qty": 3.0
+    },
+    "entry_edge": 0.0695,
+    "estimate": 0.8921,
+    "fill_reason": "fifo_queue_cleared",
+    "group_key": "KXHIGHTDAL|2027-01-01",
+    "min_edge": 0.02,
+    "model_p_yes": 0.1079,
+    "queue_init": 0,
+    "sizing": {
+      "avg_clv_c": -11.316,
+      "clv_n_settled": 19,
+      "dd_halved": true,
+      "edge": 0.0695,
+      "fair_shrunk": 0.8573,
+      "frac": 0.02449,
+      "kelly_full_shrunk": 0.1959,
+      "kelly_mult": 0.25,
+      "ramp_stage": "fixed_quarter_kelly",
+      "raw_frac": 0.04897,
+      "rem_game_cap": 100.0,
+      "rem_open": 82.98,
+      "stake": 20.7507
+    },
+    "sleeve": "no_same_day",
+    "t_peak_local": 15.0,
+    "tier_pct": 0.02449,
+    "yes_mid": 0.18
+  },
+  "price": 0.82,
+  "side": "no"
+}
