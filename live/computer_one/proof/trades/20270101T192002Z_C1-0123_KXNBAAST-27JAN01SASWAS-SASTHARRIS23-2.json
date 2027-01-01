@@ -1,0 +1,139 @@
+{
+  "contracts": 28,
+  "cost": 10.1929,
+  "extra": {
+    "fill_reason": "ask_crossed_limit",
+    "order_id": "C1O-1798830905922-HARRIS23-2",
+    "queue_init": 0
+  },
+  "fee": 0.1129,
+  "fetched_utc": "2027-01-01T19:20:02+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-03T22:00:00Z",
+    "created_time": "2027-01-01T18:22:44.387634Z",
+    "custom_strike": {
+      "basketball_player": "cbf135fe-afac-422d-8f3e-9f3291a954a1",
+      "basketball_team": "ad36c3e8-4194-4e63-920f-7c50f46191a6"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAAST-27JAN01SASWAS",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-02T01:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 1.5,
+    "last_price_dollars": "0.6400",
+    "latest_expiration_time": "2027-01-03T22:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.3600",
+    "no_bid_dollars": "0.3500",
+    "no_sub_title": "Tobias Harris: 2+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-02T01:00:00Z",
+    "open_interest_fp": "649.00",
+    "open_time": "2027-01-01T18:40:49Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "",
+    "rules_primary": "If Tobias Harris records 2+ assists in the San Antonio vs Washington Pro Basketball game originally scheduled for Jan 1, 2027, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's assists recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBAAST-27JAN01SASWAS-SASTHARRIS23-2",
+    "title": "Tobias Harris: 2+ assists",
+    "updated_time": "2027-01-01T18:40:49.492423Z",
+    "volume_24h_fp": "358.00",
+    "volume_fp": "649.00",
+    "yes_ask_dollars": "0.6500",
+    "yes_ask_size_fp": "666.00",
+    "yes_bid_dollars": "0.6400",
+    "yes_bid_size_fp": "83.00",
+    "yes_sub_title": "Tobias Harris: 2+"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.949,
+      "limit_c": 36.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 77.0,
+      "opp_top_levels": [
+        [
+          63.0,
+          26.0
+        ],
+        [
+          62.0,
+          50.0
+        ],
+        [
+          61.0,
+          1.0
+        ]
+      ],
+      "opp_within2c_qty": 77.0,
+      "side": "no",
+      "side_top3_qty": 2948.0,
+      "side_top_levels": [
+        [
+          35.0,
+          93.0
+        ],
+        [
+          34.0,
+          1493.0
+        ],
+        [
+          33.0,
+          1362.0
+        ]
+      ],
+      "side_within2c_qty": 2948.0
+    },
+    "entry_edge": 0.1695,
+    "estimate": 0.5336,
+    "fill_reason": "ask_crossed_limit",
+    "full_kelly": 0.266525,
+    "group_key": "27JAN01SASWAS|SASTHARRIS23",
+    "kelly_mult": 0.341,
+    "player_name": "Tobias Harris",
+    "projection": {
+      "base_rate_pm": 0.0681,
+      "injury_status": "active",
+      "key_teammates_out": 2,
+      "matchup_factor": 1.0143,
+      "mu": 1.6334,
+      "n_games": 9,
+      "pace_factor": 1.0029,
+      "playable": true,
+      "position": "F",
+      "proj_min": 23.51,
+      "rest_days": 0,
+      "rest_factor": 0.975,
+      "sigma": 1.4064,
+      "stat": "ast",
+      "usage_factor": 1.0281,
+      "var": 1.9779
+    },
+    "queue_init": 0,
+    "sleeve": "nba_props",
+    "stat": "ast",
+    "threshold": 2,
+    "tier_pct": 0.01,
+    "tipoff_utc": "2027-01-01T22:00:00+00:00"
+  },
+  "price": 0.36,
+  "side": "no"
+}
