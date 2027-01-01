@@ -1,6 +1,6 @@
 {
-  "cash": 951.5277,
-  "checksum": "b1b2a41013efa8b2",
+  "cash": 1009.5277,
+  "checksum": "ef1d5fe6d0b1e3c0",
   "closed": [
     {
       "book_depth": {
@@ -8875,17 +8875,323 @@
       "trade_id": "C1-0086",
       "unrealized_pnl": -8.9135,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31nykphx"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.638,
+        "limit_c": 67.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 828.18,
+        "opp_top_levels": [
+          [
+            32.0,
+            62.18
+          ],
+          [
+            31.0,
+            98.0
+          ],
+          [
+            30.0,
+            668.0
+          ]
+        ],
+        "opp_within2c_qty": 828.18,
+        "side": "no",
+        "side_top3_qty": 3745.31,
+        "side_top_levels": [
+          [
+            66.0,
+            60.31
+          ],
+          [
+            65.0,
+            1891.0
+          ],
+          [
+            64.0,
+            1794.0
+          ]
+        ],
+        "side_within2c_qty": 3745.31
+      },
+      "clv_kalshi_c": 0.5,
+      "clv_kalshi_mid": 0.675,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-01T01:45:01+00:00",
+      "contracts": 14,
+      "cost": 9.4342,
+      "early_exit": false,
+      "entry_edge": 0.1395,
+      "estimate": 0.8134,
+      "event_ticker": "KXNBAPTS-26DEC31NYKPHX",
+      "exit_reason": "settlement",
+      "fee": 0.0542,
+      "fill_reason": "fifo_queue_cleared",
+      "full_kelly": 0.427668,
+      "group_key": "26DEC31NYKPHX|PHXKMALUACH10",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 13.86,
+      "min_bid": 0.51,
+      "opened_utc": "2027-01-01T01:05:03+00:00",
+      "payout": 14.0,
+      "peak_bid": 0.99,
+      "player_name": "Khaman Maluach",
+      "pnl": 4.5658,
+      "price": 0.67,
+      "projection": {
+        "base_rate_pm": 0.2805,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9677,
+        "mu": 6.0216,
+        "n_games": 15,
+        "pace_factor": 0.9815,
+        "playable": true,
+        "position": "C",
+        "proj_min": 22.72,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 4.3957,
+        "stat": "pts",
+        "usage_factor": 1.0207,
+        "var": 19.3222
+      },
+      "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2027-01-01T04:50:01+00:00",
+      "side": "no",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270101T010503Z_C1-0089_KXNBAPTS-26DEC31NYKPHX-PHXKMALUACH10-10.json",
+      "snapshot_sha256": "a2007256e49240c5b25259b14362e0526d36c870c0ca3cb1d0d11c8639f4a562",
+      "stat": "pts",
+      "threshold": 10,
+      "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXKMALUACH10-10",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T02:00:00+00:00",
+      "title": "Khaman Maluach: 10+ points",
+      "trade_id": "C1-0089",
+      "unrealized_pnl": 4.4258,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31nykphx"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.777,
+        "limit_c": 28.0,
+        "limit_queue_qty": 329.64,
+        "opp_top3_qty": 707.0,
+        "opp_top_levels": [
+          [
+            71.0,
+            100.0
+          ],
+          [
+            70.0,
+            210.0
+          ],
+          [
+            69.0,
+            397.0
+          ]
+        ],
+        "opp_within2c_qty": 707.0,
+        "side": "no",
+        "side_top3_qty": 5643.67,
+        "side_top_levels": [
+          [
+            28.0,
+            329.64
+          ],
+          [
+            27.0,
+            3414.03
+          ],
+          [
+            26.0,
+            1900.0
+          ]
+        ],
+        "side_within2c_qty": 5643.67
+      },
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.275,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-01T01:45:01+00:00",
+      "contracts": 33,
+      "cost": 9.3565,
+      "early_exit": false,
+      "entry_edge": 0.1534,
+      "estimate": 0.437,
+      "event_ticker": "KXNBAPTS-26DEC31NYKPHX",
+      "exit_reason": "settlement",
+      "fee": 0.1165,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.214073,
+      "group_key": "26DEC31NYKPHX|PHXKMALUACH10",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 32.67,
+      "min_bid": 0.27,
+      "opened_utc": "2027-01-01T00:25:05+00:00",
+      "payout": 33.0,
+      "peak_bid": 0.99,
+      "player_name": "Khaman Maluach",
+      "pnl": 23.6435,
+      "price": 0.28,
+      "projection": {
+        "base_rate_pm": 0.2805,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9677,
+        "mu": 6.0119,
+        "n_games": 15,
+        "pace_factor": 0.9799,
+        "playable": true,
+        "position": "C",
+        "proj_min": 22.72,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 4.3948,
+        "stat": "pts",
+        "usage_factor": 1.0207,
+        "var": 19.3141
+      },
+      "queue_init": 329.64,
+      "result": "no",
+      "settled_utc": "2027-01-01T04:50:01+00:00",
+      "side": "no",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270101T002505Z_C1-0084_KXNBAPTS-26DEC31NYKPHX-PHXKMALUACH10-5.json",
+      "snapshot_sha256": "cfeb087fa3b2ba101bb79c1d3ceb8d0d2b064e0a5f767533243a8a419a9e36d8",
+      "stat": "pts",
+      "threshold": 5,
+      "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXKMALUACH10-5",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T02:00:00+00:00",
+      "title": "Khaman Maluach: 5+ points",
+      "trade_id": "C1-0084",
+      "unrealized_pnl": 23.3135,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31nykphx"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.433,
+        "limit_c": 50.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 2316.51,
+        "opp_top_levels": [
+          [
+            48.0,
+            528.14
+          ],
+          [
+            47.0,
+            750.36
+          ],
+          [
+            46.0,
+            1038.01
+          ]
+        ],
+        "opp_within2c_qty": 2316.51,
+        "side": "no",
+        "side_top3_qty": 5856.69,
+        "side_top_levels": [
+          [
+            49.0,
+            1208.0
+          ],
+          [
+            48.0,
+            2083.55
+          ],
+          [
+            47.0,
+            2565.14
+          ]
+        ],
+        "side_within2c_qty": 5856.69
+      },
+      "clv_kalshi_c": 0.0,
+      "clv_kalshi_mid": 0.5,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-01T01:45:01+00:00",
+      "contracts": 11,
+      "cost": 5.5482,
+      "early_exit": false,
+      "entry_edge": 0.1117,
+      "estimate": 0.6161,
+      "event_ticker": "KXNBAREB-26DEC31NYKPHX",
+      "exit_reason": "settlement",
+      "fee": 0.0482,
+      "fill_reason": "fifo_queue_cleared",
+      "full_kelly": 0.22543,
+      "group_key": "26DEC31NYKPHX|NYKMBRIDGES25",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 10.89,
+      "min_bid": 0.34,
+      "opened_utc": "2027-01-01T01:05:03+00:00",
+      "payout": 11.0,
+      "peak_bid": 0.99,
+      "player_name": "Mikal Bridges",
+      "pnl": 5.4518,
+      "price": 0.5,
+      "projection": {
+        "base_rate_pm": 0.0872,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0121,
+        "mu": 3.2082,
+        "n_games": 15,
+        "pace_factor": 0.9815,
+        "playable": true,
+        "position": "G",
+        "proj_min": 36.17,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 2.3231,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 5.3967
+      },
+      "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2027-01-01T04:50:01+00:00",
+      "side": "no",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270101T010503Z_C1-0090_KXNBAREB-26DEC31NYKPHX-NYKMBRIDGES25-4.json",
+      "snapshot_sha256": "173189f668616aa5e36eb9309ba6b9f2be7973970e12e5a5ba9e2bbd07d3dce9",
+      "stat": "reb",
+      "threshold": 4,
+      "ticker": "KXNBAREB-26DEC31NYKPHX-NYKMBRIDGES25-4",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T02:00:00+00:00",
+      "title": "Mikal Bridges: 4+ rebounds",
+      "trade_id": "C1-0090",
+      "unrealized_pnl": 5.3418,
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31nykphx"
     }
   ],
-  "cycle_duration_s": 0.63,
-  "cycles": 627,
+  "cycle_duration_s": 0.41,
+  "cycles": 628,
   "day": "2026-12-31",
   "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 11:45:01 PM ET",
-  "last_cycle_finished_utc": "2027-01-01T04:45:01+00:00",
-  "last_cycle_started_et": "Dec 31 11:45:01 PM ET",
-  "last_cycle_started_utc": "2027-01-01T04:45:01+00:00",
-  "last_cycle_utc": "2027-01-01T04:45:01+00:00",
+  "last_cycle_finished_et": "Dec 31 11:50:01 PM ET",
+  "last_cycle_finished_utc": "2027-01-01T04:50:01+00:00",
+  "last_cycle_started_et": "Dec 31 11:50:01 PM ET",
+  "last_cycle_started_utc": "2027-01-01T04:50:01+00:00",
+  "last_cycle_utc": "2027-01-01T04:50:01+00:00",
   "open_orders": {},
   "peak_equity": 1255.722,
   "positions": {
@@ -8984,294 +9290,6 @@
       "trade_id": "C1-0091",
       "unrealized_pnl": 6.4917,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31nykphx"
-    },
-    "KXNBAPTS-26DEC31NYKPHX-PHXKMALUACH10-10": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.638,
-        "limit_c": 67.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 828.18,
-        "opp_top_levels": [
-          [
-            32.0,
-            62.18
-          ],
-          [
-            31.0,
-            98.0
-          ],
-          [
-            30.0,
-            668.0
-          ]
-        ],
-        "opp_within2c_qty": 828.18,
-        "side": "no",
-        "side_top3_qty": 3745.31,
-        "side_top_levels": [
-          [
-            66.0,
-            60.31
-          ],
-          [
-            65.0,
-            1891.0
-          ],
-          [
-            64.0,
-            1794.0
-          ]
-        ],
-        "side_within2c_qty": 3745.31
-      },
-      "clv_kalshi_c": 0.5,
-      "clv_kalshi_mid": 0.675,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-01T01:45:01+00:00",
-      "contracts": 14,
-      "cost": 9.4342,
-      "entry_edge": 0.1395,
-      "estimate": 0.8134,
-      "event_ticker": "KXNBAPTS-26DEC31NYKPHX",
-      "fee": 0.0542,
-      "fill_reason": "fifo_queue_cleared",
-      "full_kelly": 0.427668,
-      "group_key": "26DEC31NYKPHX|PHXKMALUACH10",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 13.86,
-      "min_bid": 0.51,
-      "opened_utc": "2027-01-01T01:05:03+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Khaman Maluach",
-      "price": 0.67,
-      "projection": {
-        "base_rate_pm": 0.2805,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9677,
-        "mu": 6.0216,
-        "n_games": 15,
-        "pace_factor": 0.9815,
-        "playable": true,
-        "position": "C",
-        "proj_min": 22.72,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 4.3957,
-        "stat": "pts",
-        "usage_factor": 1.0207,
-        "var": 19.3222
-      },
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20270101T010503Z_C1-0089_KXNBAPTS-26DEC31NYKPHX-PHXKMALUACH10-10.json",
-      "snapshot_sha256": "a2007256e49240c5b25259b14362e0526d36c870c0ca3cb1d0d11c8639f4a562",
-      "stat": "pts",
-      "threshold": 10,
-      "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXKMALUACH10-10",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T02:00:00+00:00",
-      "title": "Khaman Maluach: 10+ points",
-      "trade_id": "C1-0089",
-      "unrealized_pnl": 4.4258,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31nykphx"
-    },
-    "KXNBAPTS-26DEC31NYKPHX-PHXKMALUACH10-5": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.777,
-        "limit_c": 28.0,
-        "limit_queue_qty": 329.64,
-        "opp_top3_qty": 707.0,
-        "opp_top_levels": [
-          [
-            71.0,
-            100.0
-          ],
-          [
-            70.0,
-            210.0
-          ],
-          [
-            69.0,
-            397.0
-          ]
-        ],
-        "opp_within2c_qty": 707.0,
-        "side": "no",
-        "side_top3_qty": 5643.67,
-        "side_top_levels": [
-          [
-            28.0,
-            329.64
-          ],
-          [
-            27.0,
-            3414.03
-          ],
-          [
-            26.0,
-            1900.0
-          ]
-        ],
-        "side_within2c_qty": 5643.67
-      },
-      "clv_kalshi_c": -0.5,
-      "clv_kalshi_mid": 0.275,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-01T01:45:01+00:00",
-      "contracts": 33,
-      "cost": 9.3565,
-      "entry_edge": 0.1534,
-      "estimate": 0.437,
-      "event_ticker": "KXNBAPTS-26DEC31NYKPHX",
-      "fee": 0.1165,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.214073,
-      "group_key": "26DEC31NYKPHX|PHXKMALUACH10",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 32.67,
-      "min_bid": 0.27,
-      "opened_utc": "2027-01-01T00:25:05+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Khaman Maluach",
-      "price": 0.28,
-      "projection": {
-        "base_rate_pm": 0.2805,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9677,
-        "mu": 6.0119,
-        "n_games": 15,
-        "pace_factor": 0.9799,
-        "playable": true,
-        "position": "C",
-        "proj_min": 22.72,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 4.3948,
-        "stat": "pts",
-        "usage_factor": 1.0207,
-        "var": 19.3141
-      },
-      "queue_init": 329.64,
-      "side": "no",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20270101T002505Z_C1-0084_KXNBAPTS-26DEC31NYKPHX-PHXKMALUACH10-5.json",
-      "snapshot_sha256": "cfeb087fa3b2ba101bb79c1d3ceb8d0d2b064e0a5f767533243a8a419a9e36d8",
-      "stat": "pts",
-      "threshold": 5,
-      "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXKMALUACH10-5",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T02:00:00+00:00",
-      "title": "Khaman Maluach: 5+ points",
-      "trade_id": "C1-0084",
-      "unrealized_pnl": 23.3135,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31nykphx"
-    },
-    "KXNBAREB-26DEC31NYKPHX-NYKMBRIDGES25-4": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.433,
-        "limit_c": 50.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 2316.51,
-        "opp_top_levels": [
-          [
-            48.0,
-            528.14
-          ],
-          [
-            47.0,
-            750.36
-          ],
-          [
-            46.0,
-            1038.01
-          ]
-        ],
-        "opp_within2c_qty": 2316.51,
-        "side": "no",
-        "side_top3_qty": 5856.69,
-        "side_top_levels": [
-          [
-            49.0,
-            1208.0
-          ],
-          [
-            48.0,
-            2083.55
-          ],
-          [
-            47.0,
-            2565.14
-          ]
-        ],
-        "side_within2c_qty": 5856.69
-      },
-      "clv_kalshi_c": 0.0,
-      "clv_kalshi_mid": 0.5,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-01T01:45:01+00:00",
-      "contracts": 11,
-      "cost": 5.5482,
-      "entry_edge": 0.1117,
-      "estimate": 0.6161,
-      "event_ticker": "KXNBAREB-26DEC31NYKPHX",
-      "fee": 0.0482,
-      "fill_reason": "fifo_queue_cleared",
-      "full_kelly": 0.22543,
-      "group_key": "26DEC31NYKPHX|NYKMBRIDGES25",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 10.89,
-      "min_bid": 0.34,
-      "opened_utc": "2027-01-01T01:05:03+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Mikal Bridges",
-      "price": 0.5,
-      "projection": {
-        "base_rate_pm": 0.0872,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.0121,
-        "mu": 3.2082,
-        "n_games": 15,
-        "pace_factor": 0.9815,
-        "playable": true,
-        "position": "G",
-        "proj_min": 36.17,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 2.3231,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 5.3967
-      },
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20270101T010503Z_C1-0090_KXNBAREB-26DEC31NYKPHX-NYKMBRIDGES25-4.json",
-      "snapshot_sha256": "173189f668616aa5e36eb9309ba6b9f2be7973970e12e5a5ba9e2bbd07d3dce9",
-      "stat": "reb",
-      "threshold": 4,
-      "ticker": "KXNBAREB-26DEC31NYKPHX-NYKMBRIDGES25-4",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T02:00:00+00:00",
-      "title": "Mikal Bridges: 4+ rebounds",
-      "trade_id": "C1-0090",
-      "unrealized_pnl": 5.3418,
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31nykphx"
     }
   },
   "run_gap_s": 300.3,
