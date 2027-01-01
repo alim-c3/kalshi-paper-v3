@@ -1,6 +1,6 @@
 {
-  "cash": 825.8877,
-  "checksum": "9fbce316ae341b84",
+  "cash": 867.8877,
+  "checksum": "345557e61d5cec3e",
   "closed": [
     {
       "book_depth": {
@@ -7243,17 +7243,527 @@
       "trade_id": "C1-0077",
       "unrealized_pnl": -5.1079,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.016,
+        "limit_c": 42.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 2571.3,
+        "opp_top_levels": [
+          [
+            56.0,
+            232.3
+          ],
+          [
+            55.0,
+            1529.0
+          ],
+          [
+            54.0,
+            810.0
+          ]
+        ],
+        "opp_within2c_qty": 2571.3,
+        "side": "yes",
+        "side_top3_qty": 2654.0,
+        "side_top_levels": [
+          [
+            41.0,
+            303.0
+          ],
+          [
+            40.0,
+            1168.0
+          ],
+          [
+            39.0,
+            1183.0
+          ]
+        ],
+        "side_within2c_qty": 2654.0
+      },
+      "clv_kalshi_c": -1.0,
+      "clv_kalshi_mid": 0.41,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
+      "contracts": 23,
+      "cost": 9.7581,
+      "early_exit": false,
+      "entry_edge": 0.1729,
+      "estimate": 0.5972,
+      "event_ticker": "KXNBAPTS-26DEC31LALNOP",
+      "exit_reason": "settlement",
+      "fee": 0.0981,
+      "fill_reason": "fifo_queue_cleared",
+      "full_kelly": 0.300392,
+      "group_key": "26DEC31LALNOP|LALCSEXTON10",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.02,
+      "opened_utc": "2027-01-01T00:05:04+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.43,
+      "player_name": "Collin Sexton",
+      "pnl": -9.7581,
+      "price": 0.42,
+      "projection": {
+        "base_rate_pm": 0.642,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 1.0419,
+        "mu": 10.7988,
+        "n_games": 15,
+        "pace_factor": 1.0091,
+        "playable": true,
+        "position": "G",
+        "proj_min": 15.59,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.0327,
+        "stat": "pts",
+        "usage_factor": 1.0264,
+        "var": 16.263
+      },
+      "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2027-01-01T03:40:01+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270101T000504Z_C1-0079_KXNBAPTS-26DEC31LALNOP-LALCSEXTON10-10.json",
+      "snapshot_sha256": "62325937ef7d9d049d2b69bcd5bc260de9318901bd273d75c82336919891f0a1",
+      "stat": "pts",
+      "threshold": 10,
+      "ticker": "KXNBAPTS-26DEC31LALNOP-LALCSEXTON10-10",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Collin Sexton: 10+ points",
+      "trade_id": "C1-0079",
+      "unrealized_pnl": -9.7581,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.811,
+        "limit_c": 80.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 323.0,
+        "opp_top_levels": [
+          [
+            18.0,
+            157.0
+          ],
+          [
+            16.0,
+            122.0
+          ],
+          [
+            15.0,
+            44.0
+          ]
+        ],
+        "opp_within2c_qty": 279.0,
+        "side": "yes",
+        "side_top3_qty": 3100.0,
+        "side_top_levels": [
+          [
+            79.0,
+            93.0
+          ],
+          [
+            78.0,
+            1353.0
+          ],
+          [
+            77.0,
+            1654.0
+          ]
+        ],
+        "side_within2c_qty": 3100.0
+      },
+      "clv_kalshi_c": 0.0,
+      "clv_kalshi_mid": 0.8,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
+      "contracts": 12,
+      "cost": 9.6336,
+      "early_exit": false,
+      "entry_edge": 0.1572,
+      "estimate": 0.96,
+      "event_ticker": "KXNBAPTS-26DEC31LALNOP",
+      "exit_reason": "settlement",
+      "fee": 0.0336,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.797353,
+      "group_key": "26DEC31LALNOP|LALCSEXTON10",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.09,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.02,
+      "opened_utc": "2027-01-01T00:05:05+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.82,
+      "player_name": "Collin Sexton",
+      "pnl": -9.6336,
+      "price": 0.8,
+      "projection": {
+        "base_rate_pm": 0.642,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 1.0419,
+        "mu": 10.7988,
+        "n_games": 15,
+        "pace_factor": 1.0091,
+        "playable": true,
+        "position": "G",
+        "proj_min": 15.59,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.0327,
+        "stat": "pts",
+        "usage_factor": 1.0264,
+        "var": 16.263
+      },
+      "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2027-01-01T03:40:01+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270101T000505Z_C1-0081_KXNBAPTS-26DEC31LALNOP-LALCSEXTON10-5.json",
+      "snapshot_sha256": "578ffc84d8d1f3028bb2587f33ade853d8e7c9e235f9aa123680d72d477a1abb",
+      "stat": "pts",
+      "threshold": 5,
+      "ticker": "KXNBAPTS-26DEC31LALNOP-LALCSEXTON10-5",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Collin Sexton: 5+ points",
+      "trade_id": "C1-0081",
+      "unrealized_pnl": -9.6336,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.297,
+        "limit_c": 62.0,
+        "limit_queue_qty": 16.0,
+        "opp_top3_qty": 829.0,
+        "opp_top_levels": [
+          [
+            37.0,
+            310.0
+          ],
+          [
+            36.0,
+            73.0
+          ],
+          [
+            35.0,
+            446.0
+          ]
+        ],
+        "opp_within2c_qty": 829.0,
+        "side": "yes",
+        "side_top3_qty": 449.0,
+        "side_top_levels": [
+          [
+            62.0,
+            16.0
+          ],
+          [
+            61.0,
+            60.0
+          ],
+          [
+            60.0,
+            373.0
+          ]
+        ],
+        "side_within2c_qty": 449.0
+      },
+      "clv_kalshi_c": -4.0,
+      "clv_kalshi_mid": 0.58,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
+      "contracts": 15,
+      "cost": 9.3619,
+      "early_exit": false,
+      "entry_edge": 0.1705,
+      "estimate": 0.7947,
+      "event_ticker": "KXNBAPTS-26DEC31LALNOP",
+      "exit_reason": "settlement",
+      "fee": 0.0619,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.453757,
+      "group_key": "26DEC31LALNOP|LALQGRIMES5",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.11,
+      "opened_utc": "2026-12-31T17:20:06+00:00",
+      "payout": 15.0,
+      "peak_bid": 0.99,
+      "player_name": "Quentin Grimes",
+      "pnl": 5.6381,
+      "price": 0.62,
+      "projection": {
+        "base_rate_pm": 0.4798,
+        "injury_status": "active",
+        "key_teammates_out": 0,
+        "matchup_factor": 1.0424,
+        "mu": 15.4484,
+        "n_games": 15,
+        "pace_factor": 1.0117,
+        "playable": true,
+        "position": "G",
+        "proj_min": 30.02,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.0603,
+        "stat": "pts",
+        "usage_factor": 1.0167,
+        "var": 49.8475
+      },
+      "queue_init": 16.0,
+      "result": "yes",
+      "settled_utc": "2027-01-01T03:40:01+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T172006Z_C1-0059_KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-10.json",
+      "snapshot_sha256": "3719a50c754fe9e12a1ef604d84bf200c906540f2845a2cb6ca4930be29b0dac",
+      "stat": "pts",
+      "threshold": 10,
+      "ticker": "KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-10",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Quentin Grimes: 10+ points",
+      "trade_id": "C1-0059",
+      "unrealized_pnl": -9.3619,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.56,
+        "limit_c": 9.0,
+        "limit_queue_qty": 5.0,
+        "opp_top3_qty": 927.0,
+        "opp_top_levels": [
+          [
+            90.0,
+            100.0
+          ],
+          [
+            89.0,
+            125.0
+          ],
+          [
+            88.0,
+            702.0
+          ]
+        ],
+        "opp_within2c_qty": 927.0,
+        "side": "yes",
+        "side_top3_qty": 3288.0,
+        "side_top_levels": [
+          [
+            9.0,
+            5.0
+          ],
+          [
+            8.0,
+            651.0
+          ],
+          [
+            7.0,
+            2632.0
+          ]
+        ],
+        "side_within2c_qty": 3288.0
+      },
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.085,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
+      "contracts": 114,
+      "cost": 10.4234,
+      "early_exit": false,
+      "entry_edge": 0.1602,
+      "estimate": 0.2517,
+      "event_ticker": "KXNBAPTS-26DEC31LALNOP",
+      "exit_reason": "settlement",
+      "fee": 0.1634,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.176289,
+      "group_key": "26DEC31LALNOP|LALQGRIMES5",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.01,
+      "opened_utc": "2026-12-31T23:10:06+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.09,
+      "player_name": "Quentin Grimes",
+      "pnl": -10.4234,
+      "price": 0.09,
+      "projection": {
+        "base_rate_pm": 0.4798,
+        "injury_status": "active",
+        "key_teammates_out": 0,
+        "matchup_factor": 1.042,
+        "mu": 15.4033,
+        "n_games": 15,
+        "pace_factor": 1.0091,
+        "playable": true,
+        "position": "G",
+        "proj_min": 30.02,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.0576,
+        "stat": "pts",
+        "usage_factor": 1.0167,
+        "var": 49.8097
+      },
+      "queue_init": 5.0,
+      "result": "no",
+      "settled_utc": "2027-01-01T03:40:01+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T231006Z_C1-0072_KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-20.json",
+      "snapshot_sha256": "53ac98229e39af3ddd1105594bc06dfd54c282a9f7c0dfdfd6fd79c551882b9d",
+      "stat": "pts",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-20",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Quentin Grimes: 20+ points",
+      "trade_id": "C1-0072",
+      "unrealized_pnl": -10.4234,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.541,
+        "limit_c": 36.0,
+        "limit_queue_qty": 8.0,
+        "opp_top3_qty": 1225.92,
+        "opp_top_levels": [
+          [
+            63.0,
+            829.78
+          ],
+          [
+            62.0,
+            53.0
+          ],
+          [
+            61.0,
+            343.14
+          ]
+        ],
+        "opp_within2c_qty": 1225.92,
+        "side": "yes",
+        "side_top3_qty": 4112.32,
+        "side_top_levels": [
+          [
+            36.0,
+            8.0
+          ],
+          [
+            35.0,
+            2008.0
+          ],
+          [
+            34.0,
+            2096.32
+          ]
+        ],
+        "side_within2c_qty": 4112.32
+      },
+      "clv_kalshi_c": 2.5,
+      "clv_kalshi_mid": 0.385,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
+      "contracts": 27,
+      "cost": 9.8289,
+      "early_exit": false,
+      "entry_edge": 0.1591,
+      "estimate": 0.5232,
+      "event_ticker": "KXNBAPTS-26DEC31MIAOKC",
+      "exit_reason": "settlement",
+      "fee": 0.1089,
+      "fill_reason": "fifo_queue_cleared",
+      "full_kelly": 0.250147,
+      "group_key": "26DEC31MIAOKC|OKCSGILGEOUSALEXANDER2",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 26.73,
+      "min_bid": 0.16,
+      "opened_utc": "2026-12-31T23:55:07+00:00",
+      "payout": 27.0,
+      "peak_bid": 0.99,
+      "player_name": "Shai Gilgeous-Alexander",
+      "pnl": 17.1711,
+      "price": 0.36,
+      "projection": {
+        "base_rate_pm": 0.8592,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0378,
+        "mu": 35.3444,
+        "n_games": 15,
+        "pace_factor": 1.0053,
+        "playable": true,
+        "position": "G",
+        "proj_min": 37.84,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 7.7364,
+        "stat": "pts",
+        "usage_factor": 1.042,
+        "var": 59.8513
+      },
+      "queue_init": 8.0,
+      "result": "yes",
+      "settled_utc": "2027-01-01T03:40:01+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T235507Z_C1-0078_KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-35.json",
+      "snapshot_sha256": "0b0c1f56ae51d574f36e5bb87f6db2f602042ba7fd71f4194c35819e8a271f78",
+      "stat": "pts",
+      "threshold": 35,
+      "ticker": "KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-35",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Shai Gilgeous-Alexander: 35+ points",
+      "trade_id": "C1-0078",
+      "unrealized_pnl": 16.9011,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
     }
   ],
-  "cycle_duration_s": 1.79,
-  "cycles": 613,
+  "cycle_duration_s": 1.3,
+  "cycles": 614,
   "day": "2026-12-31",
   "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 10:35:03 PM ET",
-  "last_cycle_finished_utc": "2027-01-01T03:35:03+00:00",
-  "last_cycle_started_et": "Dec 31 10:35:01 PM ET",
-  "last_cycle_started_utc": "2027-01-01T03:35:01+00:00",
-  "last_cycle_utc": "2027-01-01T03:35:03+00:00",
+  "last_cycle_finished_et": "Dec 31 10:40:02 PM ET",
+  "last_cycle_finished_utc": "2027-01-01T03:40:02+00:00",
+  "last_cycle_started_et": "Dec 31 10:40:01 PM ET",
+  "last_cycle_started_utc": "2027-01-01T03:40:01+00:00",
+  "last_cycle_utc": "2027-01-01T03:40:02+00:00",
   "open_orders": {},
   "peak_equity": 1255.722,
   "positions": {
@@ -7600,12 +8110,12 @@
       "full_kelly": 0.345436,
       "group_key": "26DEC31NYKPHX|NYKJALVARADO5",
       "kelly_mult": 0.45,
-      "mark_ask": 0.83,
-      "mark_bid": 0.8,
-      "mark_value": 12.8,
+      "mark_ask": 0.84,
+      "mark_bid": 0.82,
+      "mark_value": 13.12,
       "min_bid": 0.56,
       "opened_utc": "2027-01-01T01:45:02+00:00",
-      "peak_bid": 0.81,
+      "peak_bid": 0.82,
       "player_name": "Jose Alvarado",
       "price": 0.58,
       "projection": {
@@ -7638,7 +8148,7 @@
       "tipoff_utc": "2027-01-01T02:00:00+00:00",
       "title": "Jose Alvarado: 4+ assists",
       "trade_id": "C1-0091",
-      "unrealized_pnl": 3.4517,
+      "unrealized_pnl": 3.7717,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31nykphx"
     },
     "KXNBAAST-26DEC31NYKPHX-PHXDBOOKER15-6": {
@@ -7833,390 +8343,6 @@
       "unrealized_pnl": -4.6432,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31nykphx"
     },
-    "KXNBAPTS-26DEC31LALNOP-LALCSEXTON10-10": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.016,
-        "limit_c": 42.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 2571.3,
-        "opp_top_levels": [
-          [
-            56.0,
-            232.3
-          ],
-          [
-            55.0,
-            1529.0
-          ],
-          [
-            54.0,
-            810.0
-          ]
-        ],
-        "opp_within2c_qty": 2571.3,
-        "side": "yes",
-        "side_top3_qty": 2654.0,
-        "side_top_levels": [
-          [
-            41.0,
-            303.0
-          ],
-          [
-            40.0,
-            1168.0
-          ],
-          [
-            39.0,
-            1183.0
-          ]
-        ],
-        "side_within2c_qty": 2654.0
-      },
-      "clv_kalshi_c": -1.0,
-      "clv_kalshi_mid": 0.41,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
-      "contracts": 23,
-      "cost": 9.7581,
-      "entry_edge": 0.1729,
-      "estimate": 0.5972,
-      "event_ticker": "KXNBAPTS-26DEC31LALNOP",
-      "fee": 0.0981,
-      "fill_reason": "fifo_queue_cleared",
-      "full_kelly": 0.300392,
-      "group_key": "26DEC31LALNOP|LALCSEXTON10",
-      "kelly_mult": 0.45,
-      "mark_ask": 0.01,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.02,
-      "opened_utc": "2027-01-01T00:05:04+00:00",
-      "peak_bid": 0.43,
-      "player_name": "Collin Sexton",
-      "price": 0.42,
-      "projection": {
-        "base_rate_pm": 0.642,
-        "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 1.0419,
-        "mu": 10.7988,
-        "n_games": 15,
-        "pace_factor": 1.0091,
-        "playable": true,
-        "position": "G",
-        "proj_min": 15.59,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 4.0327,
-        "stat": "pts",
-        "usage_factor": 1.0264,
-        "var": 16.263
-      },
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20270101T000504Z_C1-0079_KXNBAPTS-26DEC31LALNOP-LALCSEXTON10-10.json",
-      "snapshot_sha256": "62325937ef7d9d049d2b69bcd5bc260de9318901bd273d75c82336919891f0a1",
-      "stat": "pts",
-      "threshold": 10,
-      "ticker": "KXNBAPTS-26DEC31LALNOP-LALCSEXTON10-10",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T01:00:00+00:00",
-      "title": "Collin Sexton: 10+ points",
-      "trade_id": "C1-0079",
-      "unrealized_pnl": -9.7581,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
-    },
-    "KXNBAPTS-26DEC31LALNOP-LALCSEXTON10-5": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.811,
-        "limit_c": 80.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 323.0,
-        "opp_top_levels": [
-          [
-            18.0,
-            157.0
-          ],
-          [
-            16.0,
-            122.0
-          ],
-          [
-            15.0,
-            44.0
-          ]
-        ],
-        "opp_within2c_qty": 279.0,
-        "side": "yes",
-        "side_top3_qty": 3100.0,
-        "side_top_levels": [
-          [
-            79.0,
-            93.0
-          ],
-          [
-            78.0,
-            1353.0
-          ],
-          [
-            77.0,
-            1654.0
-          ]
-        ],
-        "side_within2c_qty": 3100.0
-      },
-      "clv_kalshi_c": 0.0,
-      "clv_kalshi_mid": 0.8,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
-      "contracts": 12,
-      "cost": 9.6336,
-      "entry_edge": 0.1572,
-      "estimate": 0.96,
-      "event_ticker": "KXNBAPTS-26DEC31LALNOP",
-      "fee": 0.0336,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.797353,
-      "group_key": "26DEC31LALNOP|LALCSEXTON10",
-      "kelly_mult": 0.45,
-      "mark_ask": 0.09,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.02,
-      "opened_utc": "2027-01-01T00:05:05+00:00",
-      "peak_bid": 0.82,
-      "player_name": "Collin Sexton",
-      "price": 0.8,
-      "projection": {
-        "base_rate_pm": 0.642,
-        "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 1.0419,
-        "mu": 10.7988,
-        "n_games": 15,
-        "pace_factor": 1.0091,
-        "playable": true,
-        "position": "G",
-        "proj_min": 15.59,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 4.0327,
-        "stat": "pts",
-        "usage_factor": 1.0264,
-        "var": 16.263
-      },
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20270101T000505Z_C1-0081_KXNBAPTS-26DEC31LALNOP-LALCSEXTON10-5.json",
-      "snapshot_sha256": "578ffc84d8d1f3028bb2587f33ade853d8e7c9e235f9aa123680d72d477a1abb",
-      "stat": "pts",
-      "threshold": 5,
-      "ticker": "KXNBAPTS-26DEC31LALNOP-LALCSEXTON10-5",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T01:00:00+00:00",
-      "title": "Collin Sexton: 5+ points",
-      "trade_id": "C1-0081",
-      "unrealized_pnl": -9.6336,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
-    },
-    "KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-10": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.297,
-        "limit_c": 62.0,
-        "limit_queue_qty": 16.0,
-        "opp_top3_qty": 829.0,
-        "opp_top_levels": [
-          [
-            37.0,
-            310.0
-          ],
-          [
-            36.0,
-            73.0
-          ],
-          [
-            35.0,
-            446.0
-          ]
-        ],
-        "opp_within2c_qty": 829.0,
-        "side": "yes",
-        "side_top3_qty": 449.0,
-        "side_top_levels": [
-          [
-            62.0,
-            16.0
-          ],
-          [
-            61.0,
-            60.0
-          ],
-          [
-            60.0,
-            373.0
-          ]
-        ],
-        "side_within2c_qty": 449.0
-      },
-      "clv_kalshi_c": -4.0,
-      "clv_kalshi_mid": 0.58,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
-      "contracts": 15,
-      "cost": 9.3619,
-      "entry_edge": 0.1705,
-      "estimate": 0.7947,
-      "event_ticker": "KXNBAPTS-26DEC31LALNOP",
-      "fee": 0.0619,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.453757,
-      "group_key": "26DEC31LALNOP|LALQGRIMES5",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.11,
-      "opened_utc": "2026-12-31T17:20:06+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Quentin Grimes",
-      "price": 0.62,
-      "projection": {
-        "base_rate_pm": 0.4798,
-        "injury_status": "active",
-        "key_teammates_out": 0,
-        "matchup_factor": 1.0424,
-        "mu": 15.4484,
-        "n_games": 15,
-        "pace_factor": 1.0117,
-        "playable": true,
-        "position": "G",
-        "proj_min": 30.02,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 7.0603,
-        "stat": "pts",
-        "usage_factor": 1.0167,
-        "var": 49.8475
-      },
-      "queue_init": 16.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T172006Z_C1-0059_KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-10.json",
-      "snapshot_sha256": "3719a50c754fe9e12a1ef604d84bf200c906540f2845a2cb6ca4930be29b0dac",
-      "stat": "pts",
-      "threshold": 10,
-      "ticker": "KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-10",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T01:00:00+00:00",
-      "title": "Quentin Grimes: 10+ points",
-      "trade_id": "C1-0059",
-      "unrealized_pnl": -9.3619,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
-    },
-    "KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-20": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.56,
-        "limit_c": 9.0,
-        "limit_queue_qty": 5.0,
-        "opp_top3_qty": 927.0,
-        "opp_top_levels": [
-          [
-            90.0,
-            100.0
-          ],
-          [
-            89.0,
-            125.0
-          ],
-          [
-            88.0,
-            702.0
-          ]
-        ],
-        "opp_within2c_qty": 927.0,
-        "side": "yes",
-        "side_top3_qty": 3288.0,
-        "side_top_levels": [
-          [
-            9.0,
-            5.0
-          ],
-          [
-            8.0,
-            651.0
-          ],
-          [
-            7.0,
-            2632.0
-          ]
-        ],
-        "side_within2c_qty": 3288.0
-      },
-      "clv_kalshi_c": -0.5,
-      "clv_kalshi_mid": 0.085,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
-      "contracts": 114,
-      "cost": 10.4234,
-      "entry_edge": 0.1602,
-      "estimate": 0.2517,
-      "event_ticker": "KXNBAPTS-26DEC31LALNOP",
-      "fee": 0.1634,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.176289,
-      "group_key": "26DEC31LALNOP|LALQGRIMES5",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.01,
-      "opened_utc": "2026-12-31T23:10:06+00:00",
-      "peak_bid": 0.09,
-      "player_name": "Quentin Grimes",
-      "price": 0.09,
-      "projection": {
-        "base_rate_pm": 0.4798,
-        "injury_status": "active",
-        "key_teammates_out": 0,
-        "matchup_factor": 1.042,
-        "mu": 15.4033,
-        "n_games": 15,
-        "pace_factor": 1.0091,
-        "playable": true,
-        "position": "G",
-        "proj_min": 30.02,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 7.0576,
-        "stat": "pts",
-        "usage_factor": 1.0167,
-        "var": 49.8097
-      },
-      "queue_init": 5.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T231006Z_C1-0072_KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-20.json",
-      "snapshot_sha256": "53ac98229e39af3ddd1105594bc06dfd54c282a9f7c0dfdfd6fd79c551882b9d",
-      "stat": "pts",
-      "threshold": 20,
-      "ticker": "KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-20",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T01:00:00+00:00",
-      "title": "Quentin Grimes: 20+ points",
-      "trade_id": "C1-0072",
-      "unrealized_pnl": -10.4234,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
-    },
     "KXNBAPTS-26DEC31LALNOP-NOPJFEARS0-25": {
       "book_depth": {
         "book_seen": true,
@@ -8368,9 +8494,9 @@
       "full_kelly": 0.433798,
       "group_key": "26DEC31MIAOKC|MIADMITCHELL2",
       "kelly_mult": 0.45,
-      "mark_ask": 0.99,
-      "mark_bid": 0.68,
-      "mark_value": 10.88,
+      "mark_ask": 1.0,
+      "mark_bid": 0.75,
+      "mark_value": 12.0,
       "min_bid": 0.59,
       "opened_utc": "2027-01-01T00:05:05+00:00",
       "peak_bid": 0.94,
@@ -8406,7 +8532,7 @@
       "tipoff_utc": "2027-01-01T01:00:00+00:00",
       "title": "Davion Mitchell: 15+ points",
       "trade_id": "C1-0080",
-      "unrealized_pnl": 1.0533,
+      "unrealized_pnl": 2.1733,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
     },
     "KXNBAPTS-26DEC31MIAOKC-OKCBSTIRTZ14-15": {
@@ -8464,7 +8590,7 @@
       "full_kelly": 0.150117,
       "group_key": "26DEC31MIAOKC|OKCBSTIRTZ14",
       "kelly_mult": 0.45,
-      "mark_ask": 0.11,
+      "mark_ask": 1.0,
       "mark_bid": 0.0,
       "mark_value": 0.0,
       "min_bid": 0.05,
@@ -8503,102 +8629,6 @@
       "title": "Bennett Stirtz: 15+ points",
       "trade_id": "C1-0083",
       "unrealized_pnl": -8.9817,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
-    },
-    "KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-35": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.541,
-        "limit_c": 36.0,
-        "limit_queue_qty": 8.0,
-        "opp_top3_qty": 1225.92,
-        "opp_top_levels": [
-          [
-            63.0,
-            829.78
-          ],
-          [
-            62.0,
-            53.0
-          ],
-          [
-            61.0,
-            343.14
-          ]
-        ],
-        "opp_within2c_qty": 1225.92,
-        "side": "yes",
-        "side_top3_qty": 4112.32,
-        "side_top_levels": [
-          [
-            36.0,
-            8.0
-          ],
-          [
-            35.0,
-            2008.0
-          ],
-          [
-            34.0,
-            2096.32
-          ]
-        ],
-        "side_within2c_qty": 4112.32
-      },
-      "clv_kalshi_c": 2.5,
-      "clv_kalshi_mid": 0.385,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
-      "contracts": 27,
-      "cost": 9.8289,
-      "entry_edge": 0.1591,
-      "estimate": 0.5232,
-      "event_ticker": "KXNBAPTS-26DEC31MIAOKC",
-      "fee": 0.1089,
-      "fill_reason": "fifo_queue_cleared",
-      "full_kelly": 0.250147,
-      "group_key": "26DEC31MIAOKC|OKCSGILGEOUSALEXANDER2",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 26.73,
-      "min_bid": 0.16,
-      "opened_utc": "2026-12-31T23:55:07+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Shai Gilgeous-Alexander",
-      "price": 0.36,
-      "projection": {
-        "base_rate_pm": 0.8592,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.0378,
-        "mu": 35.3444,
-        "n_games": 15,
-        "pace_factor": 1.0053,
-        "playable": true,
-        "position": "G",
-        "proj_min": 37.84,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 7.7364,
-        "stat": "pts",
-        "usage_factor": 1.042,
-        "var": 59.8513
-      },
-      "queue_init": 8.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T235507Z_C1-0078_KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-35.json",
-      "snapshot_sha256": "0b0c1f56ae51d574f36e5bb87f6db2f602042ba7fd71f4194c35819e8a271f78",
-      "stat": "pts",
-      "threshold": 35,
-      "ticker": "KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-35",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T01:00:00+00:00",
-      "title": "Shai Gilgeous-Alexander: 35+ points",
-      "trade_id": "C1-0078",
-      "unrealized_pnl": 16.9011,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
     },
     "KXNBAPTS-26DEC31NYKPHX-PHXDMURRAY5-10": {
@@ -8848,12 +8878,12 @@
       "full_kelly": 0.427668,
       "group_key": "26DEC31NYKPHX|PHXKMALUACH10",
       "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.97,
-      "mark_value": 13.58,
+      "mark_ask": 0.99,
+      "mark_bid": 0.98,
+      "mark_value": 13.72,
       "min_bid": 0.51,
       "opened_utc": "2027-01-01T01:05:03+00:00",
-      "peak_bid": 0.97,
+      "peak_bid": 0.98,
       "player_name": "Khaman Maluach",
       "price": 0.67,
       "projection": {
@@ -8886,7 +8916,7 @@
       "tipoff_utc": "2027-01-01T02:00:00+00:00",
       "title": "Khaman Maluach: 10+ points",
       "trade_id": "C1-0089",
-      "unrealized_pnl": 4.1458,
+      "unrealized_pnl": 4.2858,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31nykphx"
     },
     "KXNBAPTS-26DEC31NYKPHX-PHXKMALUACH10-5": {
@@ -8944,12 +8974,12 @@
       "full_kelly": 0.214073,
       "group_key": "26DEC31NYKPHX|PHXKMALUACH10",
       "kelly_mult": 0.45,
-      "mark_ask": 0.91,
-      "mark_bid": 0.9,
-      "mark_value": 29.7,
+      "mark_ask": 0.94,
+      "mark_bid": 0.93,
+      "mark_value": 30.69,
       "min_bid": 0.27,
       "opened_utc": "2027-01-01T00:25:05+00:00",
-      "peak_bid": 0.9,
+      "peak_bid": 0.93,
       "player_name": "Khaman Maluach",
       "price": 0.28,
       "projection": {
@@ -8982,7 +9012,7 @@
       "tipoff_utc": "2027-01-01T02:00:00+00:00",
       "title": "Khaman Maluach: 5+ points",
       "trade_id": "C1-0084",
-      "unrealized_pnl": 20.3435,
+      "unrealized_pnl": 21.3335,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31nykphx"
     },
     "KXNBAREB-26DEC31LALNOP-LALLDONCIC77-8": {
@@ -9040,7 +9070,7 @@
       "full_kelly": 0.439151,
       "group_key": "26DEC31LALNOP|LALLDONCIC77",
       "kelly_mult": 0.45,
-      "mark_ask": 0.2,
+      "mark_ask": 0.19,
       "mark_bid": 0.02,
       "mark_value": 0.34,
       "min_bid": 0.02,
@@ -9136,9 +9166,9 @@
       "full_kelly": 0.22543,
       "group_key": "26DEC31NYKPHX|NYKMBRIDGES25",
       "kelly_mult": 0.45,
-      "mark_ask": 0.76,
-      "mark_bid": 0.59,
-      "mark_value": 6.49,
+      "mark_ask": 0.91,
+      "mark_bid": 0.58,
+      "mark_value": 6.38,
       "min_bid": 0.34,
       "opened_utc": "2027-01-01T01:05:03+00:00",
       "peak_bid": 0.73,
@@ -9174,11 +9204,11 @@
       "tipoff_utc": "2027-01-01T02:00:00+00:00",
       "title": "Mikal Bridges: 4+ rebounds",
       "trade_id": "C1-0090",
-      "unrealized_pnl": 0.9418,
+      "unrealized_pnl": 0.8318,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31nykphx"
     }
   },
-  "run_gap_s": 298.3,
+  "run_gap_s": 298.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
