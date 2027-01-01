@@ -1,0 +1,60 @@
+{
+  "fetched_utc": "2027-01-01T01:30:02+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T01:25:39Z",
+    "created_time": "2026-12-31T10:01:50.684812Z",
+    "custom_strike": {
+      "basketball_player": "2bf5e35d-4c07-42ff-bcc0-e2e7b05eab71",
+      "basketball_team": "7cc1eb26-46ee-44b7-94ad-248ee3b0fbd3"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAPTS-26DEC31BKNSAC",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T02:00:00Z",
+    "expiration_value": "19",
+    "floor_strike": 19.5,
+    "last_price_dollars": "0.0200",
+    "latest_expiration_time": "2027-01-02T23:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "1.0000",
+    "no_bid_dollars": "0.0000",
+    "no_sub_title": "Julius Randle: 20+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T02:00:00Z",
+    "open_interest_fp": "20777.46",
+    "open_time": "2026-12-31T10:06:44.614867Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "no",
+    "rules_primary": "If Julius Randle records 20+ points in the Brooklyn vs Sacramento Pro Basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's points recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "settlement_ts": "2027-01-01T01:27:43.944043Z",
+    "settlement_value_dollars": "0.0000",
+    "status": "finalized",
+    "strike_type": "greater",
+    "ticker": "KXNBAPTS-26DEC31BKNSAC-BKNJRANDLE30-20",
+    "title": "Julius Randle: 20+ points",
+    "updated_time": "2027-01-01T01:27:44.317294Z",
+    "volume_24h_fp": "33111.91",
+    "volume_fp": "33119.39",
+    "yes_ask_dollars": "1.0000",
+    "yes_ask_size_fp": "0.00",
+    "yes_bid_dollars": "0.0000",
+    "yes_bid_size_fp": "0.00",
+    "yes_sub_title": "Julius Randle: 20+"
+  },
+  "request": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC31BKNSAC-BKNJRANDLE30-20"
+}
