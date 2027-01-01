@@ -1,6 +1,6 @@
 {
   "cash": 1001.5125,
-  "checksum": "e04a545483d6fff6",
+  "checksum": "dd658168653b5212",
   "closed": [
     {
       "book_count": 6,
@@ -1458,24 +1458,102 @@
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec31nykphx"
     }
   ],
-  "cycle_duration_s": 0.15,
-  "cycles": 649,
+  "cycle_duration_s": 6.25,
+  "cycles": 650,
   "day": "2027-01-01",
   "day_start_equity": 1001.5125,
-  "last_cycle_finished_et": "Jan 01 08:55:13 AM ET",
-  "last_cycle_finished_utc": "2027-01-01T13:55:13+00:00",
-  "last_cycle_started_et": "Jan 01 08:55:12 AM ET",
-  "last_cycle_started_utc": "2027-01-01T13:55:12+00:00",
-  "last_cycle_utc": "2027-01-01T13:55:13+00:00",
-  "open_orders": {},
+  "last_cycle_finished_et": "Jan 01 09:00:25 AM ET",
+  "last_cycle_finished_utc": "2027-01-01T14:00:25+00:00",
+  "last_cycle_started_et": "Jan 01 09:00:19 AM ET",
+  "last_cycle_started_utc": "2027-01-01T14:00:19+00:00",
+  "last_cycle_utc": "2027-01-01T14:00:25+00:00",
+  "open_orders": {
+    "ORD-V5SH-0130": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.055,
+        "limit_c": 56.0,
+        "limit_queue_qty": 4401.77,
+        "opp_top3_qty": 120980.43,
+        "opp_top_levels": [
+          [
+            43.0,
+            7327.32
+          ],
+          [
+            42.0,
+            65058.83
+          ],
+          [
+            41.0,
+            48594.28
+          ]
+        ],
+        "opp_within2c_qty": 120980.43,
+        "side": "no",
+        "side_top3_qty": 108290.24,
+        "side_top_levels": [
+          [
+            56.0,
+            4401.77
+          ],
+          [
+            55.0,
+            58451.52
+          ],
+          [
+            54.0,
+            45436.95
+          ]
+        ],
+        "side_within2c_qty": 108290.24
+      },
+      "book_disagreement": 0.0184,
+      "bucket": "college",
+      "contracts": 13,
+      "cost_est": 7.3361,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0274,
+      "estimate": 0.5917,
+      "game_start_utc": "2027-01-01T17:00:00+00:00",
+      "group_key": "27JAN01IOWAND",
+      "hrs_to_end": 5.99,
+      "last_volume": 44282.24,
+      "limit_price": 0.56,
+      "order_id": "ORD-V5SH-0130",
+      "placed_utc": "2027-01-01T14:00:19+00:00",
+      "queue_ahead": 4401.77,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": -0.588,
+        "clv_n_settled": 17,
+        "dd_halved": false,
+        "edge": 0.0274,
+        "fair_shrunk": 0.578,
+        "frac": 0.00786,
+        "kelly_full_shrunk": 0.0314,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.00786,
+        "rem_game_cap": 100.0,
+        "rem_open": 300.45,
+        "stake": 7.8674
+      },
+      "ticker": "KXNCAAFSPREAD-27JAN01IOWAND-ND14",
+      "tier_pct": 0.00786,
+      "title": "Notre Dame wins by over 13.5 points",
+      "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-27jan01iowand"
+    }
+  },
   "peak_equity": 1026.1723,
   "positions": {},
-  "run_gap_s": 288.9,
+  "run_gap_s": 306.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
   "strategy": "v5_spreads_hold",
-  "trade_seq": 129,
+  "trade_seq": 130,
   "traded_games": [
     "26DEC30CHATWCU",
     "26DEC30ARMYHC",
