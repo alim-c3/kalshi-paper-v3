@@ -1,0 +1,139 @@
+{
+  "contracts": 19,
+  "cost": 9.7731,
+  "extra": {
+    "fill_reason": "fifo_queue_cleared",
+    "order_id": "C1O-1798808704306-UCEVIC9-10",
+    "queue_init": 0
+  },
+  "fee": 0.0831,
+  "fetched_utc": "2027-01-01T13:10:02+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-04T00:30:00Z",
+    "created_time": "2027-01-01T07:21:42.331606Z",
+    "custom_strike": {
+      "basketball_player": "9851168d-7c6c-4b3f-adcb-261a46e54c03",
+      "basketball_team": "00c3e69d-d9b9-4ac3-bf79-19707fe43637"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAPTS-27JAN01ORLDET",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-02T03:30:00Z",
+    "expiration_value": "",
+    "floor_strike": 9.5,
+    "last_price_dollars": "0.4200",
+    "latest_expiration_time": "2027-01-04T00:30:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5600",
+    "no_bid_dollars": "0.5300",
+    "no_sub_title": "Nikola Vu\u010devi\u0107: 10+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-02T03:30:00Z",
+    "open_interest_fp": "345.78",
+    "open_time": "2027-01-01T07:26:36.911542Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "",
+    "rules_primary": "If Nikola Vu\u010devi\u0107 records 10+ points in the Orlando vs Detroit Pro Basketball game originally scheduled for Jan 1, 2027, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's points recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBAPTS-27JAN01ORLDET-ORLNVUCEVIC9-10",
+    "title": "Nikola Vu\u010devi\u0107: 10+ points",
+    "updated_time": "2027-01-01T08:21:46.701895Z",
+    "volume_24h_fp": "0.00",
+    "volume_fp": "353.75",
+    "yes_ask_dollars": "0.4700",
+    "yes_ask_size_fp": "3.50",
+    "yes_bid_dollars": "0.4400",
+    "yes_bid_size_fp": "25.00",
+    "yes_sub_title": "Nikola Vu\u010devi\u0107: 10+"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.691,
+      "limit_c": 51.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 80.01,
+      "opp_top_levels": [
+        [
+          47.0,
+          0.01
+        ],
+        [
+          46.0,
+          30.0
+        ],
+        [
+          45.0,
+          50.0
+        ]
+      ],
+      "opp_within2c_qty": 80.01,
+      "side": "no",
+      "side_top3_qty": 438.09,
+      "side_top_levels": [
+        [
+          50.0,
+          148.0
+        ],
+        [
+          49.0,
+          125.09
+        ],
+        [
+          48.0,
+          165.0
+        ]
+      ],
+      "side_within2c_qty": 438.09
+    },
+    "entry_edge": 0.1745,
+    "estimate": 0.6889,
+    "fill_reason": "fifo_queue_cleared",
+    "full_kelly": 0.359254,
+    "group_key": "27JAN01ORLDET|ORLNVUCEVIC9",
+    "kelly_mult": 0.45,
+    "player_name": "Nikola Vu\u010devi\u0107",
+    "projection": {
+      "base_rate_pm": 0.3503,
+      "injury_status": "active",
+      "key_teammates_out": 2,
+      "matchup_factor": 0.9715,
+      "mu": 7.8215,
+      "n_games": 15,
+      "pace_factor": 0.9879,
+      "playable": true,
+      "position": "C",
+      "proj_min": 23.24,
+      "rest_days": 0,
+      "rest_factor": 0.975,
+      "sigma": 5.2863,
+      "stat": "pts",
+      "usage_factor": 1.0268,
+      "var": 27.9445
+    },
+    "queue_init": 0,
+    "sleeve": "nba_props",
+    "stat": "pts",
+    "threshold": 10,
+    "tier_pct": 0.01,
+    "tipoff_utc": "2027-01-02T00:30:00+00:00"
+  },
+  "price": 0.51,
+  "side": "no"
+}
