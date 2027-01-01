@@ -1,0 +1,139 @@
+{
+  "contracts": 19,
+  "cost": 10.1529,
+  "extra": {
+    "fill_reason": "ask_crossed_limit",
+    "order_id": "C1O-1798800302667-ANYAMA1-12",
+    "queue_init": 0
+  },
+  "fee": 0.0829,
+  "fetched_utc": "2027-01-01T10:50:02+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-03T22:00:00Z",
+    "created_time": "2027-01-01T08:41:20.907378Z",
+    "custom_strike": {
+      "basketball_player": "b269496a-6cdf-466d-aa1a-c648b20591ae",
+      "basketball_team": "ad36c3e8-4194-4e63-920f-7c50f46191a6"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAREB-27JAN01SASWAS",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-02T01:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 11.5,
+    "last_price_dollars": "0.5100",
+    "latest_expiration_time": "2027-01-03T22:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.4900",
+    "no_bid_dollars": "0.4700",
+    "no_sub_title": "Victor Wembanyama: 12+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-02T01:00:00Z",
+    "open_interest_fp": "165.00",
+    "open_time": "2027-01-01T08:46:15.362226Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "",
+    "rules_primary": "If Victor Wembanyama records 12+ rebounds in the San Antonio vs Washington Pro Basketball game originally scheduled for Jan 1, 2027, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's rebounds recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBAREB-27JAN01SASWAS-SASVWEMBANYAMA1-12",
+    "title": "Victor Wembanyama: 12+ rebounds",
+    "updated_time": "2027-01-01T08:46:15.4905Z",
+    "volume_24h_fp": "339.00",
+    "volume_fp": "520.40",
+    "yes_ask_dollars": "0.5300",
+    "yes_ask_size_fp": "85.31",
+    "yes_bid_dollars": "0.5100",
+    "yes_bid_size_fp": "27.00",
+    "yes_sub_title": "Victor Wembanyama: 12+"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.144,
+      "limit_c": 53.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 1209.77,
+      "opp_top_levels": [
+        [
+          46.0,
+          236.0
+        ],
+        [
+          45.0,
+          283.06
+        ],
+        [
+          44.0,
+          690.71
+        ]
+      ],
+      "opp_within2c_qty": 1209.77,
+      "side": "yes",
+      "side_top3_qty": 904.75,
+      "side_top_levels": [
+        [
+          52.0,
+          46.0
+        ],
+        [
+          51.0,
+          227.71
+        ],
+        [
+          50.0,
+          631.04
+        ]
+      ],
+      "side_within2c_qty": 904.75
+    },
+    "entry_edge": 0.1699,
+    "estimate": 0.7043,
+    "fill_reason": "ask_crossed_limit",
+    "full_kelly": 0.364998,
+    "group_key": "27JAN01SASWAS|SASVWEMBANYAMA1",
+    "kelly_mult": 0.45,
+    "player_name": "Victor Wembanyama",
+    "projection": {
+      "base_rate_pm": 0.3919,
+      "injury_status": "active",
+      "key_teammates_out": 2,
+      "matchup_factor": 1.0281,
+      "mu": 13.7477,
+      "n_games": 15,
+      "pace_factor": 1.0,
+      "playable": true,
+      "position": "F",
+      "proj_min": 33.33,
+      "rest_days": 0,
+      "rest_factor": 0.975,
+      "sigma": 3.924,
+      "stat": "reb",
+      "usage_factor": 1.05,
+      "var": 15.3975
+    },
+    "queue_init": 0,
+    "sleeve": "nba_props",
+    "stat": "reb",
+    "threshold": 12,
+    "tier_pct": 0.01,
+    "tipoff_utc": "2027-01-01T22:00:00+00:00"
+  },
+  "price": 0.53,
+  "side": "yes"
+}
