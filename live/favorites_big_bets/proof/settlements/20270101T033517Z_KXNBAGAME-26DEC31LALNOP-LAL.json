@@ -1,0 +1,57 @@
+{
+  "fetched_utc": "2027-01-01T03:35:17+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T03:31:55Z",
+    "created_time": "2026-12-28T01:02:17.917481Z",
+    "custom_strike": {
+      "basketball_team": "2ef4d31c-0b46-4f43-a403-f44d62489034"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNBAGAME-26DEC31LALNOP",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T04:00:00Z",
+    "expiration_value": "111-116",
+    "last_price_dollars": "0.9900",
+    "latest_expiration_time": "2027-01-03T01:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "1.0000",
+    "no_bid_dollars": "0.0000",
+    "no_sub_title": "Los Angeles L",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T04:00:00Z",
+    "open_interest_fp": "1212732.77",
+    "open_time": "2026-12-28T01:06:25.724499Z",
+    "previous_price_dollars": "0.8600",
+    "previous_yes_ask_dollars": "0.8600",
+    "previous_yes_bid_dollars": "0.8400",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "yes",
+    "rules_primary": "If Los Angeles L wins the Los Angeles L vs New Orleans Pro Basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the Los Angeles L vs New Orleans game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "settlement_ts": "2027-01-01T03:33:43.797431Z",
+    "settlement_value_dollars": "1.0000",
+    "status": "finalized",
+    "strike_type": "structured",
+    "ticker": "KXNBAGAME-26DEC31LALNOP-LAL",
+    "title": "Los Angeles L wins",
+    "updated_time": "2027-01-01T03:33:44.320215Z",
+    "volume_24h_fp": "2397705.31",
+    "volume_fp": "2407626.62",
+    "yes_ask_dollars": "1.0000",
+    "yes_ask_size_fp": "0.00",
+    "yes_bid_dollars": "0.0000",
+    "yes_bid_size_fp": "0.00",
+    "yes_sub_title": "Los Angeles L"
+  },
+  "request": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBAGAME-26DEC31LALNOP-LAL"
+}

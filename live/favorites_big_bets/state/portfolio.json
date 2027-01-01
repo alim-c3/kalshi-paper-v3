@@ -1,6 +1,6 @@
 {
-  "cash": 969.5889,
-  "checksum": "e91d6220d5fd0543",
+  "cash": 1010.5889,
+  "checksum": "e706d55c3c98e3d4",
   "closed": [
     {
       "book_count": 6,
@@ -1467,21 +1467,8 @@
       "trade_id": "FBB-0056",
       "unrealized_pnl": -19.965,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec31bknsac"
-    }
-  ],
-  "cycle_duration_s": 5.01,
-  "cycles": 524,
-  "day": "2026-12-31",
-  "day_start_equity": 1032.5521,
-  "last_cycle_finished_et": "Dec 31 10:30:23 PM ET",
-  "last_cycle_finished_utc": "2027-01-01T03:30:23+00:00",
-  "last_cycle_started_et": "Dec 31 10:30:18 PM ET",
-  "last_cycle_started_utc": "2027-01-01T03:30:18+00:00",
-  "last_cycle_utc": "2027-01-01T03:30:23+00:00",
-  "open_orders": {},
-  "peak_equity": 1067.5989,
-  "positions": {
-    "KXNBAGAME-26DEC31LALNOP-LAL": {
+    },
+    {
       "book_count": 5,
       "book_depth": {
         "book_seen": true,
@@ -1532,9 +1519,11 @@
       "clv_ts_utc": "2027-01-01T00:45:23+00:00",
       "contracts": 41,
       "cost": 33.726,
+      "early_exit": false,
       "entry_edge": 0.0091,
       "estimate": 0.8317,
       "event_ticker": "KXNBAGAME-26DEC31LALNOP",
+      "exit_reason": "settlement",
       "fee": 0.106,
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2027-01-01T01:00:00.000Z",
@@ -1544,8 +1533,12 @@
       "mark_value": 40.59,
       "min_bid": 0.81,
       "opened_utc": "2026-12-31T18:56:45+00:00",
+      "payout": 41.0,
       "peak_bid": 0.99,
+      "pnl": 7.274,
       "price": 0.82,
+      "result": "yes",
+      "settled_utc": "2027-01-01T03:35:17+00:00",
       "side": "yes",
       "snapshot_file": "proof/trades/20261231T185645Z_FBB-0059_KXNBAGAME-26DEC31LALNOP-LAL.json",
       "snapshot_sha256": "407c2120195e7bbb898205867f060bb9061aeed3374f7fa73a2a2544e4aa83ab",
@@ -1555,7 +1548,20 @@
       "trade_id": "FBB-0059",
       "unrealized_pnl": 6.864,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec31lalnop"
-    },
+    }
+  ],
+  "cycle_duration_s": 7.89,
+  "cycles": 525,
+  "day": "2026-12-31",
+  "day_start_equity": 1032.5521,
+  "last_cycle_finished_et": "Dec 31 10:35:25 PM ET",
+  "last_cycle_finished_utc": "2027-01-01T03:35:25+00:00",
+  "last_cycle_started_et": "Dec 31 10:35:17 PM ET",
+  "last_cycle_started_utc": "2027-01-01T03:35:17+00:00",
+  "last_cycle_utc": "2027-01-01T03:35:25+00:00",
+  "open_orders": {},
+  "peak_equity": 1068.0089,
+  "positions": {
     "KXNCAAMBGAME-26DEC31UNTWICH-WICH": {
       "book_count": 6,
       "book_depth": {
@@ -1707,7 +1713,7 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31utuidho"
     }
   },
-  "run_gap_s": 299.7,
+  "run_gap_s": 294.7,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
