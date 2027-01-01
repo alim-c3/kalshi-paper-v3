@@ -1,0 +1,121 @@
+{
+  "contracts": 9,
+  "cost": 7.0471,
+  "extra": {
+    "fill_reason": "fifo_queue_cleared",
+    "order_id": "C2O-1798812018821-AN01-B65.5",
+    "queue_init": 0
+  },
+  "fee": 0.0271,
+  "fetched_utc": "2027-01-01T14:25:08+00:00",
+  "market": {
+    "can_close_early": true,
+    "cap_strike": 66,
+    "close_time": "2027-01-02T05:59:00Z",
+    "created_time": "2026-12-31T10:31:50.672572Z",
+    "custom_strike": {
+      "City": "Oklahoma City",
+      "structured_city_id": "bae344f1-a5dd-4e66-baf4-44d75b9a1ab9"
+    },
+    "early_close_condition": "The Last Trading Time will be 11:59 PM local time on January 01, 2027 regardless of any data releases or events occurring. Expiration will occur on the sooner of the first 7:00 or 8:00\nAM ET following the release of the data for January 01, 2027, or one week after January 01, 2027.",
+    "event_ticker": "KXHIGHTOKC-27JAN01",
+    "exchange_index": 0,
+    "expected_expiration_time": "2027-01-02T20:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 65,
+    "last_price_dollars": "0.1900",
+    "latest_expiration_time": "2027-01-08T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.8100",
+    "no_bid_dollars": "0.8000",
+    "no_sub_title": "65\u00b0 to 66\u00b0",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-02T15:00:00Z",
+    "open_interest_fp": "250.24",
+    "open_time": "2026-12-31T15:00:00Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If the maximum temperature recorded at Oklahoma City (CLIOKC) for Jan 1, 2027, is between 65-66\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 300,
+    "status": "active",
+    "strike_type": "between",
+    "ticker": "KXHIGHTOKC-27JAN01-B65.5",
+    "title": "Will the maximum temperature be 65-66\u00b0 on Jan 1, 2027?",
+    "updated_time": "2026-12-31T15:00:00.947389Z",
+    "volume_24h_fp": "266.73",
+    "volume_fp": "266.73",
+    "yes_ask_dollars": "0.2000",
+    "yes_ask_size_fp": "1.00",
+    "yes_bid_dollars": "0.1900",
+    "yes_bid_size_fp": "15.00",
+    "yes_sub_title": "65\u00b0 to 66\u00b0"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.052,
+      "limit_c": 78.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 131.0,
+      "opp_top_levels": [
+        [
+          20.0,
+          31.0
+        ],
+        [
+          19.0,
+          18.0
+        ],
+        [
+          18.0,
+          82.0
+        ]
+      ],
+      "opp_within2c_qty": 131.0,
+      "side": "no",
+      "side_top3_qty": 118.0,
+      "side_top_levels": [
+        [
+          77.0,
+          28.0
+        ],
+        [
+          76.0,
+          33.0
+        ],
+        [
+          75.0,
+          57.0
+        ]
+      ],
+      "side_within2c_qty": 118.0
+    },
+    "entry_edge": 0.0715,
+    "estimate": 0.8546,
+    "fill_reason": "fifo_queue_cleared",
+    "full_kelly": 0.329469,
+    "group_key": "KXHIGHTOKC|2027-01-01",
+    "implied_temp": 64.67,
+    "queue_init": 0,
+    "sigma": 2.78,
+    "sigma_penalty": 0.7194,
+    "sleeve": "main",
+    "t_peak_local": 15.0,
+    "tier_pct": 0.01,
+    "unit": "F"
+  },
+  "price": 0.78,
+  "side": "no"
+}
