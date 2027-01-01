@@ -1,0 +1,120 @@
+{
+  "contracts": 150,
+  "cost": 7.6247,
+  "extra": {
+    "fill_reason": "ask_crossed_limit",
+    "order_id": "C2O-1798814410404-7JAN01-T76",
+    "queue_init": 92.0
+  },
+  "fee": 0.1247,
+  "fetched_utc": "2027-01-01T15:00:08+00:00",
+  "market": {
+    "can_close_early": true,
+    "cap_strike": 76,
+    "close_time": "2027-01-02T05:59:00Z",
+    "created_time": "2026-12-31T10:31:31.354252Z",
+    "custom_strike": {
+      "City": "Austin",
+      "structured_city_id": "36f8343a-6a94-4955-a3d4-2734d9cf13c2"
+    },
+    "early_close_condition": "The Last Trading Time will be 11:59 PM local time on January 01, 2027 regardless of any data releases or events occurring. Expiration will occur on the sooner of the first 7:00 or 8:00\nAM ET following the release of the data for January 01, 2027, or one week after January 01, 2027.",
+    "event_ticker": "KXHIGHAUS-27JAN01",
+    "exchange_index": 0,
+    "expected_expiration_time": "2027-01-02T20:00:00Z",
+    "expiration_value": "",
+    "last_price_dollars": "0.0500",
+    "latest_expiration_time": "2027-01-08T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.9600",
+    "no_bid_dollars": "0.9500",
+    "no_sub_title": "75\u00b0 or below",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-02T15:00:00Z",
+    "open_interest_fp": "643.65",
+    "open_time": "2026-12-31T15:00:00Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If the maximum temperature recorded at Austin (CLIAUS) for Jan 1, 2027, is less than 76\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 300,
+    "status": "active",
+    "strike_type": "less",
+    "ticker": "KXHIGHAUS-27JAN01-T76",
+    "title": "Will the maximum temperature be <76\u00b0 on Jan 1, 2027?",
+    "updated_time": "2026-12-31T15:00:00.947389Z",
+    "volume_24h_fp": "652.65",
+    "volume_fp": "653.65",
+    "yes_ask_dollars": "0.0500",
+    "yes_ask_size_fp": "14.00",
+    "yes_bid_dollars": "0.0400",
+    "yes_bid_size_fp": "311.80",
+    "yes_sub_title": "75\u00b0 or below"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.164,
+      "limit_c": 5.0,
+      "limit_queue_qty": 92.0,
+      "opp_top3_qty": 312.99,
+      "opp_top_levels": [
+        [
+          94.0,
+          250.99
+        ],
+        [
+          93.0,
+          20.0
+        ],
+        [
+          92.0,
+          42.0
+        ]
+      ],
+      "opp_within2c_qty": 312.99,
+      "side": "yes",
+      "side_top3_qty": 435.8,
+      "side_top_levels": [
+        [
+          5.0,
+          92.0
+        ],
+        [
+          4.0,
+          321.8
+        ],
+        [
+          3.0,
+          22.0
+        ]
+      ],
+      "side_within2c_qty": 435.8
+    },
+    "entry_edge": 0.044,
+    "estimate": 0.0949,
+    "fill_reason": "ask_crossed_limit",
+    "full_kelly": 0.046322,
+    "group_key": "KXHIGHAUS|2027-01-01",
+    "implied_temp": 78.25,
+    "queue_init": 92.0,
+    "sigma": 2.13,
+    "sigma_penalty": 0.939,
+    "sleeve": "underdog",
+    "t_peak_local": 15.0,
+    "tier_pct": 0.01,
+    "unit": "F"
+  },
+  "price": 0.05,
+  "side": "yes"
+}

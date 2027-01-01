@@ -1,6 +1,6 @@
 {
   "cash": 825.3307,
-  "checksum": "7b58e86ca18506e8",
+  "checksum": "3dc81cc107512bc5",
   "closed": [
     {
       "book_depth": {
@@ -9285,186 +9285,16 @@
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31nykphx"
     }
   ],
-  "cycle_duration_s": 3.51,
-  "cycles": 749,
+  "cycle_duration_s": 4.04,
+  "cycles": 750,
   "day": "2027-01-01",
   "day_start_equity": 1025.5277,
-  "last_cycle_finished_et": "Jan 01 09:55:04 AM ET",
-  "last_cycle_finished_utc": "2027-01-01T14:55:04+00:00",
-  "last_cycle_started_et": "Jan 01 09:55:01 AM ET",
-  "last_cycle_started_utc": "2027-01-01T14:55:01+00:00",
-  "last_cycle_utc": "2027-01-01T14:55:04+00:00",
+  "last_cycle_finished_et": "Jan 01 10:00:05 AM ET",
+  "last_cycle_finished_utc": "2027-01-01T15:00:05+00:00",
+  "last_cycle_started_et": "Jan 01 10:00:01 AM ET",
+  "last_cycle_started_utc": "2027-01-01T15:00:01+00:00",
+  "last_cycle_utc": "2027-01-01T15:00:05+00:00",
   "open_orders": {
-    "C1O-1798812603851-ARLAND10-2": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.939,
-        "limit_c": 34.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 91.0,
-        "opp_top_levels": [
-          [
-            65.0,
-            18.0
-          ],
-          [
-            64.0,
-            57.0
-          ],
-          [
-            63.0,
-            16.0
-          ]
-        ],
-        "opp_within2c_qty": 91.0,
-        "side": "no",
-        "side_top3_qty": 2895.0,
-        "side_top_levels": [
-          [
-            33.0,
-            31.0
-          ],
-          [
-            32.0,
-            39.0
-          ],
-          [
-            31.0,
-            2825.0
-          ]
-        ],
-        "side_within2c_qty": 2895.0
-      },
-      "contracts": 29,
-      "cost_est": 9.9739,
-      "entry_edge": 0.1642,
-      "estimate": 0.5082,
-      "event_ticker": "KXNBAREB-27JAN01LACTOR",
-      "fee_est": 0.1139,
-      "full_kelly": 0.250251,
-      "group_key": "27JAN01LACTOR|LACDGARLAND10",
-      "kelly_mult": 0.45,
-      "last_bid": 0.34,
-      "last_volume": 5.0,
-      "limit_price": 0.34,
-      "order_id": "C1O-1798812603851-ARLAND10-2",
-      "placed_utc": "2027-01-01T14:10:03+00:00",
-      "player_name": "Darius Garland",
-      "projection": {
-        "base_rate_pm": 0.0569,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.0059,
-        "mu": 1.6913,
-        "n_games": 15,
-        "pace_factor": 1.006,
-        "playable": true,
-        "position": "G",
-        "proj_min": 28.7,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 1.3763,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 1.8943
-      },
-      "queue_ahead": 0.0,
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 2,
-      "ticker": "KXNBAREB-27JAN01LACTOR-LACDGARLAND10-2",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-02T00:30:00+00:00",
-      "title": "Darius Garland: 2+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01lactor"
-    },
-    "C1O-1798812603939-AGREEN20-2": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.324,
-        "limit_c": 37.0,
-        "limit_queue_qty": 9.0,
-        "opp_top3_qty": 143.0,
-        "opp_top_levels": [
-          [
-            60.0,
-            18.0
-          ],
-          [
-            59.0,
-            50.0
-          ],
-          [
-            58.0,
-            75.0
-          ]
-        ],
-        "opp_within2c_qty": 143.0,
-        "side": "no",
-        "side_top3_qty": 73.0,
-        "side_top_levels": [
-          [
-            37.0,
-            9.0
-          ],
-          [
-            36.0,
-            25.0
-          ],
-          [
-            35.0,
-            39.0
-          ]
-        ],
-        "side_within2c_qty": 73.0
-      },
-      "contracts": 26,
-      "cost_est": 9.7261,
-      "entry_edge": 0.158,
-      "estimate": 0.5321,
-      "event_ticker": "KXNBAAST-27JAN01PHIMIL",
-      "fee_est": 0.1061,
-      "full_kelly": 0.25236,
-      "group_key": "27JAN01PHIMIL|MILAGREEN20",
-      "kelly_mult": 0.45,
-      "last_bid": 0.38,
-      "last_volume": 7.17,
-      "limit_price": 0.37,
-      "order_id": "C1O-1798812603939-AGREEN20-2",
-      "placed_utc": "2027-01-01T14:10:03+00:00",
-      "player_name": "AJ Green",
-      "projection": {
-        "base_rate_pm": 0.067,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9948,
-        "mu": 1.6997,
-        "n_games": 15,
-        "pace_factor": 1.003,
-        "playable": true,
-        "position": "G",
-        "proj_min": 25.31,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 1.5573,
-        "stat": "ast",
-        "usage_factor": 1.03,
-        "var": 2.4251
-      },
-      "queue_ahead": 1.83,
-      "queue_init": 9.0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "stat": "ast",
-      "threshold": 2,
-      "ticker": "KXNBAAST-27JAN01PHIMIL-MILAGREEN20-2",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-02T01:00:00+00:00",
-      "title": "AJ Green: 2+ assists",
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01phimil"
-    },
     "C1O-1798813203799-SACHER10-6": {
       "book_depth": {
         "book_seen": true,
@@ -10144,6 +9974,176 @@
       "tipoff_utc": "2027-01-02T00:30:00+00:00",
       "title": "Kobe Sanders: 4+ rebounds",
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01lactor"
+    },
+    "C1O-1798815605314-TCHARD11-6": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.254,
+        "limit_c": 54.0,
+        "limit_queue_qty": 54.4,
+        "opp_top3_qty": 976.78,
+        "opp_top_levels": [
+          [
+            45.0,
+            11.78
+          ],
+          [
+            44.0,
+            107.0
+          ],
+          [
+            43.0,
+            858.0
+          ]
+        ],
+        "opp_within2c_qty": 976.78,
+        "side": "no",
+        "side_top3_qty": 1640.4,
+        "side_top_levels": [
+          [
+            54.0,
+            54.4
+          ],
+          [
+            53.0,
+            123.0
+          ],
+          [
+            52.0,
+            1463.0
+          ]
+        ],
+        "side_within2c_qty": 1640.4
+      },
+      "contracts": 18,
+      "cost_est": 9.7983,
+      "entry_edge": 0.1663,
+      "estimate": 0.7107,
+      "event_ticker": "KXNBAAST-27JAN01BOSUTA",
+      "fee_est": 0.0783,
+      "full_kelly": 0.365049,
+      "group_key": "27JAN01BOSUTA|BOSPPRITCHARD11",
+      "kelly_mult": 0.45,
+      "last_bid": 0.54,
+      "last_volume": 133.28,
+      "limit_price": 0.54,
+      "order_id": "C1O-1798815605314-TCHARD11-6",
+      "placed_utc": "2027-01-01T15:00:05+00:00",
+      "player_name": "Payton Pritchard",
+      "projection": {
+        "base_rate_pm": 0.1359,
+        "injury_status": "active",
+        "key_teammates_out": 0,
+        "matchup_factor": 1.0339,
+        "mu": 4.4238,
+        "n_games": 15,
+        "pace_factor": 1.0099,
+        "playable": true,
+        "position": "G",
+        "proj_min": 30.65,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.2259,
+        "stat": "ast",
+        "usage_factor": 1.0173,
+        "var": 4.9546
+      },
+      "queue_ahead": 54.4,
+      "queue_init": 54.4,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 6,
+      "ticker": "KXNBAAST-27JAN01BOSUTA-BOSPPRITCHARD11-6",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-02T02:30:00+00:00",
+      "title": "Payton Pritchard: 6+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01bosuta"
+    },
+    "C1O-1798815605351-ARLAND10-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.794,
+        "limit_c": 34.0,
+        "limit_queue_qty": 451.0,
+        "opp_top3_qty": 76.0,
+        "opp_top_levels": [
+          [
+            65.0,
+            13.0
+          ],
+          [
+            64.0,
+            57.0
+          ],
+          [
+            63.0,
+            6.0
+          ]
+        ],
+        "opp_within2c_qty": 76.0,
+        "side": "no",
+        "side_top3_qty": 661.03,
+        "side_top_levels": [
+          [
+            34.0,
+            451.0
+          ],
+          [
+            33.0,
+            74.0
+          ],
+          [
+            32.0,
+            136.03
+          ]
+        ],
+        "side_within2c_qty": 661.03
+      },
+      "contracts": 29,
+      "cost_est": 9.9739,
+      "entry_edge": 0.1645,
+      "estimate": 0.5085,
+      "event_ticker": "KXNBAREB-27JAN01LACTOR",
+      "fee_est": 0.1139,
+      "full_kelly": 0.250793,
+      "group_key": "27JAN01LACTOR|LACDGARLAND10",
+      "kelly_mult": 0.45,
+      "last_bid": 0.34,
+      "last_volume": 5.0,
+      "limit_price": 0.34,
+      "order_id": "C1O-1798815605351-ARLAND10-2",
+      "placed_utc": "2027-01-01T15:00:05+00:00",
+      "player_name": "Darius Garland",
+      "projection": {
+        "base_rate_pm": 0.0569,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0072,
+        "mu": 1.6901,
+        "n_games": 15,
+        "pace_factor": 1.004,
+        "playable": true,
+        "position": "G",
+        "proj_min": 28.7,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 1.3758,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 1.8929
+      },
+      "queue_ahead": 451.0,
+      "queue_init": 451.0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 2,
+      "ticker": "KXNBAREB-27JAN01LACTOR-LACDGARLAND10-2",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-02T00:30:00+00:00",
+      "title": "Darius Garland: 2+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01lactor"
     }
   },
   "peak_equity": 1255.722,
@@ -10289,12 +10289,12 @@
       "full_kelly": 0.428727,
       "group_key": "27JAN01DALHOU|DALSALDAMA34",
       "kelly_mult": 0.45,
-      "mark_ask": 0.64,
-      "mark_bid": 0.63,
-      "mark_value": 10.08,
+      "mark_ask": 0.65,
+      "mark_bid": 0.64,
+      "mark_value": 10.24,
       "min_bid": 0.61,
       "opened_utc": "2027-01-01T14:25:02+00:00",
-      "peak_bid": 0.63,
+      "peak_bid": 0.64,
       "player_name": "Santi Aldama",
       "price": 0.6,
       "projection": {
@@ -10327,7 +10327,7 @@
       "tipoff_utc": "2027-01-02T01:30:00+00:00",
       "title": "Santi Aldama: 4+ assists",
       "trade_id": "C1-0108",
-      "unrealized_pnl": 0.4128,
+      "unrealized_pnl": 0.5728,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01dalhou"
     },
     "KXNBAAST-27JAN01ORLDET-ORLJSUGGS4-8": {
@@ -10471,7 +10471,7 @@
       "full_kelly": 0.447467,
       "group_key": "27JAN01PHIMIL|PHILJAMES23",
       "kelly_mult": 0.45,
-      "mark_ask": 0.64,
+      "mark_ask": 0.63,
       "mark_bid": 0.62,
       "mark_value": 9.92,
       "min_bid": 0.62,
@@ -11837,9 +11837,9 @@
       "group_key": "27JAN01SASWAS|WASBCOULIBALY0",
       "kelly_mult": 0.45,
       "mark_ask": 0.14,
-      "mark_bid": 0.13,
-      "mark_value": 9.36,
-      "min_bid": 0.13,
+      "mark_bid": 0.12,
+      "mark_value": 8.64,
+      "min_bid": 0.12,
       "opened_utc": "2027-01-01T12:55:02+00:00",
       "peak_bid": 0.14,
       "player_name": "Bilal Coulibaly",
@@ -11874,7 +11874,7 @@
       "tipoff_utc": "2027-01-01T22:00:00+00:00",
       "title": "Bilal Coulibaly: 2+ rebounds",
       "trade_id": "C1-0100",
-      "unrealized_pnl": -0.8718,
+      "unrealized_pnl": -1.5918,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
     },
     "KXNBAREB-27JAN01SASWAS-WASBCOULIBALY0-8": {
@@ -11969,7 +11969,7 @@
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
     }
   },
-  "run_gap_s": 298.2,
+  "run_gap_s": 297.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
