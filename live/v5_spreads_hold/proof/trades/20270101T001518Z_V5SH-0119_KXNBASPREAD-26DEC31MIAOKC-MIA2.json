@@ -1,0 +1,193 @@
+{
+  "contracts": 19,
+  "cost": 11.101,
+  "extra": {
+    "order": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.039,
+        "limit_c": 58.0,
+        "limit_queue_qty": 792.11,
+        "opp_top3_qty": 43990.03,
+        "opp_top_levels": [
+          [
+            41.0,
+            17628.58
+          ],
+          [
+            40.0,
+            22675.65
+          ],
+          [
+            39.0,
+            3685.8
+          ]
+        ],
+        "opp_within2c_qty": 43990.03,
+        "side": "no",
+        "side_top3_qty": 40661.9,
+        "side_top_levels": [
+          [
+            58.0,
+            792.11
+          ],
+          [
+            57.0,
+            7217.14
+          ],
+          [
+            56.0,
+            32652.65
+          ]
+        ],
+        "side_within2c_qty": 40661.9
+      },
+      "book_disagreement": 0.0141,
+      "bucket": "us_pro",
+      "contracts": 19,
+      "cost_est": 11.101,
+      "current_edge": 0.0374,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0374,
+      "estimate": 0.6217,
+      "game_start_utc": "2027-01-01T01:00:00+00:00",
+      "group_key": "26DEC31MIAOKC",
+      "hrs_to_end": 5.99,
+      "last_volume": 6430.8,
+      "limit_price": 0.58,
+      "order_id": "ORD-V5SH-0096",
+      "placed_utc": "2026-12-31T22:00:32+00:00",
+      "queue_ahead": 0.0,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": -0.333,
+        "clv_n_settled": 9,
+        "dd_halved": false,
+        "edge": 0.0374,
+        "fair_shrunk": 0.603,
+        "frac": 0.01125,
+        "kelly_full_shrunk": 0.045,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.01125,
+        "rem_game_cap": 100.0,
+        "rem_open": 225.18,
+        "stake": 11.335
+      },
+      "ticker": "KXNBASPREAD-26DEC31MIAOKC-MIA2",
+      "tier_pct": 0.01125,
+      "title": "Miami wins by over 1.5 points",
+      "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec31miaokc"
+    }
+  },
+  "fee": 0.081,
+  "fetched_utc": "2027-01-01T00:15:18+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-03T01:00:00Z",
+    "created_time": "2026-12-31T00:33:00.065297Z",
+    "custom_strike": {
+      "basketball_team": "a17e4a68-2999-4f60-b67e-3e80aa9e198b"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNBASPREAD-26DEC31MIAOKC",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T04:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 1.5,
+    "last_price_dollars": "0.4100",
+    "latest_expiration_time": "2027-01-03T01:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5900",
+    "no_bid_dollars": "0.5800",
+    "no_sub_title": "Miami wins by over 1.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T04:00:00Z",
+    "open_interest_fp": "6358.92",
+    "open_time": "2026-12-31T00:37:38.214731Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Miami wins by more than 1.5 points in the Miami vs Oklahoma City Pro Basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBASPREAD-26DEC31MIAOKC-MIA2",
+    "title": "Miami wins by over 1.5 points",
+    "updated_time": "2026-12-31T00:37:39.100674Z",
+    "volume_24h_fp": "1214.04",
+    "volume_fp": "6430.80",
+    "yes_ask_dollars": "0.4200",
+    "yes_ask_size_fp": "58.77",
+    "yes_bid_dollars": "0.4100",
+    "yes_bid_size_fp": "33059.00",
+    "yes_sub_title": "Miami wins by over 1.5 points"
+  },
+  "meta": {
+    "book_count": 5,
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.039,
+      "limit_c": 58.0,
+      "limit_queue_qty": 792.11,
+      "opp_top3_qty": 43990.03,
+      "opp_top_levels": [
+        [
+          41.0,
+          17628.58
+        ],
+        [
+          40.0,
+          22675.65
+        ],
+        [
+          39.0,
+          3685.8
+        ]
+      ],
+      "opp_within2c_qty": 43990.03,
+      "side": "no",
+      "side_top3_qty": 40661.9,
+      "side_top_levels": [
+        [
+          58.0,
+          792.11
+        ],
+        [
+          57.0,
+          7217.14
+        ],
+        [
+          56.0,
+          32652.65
+        ]
+      ],
+      "side_within2c_qty": 40661.9
+    },
+    "book_disagreement": 0.0141,
+    "bucket": "us_pro",
+    "edge_source": "sportsbook_alt",
+    "entry_edge": 0.0374,
+    "estimate": 0.6217,
+    "fill_trigger": "queue_cleared",
+    "game_start_utc": "2027-01-01T01:00:00+00:00",
+    "group_key": "26DEC31MIAOKC",
+    "hrs_to_end": 5.99,
+    "maker": true,
+    "tier_pct": 0.01125
+  },
+  "price": 0.58,
+  "side": "no"
+}
