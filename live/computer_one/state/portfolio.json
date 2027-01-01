@@ -1,6 +1,6 @@
 {
   "cash": 897.8877,
-  "checksum": "f2e8ec8ba48d9d61",
+  "checksum": "965ceb0b949385f7",
   "closed": [
     {
       "book_depth": {
@@ -8161,17 +8161,119 @@
       "trade_id": "C1-0080",
       "unrealized_pnl": 6.0133,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.653,
+        "limit_c": 61.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 195.01,
+        "opp_top_levels": [
+          [
+            38.0,
+            30.0
+          ],
+          [
+            37.0,
+            51.0
+          ],
+          [
+            36.0,
+            114.01
+          ]
+        ],
+        "opp_within2c_qty": 195.01,
+        "side": "no",
+        "side_top3_qty": 930.37,
+        "side_top_levels": [
+          [
+            60.0,
+            242.0
+          ],
+          [
+            59.0,
+            218.37
+          ],
+          [
+            58.0,
+            470.0
+          ]
+        ],
+        "side_within2c_qty": 930.37
+      },
+      "clv_kalshi_c": 0.5,
+      "clv_kalshi_mid": 0.615,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
+      "contracts": 17,
+      "cost": 10.4408,
+      "early_exit": false,
+      "entry_edge": 0.1694,
+      "estimate": 0.7836,
+      "event_ticker": "KXNBAREB-26DEC31LALNOP",
+      "exit_reason": "settlement",
+      "fee": 0.0708,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.439151,
+      "group_key": "26DEC31LALNOP|LALLDONCIC77",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.02,
+      "opened_utc": "2026-12-31T23:20:06+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.91,
+      "player_name": "Luka Don\u010di\u0107",
+      "pnl": -10.4408,
+      "price": 0.61,
+      "projection": {
+        "base_rate_pm": 0.1497,
+        "injury_status": "active",
+        "key_teammates_out": 0,
+        "matchup_factor": 1.0112,
+        "mu": 5.3597,
+        "n_games": 15,
+        "pace_factor": 1.0091,
+        "playable": true,
+        "position": "G",
+        "proj_min": 35.1,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 3.0021,
+        "stat": "reb",
+        "usage_factor": 1.0,
+        "var": 9.0126
+      },
+      "queue_init": 0,
+      "result": "yes",
+      "settled_utc": "2027-01-01T03:55:01+00:00",
+      "side": "no",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T232006Z_C1-0074_KXNBAREB-26DEC31LALNOP-LALLDONCIC77-8.json",
+      "snapshot_sha256": "6abfe105cd80411b370ece92f006013a978addc14e65414df0322e1c1380bea4",
+      "stat": "reb",
+      "threshold": 8,
+      "ticker": "KXNBAREB-26DEC31LALNOP-LALLDONCIC77-8",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Luka Don\u010di\u0107: 8+ rebounds",
+      "trade_id": "C1-0074",
+      "unrealized_pnl": -10.4408,
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31lalnop"
     }
   ],
-  "cycle_duration_s": 0.81,
-  "cycles": 616,
+  "cycle_duration_s": 0.72,
+  "cycles": 617,
   "day": "2026-12-31",
   "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 10:50:02 PM ET",
-  "last_cycle_finished_utc": "2027-01-01T03:50:02+00:00",
-  "last_cycle_started_et": "Dec 31 10:50:01 PM ET",
-  "last_cycle_started_utc": "2027-01-01T03:50:01+00:00",
-  "last_cycle_utc": "2027-01-01T03:50:02+00:00",
+  "last_cycle_finished_et": "Dec 31 10:55:01 PM ET",
+  "last_cycle_finished_utc": "2027-01-01T03:55:01+00:00",
+  "last_cycle_started_et": "Dec 31 10:55:01 PM ET",
+  "last_cycle_started_utc": "2027-01-01T03:55:01+00:00",
+  "last_cycle_utc": "2027-01-01T03:55:01+00:00",
   "open_orders": {},
   "peak_equity": 1255.722,
   "positions": {
@@ -8231,8 +8333,8 @@
       "group_key": "26DEC31LALNOP|NOPJFEARS0",
       "kelly_mult": 0.45,
       "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 12.87,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
       "min_bid": 0.47,
       "opened_utc": "2026-12-31T19:45:08+00:00",
       "peak_bid": 0.99,
@@ -8268,7 +8370,7 @@
       "tipoff_utc": "2027-01-01T01:00:00+00:00",
       "title": "Jeremiah Fears: 6+ assists",
       "trade_id": "C1-0061",
-      "unrealized_pnl": 6.1831,
+      "unrealized_pnl": -6.6869,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31lalnop"
     },
     "KXNBAAST-26DEC31LALNOP-NOPJGREEN4-4": {
@@ -8327,8 +8429,8 @@
       "group_key": "26DEC31LALNOP|NOPJGREEN4",
       "kelly_mult": 0.45,
       "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 14.85,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
       "min_bid": 0.51,
       "opened_utc": "2026-12-31T23:20:05+00:00",
       "peak_bid": 0.99,
@@ -8364,7 +8466,7 @@
       "tipoff_utc": "2027-01-01T01:00:00+00:00",
       "title": "Jalen Green: 4+ assists",
       "trade_id": "C1-0073",
-      "unrealized_pnl": 5.6375,
+      "unrealized_pnl": -9.2125,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31lalnop"
     },
     "KXNBAAST-26DEC31NYKPHX-NYKJALVARADO5-4": {
@@ -8999,11 +9101,11 @@
       "group_key": "26DEC31NYKPHX|PHXKMALUACH10",
       "kelly_mult": 0.45,
       "mark_ask": 0.95,
-      "mark_bid": 0.93,
-      "mark_value": 30.69,
+      "mark_bid": 0.94,
+      "mark_value": 31.02,
       "min_bid": 0.27,
       "opened_utc": "2027-01-01T00:25:05+00:00",
-      "peak_bid": 0.93,
+      "peak_bid": 0.94,
       "player_name": "Khaman Maluach",
       "price": 0.28,
       "projection": {
@@ -9036,104 +9138,8 @@
       "tipoff_utc": "2027-01-01T02:00:00+00:00",
       "title": "Khaman Maluach: 5+ points",
       "trade_id": "C1-0084",
-      "unrealized_pnl": 21.3335,
+      "unrealized_pnl": 21.6635,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31nykphx"
-    },
-    "KXNBAREB-26DEC31LALNOP-LALLDONCIC77-8": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.653,
-        "limit_c": 61.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 195.01,
-        "opp_top_levels": [
-          [
-            38.0,
-            30.0
-          ],
-          [
-            37.0,
-            51.0
-          ],
-          [
-            36.0,
-            114.01
-          ]
-        ],
-        "opp_within2c_qty": 195.01,
-        "side": "no",
-        "side_top3_qty": 930.37,
-        "side_top_levels": [
-          [
-            60.0,
-            242.0
-          ],
-          [
-            59.0,
-            218.37
-          ],
-          [
-            58.0,
-            470.0
-          ]
-        ],
-        "side_within2c_qty": 930.37
-      },
-      "clv_kalshi_c": 0.5,
-      "clv_kalshi_mid": 0.615,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
-      "contracts": 17,
-      "cost": 10.4408,
-      "entry_edge": 0.1694,
-      "estimate": 0.7836,
-      "event_ticker": "KXNBAREB-26DEC31LALNOP",
-      "fee": 0.0708,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.439151,
-      "group_key": "26DEC31LALNOP|LALLDONCIC77",
-      "kelly_mult": 0.45,
-      "mark_ask": 0.01,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.02,
-      "opened_utc": "2026-12-31T23:20:06+00:00",
-      "peak_bid": 0.91,
-      "player_name": "Luka Don\u010di\u0107",
-      "price": 0.61,
-      "projection": {
-        "base_rate_pm": 0.1497,
-        "injury_status": "active",
-        "key_teammates_out": 0,
-        "matchup_factor": 1.0112,
-        "mu": 5.3597,
-        "n_games": 15,
-        "pace_factor": 1.0091,
-        "playable": true,
-        "position": "G",
-        "proj_min": 35.1,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 3.0021,
-        "stat": "reb",
-        "usage_factor": 1.0,
-        "var": 9.0126
-      },
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T232006Z_C1-0074_KXNBAREB-26DEC31LALNOP-LALLDONCIC77-8.json",
-      "snapshot_sha256": "6abfe105cd80411b370ece92f006013a978addc14e65414df0322e1c1380bea4",
-      "stat": "reb",
-      "threshold": 8,
-      "ticker": "KXNBAREB-26DEC31LALNOP-LALLDONCIC77-8",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T01:00:00+00:00",
-      "title": "Luka Don\u010di\u0107: 8+ rebounds",
-      "trade_id": "C1-0074",
-      "unrealized_pnl": -10.4408,
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31lalnop"
     },
     "KXNBAREB-26DEC31NYKPHX-NYKMBRIDGES25-4": {
       "book_depth": {
@@ -9190,12 +9196,12 @@
       "full_kelly": 0.22543,
       "group_key": "26DEC31NYKPHX|NYKMBRIDGES25",
       "kelly_mult": 0.45,
-      "mark_ask": 0.91,
-      "mark_bid": 0.89,
-      "mark_value": 9.79,
+      "mark_ask": 0.92,
+      "mark_bid": 0.9,
+      "mark_value": 9.9,
       "min_bid": 0.34,
       "opened_utc": "2027-01-01T01:05:03+00:00",
-      "peak_bid": 0.89,
+      "peak_bid": 0.9,
       "player_name": "Mikal Bridges",
       "price": 0.5,
       "projection": {
@@ -9228,11 +9234,11 @@
       "tipoff_utc": "2027-01-01T02:00:00+00:00",
       "title": "Mikal Bridges: 4+ rebounds",
       "trade_id": "C1-0090",
-      "unrealized_pnl": 4.2418,
+      "unrealized_pnl": 4.3518,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31nykphx"
     }
   },
-  "run_gap_s": 297.3,
+  "run_gap_s": 299.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,

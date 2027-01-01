@@ -1,0 +1,60 @@
+{
+  "fetched_utc": "2027-01-01T03:55:01+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T03:51:16Z",
+    "created_time": "2026-12-31T10:01:57.670256Z",
+    "custom_strike": {
+      "basketball_player": "008856e0-b1ab-47f1-8df7-06e243f5f000",
+      "basketball_team": "2ef4d31c-0b46-4f43-a403-f44d62489034"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAREB-26DEC31LALNOP",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T04:00:00Z",
+    "expiration_value": "8",
+    "floor_strike": 7.5,
+    "last_price_dollars": "0.9900",
+    "latest_expiration_time": "2027-01-03T01:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "1.0000",
+    "no_bid_dollars": "0.0000",
+    "no_sub_title": "Luka Don\u010di\u0107: 8+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T04:00:00Z",
+    "open_interest_fp": "7538.95",
+    "open_time": "2026-12-31T10:06:44.363945Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "yes",
+    "rules_primary": "If Luka Don\u010di\u0107 records 8+ rebounds in the Los Angeles L vs New Orleans Pro Basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's rebounds recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "settlement_ts": "2027-01-01T03:53:18.798279Z",
+    "settlement_value_dollars": "1.0000",
+    "status": "finalized",
+    "strike_type": "greater",
+    "ticker": "KXNBAREB-26DEC31LALNOP-LALLDONCIC77-8",
+    "title": "Luka Don\u010di\u0107: 8+ rebounds",
+    "updated_time": "2027-01-01T03:53:18.813508Z",
+    "volume_24h_fp": "8987.16",
+    "volume_fp": "8987.16",
+    "yes_ask_dollars": "1.0000",
+    "yes_ask_size_fp": "0.00",
+    "yes_bid_dollars": "0.0000",
+    "yes_bid_size_fp": "0.00",
+    "yes_sub_title": "Luka Don\u010di\u0107: 8+"
+  },
+  "request": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBAREB-26DEC31LALNOP-LALLDONCIC77-8"
+}
