@@ -1,0 +1,179 @@
+{
+  "contracts": 27,
+  "cost": 20.8737,
+  "extra": {
+    "order": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.55,
+        "limit_c": 77.0,
+        "limit_queue_qty": 550.0,
+        "opp_top3_qty": 49325.06,
+        "opp_top_levels": [
+          [
+            22.0,
+            18650.37
+          ],
+          [
+            21.0,
+            21951.69
+          ],
+          [
+            20.0,
+            8723.0
+          ]
+        ],
+        "opp_within2c_qty": 49325.06,
+        "side": "yes",
+        "side_top3_qty": 14334.39,
+        "side_top_levels": [
+          [
+            77.0,
+            550.0
+          ],
+          [
+            76.0,
+            4857.89
+          ],
+          [
+            75.0,
+            8926.5
+          ]
+        ],
+        "side_within2c_qty": 14334.39
+      },
+      "book_disagreement": 0.029,
+      "contracts": 27,
+      "cost_est": 20.8737,
+      "entry_edge": 0.0054,
+      "estimate": 0.7785,
+      "game_start_utc": "2027-01-01T20:00:00.000Z",
+      "group_key": "27JAN01IONASIE",
+      "last_volume": 2473.49,
+      "limit_price": 0.77,
+      "order_id": "ORD-FBB-0067",
+      "placed_utc": "2027-01-01T13:05:14+00:00",
+      "queue_ahead": 0.0,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 0.0,
+        "kelly_full": 0.0238,
+        "kelly_raw_frac": 0.0119,
+        "q_agree": 0.6,
+        "q_books": 1.05,
+        "q_fav": 1.055,
+        "rem_game_cap": 100.0,
+        "rem_open": 342.02
+      },
+      "ticker": "KXNCAAMBGAME-27JAN01IONASIE-SIE",
+      "tier_pct": 0.02,
+      "title": "Siena wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan01ionasie"
+    }
+  },
+  "fee": 0.0837,
+  "fetched_utc": "2027-01-01T14:30:16+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-03T20:00:00Z",
+    "created_time": "2026-12-28T20:06:01.565771Z",
+    "custom_strike": {
+      "basketball_team": "800d1064-16df-4567-bd9d-bcc094e2139d"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNCAAMBGAME-27JAN01IONASIE",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T23:00:00Z",
+    "expiration_value": "",
+    "last_price_dollars": "0.7800",
+    "latest_expiration_time": "2027-01-03T20:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.2300",
+    "no_bid_dollars": "0.2200",
+    "no_sub_title": "Siena",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T23:00:00Z",
+    "open_interest_fp": "2473.49",
+    "open_time": "2026-12-28T20:07:00Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.7900",
+    "previous_yes_bid_dollars": "0.7700",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Siena wins the Iona vs Siena men's college basketball game originally scheduled for Jan 1, 2027, then the market resolves to Yes.",
+    "rules_secondary": "If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, both markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "status": "active",
+    "strike_type": "structured",
+    "ticker": "KXNCAAMBGAME-27JAN01IONASIE-SIE",
+    "title": "Siena wins",
+    "updated_time": "2026-12-28T20:07:00.927034Z",
+    "volume_24h_fp": "1230.66",
+    "volume_fp": "2473.49",
+    "yes_ask_dollars": "0.7800",
+    "yes_ask_size_fp": "22784.42",
+    "yes_bid_dollars": "0.7700",
+    "yes_bid_size_fp": "103.87",
+    "yes_sub_title": "Siena"
+  },
+  "meta": {
+    "book_count": 6,
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.55,
+      "limit_c": 77.0,
+      "limit_queue_qty": 550.0,
+      "opp_top3_qty": 49325.06,
+      "opp_top_levels": [
+        [
+          22.0,
+          18650.37
+        ],
+        [
+          21.0,
+          21951.69
+        ],
+        [
+          20.0,
+          8723.0
+        ]
+      ],
+      "opp_within2c_qty": 49325.06,
+      "side": "yes",
+      "side_top3_qty": 14334.39,
+      "side_top_levels": [
+        [
+          77.0,
+          550.0
+        ],
+        [
+          76.0,
+          4857.89
+        ],
+        [
+          75.0,
+          8926.5
+        ]
+      ],
+      "side_within2c_qty": 14334.39
+    },
+    "book_disagreement": 0.029,
+    "entry_edge": 0.0054,
+    "estimate": 0.7785,
+    "fill_trigger": "queue_cleared",
+    "game_start_utc": "2027-01-01T20:00:00.000Z",
+    "group_key": "27JAN01IONASIE",
+    "tier_pct": 0.02
+  },
+  "price": 0.77,
+  "side": "yes"
+}
