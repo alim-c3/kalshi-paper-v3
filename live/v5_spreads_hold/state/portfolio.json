@@ -1,6 +1,6 @@
 {
-  "cash": 939.5125,
-  "checksum": "6e7cc098ddd68b9d",
+  "cash": 965.5125,
+  "checksum": "507749272c9d1ce8",
   "closed": [
     {
       "book_count": 6,
@@ -1201,17 +1201,102 @@
       "trade_id": "V5SH-0080",
       "unrealized_pnl": -12.52,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31cpucrv"
+    },
+    {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.115,
+        "limit_c": 58.0,
+        "limit_queue_qty": 201.0,
+        "opp_top3_qty": 14247.64,
+        "opp_top_levels": [
+          [
+            41.0,
+            6605.08
+          ],
+          [
+            40.0,
+            4158.9
+          ],
+          [
+            39.0,
+            3483.66
+          ]
+        ],
+        "opp_within2c_qty": 14247.64,
+        "side": "no",
+        "side_top3_qty": 17963.34,
+        "side_top_levels": [
+          [
+            58.0,
+            201.0
+          ],
+          [
+            57.0,
+            14528.34
+          ],
+          [
+            56.0,
+            3234.0
+          ]
+        ],
+        "side_within2c_qty": 17963.34
+      },
+      "book_disagreement": 0.0146,
+      "bucket": "college",
+      "clv_books_c": 2.75,
+      "clv_books_fair": 0.6075,
+      "clv_kalshi_c": -2.0,
+      "clv_kalshi_mid": 0.56,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.6,
+      "clv_ts_utc": "2026-12-31T22:45:24+00:00",
+      "contracts": 26,
+      "cost": 15.1909,
+      "early_exit": false,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0495,
+      "estimate": 0.6338,
+      "event_ticker": "KXNCAAMBSPREAD-26DEC31WKUKENN",
+      "exit_reason": "settlement",
+      "fee": 0.1109,
+      "fill_trigger": "ask_crossed",
+      "game_start_utc": "2026-12-31T23:00:00+00:00",
+      "group_key": "26DEC31WKUKENN",
+      "hrs_to_end": 5.99,
+      "maker": true,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 25.74,
+      "min_bid": 0.31,
+      "opened_utc": "2026-12-31T21:05:35+00:00",
+      "payout": 26.0,
+      "peak_bid": 0.99,
+      "pnl": 10.8091,
+      "price": 0.58,
+      "result": "no",
+      "settled_utc": "2027-01-01T01:25:10+00:00",
+      "side": "no",
+      "snapshot_file": "proof/trades/20261231T210535Z_V5SH-0093_KXNCAAMBSPREAD-26DEC31WKUKENN-KENN2.json",
+      "snapshot_sha256": "30efd828242813b7ae78194d51965ca26818d97edcc2800b72a73be07db2ea94",
+      "ticker": "KXNCAAMBSPREAD-26DEC31WKUKENN-KENN2",
+      "tier_pct": 0.01489,
+      "title": "Kennesaw St. wins by over 1.5 points",
+      "trade_id": "V5SH-0093",
+      "unrealized_pnl": 10.5491,
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31wkukenn"
     }
   ],
-  "cycle_duration_s": 6.7,
-  "cycles": 498,
+  "cycle_duration_s": 11.76,
+  "cycles": 499,
   "day": "2026-12-31",
   "day_start_equity": 1019.2099,
-  "last_cycle_finished_et": "Dec 31 08:20:17 PM ET",
-  "last_cycle_finished_utc": "2027-01-01T01:20:17+00:00",
-  "last_cycle_started_et": "Dec 31 08:20:10 PM ET",
-  "last_cycle_started_utc": "2027-01-01T01:20:10+00:00",
-  "last_cycle_utc": "2027-01-01T01:20:17+00:00",
+  "last_cycle_finished_et": "Dec 31 08:25:22 PM ET",
+  "last_cycle_finished_utc": "2027-01-01T01:25:22+00:00",
+  "last_cycle_started_et": "Dec 31 08:25:10 PM ET",
+  "last_cycle_started_utc": "2027-01-01T01:25:10+00:00",
+  "last_cycle_utc": "2027-01-01T01:25:22+00:00",
   "open_orders": {},
   "peak_equity": 1026.1723,
   "positions": {
@@ -1277,12 +1362,12 @@
       "group_key": "26DEC31MIAOKC",
       "hrs_to_end": 5.99,
       "maker": true,
-      "mark_ask": 0.61,
-      "mark_bid": 0.6,
-      "mark_value": 11.4,
+      "mark_ask": 0.66,
+      "mark_bid": 0.65,
+      "mark_value": 12.35,
       "min_bid": 0.5,
       "opened_utc": "2027-01-01T00:15:18+00:00",
-      "peak_bid": 0.6,
+      "peak_bid": 0.65,
       "price": 0.58,
       "side": "no",
       "snapshot_file": "proof/trades/20270101T001518Z_V5SH-0119_KXNBASPREAD-26DEC31MIAOKC-MIA2.json",
@@ -1291,7 +1376,7 @@
       "tier_pct": 0.01125,
       "title": "Miami wins by over 1.5 points",
       "trade_id": "V5SH-0119",
-      "unrealized_pnl": 0.299,
+      "unrealized_pnl": 1.249,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec31miaokc"
     },
     "KXNBASPREAD-26DEC31NYKPHX-NYK3": {
@@ -1365,88 +1450,9 @@
       "trade_id": "V5SH-0109",
       "unrealized_pnl": -1.2614,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec31nykphx"
-    },
-    "KXNCAAMBSPREAD-26DEC31WKUKENN-KENN2": {
-      "book_count": 6,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.115,
-        "limit_c": 58.0,
-        "limit_queue_qty": 201.0,
-        "opp_top3_qty": 14247.64,
-        "opp_top_levels": [
-          [
-            41.0,
-            6605.08
-          ],
-          [
-            40.0,
-            4158.9
-          ],
-          [
-            39.0,
-            3483.66
-          ]
-        ],
-        "opp_within2c_qty": 14247.64,
-        "side": "no",
-        "side_top3_qty": 17963.34,
-        "side_top_levels": [
-          [
-            58.0,
-            201.0
-          ],
-          [
-            57.0,
-            14528.34
-          ],
-          [
-            56.0,
-            3234.0
-          ]
-        ],
-        "side_within2c_qty": 17963.34
-      },
-      "book_disagreement": 0.0146,
-      "bucket": "college",
-      "clv_books_c": 2.75,
-      "clv_books_fair": 0.6075,
-      "clv_kalshi_c": -2.0,
-      "clv_kalshi_mid": 0.56,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.6,
-      "clv_ts_utc": "2026-12-31T22:45:24+00:00",
-      "contracts": 26,
-      "cost": 15.1909,
-      "edge_source": "sportsbook_alt",
-      "entry_edge": 0.0495,
-      "estimate": 0.6338,
-      "event_ticker": "KXNCAAMBSPREAD-26DEC31WKUKENN",
-      "fee": 0.1109,
-      "fill_trigger": "ask_crossed",
-      "game_start_utc": "2026-12-31T23:00:00+00:00",
-      "group_key": "26DEC31WKUKENN",
-      "hrs_to_end": 5.99,
-      "maker": true,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 25.74,
-      "min_bid": 0.31,
-      "opened_utc": "2026-12-31T21:05:35+00:00",
-      "peak_bid": 0.99,
-      "price": 0.58,
-      "side": "no",
-      "snapshot_file": "proof/trades/20261231T210535Z_V5SH-0093_KXNCAAMBSPREAD-26DEC31WKUKENN-KENN2.json",
-      "snapshot_sha256": "30efd828242813b7ae78194d51965ca26818d97edcc2800b72a73be07db2ea94",
-      "ticker": "KXNCAAMBSPREAD-26DEC31WKUKENN-KENN2",
-      "tier_pct": 0.01489,
-      "title": "Kennesaw St. wins by over 1.5 points",
-      "trade_id": "V5SH-0093",
-      "unrealized_pnl": 10.5491,
-      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31wkukenn"
     }
   },
-  "run_gap_s": 293.9,
+  "run_gap_s": 293.5,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
