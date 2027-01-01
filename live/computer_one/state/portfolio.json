@@ -1,6 +1,6 @@
 {
   "cash": 1025.5277,
-  "checksum": "042030209bcdf65e",
+  "checksum": "d633b9b0248ba9e6",
   "closed": [
     {
       "book_depth": {
@@ -9285,15 +9285,15 @@
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31nykphx"
     }
   ],
-  "cycle_duration_s": 2.3,
-  "cycles": 690,
+  "cycle_duration_s": 1.69,
+  "cycles": 691,
   "day": "2027-01-01",
   "day_start_equity": 1025.5277,
-  "last_cycle_finished_et": "Jan 01 05:00:03 AM ET",
-  "last_cycle_finished_utc": "2027-01-01T10:00:03+00:00",
-  "last_cycle_started_et": "Jan 01 05:00:01 AM ET",
-  "last_cycle_started_utc": "2027-01-01T10:00:01+00:00",
-  "last_cycle_utc": "2027-01-01T10:00:03+00:00",
+  "last_cycle_finished_et": "Jan 01 05:05:03 AM ET",
+  "last_cycle_finished_utc": "2027-01-01T10:05:03+00:00",
+  "last_cycle_started_et": "Jan 01 05:05:01 AM ET",
+  "last_cycle_started_utc": "2027-01-01T10:05:01+00:00",
+  "last_cycle_utc": "2027-01-01T10:05:03+00:00",
   "open_orders": {
     "C1O-1798797602901-HNSON12-10": {
       "book_depth": {
@@ -9514,7 +9514,7 @@
       "full_kelly": 0.524516,
       "group_key": "27JAN01SASWAS|SASVWEMBANYAMA1",
       "kelly_mult": 0.45,
-      "last_bid": 0.7,
+      "last_bid": 0.71,
       "last_volume": 17.61,
       "limit_price": 0.71,
       "order_id": "C1O-1798797602968-ANYAMA1-10",
@@ -9599,7 +9599,7 @@
       "full_kelly": 0.179219,
       "group_key": "27JAN01SASWAS|SASVWEMBANYAMA1",
       "kelly_mult": 0.45,
-      "last_bid": 0.15,
+      "last_bid": 0.16,
       "last_volume": 0.0,
       "limit_price": 0.16,
       "order_id": "C1O-1798797603015-ANYAMA1-16",
@@ -9854,7 +9854,7 @@
       "full_kelly": 0.14804,
       "group_key": "27JAN01SASWAS|SASDHARPER2",
       "kelly_mult": 0.45,
-      "last_bid": 0.22,
+      "last_bid": 0.23,
       "last_volume": 0.0,
       "limit_price": 0.23,
       "order_id": "C1O-1798797603147-HARPER2-15",
@@ -10364,7 +10364,7 @@
       "full_kelly": 0.130361,
       "group_key": "27JAN01SASWAS|WASBCARRINGTON7",
       "kelly_mult": 0.45,
-      "last_bid": 0.32,
+      "last_bid": 0.31,
       "last_volume": 0.0,
       "limit_price": 0.33,
       "order_id": "C1O-1798797603415-RINGTON7-2",
@@ -10619,7 +10619,7 @@
       "full_kelly": 0.640548,
       "group_key": "27JAN01SASWAS|WASBCOULIBALY0",
       "kelly_mult": 0.45,
-      "last_bid": 0.88,
+      "last_bid": 0.87,
       "last_volume": 0.01,
       "limit_price": 0.88,
       "order_id": "C1O-1798797603569-LIBALY0-15",
@@ -11589,11 +11589,96 @@
       "tipoff_utc": "2027-01-01T22:00:00+00:00",
       "title": "Julian Champagnie: 5+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01saswas"
+    },
+    "C1O-1798797903317-ULIBALY0-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.042,
+        "limit_c": 13.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1818.0,
+        "opp_top_levels": [
+          [
+            83.0,
+            6.0
+          ],
+          [
+            82.0,
+            1012.0
+          ],
+          [
+            81.0,
+            800.0
+          ]
+        ],
+        "opp_within2c_qty": 1818.0,
+        "side": "no",
+        "side_top3_qty": 1671.1,
+        "side_top_levels": [
+          [
+            12.0,
+            11.0
+          ],
+          [
+            11.0,
+            30.1
+          ],
+          [
+            10.0,
+            1630.0
+          ]
+        ],
+        "side_within2c_qty": 1671.1
+      },
+      "contracts": 77,
+      "cost_est": 10.1625,
+      "entry_edge": 0.1603,
+      "estimate": 0.2923,
+      "event_ticker": "KXNBAREB-27JAN01SASWAS",
+      "fee_est": 0.1525,
+      "full_kelly": 0.184622,
+      "group_key": "27JAN01SASWAS|WASBCOULIBALY0",
+      "kelly_mult": 0.45,
+      "last_bid": 0.12,
+      "last_volume": 0.0,
+      "limit_price": 0.13,
+      "order_id": "C1O-1798797903317-ULIBALY0-2",
+      "placed_utc": "2027-01-01T10:05:03+00:00",
+      "player_name": "Bilal Coulibaly",
+      "projection": {
+        "base_rate_pm": 0.1056,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9716,
+        "mu": 2.5667,
+        "n_games": 15,
+        "pace_factor": 1.0,
+        "playable": true,
+        "position": "G",
+        "proj_min": 23.83,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 1.6994,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 2.8879
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 2,
+      "ticker": "KXNBAREB-27JAN01SASWAS-WASBCOULIBALY0-2",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Bilal Coulibaly: 2+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas"
     }
   },
   "peak_equity": 1255.722,
   "positions": {},
-  "run_gap_s": 300.6,
+  "run_gap_s": 298.9,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
