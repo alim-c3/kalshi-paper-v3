@@ -1,6 +1,6 @@
 {
   "cash": 994.1764,
-  "checksum": "28c996e342c72178",
+  "checksum": "52fa05b8652e991f",
   "closed": [
     {
       "book_count": 6,
@@ -1458,16 +1458,94 @@
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec31nykphx"
     }
   ],
-  "cycle_duration_s": 9.07,
-  "cycles": 701,
+  "cycle_duration_s": 4.74,
+  "cycles": 702,
   "day": "2027-01-01",
   "day_start_equity": 1001.5125,
-  "last_cycle_finished_et": "Jan 01 01:15:35 PM ET",
-  "last_cycle_finished_utc": "2027-01-01T18:15:35+00:00",
-  "last_cycle_started_et": "Jan 01 01:15:26 PM ET",
-  "last_cycle_started_utc": "2027-01-01T18:15:26+00:00",
-  "last_cycle_utc": "2027-01-01T18:15:35+00:00",
-  "open_orders": {},
+  "last_cycle_finished_et": "Jan 01 01:20:26 PM ET",
+  "last_cycle_finished_utc": "2027-01-01T18:20:26+00:00",
+  "last_cycle_started_et": "Jan 01 01:20:21 PM ET",
+  "last_cycle_started_utc": "2027-01-01T18:20:21+00:00",
+  "last_cycle_utc": "2027-01-01T18:20:26+00:00",
+  "open_orders": {
+    "ORD-V5SH-0132": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.317,
+        "limit_c": 57.0,
+        "limit_queue_qty": 4187.79,
+        "opp_top3_qty": 7562.89,
+        "opp_top_levels": [
+          [
+            42.0,
+            1100.05
+          ],
+          [
+            41.0,
+            2862.9
+          ],
+          [
+            40.0,
+            3599.94
+          ]
+        ],
+        "opp_within2c_qty": 7562.89,
+        "side": "no",
+        "side_top3_qty": 14592.5,
+        "side_top_levels": [
+          [
+            57.0,
+            4187.79
+          ],
+          [
+            56.0,
+            5497.65
+          ],
+          [
+            55.0,
+            4907.06
+          ]
+        ],
+        "side_within2c_qty": 14592.5
+      },
+      "book_disagreement": 0.0131,
+      "bucket": "college",
+      "contracts": 25,
+      "cost_est": 14.3573,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0503,
+      "estimate": 0.6246,
+      "game_start_utc": "2027-01-01T19:00:00+00:00",
+      "group_key": "27JAN01UNCASCUS",
+      "hrs_to_end": 3.66,
+      "last_volume": 820.96,
+      "limit_price": 0.57,
+      "order_id": "ORD-V5SH-0132",
+      "placed_utc": "2027-01-01T18:20:21+00:00",
+      "queue_ahead": 4187.79,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": -0.588,
+        "clv_n_settled": 17,
+        "dd_halved": false,
+        "edge": 0.0503,
+        "fair_shrunk": 0.5994,
+        "frac": 0.01477,
+        "kelly_full_shrunk": 0.0591,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.01477,
+        "rem_game_cap": 100.0,
+        "rem_open": 291.77,
+        "stake": 14.7286
+      },
+      "ticker": "KXNCAAMBSPREAD-27JAN01UNCASCUS-UNCA3",
+      "tier_pct": 0.01477,
+      "title": "UNC Asheville wins by over 2.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-27jan01uncascus"
+    }
+  },
   "peak_equity": 1026.1723,
   "positions": {
     "KXNCAAFSPREAD-27JAN01IOWAND-ND14": {
@@ -1532,9 +1610,9 @@
       "group_key": "27JAN01IOWAND",
       "hrs_to_end": 5.99,
       "maker": true,
-      "mark_ask": 0.35,
-      "mark_bid": 0.34,
-      "mark_value": 4.42,
+      "mark_ask": 0.23,
+      "mark_bid": 0.22,
+      "mark_value": 2.86,
       "min_bid": 0.18,
       "opened_utc": "2027-01-01T15:35:26+00:00",
       "peak_bid": 0.56,
@@ -1546,16 +1624,16 @@
       "tier_pct": 0.00786,
       "title": "Notre Dame wins by over 13.5 points",
       "trade_id": "V5SH-0131",
-      "unrealized_pnl": -2.9161,
+      "unrealized_pnl": -4.4761,
       "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-27jan01iowand"
     }
   },
-  "run_gap_s": 304.7,
+  "run_gap_s": 286.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
   "strategy": "v5_spreads_hold",
-  "trade_seq": 131,
+  "trade_seq": 132,
   "traded_games": [
     "26DEC30CHATWCU",
     "26DEC30ARMYHC",
