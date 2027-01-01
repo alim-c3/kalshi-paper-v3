@@ -1,6 +1,6 @@
 {
-  "cash": 965.5125,
-  "checksum": "d59e56eed9f557ef",
+  "cash": 984.5125,
+  "checksum": "a065d3ef81ae24f7",
   "closed": [
     {
       "book_count": 6,
@@ -1286,21 +1286,8 @@
       "trade_id": "V5SH-0093",
       "unrealized_pnl": 10.5491,
       "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec31wkukenn"
-    }
-  ],
-  "cycle_duration_s": 2.85,
-  "cycles": 527,
-  "day": "2026-12-31",
-  "day_start_equity": 1019.2099,
-  "last_cycle_finished_et": "Dec 31 10:45:25 PM ET",
-  "last_cycle_finished_utc": "2027-01-01T03:45:25+00:00",
-  "last_cycle_started_et": "Dec 31 10:45:22 PM ET",
-  "last_cycle_started_utc": "2027-01-01T03:45:22+00:00",
-  "last_cycle_utc": "2027-01-01T03:45:25+00:00",
-  "open_orders": {},
-  "peak_equity": 1026.1723,
-  "positions": {
-    "KXNBASPREAD-26DEC31MIAOKC-MIA2": {
+    },
+    {
       "book_count": 5,
       "book_depth": {
         "book_seen": true,
@@ -1352,10 +1339,12 @@
       "clv_ts_utc": "2027-01-01T00:45:29+00:00",
       "contracts": 19,
       "cost": 11.101,
+      "early_exit": false,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0374,
       "estimate": 0.6217,
       "event_ticker": "KXNBASPREAD-26DEC31MIAOKC",
+      "exit_reason": "settlement",
       "fee": 0.081,
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2027-01-01T01:00:00+00:00",
@@ -1367,8 +1356,12 @@
       "mark_value": 0.0,
       "min_bid": 0.46,
       "opened_utc": "2027-01-01T00:15:18+00:00",
+      "payout": 19.0,
       "peak_bid": 0.99,
+      "pnl": 7.899,
       "price": 0.58,
+      "result": "no",
+      "settled_utc": "2027-01-01T03:50:21+00:00",
       "side": "no",
       "snapshot_file": "proof/trades/20270101T001518Z_V5SH-0119_KXNBASPREAD-26DEC31MIAOKC-MIA2.json",
       "snapshot_sha256": "070e68562507ca24632ab045af782acd97e482e61e0fb4f05b2a1e4fa7b8e39b",
@@ -1378,7 +1371,20 @@
       "trade_id": "V5SH-0119",
       "unrealized_pnl": -11.101,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec31miaokc"
-    },
+    }
+  ],
+  "cycle_duration_s": 1.25,
+  "cycles": 528,
+  "day": "2026-12-31",
+  "day_start_equity": 1019.2099,
+  "last_cycle_finished_et": "Dec 31 10:50:22 PM ET",
+  "last_cycle_finished_utc": "2027-01-01T03:50:22+00:00",
+  "last_cycle_started_et": "Dec 31 10:50:21 PM ET",
+  "last_cycle_started_utc": "2027-01-01T03:50:21+00:00",
+  "last_cycle_utc": "2027-01-01T03:50:22+00:00",
+  "open_orders": {},
+  "peak_equity": 1026.1723,
+  "positions": {
     "KXNBASPREAD-26DEC31NYKPHX-NYK3": {
       "book_count": 5,
       "book_depth": {
@@ -1441,9 +1447,9 @@
       "group_key": "26DEC31NYKPHX",
       "hrs_to_end": 5.99,
       "maker": true,
-      "mark_ask": 0.83,
-      "mark_bid": 0.82,
-      "mark_value": 13.94,
+      "mark_ask": 0.9,
+      "mark_bid": 0.89,
+      "mark_value": 15.13,
       "min_bid": 0.46,
       "opened_utc": "2026-12-31T23:05:26+00:00",
       "peak_bid": 0.91,
@@ -1455,11 +1461,11 @@
       "tier_pct": 0.01039,
       "title": "New York wins by over 2.5 points",
       "trade_id": "V5SH-0109",
-      "unrealized_pnl": 3.6686,
+      "unrealized_pnl": 4.8586,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec31nykphx"
     }
   },
-  "run_gap_s": 297.2,
+  "run_gap_s": 296.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,

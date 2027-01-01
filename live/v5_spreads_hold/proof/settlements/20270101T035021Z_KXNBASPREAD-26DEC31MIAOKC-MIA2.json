@@ -1,0 +1,58 @@
+{
+  "fetched_utc": "2027-01-01T03:50:21+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-01T03:43:42Z",
+    "created_time": "2026-12-31T00:33:00.065297Z",
+    "custom_strike": {
+      "basketball_team": "a17e4a68-2999-4f60-b67e-3e80aa9e198b"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNBASPREAD-26DEC31MIAOKC",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-01T04:00:00Z",
+    "expiration_value": "-5",
+    "floor_strike": 1.5,
+    "last_price_dollars": "0.0100",
+    "latest_expiration_time": "2027-01-03T01:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "1.0000",
+    "no_bid_dollars": "0.0000",
+    "no_sub_title": "Miami wins by over 1.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-01T04:00:00Z",
+    "open_interest_fp": "38103.27",
+    "open_time": "2026-12-31T00:37:38.214731Z",
+    "previous_price_dollars": "0.4200",
+    "previous_yes_ask_dollars": "0.4400",
+    "previous_yes_bid_dollars": "0.4100",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "no",
+    "rules_primary": "If Miami wins by more than 1.5 points in the Miami vs Oklahoma City Pro Basketball game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+    "rules_secondary": "If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "settlement_ts": "2027-01-01T03:45:28.916544Z",
+    "settlement_value_dollars": "0.0000",
+    "status": "finalized",
+    "strike_type": "greater",
+    "ticker": "KXNBASPREAD-26DEC31MIAOKC-MIA2",
+    "title": "Miami wins by over 1.5 points",
+    "updated_time": "2027-01-01T03:45:29.315004Z",
+    "volume_24h_fp": "72246.06",
+    "volume_fp": "72294.06",
+    "yes_ask_dollars": "1.0000",
+    "yes_ask_size_fp": "0.00",
+    "yes_bid_dollars": "0.0000",
+    "yes_bid_size_fp": "0.00",
+    "yes_sub_title": "Miami wins by over 1.5 points"
+  },
+  "request": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNBASPREAD-26DEC31MIAOKC-MIA2"
+}

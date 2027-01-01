@@ -1,6 +1,6 @@
 {
-  "cash": 881.8877,
-  "checksum": "3cd77135f37ce983",
+  "cash": 897.8877,
+  "checksum": "f2e8ec8ba48d9d61",
   "closed": [
     {
       "book_depth": {
@@ -7957,17 +7957,221 @@
       "trade_id": "C1-0083",
       "unrealized_pnl": -8.9817,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.919,
+        "limit_c": 84.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 288.0,
+        "opp_top_levels": [
+          [
+            15.0,
+            8.0
+          ],
+          [
+            14.0,
+            48.0
+          ],
+          [
+            13.0,
+            232.0
+          ]
+        ],
+        "opp_within2c_qty": 288.0,
+        "side": "no",
+        "side_top3_qty": 6825.0,
+        "side_top_levels": [
+          [
+            83.0,
+            2264.0
+          ],
+          [
+            82.0,
+            2131.0
+          ],
+          [
+            81.0,
+            2430.0
+          ]
+        ],
+        "side_within2c_qty": 6825.0
+      },
+      "clv_kalshi_c": -2.0,
+      "clv_kalshi_mid": 0.82,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
+      "contracts": 6,
+      "cost": 5.0542,
+      "early_exit": false,
+      "entry_edge": 0.129,
+      "estimate": 0.9714,
+      "event_ticker": "KXNBAPTS-26DEC31LALNOP",
+      "exit_reason": "settlement",
+      "fee": 0.0142,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.818535,
+      "group_key": "26DEC31LALNOP|NOPJFEARS0",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.18,
+      "opened_utc": "2026-12-31T22:00:08+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.93,
+      "player_name": "Jeremiah Fears",
+      "pnl": -5.0542,
+      "price": 0.84,
+      "projection": {
+        "base_rate_pm": 0.4233,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 0.9997,
+        "mu": 13.3491,
+        "n_games": 15,
+        "pace_factor": 1.0099,
+        "playable": true,
+        "position": "G",
+        "proj_min": 31.53,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 5.2125,
+        "stat": "pts",
+        "usage_factor": 1.0161,
+        "var": 27.1702
+      },
+      "queue_init": 0,
+      "result": "yes",
+      "settled_utc": "2027-01-01T03:50:01+00:00",
+      "side": "no",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20261231T220008Z_C1-0065_KXNBAPTS-26DEC31LALNOP-NOPJFEARS0-25.json",
+      "snapshot_sha256": "1778de1086378723a8587d2c955662fba878d15cd847555ed411180cf83ed3ce",
+      "stat": "pts",
+      "threshold": 25,
+      "ticker": "KXNBAPTS-26DEC31LALNOP-NOPJFEARS0-25",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Jeremiah Fears: 25+ points",
+      "trade_id": "C1-0065",
+      "unrealized_pnl": -5.0542,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.833,
+        "limit_c": 61.0,
+        "limit_queue_qty": 168.0,
+        "opp_top3_qty": 81.01,
+        "opp_top_levels": [
+          [
+            38.0,
+            0.01
+          ],
+          [
+            37.0,
+            31.0
+          ],
+          [
+            36.0,
+            50.0
+          ]
+        ],
+        "opp_within2c_qty": 81.01,
+        "side": "no",
+        "side_top3_qty": 890.1,
+        "side_top_levels": [
+          [
+            61.0,
+            168.0
+          ],
+          [
+            60.0,
+            350.0
+          ],
+          [
+            59.0,
+            372.1
+          ]
+        ],
+        "side_within2c_qty": 890.1
+      },
+      "clv_kalshi_c": -1.0,
+      "clv_kalshi_mid": 0.6,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
+      "contracts": 16,
+      "cost": 9.8267,
+      "early_exit": false,
+      "entry_edge": 0.1674,
+      "estimate": 0.7816,
+      "event_ticker": "KXNBAPTS-26DEC31MIAOKC",
+      "exit_reason": "settlement",
+      "fee": 0.0667,
+      "fill_reason": "fifo_queue_cleared",
+      "full_kelly": 0.433798,
+      "group_key": "26DEC31MIAOKC|MIADMITCHELL2",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 15.84,
+      "min_bid": 0.59,
+      "opened_utc": "2027-01-01T00:05:05+00:00",
+      "payout": 16.0,
+      "peak_bid": 0.99,
+      "player_name": "Davion Mitchell",
+      "pnl": 6.1733,
+      "price": 0.61,
+      "projection": {
+        "base_rate_pm": 0.3351,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 0.9829,
+        "mu": 11.4439,
+        "n_games": 15,
+        "pace_factor": 1.0053,
+        "playable": true,
+        "position": "G",
+        "proj_min": 34.32,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.142,
+        "stat": "pts",
+        "usage_factor": 1.0068,
+        "var": 17.1561
+      },
+      "queue_init": 168.0,
+      "result": "no",
+      "settled_utc": "2027-01-01T03:50:01+00:00",
+      "side": "no",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270101T000505Z_C1-0080_KXNBAPTS-26DEC31MIAOKC-MIADMITCHELL2-15.json",
+      "snapshot_sha256": "daeb25d3bb553d7b527aeaf5f430aff2e17384bf2223478e50dbd378ee88769c",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-26DEC31MIAOKC-MIADMITCHELL2-15",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-01T01:00:00+00:00",
+      "title": "Davion Mitchell: 15+ points",
+      "trade_id": "C1-0080",
+      "unrealized_pnl": 6.0133,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
     }
   ],
-  "cycle_duration_s": 3.38,
-  "cycles": 615,
+  "cycle_duration_s": 0.81,
+  "cycles": 616,
   "day": "2026-12-31",
   "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 10:45:04 PM ET",
-  "last_cycle_finished_utc": "2027-01-01T03:45:04+00:00",
-  "last_cycle_started_et": "Dec 31 10:45:01 PM ET",
-  "last_cycle_started_utc": "2027-01-01T03:45:01+00:00",
-  "last_cycle_utc": "2027-01-01T03:45:04+00:00",
+  "last_cycle_finished_et": "Dec 31 10:50:02 PM ET",
+  "last_cycle_finished_utc": "2027-01-01T03:50:02+00:00",
+  "last_cycle_started_et": "Dec 31 10:50:01 PM ET",
+  "last_cycle_started_utc": "2027-01-01T03:50:01+00:00",
+  "last_cycle_utc": "2027-01-01T03:50:02+00:00",
   "open_orders": {},
   "peak_equity": 1255.722,
   "positions": {
@@ -8218,12 +8422,12 @@
       "full_kelly": 0.345436,
       "group_key": "26DEC31NYKPHX|NYKJALVARADO5",
       "kelly_mult": 0.45,
-      "mark_ask": 0.85,
-      "mark_bid": 0.83,
-      "mark_value": 13.28,
+      "mark_ask": 0.88,
+      "mark_bid": 0.86,
+      "mark_value": 13.76,
       "min_bid": 0.56,
       "opened_utc": "2027-01-01T01:45:02+00:00",
-      "peak_bid": 0.83,
+      "peak_bid": 0.86,
       "player_name": "Jose Alvarado",
       "price": 0.58,
       "projection": {
@@ -8256,7 +8460,7 @@
       "tipoff_utc": "2027-01-01T02:00:00+00:00",
       "title": "Jose Alvarado: 4+ assists",
       "trade_id": "C1-0091",
-      "unrealized_pnl": 3.9317,
+      "unrealized_pnl": 4.4117,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31nykphx"
     },
     "KXNBAAST-26DEC31NYKPHX-PHXDBOOKER15-6": {
@@ -8450,198 +8654,6 @@
       "trade_id": "C1-0087",
       "unrealized_pnl": -4.6432,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31nykphx"
-    },
-    "KXNBAPTS-26DEC31LALNOP-NOPJFEARS0-25": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.919,
-        "limit_c": 84.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 288.0,
-        "opp_top_levels": [
-          [
-            15.0,
-            8.0
-          ],
-          [
-            14.0,
-            48.0
-          ],
-          [
-            13.0,
-            232.0
-          ]
-        ],
-        "opp_within2c_qty": 288.0,
-        "side": "no",
-        "side_top3_qty": 6825.0,
-        "side_top_levels": [
-          [
-            83.0,
-            2264.0
-          ],
-          [
-            82.0,
-            2131.0
-          ],
-          [
-            81.0,
-            2430.0
-          ]
-        ],
-        "side_within2c_qty": 6825.0
-      },
-      "clv_kalshi_c": -2.0,
-      "clv_kalshi_mid": 0.82,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
-      "contracts": 6,
-      "cost": 5.0542,
-      "entry_edge": 0.129,
-      "estimate": 0.9714,
-      "event_ticker": "KXNBAPTS-26DEC31LALNOP",
-      "fee": 0.0142,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.818535,
-      "group_key": "26DEC31LALNOP|NOPJFEARS0",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.18,
-      "opened_utc": "2026-12-31T22:00:08+00:00",
-      "peak_bid": 0.93,
-      "player_name": "Jeremiah Fears",
-      "price": 0.84,
-      "projection": {
-        "base_rate_pm": 0.4233,
-        "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 0.9997,
-        "mu": 13.3491,
-        "n_games": 15,
-        "pace_factor": 1.0099,
-        "playable": true,
-        "position": "G",
-        "proj_min": 31.53,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 5.2125,
-        "stat": "pts",
-        "usage_factor": 1.0161,
-        "var": 27.1702
-      },
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20261231T220008Z_C1-0065_KXNBAPTS-26DEC31LALNOP-NOPJFEARS0-25.json",
-      "snapshot_sha256": "1778de1086378723a8587d2c955662fba878d15cd847555ed411180cf83ed3ce",
-      "stat": "pts",
-      "threshold": 25,
-      "ticker": "KXNBAPTS-26DEC31LALNOP-NOPJFEARS0-25",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T01:00:00+00:00",
-      "title": "Jeremiah Fears: 25+ points",
-      "trade_id": "C1-0065",
-      "unrealized_pnl": -5.0542,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31lalnop"
-    },
-    "KXNBAPTS-26DEC31MIAOKC-MIADMITCHELL2-15": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.833,
-        "limit_c": 61.0,
-        "limit_queue_qty": 168.0,
-        "opp_top3_qty": 81.01,
-        "opp_top_levels": [
-          [
-            38.0,
-            0.01
-          ],
-          [
-            37.0,
-            31.0
-          ],
-          [
-            36.0,
-            50.0
-          ]
-        ],
-        "opp_within2c_qty": 81.01,
-        "side": "no",
-        "side_top3_qty": 890.1,
-        "side_top_levels": [
-          [
-            61.0,
-            168.0
-          ],
-          [
-            60.0,
-            350.0
-          ],
-          [
-            59.0,
-            372.1
-          ]
-        ],
-        "side_within2c_qty": 890.1
-      },
-      "clv_kalshi_c": -1.0,
-      "clv_kalshi_mid": 0.6,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-01T00:45:02+00:00",
-      "contracts": 16,
-      "cost": 9.8267,
-      "entry_edge": 0.1674,
-      "estimate": 0.7816,
-      "event_ticker": "KXNBAPTS-26DEC31MIAOKC",
-      "fee": 0.0667,
-      "fill_reason": "fifo_queue_cleared",
-      "full_kelly": 0.433798,
-      "group_key": "26DEC31MIAOKC|MIADMITCHELL2",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 15.84,
-      "min_bid": 0.59,
-      "opened_utc": "2027-01-01T00:05:05+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Davion Mitchell",
-      "price": 0.61,
-      "projection": {
-        "base_rate_pm": 0.3351,
-        "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 0.9829,
-        "mu": 11.4439,
-        "n_games": 15,
-        "pace_factor": 1.0053,
-        "playable": true,
-        "position": "G",
-        "proj_min": 34.32,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 4.142,
-        "stat": "pts",
-        "usage_factor": 1.0068,
-        "var": 17.1561
-      },
-      "queue_init": 168.0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20270101T000505Z_C1-0080_KXNBAPTS-26DEC31MIAOKC-MIADMITCHELL2-15.json",
-      "snapshot_sha256": "daeb25d3bb553d7b527aeaf5f430aff2e17384bf2223478e50dbd378ee88769c",
-      "stat": "pts",
-      "threshold": 15,
-      "ticker": "KXNBAPTS-26DEC31MIAOKC-MIADMITCHELL2-15",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-01T01:00:00+00:00",
-      "title": "Davion Mitchell: 15+ points",
-      "trade_id": "C1-0080",
-      "unrealized_pnl": 6.0133,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31miaokc"
     },
     "KXNBAPTS-26DEC31NYKPHX-PHXDMURRAY5-10": {
       "book_depth": {
@@ -8891,11 +8903,11 @@
       "group_key": "26DEC31NYKPHX|PHXKMALUACH10",
       "kelly_mult": 0.45,
       "mark_ask": 1.0,
-      "mark_bid": 0.92,
-      "mark_value": 12.88,
+      "mark_bid": 0.99,
+      "mark_value": 13.86,
       "min_bid": 0.51,
       "opened_utc": "2027-01-01T01:05:03+00:00",
-      "peak_bid": 0.98,
+      "peak_bid": 0.99,
       "player_name": "Khaman Maluach",
       "price": 0.67,
       "projection": {
@@ -8928,7 +8940,7 @@
       "tipoff_utc": "2027-01-01T02:00:00+00:00",
       "title": "Khaman Maluach: 10+ points",
       "trade_id": "C1-0089",
-      "unrealized_pnl": 3.4458,
+      "unrealized_pnl": 4.4258,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31nykphx"
     },
     "KXNBAPTS-26DEC31NYKPHX-PHXKMALUACH10-5": {
@@ -8986,9 +8998,9 @@
       "full_kelly": 0.214073,
       "group_key": "26DEC31NYKPHX|PHXKMALUACH10",
       "kelly_mult": 0.45,
-      "mark_ask": 0.94,
-      "mark_bid": 0.92,
-      "mark_value": 30.36,
+      "mark_ask": 0.95,
+      "mark_bid": 0.93,
+      "mark_value": 30.69,
       "min_bid": 0.27,
       "opened_utc": "2027-01-01T00:25:05+00:00",
       "peak_bid": 0.93,
@@ -9024,7 +9036,7 @@
       "tipoff_utc": "2027-01-01T02:00:00+00:00",
       "title": "Khaman Maluach: 5+ points",
       "trade_id": "C1-0084",
-      "unrealized_pnl": 21.0035,
+      "unrealized_pnl": 21.3335,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-26dec31nykphx"
     },
     "KXNBAREB-26DEC31LALNOP-LALLDONCIC77-8": {
@@ -9082,7 +9094,7 @@
       "full_kelly": 0.439151,
       "group_key": "26DEC31LALNOP|LALLDONCIC77",
       "kelly_mult": 0.45,
-      "mark_ask": 0.19,
+      "mark_ask": 0.01,
       "mark_bid": 0.0,
       "mark_value": 0.0,
       "min_bid": 0.02,
@@ -9178,12 +9190,12 @@
       "full_kelly": 0.22543,
       "group_key": "26DEC31NYKPHX|NYKMBRIDGES25",
       "kelly_mult": 0.45,
-      "mark_ask": 0.81,
-      "mark_bid": 0.79,
-      "mark_value": 8.69,
+      "mark_ask": 0.91,
+      "mark_bid": 0.89,
+      "mark_value": 9.79,
       "min_bid": 0.34,
       "opened_utc": "2027-01-01T01:05:03+00:00",
-      "peak_bid": 0.79,
+      "peak_bid": 0.89,
       "player_name": "Mikal Bridges",
       "price": 0.5,
       "projection": {
@@ -9216,11 +9228,11 @@
       "tipoff_utc": "2027-01-01T02:00:00+00:00",
       "title": "Mikal Bridges: 4+ rebounds",
       "trade_id": "C1-0090",
-      "unrealized_pnl": 3.1418,
+      "unrealized_pnl": 4.2418,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31nykphx"
     }
   },
-  "run_gap_s": 299.4,
+  "run_gap_s": 297.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
