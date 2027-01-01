@@ -1,6 +1,6 @@
 {
-  "cash": 1009.5277,
-  "checksum": "ef1d5fe6d0b1e3c0",
+  "cash": 1025.5277,
+  "checksum": "02587edf6be47bbc",
   "closed": [
     {
       "book_depth": {
@@ -9181,21 +9181,8 @@
       "trade_id": "C1-0090",
       "unrealized_pnl": 5.3418,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-26dec31nykphx"
-    }
-  ],
-  "cycle_duration_s": 0.41,
-  "cycles": 628,
-  "day": "2026-12-31",
-  "day_start_equity": 911.012,
-  "last_cycle_finished_et": "Dec 31 11:50:01 PM ET",
-  "last_cycle_finished_utc": "2027-01-01T04:50:01+00:00",
-  "last_cycle_started_et": "Dec 31 11:50:01 PM ET",
-  "last_cycle_started_utc": "2027-01-01T04:50:01+00:00",
-  "last_cycle_utc": "2027-01-01T04:50:01+00:00",
-  "open_orders": {},
-  "peak_equity": 1255.722,
-  "positions": {
-    "KXNBAAST-26DEC31NYKPHX-NYKJALVARADO5-4": {
+    },
+    {
       "book_depth": {
         "book_seen": true,
         "imbalance_top3": 0.78,
@@ -9242,9 +9229,11 @@
       "clv_ts_utc": "2027-01-01T01:50:01+00:00",
       "contracts": 16,
       "cost": 9.3483,
+      "early_exit": false,
       "entry_edge": 0.1436,
       "estimate": 0.7279,
       "event_ticker": "KXNBAAST-26DEC31NYKPHX",
+      "exit_reason": "settlement",
       "fee": 0.0683,
       "fill_reason": "fifo_queue_cleared",
       "full_kelly": 0.345436,
@@ -9255,8 +9244,10 @@
       "mark_value": 15.84,
       "min_bid": 0.56,
       "opened_utc": "2027-01-01T01:45:02+00:00",
+      "payout": 16.0,
       "peak_bid": 0.99,
       "player_name": "Jose Alvarado",
+      "pnl": 6.6517,
       "price": 0.58,
       "projection": {
         "base_rate_pm": 0.154,
@@ -9277,6 +9268,8 @@
         "var": 3.4526
       },
       "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2027-01-01T04:55:01+00:00",
       "side": "no",
       "sleeve": "nba_props",
       "snapshot_file": "proof/trades/20270101T014502Z_C1-0091_KXNBAAST-26DEC31NYKPHX-NYKJALVARADO5-4.json",
@@ -9291,8 +9284,20 @@
       "unrealized_pnl": 6.4917,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-26dec31nykphx"
     }
-  },
-  "run_gap_s": 300.3,
+  ],
+  "cycle_duration_s": 0.28,
+  "cycles": 629,
+  "day": "2026-12-31",
+  "day_start_equity": 911.012,
+  "last_cycle_finished_et": "Dec 31 11:55:01 PM ET",
+  "last_cycle_finished_utc": "2027-01-01T04:55:01+00:00",
+  "last_cycle_started_et": "Dec 31 11:55:01 PM ET",
+  "last_cycle_started_utc": "2027-01-01T04:55:01+00:00",
+  "last_cycle_utc": "2027-01-01T04:55:01+00:00",
+  "open_orders": {},
+  "peak_equity": 1255.722,
+  "positions": {},
+  "run_gap_s": 300.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
