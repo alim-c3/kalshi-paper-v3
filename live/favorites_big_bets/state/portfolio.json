@@ -1,6 +1,6 @@
 {
-  "cash": 1035.5889,
-  "checksum": "77cd470d70b2a66d",
+  "cash": 1068.5889,
+  "checksum": "eeec8389a8e46876",
   "closed": [
     {
       "book_count": 6,
@@ -1629,21 +1629,8 @@
       "trade_id": "FBB-0062",
       "unrealized_pnl": 4.4326,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31untwich"
-    }
-  ],
-  "cycle_duration_s": 6.82,
-  "cycles": 530,
-  "day": "2026-12-31",
-  "day_start_equity": 1032.5521,
-  "last_cycle_finished_et": "Dec 31 11:00:25 PM ET",
-  "last_cycle_finished_utc": "2027-01-01T04:00:25+00:00",
-  "last_cycle_started_et": "Dec 31 11:00:18 PM ET",
-  "last_cycle_started_utc": "2027-01-01T04:00:18+00:00",
-  "last_cycle_utc": "2027-01-01T04:00:25+00:00",
-  "open_orders": {},
-  "peak_equity": 1068.2589,
-  "positions": {
-    "KXNCAAMBGAME-26DEC31UTUIDHO-IDHO": {
+    },
+    {
       "book_count": 6,
       "book_depth": {
         "book_seen": true,
@@ -1694,9 +1681,11 @@
       "clv_ts_utc": "2027-01-01T01:45:08+00:00",
       "contracts": 33,
       "cost": 23.549,
+      "early_exit": false,
       "entry_edge": 0.0114,
       "estimate": 0.725,
       "event_ticker": "KXNCAAMBGAME-26DEC31UTUIDHO",
+      "exit_reason": "settlement",
       "fee": 0.119,
       "fill_trigger": "ask_crossed",
       "game_start_utc": "2027-01-01T02:00:00.000Z",
@@ -1706,8 +1695,12 @@
       "mark_value": 32.67,
       "min_bid": 0.54,
       "opened_utc": "2026-12-31T15:30:25+00:00",
+      "payout": 33.0,
       "peak_bid": 0.99,
+      "pnl": 9.451,
       "price": 0.71,
+      "result": "yes",
+      "settled_utc": "2027-01-01T04:05:14+00:00",
       "side": "yes",
       "snapshot_file": "proof/trades/20261231T153025Z_FBB-0053_KXNCAAMBGAME-26DEC31UTUIDHO-IDHO.json",
       "snapshot_sha256": "2dc3caead777f54992b3639dbce72d4b982b4ef1ca8bf8122c40365951a24467",
@@ -1718,8 +1711,20 @@
       "unrealized_pnl": 9.121,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec31utuidho"
     }
-  },
-  "run_gap_s": 298.2,
+  ],
+  "cycle_duration_s": 4.76,
+  "cycles": 531,
+  "day": "2026-12-31",
+  "day_start_equity": 1032.5521,
+  "last_cycle_finished_et": "Dec 31 11:05:18 PM ET",
+  "last_cycle_finished_utc": "2027-01-01T04:05:18+00:00",
+  "last_cycle_started_et": "Dec 31 11:05:14 PM ET",
+  "last_cycle_started_utc": "2027-01-01T04:05:14+00:00",
+  "last_cycle_utc": "2027-01-01T04:05:18+00:00",
+  "open_orders": {},
+  "peak_equity": 1068.5889,
+  "positions": {},
+  "run_gap_s": 289.2,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
