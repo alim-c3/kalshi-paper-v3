@@ -1,22 +1,22 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Jan 1, 2027 6:15:16 AM ET",
-  "updated_at_iso": "2027-01-01T06:15:16-05:00",
-  "updated_at_utc": "2027-01-01T11:15:16+00:00",
-  "updatedAt": "2027-01-01T06:15:16-05:00",
-  "updatedAtLabel": "Jan 1, 2027 6:15 AM ET",
+  "updated_at_et": "Jan 1, 2027 6:20:15 AM ET",
+  "updated_at_iso": "2027-01-01T06:20:15-05:00",
+  "updated_at_utc": "2027-01-01T11:20:15+00:00",
+  "updatedAt": "2027-01-01T06:20:15-05:00",
+  "updatedAtLabel": "Jan 1, 2027 6:20 AM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 7000.0,
-    "equity": 6430.24,
-    "mtm_pnl": -569.76,
-    "mtm_roi_pct": -8.14,
-    "cash": 6341.35,
-    "open_cost": 798.73,
+    "equity": 6429.62,
+    "mtm_pnl": -570.38,
+    "mtm_roi_pct": -8.15,
+    "cash": 6331.24,
+    "open_cost": 808.78,
     "realized": -118.57,
-    "open_count": 50,
+    "open_count": 51,
     "resting_count": 26,
     "settled": 159,
     "wins": 92,
@@ -25,10 +25,10 @@
     "bots_running": 7,
     "bots_total": 7,
     "startingCapital": 7000.0,
-    "mtmPnl": -569.76,
-    "mtmRoiPct": -8.14,
-    "openCost": 798.73,
-    "openCount": 50,
+    "mtmPnl": -570.38,
+    "mtmRoiPct": -8.15,
+    "openCost": 808.78,
+    "openCount": 51,
     "pendingCount": 26
   },
   "accounts": [
@@ -2486,28 +2486,51 @@
       "name": "Computer One — NBA Player Props",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1024.59,
-      "mtm_pnl": 24.59,
-      "mtm_roi_pct": 2.46,
+      "equity": 1023.97,
+      "mtm_pnl": 23.97,
+      "mtm_roi_pct": 2.4,
       "peak_equity": 1255.72,
-      "drawdown_pct": 18.41,
-      "cash": 995.26,
-      "open_cost": 288.92,
-      "positions_cost": 30.27,
-      "positions_mark_value": 29.33,
+      "drawdown_pct": 18.46,
+      "cash": 985.15,
+      "open_cost": 298.97,
+      "positions_cost": 40.37,
+      "positions_mark_value": 38.82,
       "realized": 25.53,
       "wins": 50,
       "losses": 41,
       "win_rate_pct": 54.95,
       "settled": 91,
-      "open_count": 3,
+      "open_count": 4,
       "resting_count": 26,
-      "last_cycle_et": "Jan 01 06:15:04 AM ET",
-      "cycle_duration_s": 1.83,
-      "run_gap_s": 299.4,
+      "last_cycle_et": "Jan 01 06:20:02 AM ET",
+      "cycle_duration_s": 1.18,
+      "run_gap_s": 297.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:22 PM ET",
       "open_positions": [
+        {
+          "trade_id": "C1-0095",
+          "ticker": "KXNBAAST-27JAN01SASWAS-WASADYBANTSA4-4",
+          "title": "AJ Dybantsa: 4+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01saswas",
+          "side": "YES",
+          "contracts": 25,
+          "entry_price": 0.4,
+          "tier_pct": 0.01,
+          "cost": 10.11,
+          "mark_bid": 0.39,
+          "peak_bid": 0.4,
+          "mark_value": 9.75,
+          "unrealized": -0.36,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.4,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Jan 1 6:20 AM ET"
+        },
         {
           "trade_id": "C1-0093",
           "ticker": "KXNBAPTS-27JAN01SASWAS-SASVWEMBANYAMA1-35",
@@ -2518,10 +2541,10 @@
           "entry_price": 0.29,
           "tier_pct": 0.01,
           "cost": 9.98,
-          "mark_bid": 0.28,
+          "mark_bid": 0.27,
           "peak_bid": 0.29,
-          "mark_value": 9.52,
-          "unrealized": -0.46,
+          "mark_value": 9.18,
+          "unrealized": -0.8,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.29,
           "partial_exit_price": null,
@@ -2541,10 +2564,10 @@
           "entry_price": 0.53,
           "tier_pct": 0.01,
           "cost": 10.15,
-          "mark_bid": 0.51,
+          "mark_bid": 0.52,
           "peak_bid": 0.53,
-          "mark_value": 9.69,
-          "unrealized": -0.46,
+          "mark_value": 9.88,
+          "unrealized": -0.27,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.53,
           "partial_exit_price": null,
@@ -2564,10 +2587,10 @@
           "entry_price": 0.92,
           "tier_pct": 0.01,
           "cost": 10.13,
-          "mark_bid": 0.92,
+          "mark_bid": 0.91,
           "peak_bid": 0.92,
-          "mark_value": 10.12,
-          "unrealized": -0.01,
+          "mark_value": 10.01,
+          "unrealized": -0.12,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.92,
           "partial_exit_price": null,
@@ -2674,7 +2697,7 @@
           "limit_price": 0.23,
           "tier_pct": 0.01,
           "cost_est": 10.02,
-          "queue_ahead": 1361.0,
+          "queue_ahead": 1355.9,
           "placed_et": "Jan 1 5:50 AM ET"
         },
         {
@@ -2702,7 +2725,7 @@
           "limit_price": 0.49,
           "tier_pct": 0.01,
           "cost_est": 9.89,
-          "queue_ahead": 0,
+          "queue_ahead": 0.0,
           "placed_et": "Jan 1 5:50 AM ET"
         },
         {
@@ -2716,20 +2739,6 @@
           "limit_price": 0.25,
           "tier_pct": 0.01,
           "cost_est": 10.13,
-          "queue_ahead": 0,
-          "placed_et": "Jan 1 5:50 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798800603883-YBANTSA4-4",
-          "ticker": "KXNBAAST-27JAN01SASWAS-WASADYBANTSA4-4",
-          "title": "AJ Dybantsa: 4+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01saswas",
-          "side": "YES",
-          "contracts": 25,
-          "limit_price": 0.4,
-          "tier_pct": 0.01,
-          "cost_est": 10.11,
           "queue_ahead": 0,
           "placed_et": "Jan 1 5:50 AM ET"
         },
@@ -2942,6 +2951,20 @@
           "cost_est": 9.53,
           "queue_ahead": 44.0,
           "placed_et": "Jan 1 6:00 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798802402870-ULIBALY0-6",
+          "ticker": "KXNBAREB-27JAN01SASWAS-WASBCOULIBALY0-6",
+          "title": "Bilal Coulibaly: 6+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas",
+          "side": "NO",
+          "contracts": 13,
+          "limit_price": 0.77,
+          "tier_pct": 0.01,
+          "cost_est": 10.05,
+          "queue_ahead": 0,
+          "placed_et": "Jan 1 6:20 AM ET"
         }
       ],
       "pending_orders": [
@@ -3040,7 +3063,7 @@
           "limit_price": 0.23,
           "tier_pct": 0.01,
           "cost_est": 10.02,
-          "queue_ahead": 1361.0,
+          "queue_ahead": 1355.9,
           "placed_et": "Jan 1 5:50 AM ET"
         },
         {
@@ -3068,7 +3091,7 @@
           "limit_price": 0.49,
           "tier_pct": 0.01,
           "cost_est": 9.89,
-          "queue_ahead": 0,
+          "queue_ahead": 0.0,
           "placed_et": "Jan 1 5:50 AM ET"
         },
         {
@@ -3082,20 +3105,6 @@
           "limit_price": 0.25,
           "tier_pct": 0.01,
           "cost_est": 10.13,
-          "queue_ahead": 0,
-          "placed_et": "Jan 1 5:50 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798800603883-YBANTSA4-4",
-          "ticker": "KXNBAAST-27JAN01SASWAS-WASADYBANTSA4-4",
-          "title": "AJ Dybantsa: 4+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01saswas",
-          "side": "YES",
-          "contracts": 25,
-          "limit_price": 0.4,
-          "tier_pct": 0.01,
-          "cost_est": 10.11,
           "queue_ahead": 0,
           "placed_et": "Jan 1 5:50 AM ET"
         },
@@ -3308,6 +3317,20 @@
           "cost_est": 9.53,
           "queue_ahead": 44.0,
           "placed_et": "Jan 1 6:00 AM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798802402870-ULIBALY0-6",
+          "ticker": "KXNBAREB-27JAN01SASWAS-WASBCOULIBALY0-6",
+          "title": "Bilal Coulibaly: 6+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01saswas",
+          "side": "NO",
+          "contracts": 13,
+          "limit_price": 0.77,
+          "tier_pct": 0.01,
+          "cost_est": 10.05,
+          "queue_ahead": 0,
+          "placed_et": "Jan 1 6:20 AM ET"
         }
       ],
       "recent_settled": [
@@ -6490,12 +6513,16 @@
         {
           "t": "Jan 1 6:15 AM ET",
           "v": 1024.59
+        },
+        {
+          "t": "Jan 1 6:20 AM ET",
+          "v": 1023.97
         }
       ],
-      "openCost": 288.92,
-      "openCount": 3,
+      "openCost": 298.97,
+      "openCount": 4,
       "pendingCount": 26,
-      "lastCycle": "Jan 01 06:15:04 AM ET",
+      "lastCycle": "Jan 01 06:20:02 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -6520,9 +6547,9 @@
       "settled": 22,
       "open_count": 30,
       "resting_count": 0,
-      "last_cycle_et": "Jan 01 06:15:11 AM ET",
-      "cycle_duration_s": 9.15,
-      "run_gap_s": 284.4,
+      "last_cycle_et": "Jan 01 06:20:08 AM ET",
+      "cycle_duration_s": 6.54,
+      "run_gap_s": 290.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -8266,14 +8293,14 @@
           "v": 642.83
         },
         {
-          "t": "Jan 1 6:15 AM ET",
+          "t": "Jan 1 6:20 AM ET",
           "v": 642.83
         }
       ],
       "openCost": 252.73,
       "openCount": 30,
       "pendingCount": 0,
-      "lastCycle": "Jan 01 06:15:11 AM ET",
+      "lastCycle": "Jan 01 06:20:08 AM ET",
       "archived": false,
       "run_until": "2027-01-31T23:59:00-05:00"
     },
@@ -8298,9 +8325,9 @@
       "settled": 21,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Jan 01 06:15:16 AM ET",
-      "cycle_duration_s": 4.52,
-      "run_gap_s": 290.5,
+      "last_cycle_et": "Jan 01 06:20:11 AM ET",
+      "cycle_duration_s": 2.94,
+      "run_gap_s": 292.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -9316,6 +9343,10 @@
         {
           "t": "Jan 1 6:15 AM ET",
           "v": 1068.59
+        },
+        {
+          "t": "Jan 1 6:20 AM ET",
+          "v": 1068.59
         }
       ],
       "clv_n": 21,
@@ -9324,7 +9355,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Jan 01 06:15:16 AM ET",
+      "lastCycle": "Jan 01 06:20:11 AM ET",
       "archived": false
     },
     {
@@ -9348,9 +9379,9 @@
       "settled": 8,
       "open_count": 17,
       "resting_count": 0,
-      "last_cycle_et": "Jan 01 06:15:12 AM ET",
-      "cycle_duration_s": 0.89,
-      "run_gap_s": 248.5,
+      "last_cycle_et": "Jan 01 06:20:13 AM ET",
+      "cycle_duration_s": 5.63,
+      "run_gap_s": 296.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -10355,6 +10386,10 @@
         {
           "t": "Jan 1 6:15 AM ET",
           "v": 692.72
+        },
+        {
+          "t": "Jan 1 6:20 AM ET",
+          "v": 692.72
         }
       ],
       "clv_n": 19,
@@ -10363,7 +10398,7 @@
       "openCost": 257.08,
       "openCount": 17,
       "pendingCount": 0,
-      "lastCycle": "Jan 01 06:15:12 AM ET",
+      "lastCycle": "Jan 01 06:20:13 AM ET",
       "archived": false
     },
     {
@@ -10387,9 +10422,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Jan 01 06:15:11 AM ET",
-      "cycle_duration_s": 0.39,
-      "run_gap_s": 227.5,
+      "last_cycle_et": "Jan 01 06:20:14 AM ET",
+      "cycle_duration_s": 5.86,
+      "run_gap_s": 297.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -10753,6 +10788,10 @@
         {
           "t": "Jan 1 6:15 AM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Jan 1 6:20 AM ET",
+          "v": 1000.0
         }
       ],
       "clv_n": 0,
@@ -10761,7 +10800,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Jan 01 06:15:11 AM ET",
+      "lastCycle": "Jan 01 06:20:14 AM ET",
       "archived": false
     },
     {
@@ -10785,9 +10824,9 @@
       "settled": 17,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Jan 01 06:15:13 AM ET",
-      "cycle_duration_s": 1.84,
-      "run_gap_s": 288.9,
+      "last_cycle_et": "Jan 01 06:20:14 AM ET",
+      "cycle_duration_s": 2.82,
+      "run_gap_s": 298.2,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -11679,6 +11718,10 @@
         {
           "t": "Jan 1 6:15 AM ET",
           "v": 1001.51
+        },
+        {
+          "t": "Jan 1 6:20 AM ET",
+          "v": 1001.51
         }
       ],
       "clv_n": 17,
@@ -11687,7 +11730,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Jan 01 06:15:13 AM ET",
+      "lastCycle": "Jan 01 06:20:14 AM ET",
       "archived": false
     },
     {
@@ -11711,9 +11754,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Jan 01 06:15:16 AM ET",
-      "cycle_duration_s": 3.61,
-      "run_gap_s": 287.4,
+      "last_cycle_et": "Jan 01 06:20:15 AM ET",
+      "cycle_duration_s": 1.74,
+      "run_gap_s": 297.9,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -12077,6 +12120,10 @@
         {
           "t": "Jan 1 6:15 AM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Jan 1 6:20 AM ET",
+          "v": 1000.0
         }
       ],
       "clv_n": 0,
@@ -12085,7 +12132,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Jan 01 06:15:16 AM ET",
+      "lastCycle": "Jan 01 06:20:15 AM ET",
       "archived": false
     }
   ]
