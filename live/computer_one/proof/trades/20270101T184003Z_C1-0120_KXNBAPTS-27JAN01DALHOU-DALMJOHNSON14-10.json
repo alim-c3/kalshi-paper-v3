@@ -1,0 +1,139 @@
+{
+  "contracts": 31,
+  "cost": 9.7261,
+  "extra": {
+    "fill_reason": "fifo_queue_cleared",
+    "order_id": "C1O-1798827907831-HNSON14-10",
+    "queue_init": 4.0
+  },
+  "fee": 0.1161,
+  "fetched_utc": "2027-01-01T18:40:03+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-04T01:30:00Z",
+    "created_time": "2027-01-01T05:01:12.998058Z",
+    "custom_strike": {
+      "basketball_player": "53327486-393a-4488-bba4-2671fe6c9244",
+      "basketball_team": "36547ae6-f0fa-4d06-a6e5-5bfa64a217ed"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAPTS-27JAN01DALHOU",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-02T04:30:00Z",
+    "expiration_value": "",
+    "floor_strike": 9.5,
+    "last_price_dollars": "0.6800",
+    "latest_expiration_time": "2027-01-04T01:30:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.3300",
+    "no_bid_dollars": "0.3200",
+    "no_sub_title": "Morez Johnson Jr.: 10+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-02T04:30:00Z",
+    "open_interest_fp": "32.00",
+    "open_time": "2027-01-01T05:05:59.138665Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "",
+    "rules_primary": "If Morez Johnson Jr. records 10+ points in the Dallas vs Houston Pro Basketball game originally scheduled for Jan 1, 2027, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's points recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBAPTS-27JAN01DALHOU-DALMJOHNSON14-10",
+    "title": "Morez Johnson Jr.: 10+ points",
+    "updated_time": "2027-01-01T17:21:45.877142Z",
+    "volume_24h_fp": "3.89",
+    "volume_fp": "35.89",
+    "yes_ask_dollars": "0.6800",
+    "yes_ask_size_fp": "1.00",
+    "yes_bid_dollars": "0.6700",
+    "yes_bid_size_fp": "113.00",
+    "yes_sub_title": "Morez Johnson Jr.: 10+"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.847,
+      "limit_c": 31.0,
+      "limit_queue_qty": 4.0,
+      "opp_top3_qty": 136.0,
+      "opp_top_levels": [
+        [
+          68.0,
+          61.0
+        ],
+        [
+          67.0,
+          57.0
+        ],
+        [
+          66.0,
+          18.0
+        ]
+      ],
+      "opp_within2c_qty": 136.0,
+      "side": "no",
+      "side_top3_qty": 1643.31,
+      "side_top_levels": [
+        [
+          31.0,
+          4.0
+        ],
+        [
+          30.0,
+          14.0
+        ],
+        [
+          29.0,
+          1625.31
+        ]
+      ],
+      "side_within2c_qty": 1643.31
+    },
+    "entry_edge": 0.1704,
+    "estimate": 0.4842,
+    "fill_reason": "fifo_queue_cleared",
+    "full_kelly": 0.248357,
+    "group_key": "27JAN01DALHOU|DALMJOHNSON14",
+    "kelly_mult": 0.45,
+    "player_name": "Morez Johnson Jr.",
+    "projection": {
+      "base_rate_pm": 0.3692,
+      "injury_status": "active",
+      "key_teammates_out": 2,
+      "matchup_factor": 0.9827,
+      "mu": 10.1622,
+      "n_games": 15,
+      "pace_factor": 0.9954,
+      "playable": true,
+      "position": "F",
+      "proj_min": 26.78,
+      "rest_days": 2,
+      "rest_factor": 1.012,
+      "sigma": 4.4723,
+      "stat": "pts",
+      "usage_factor": 1.0385,
+      "var": 20.0014
+    },
+    "queue_init": 4.0,
+    "sleeve": "nba_props",
+    "stat": "pts",
+    "threshold": 10,
+    "tier_pct": 0.01,
+    "tipoff_utc": "2027-01-02T01:30:00+00:00"
+  },
+  "price": 0.31,
+  "side": "no"
+}
