@@ -1,0 +1,139 @@
+{
+  "contracts": 15,
+  "cost": 9.959,
+  "extra": {
+    "fill_reason": "fifo_queue_cleared",
+    "order_id": "C1O-1798815003904-SANDERS4-4",
+    "queue_init": 0
+  },
+  "fee": 0.059,
+  "fetched_utc": "2027-01-01T15:20:03+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-04T00:30:00Z",
+    "created_time": "2027-01-01T09:01:29.749993Z",
+    "custom_strike": {
+      "basketball_player": "5fe0b2a4-3e64-4451-a42d-bec734ea1199",
+      "basketball_team": "daca4413-0ea1-4db2-a815-f05c181ef0a6"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAREB-27JAN01LACTOR",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-02T03:30:00Z",
+    "expiration_value": "",
+    "floor_strike": 3.5,
+    "last_price_dollars": "0.3200",
+    "latest_expiration_time": "2027-01-04T00:30:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.6800",
+    "no_bid_dollars": "0.6600",
+    "no_sub_title": "Kobe Sanders: 4+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-02T03:30:00Z",
+    "open_interest_fp": "124.88",
+    "open_time": "2027-01-01T09:06:24.365534Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "",
+    "rules_primary": "If Kobe Sanders records 4+ rebounds in the Los Angeles C vs Toronto Pro Basketball game originally scheduled for Jan 1, 2027, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's rebounds recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBAREB-27JAN01LACTOR-LACKSANDERS4-4",
+    "title": "Kobe Sanders: 4+ rebounds",
+    "updated_time": "2027-01-01T09:06:24.494413Z",
+    "volume_24h_fp": "99.88",
+    "volume_fp": "124.88",
+    "yes_ask_dollars": "0.3400",
+    "yes_ask_size_fp": "29.00",
+    "yes_bid_dollars": "0.3200",
+    "yes_bid_size_fp": "19.00",
+    "yes_sub_title": "Kobe Sanders: 4+"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.324,
+      "limit_c": 66.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 439.02,
+      "opp_top_levels": [
+        [
+          32.0,
+          63.0
+        ],
+        [
+          31.0,
+          299.02
+        ],
+        [
+          30.0,
+          77.0
+        ]
+      ],
+      "opp_within2c_qty": 439.02,
+      "side": "no",
+      "side_top3_qty": 224.05,
+      "side_top_levels": [
+        [
+          65.0,
+          31.0
+        ],
+        [
+          64.0,
+          95.0
+        ],
+        [
+          63.0,
+          98.05
+        ]
+      ],
+      "side_within2c_qty": 224.05
+    },
+    "entry_edge": 0.1603,
+    "estimate": 0.8243,
+    "fill_reason": "fifo_queue_cleared",
+    "full_kelly": 0.477055,
+    "group_key": "27JAN01LACTOR|LACKSANDERS4",
+    "kelly_mult": 0.45,
+    "player_name": "Kobe Sanders",
+    "projection": {
+      "base_rate_pm": 0.0866,
+      "injury_status": "active",
+      "key_teammates_out": 2,
+      "matchup_factor": 1.0072,
+      "mu": 2.1284,
+      "n_games": 15,
+      "pace_factor": 1.004,
+      "playable": true,
+      "position": "G",
+      "proj_min": 23.73,
+      "rest_days": 0,
+      "rest_factor": 0.975,
+      "sigma": 1.544,
+      "stat": "reb",
+      "usage_factor": 1.05,
+      "var": 2.3838
+    },
+    "queue_init": 0,
+    "sleeve": "nba_props",
+    "stat": "reb",
+    "threshold": 4,
+    "tier_pct": 0.01,
+    "tipoff_utc": "2027-01-02T00:30:00+00:00"
+  },
+  "price": 0.66,
+  "side": "no"
+}
