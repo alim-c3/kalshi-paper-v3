@@ -1,384 +1,20 @@
 {
   "cash": 970.0026,
-  "checksum": "c527906c2ed59b31",
+  "checksum": "758a6fe09f81e7f9",
   "closed": [],
-  "cycle_duration_s": 5.8,
-  "cycles": 151,
+  "cycle_duration_s": 6.09,
+  "cycles": 152,
   "day": "2027-01-02",
   "day_start_equity": 1000.0,
   "fill_model": "trade_through_v1",
   "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
   "fill_model_switched_utc": "2027-01-02T07:25:01+00:00",
-  "last_cycle_finished_et": "Jan 02 01:30:07 PM ET",
-  "last_cycle_finished_utc": "2027-01-02T18:30:07+00:00",
-  "last_cycle_started_et": "Jan 02 01:30:01 PM ET",
-  "last_cycle_started_utc": "2027-01-02T18:30:01+00:00",
-  "last_cycle_utc": "2027-01-02T18:30:07+00:00",
+  "last_cycle_finished_et": "Jan 02 01:35:07 PM ET",
+  "last_cycle_finished_utc": "2027-01-02T18:35:07+00:00",
+  "last_cycle_started_et": "Jan 02 01:35:01 PM ET",
+  "last_cycle_started_utc": "2027-01-02T18:35:01+00:00",
+  "last_cycle_utc": "2027-01-02T18:35:07+00:00",
   "open_orders": {
-    "C1O-1798911906116-ALUACH10-6": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.108,
-        "limit_c": 65.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 890.0,
-        "opp_top_levels": [
-          [
-            34.0,
-            373.0
-          ],
-          [
-            33.0,
-            262.0
-          ],
-          [
-            32.0,
-            255.0
-          ]
-        ],
-        "opp_within2c_qty": 890.0,
-        "side": "yes",
-        "side_top3_qty": 1106.0,
-        "side_top_levels": [
-          [
-            64.0,
-            15.0
-          ],
-          [
-            63.0,
-            9.0
-          ],
-          [
-            62.0,
-            1082.0
-          ]
-        ],
-        "side_within2c_qty": 1106.0
-      },
-      "contracts": 38,
-      "cost_est": 24.8513,
-      "entry_edge": 0.1756,
-      "estimate": 0.8296,
-      "event_ticker": "KXNBAREB-27JAN02SACPHX",
-      "fee_est": 0.1513,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 38.0,
-        "queue_at_placement": 0.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.507469,
-      "group_key": "27JAN02SACPHX|PHXKMALUACH10",
-      "kelly_mult": 0.45,
-      "last_bid": 0.65,
-      "last_volume": 0.0,
-      "limit_price": 0.65,
-      "order_id": "C1O-1798911906116-ALUACH10-6",
-      "placed_utc": "2027-01-02T17:45:06+00:00",
-      "player_name": "Khaman Maluach",
-      "projection": {
-        "base_rate_pm": 0.345,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.0349,
-        "mu": 8.4279,
-        "n_games": 15,
-        "pace_factor": 0.9937,
-        "playable": true,
-        "position": "C",
-        "proj_min": 22.62,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 3.0723,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 9.4392
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 6,
-      "ticker": "KXNBAREB-27JAN02SACPHX-PHXKMALUACH10-6",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-03T02:00:00+00:00",
-      "title": "Khaman Maluach: 6+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02sacphx"
-    },
-    "C1O-1798911906146-SACHER10-6": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.291,
-        "limit_c": 60.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 3196.0,
-        "opp_top_levels": [
-          [
-            39.0,
-            1112.0
-          ],
-          [
-            38.0,
-            1008.0
-          ],
-          [
-            37.0,
-            1076.0
-          ]
-        ],
-        "opp_within2c_qty": 3196.0,
-        "side": "no",
-        "side_top3_qty": 1756.0,
-        "side_top_levels": [
-          [
-            59.0,
-            930.0
-          ],
-          [
-            58.0,
-            374.0
-          ],
-          [
-            57.0,
-            452.0
-          ]
-        ],
-        "side_within2c_qty": 1756.0
-      },
-      "contracts": 41,
-      "cost_est": 24.7722,
-      "entry_edge": 0.1725,
-      "estimate": 0.7767,
-      "event_ticker": "KXNBAREB-27JAN02DALATL",
-      "fee_est": 0.1722,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 41.0,
-        "queue_at_placement": 0.0,
-        "trade_through_volume": 24.0
-      },
-      "full_kelly": 0.435911,
-      "group_key": "27JAN02DALATL|DALZRISACHER10",
-      "kelly_mult": 0.45,
-      "last_bid": 0.59,
-      "last_volume": 34.14,
-      "limit_price": 0.6,
-      "order_id": "C1O-1798911906146-SACHER10-6",
-      "placed_utc": "2027-01-02T17:45:06+00:00",
-      "player_name": "Zaccharie Risacher",
-      "projection": {
-        "base_rate_pm": 0.1419,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.985,
-        "mu": 3.9451,
-        "n_games": 15,
-        "pace_factor": 1.0033,
-        "playable": true,
-        "position": "F",
-        "proj_min": 27.48,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 2.2272,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 4.9606
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 6,
-      "ticker": "KXNBAREB-27JAN02DALATL-DALZRISACHER10-6",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-03T00:30:00+00:00",
-      "title": "Zaccharie Risacher: 6+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02dalatl"
-    },
-    "C1O-1798911906175-MURPHY25-2": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.095,
-        "limit_c": 32.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 2011.0,
-        "opp_top_levels": [
-          [
-            67.0,
-            34.0
-          ],
-          [
-            66.0,
-            1017.0
-          ],
-          [
-            65.0,
-            960.0
-          ]
-        ],
-        "opp_within2c_qty": 2011.0,
-        "side": "no",
-        "side_top3_qty": 1663.0,
-        "side_top_levels": [
-          [
-            31.0,
-            407.0
-          ],
-          [
-            30.0,
-            4.0
-          ],
-          [
-            28.0,
-            1252.0
-          ]
-        ],
-        "side_within2c_qty": 411.0
-      },
-      "contracts": 77,
-      "cost_est": 24.9333,
-      "entry_edge": 0.1719,
-      "estimate": 0.4958,
-      "event_ticker": "KXNBAAST-27JAN02BKNGSW",
-      "fee_est": 0.2933,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 77.0,
-        "queue_at_placement": 0.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.254278,
-      "group_key": "27JAN02BKNGSW|BKNTMURPHY25",
-      "kelly_mult": 0.45,
-      "last_bid": 0.31,
-      "last_volume": 0.0,
-      "limit_price": 0.32,
-      "order_id": "C1O-1798911906175-MURPHY25-2",
-      "placed_utc": "2027-01-02T17:45:06+00:00",
-      "player_name": "Trey Murphy III",
-      "projection": {
-        "base_rate_pm": 0.0512,
-        "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 1.0035,
-        "mu": 1.7329,
-        "n_games": 15,
-        "pace_factor": 0.996,
-        "playable": true,
-        "position": "F",
-        "proj_min": 33.3,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 1.3932,
-        "stat": "ast",
-        "usage_factor": 1.0162,
-        "var": 1.9409
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "stat": "ast",
-      "threshold": 2,
-      "ticker": "KXNBAAST-27JAN02BKNGSW-BKNTMURPHY25-2",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-03T01:30:00+00:00",
-      "title": "Trey Murphy III: 2+ assists",
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02bkngsw"
-    },
-    "C1O-1798911906205-SACHER10-4": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.196,
-        "limit_c": 29.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 1093.0,
-        "opp_top_levels": [
-          [
-            70.0,
-            25.0
-          ],
-          [
-            69.0,
-            66.0
-          ],
-          [
-            68.0,
-            1002.0
-          ]
-        ],
-        "opp_within2c_qty": 1093.0,
-        "side": "no",
-        "side_top3_qty": 735.0,
-        "side_top_levels": [
-          [
-            28.0,
-            250.0
-          ],
-          [
-            27.0,
-            277.0
-          ],
-          [
-            26.0,
-            208.0
-          ]
-        ],
-        "side_within2c_qty": 735.0
-      },
-      "contracts": 17,
-      "cost_est": 4.9913,
-      "entry_edge": 0.1718,
-      "estimate": 0.4655,
-      "event_ticker": "KXNBAREB-27JAN02DALATL",
-      "fee_est": 0.0613,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 17.0,
-        "queue_at_placement": 0.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.243291,
-      "group_key": "27JAN02DALATL|DALZRISACHER10",
-      "kelly_mult": 0.45,
-      "last_bid": 0.28,
-      "last_volume": 1.01,
-      "limit_price": 0.29,
-      "order_id": "C1O-1798911906205-SACHER10-4",
-      "placed_utc": "2027-01-02T17:45:06+00:00",
-      "player_name": "Zaccharie Risacher",
-      "projection": {
-        "base_rate_pm": 0.1419,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.985,
-        "mu": 3.9451,
-        "n_games": 15,
-        "pace_factor": 1.0033,
-        "playable": true,
-        "position": "F",
-        "proj_min": 27.48,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 2.2272,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 4.9606
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 4,
-      "ticker": "KXNBAREB-27JAN02DALATL-DALZRISACHER10-4",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-03T00:30:00+00:00",
-      "title": "Zaccharie Risacher: 4+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02dalatl"
-    },
     "C1O-1798914006344-GOBERT27-6": {
       "book_depth": {
         "book_seen": true,
@@ -707,7 +343,7 @@
       "full_kelly": 0.260208,
       "group_key": "27JAN02LALCHI|CHIJGIDDEY3",
       "kelly_mult": 0.45,
-      "last_bid": 0.34,
+      "last_bid": 0.39,
       "last_volume": 739.78,
       "limit_price": 0.33,
       "order_id": "C1O-1798914305719-JGIDDEY3-8",
@@ -742,6 +378,346 @@
       "tipoff_utc": "2027-01-03T01:00:00+00:00",
       "title": "Josh Giddey: 8+ rebounds",
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02lalchi"
+    },
+    "C1O-1798914905954-ALUACH10-6": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.166,
+        "limit_c": 65.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 822.0,
+        "opp_top_levels": [
+          [
+            34.0,
+            367.0
+          ],
+          [
+            33.0,
+            252.0
+          ],
+          [
+            32.0,
+            203.0
+          ]
+        ],
+        "opp_within2c_qty": 822.0,
+        "side": "yes",
+        "side_top3_qty": 1149.0,
+        "side_top_levels": [
+          [
+            64.0,
+            15.0
+          ],
+          [
+            63.0,
+            32.0
+          ],
+          [
+            62.0,
+            1102.0
+          ]
+        ],
+        "side_within2c_qty": 1149.0
+      },
+      "contracts": 37,
+      "cost_est": 24.1974,
+      "entry_edge": 0.1756,
+      "estimate": 0.8296,
+      "event_ticker": "KXNBAREB-27JAN02SACPHX",
+      "fee_est": 0.1474,
+      "full_kelly": 0.507469,
+      "group_key": "27JAN02SACPHX|PHXKMALUACH10",
+      "kelly_mult": 0.45,
+      "last_bid": 0.64,
+      "last_volume": 0.0,
+      "limit_price": 0.65,
+      "order_id": "C1O-1798914905954-ALUACH10-6",
+      "placed_utc": "2027-01-02T18:35:05+00:00",
+      "player_name": "Khaman Maluach",
+      "projection": {
+        "base_rate_pm": 0.345,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0349,
+        "mu": 8.4279,
+        "n_games": 15,
+        "pace_factor": 0.9937,
+        "playable": true,
+        "position": "C",
+        "proj_min": 22.62,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 3.0723,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 9.4392
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 6,
+      "ticker": "KXNBAREB-27JAN02SACPHX-PHXKMALUACH10-6",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-03T02:00:00+00:00",
+      "title": "Khaman Maluach: 6+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02sacphx"
+    },
+    "C1O-1798914905984-LILLARD0-6": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.79,
+        "limit_c": 15.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 291.0,
+        "opp_top_levels": [
+          [
+            84.0,
+            29.0
+          ],
+          [
+            83.0,
+            12.0
+          ],
+          [
+            82.0,
+            250.0
+          ]
+        ],
+        "opp_within2c_qty": 291.0,
+        "side": "yes",
+        "side_top3_qty": 2482.0,
+        "side_top_levels": [
+          [
+            14.0,
+            27.0
+          ],
+          [
+            13.0,
+            1216.0
+          ],
+          [
+            12.0,
+            1239.0
+          ]
+        ],
+        "side_within2c_qty": 2482.0
+      },
+      "contracts": 161,
+      "cost_est": 24.5093,
+      "entry_edge": 0.1742,
+      "estimate": 0.3265,
+      "event_ticker": "KXNBAAST-27JAN02BOSPOR",
+      "fee_est": 0.3593,
+      "full_kelly": 0.205519,
+      "group_key": "27JAN02BOSPOR|PORDLILLARD0",
+      "kelly_mult": 0.45,
+      "last_bid": 0.14,
+      "last_volume": 0.0,
+      "limit_price": 0.15,
+      "order_id": "C1O-1798914905984-LILLARD0-6",
+      "placed_utc": "2027-01-02T18:35:05+00:00",
+      "player_name": "Damian Lillard",
+      "projection": {
+        "base_rate_pm": 0.1438,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9419,
+        "mu": 4.653,
+        "n_games": 15,
+        "pace_factor": 1.0028,
+        "playable": true,
+        "position": "G",
+        "proj_min": 32.15,
+        "rest_days": 3,
+        "rest_factor": 1.012,
+        "sigma": 2.2828,
+        "stat": "ast",
+        "usage_factor": 1.053,
+        "var": 5.2114
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 6,
+      "ticker": "KXNBAAST-27JAN02BOSPOR-PORDLILLARD0-6",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-03T03:00:00+00:00",
+      "title": "Damian Lillard: 6+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02bospor"
+    },
+    "C1O-1798914906039-MURPHY25-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.052,
+        "limit_c": 32.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 2011.0,
+        "opp_top_levels": [
+          [
+            67.0,
+            34.0
+          ],
+          [
+            66.0,
+            1017.0
+          ],
+          [
+            65.0,
+            960.0
+          ]
+        ],
+        "opp_within2c_qty": 2011.0,
+        "side": "no",
+        "side_top3_qty": 1811.0,
+        "side_top_levels": [
+          [
+            31.0,
+            657.0
+          ],
+          [
+            30.0,
+            254.0
+          ],
+          [
+            29.0,
+            900.0
+          ]
+        ],
+        "side_within2c_qty": 1811.0
+      },
+      "contracts": 76,
+      "cost_est": 24.6095,
+      "entry_edge": 0.1719,
+      "estimate": 0.4958,
+      "event_ticker": "KXNBAAST-27JAN02BKNGSW",
+      "fee_est": 0.2895,
+      "full_kelly": 0.254278,
+      "group_key": "27JAN02BKNGSW|BKNTMURPHY25",
+      "kelly_mult": 0.45,
+      "last_bid": 0.31,
+      "last_volume": 0.0,
+      "limit_price": 0.32,
+      "order_id": "C1O-1798914906039-MURPHY25-2",
+      "placed_utc": "2027-01-02T18:35:06+00:00",
+      "player_name": "Trey Murphy III",
+      "projection": {
+        "base_rate_pm": 0.0512,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 1.0035,
+        "mu": 1.7329,
+        "n_games": 15,
+        "pace_factor": 0.996,
+        "playable": true,
+        "position": "F",
+        "proj_min": 33.3,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 1.3932,
+        "stat": "ast",
+        "usage_factor": 1.0162,
+        "var": 1.9409
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 2,
+      "ticker": "KXNBAAST-27JAN02BKNGSW-BKNTMURPHY25-2",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-03T01:30:00+00:00",
+      "title": "Trey Murphy III: 2+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02bkngsw"
+    },
+    "C1O-1798914906119-JTATUM0-35": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.811,
+        "limit_c": 76.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 260.0,
+        "opp_top_levels": [
+          [
+            23.0,
+            2.0
+          ],
+          [
+            22.0,
+            8.0
+          ],
+          [
+            21.0,
+            250.0
+          ]
+        ],
+        "opp_within2c_qty": 260.0,
+        "side": "no",
+        "side_top3_qty": 2494.13,
+        "side_top_levels": [
+          [
+            75.0,
+            6.0
+          ],
+          [
+            74.0,
+            1328.13
+          ],
+          [
+            73.0,
+            1160.0
+          ]
+        ],
+        "side_within2c_qty": 2494.13
+      },
+      "contracts": 32,
+      "cost_est": 24.4222,
+      "entry_edge": 0.1701,
+      "estimate": 0.9333,
+      "event_ticker": "KXNBAPTS-27JAN02BOSPOR",
+      "fee_est": 0.1022,
+      "full_kelly": 0.718238,
+      "group_key": "27JAN02BOSPOR|BOSJTATUM0",
+      "kelly_mult": 0.45,
+      "last_bid": 0.75,
+      "last_volume": 9.76,
+      "limit_price": 0.76,
+      "order_id": "C1O-1798914906119-JTATUM0-35",
+      "placed_utc": "2027-01-02T18:35:06+00:00",
+      "player_name": "Jayson Tatum",
+      "projection": {
+        "base_rate_pm": 0.7705,
+        "injury_status": "Day-To-Day",
+        "key_teammates_out": 0,
+        "matchup_factor": 0.9886,
+        "mu": 23.6278,
+        "n_games": 15,
+        "pace_factor": 1.0028,
+        "playable": true,
+        "position": "F",
+        "proj_min": 31.51,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 6.8747,
+        "stat": "pts",
+        "usage_factor": 1.007,
+        "var": 47.2611
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "no",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 35,
+      "ticker": "KXNBAPTS-27JAN02BOSPOR-BOSJTATUM0-35",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-03T03:00:00+00:00",
+      "title": "Jayson Tatum: 35+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02bospor"
     }
   },
   "peak_equity": 1001.1726,
@@ -801,10 +777,10 @@
       "full_kelly": 0.627383,
       "group_key": "27JAN02CLECHA|CLEDMITCHELL45",
       "kelly_mult": 0.45,
-      "mark_ask": 0.57,
-      "mark_bid": 0.55,
-      "mark_value": 18.15,
-      "min_bid": 0.55,
+      "mark_ask": 0.46,
+      "mark_bid": 0.44,
+      "mark_value": 14.52,
+      "min_bid": 0.44,
       "opened_utc": "2027-01-02T06:05:02+00:00",
       "peak_bid": 0.77,
       "player_name": "Donovan Mitchell",
@@ -839,7 +815,7 @@
       "tipoff_utc": "2027-01-02T18:00:00+00:00",
       "title": "Donovan Mitchell: 20+ points",
       "trade_id": "C1-0001",
-      "unrealized_pnl": -6.3812,
+      "unrealized_pnl": -10.0112,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02clecha"
     },
     "KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-30": {
@@ -903,10 +879,10 @@
       "full_kelly": 0.242918,
       "group_key": "27JAN02CLECHA|CLEDMITCHELL45",
       "kelly_mult": 0.45,
-      "mark_ask": 0.17,
-      "mark_bid": 0.12,
-      "mark_value": 2.16,
-      "min_bid": 0.12,
+      "mark_ask": 0.18,
+      "mark_bid": 0.09,
+      "mark_value": 1.62,
+      "min_bid": 0.09,
       "opened_utc": "2027-01-02T10:35:04+00:00",
       "peak_bid": 0.33,
       "player_name": "Donovan Mitchell",
@@ -941,13 +917,13 @@
       "tipoff_utc": "2027-01-02T18:00:00+00:00",
       "title": "Donovan Mitchell: 30+ points",
       "trade_id": "C1-0002",
-      "unrealized_pnl": -3.3062,
+      "unrealized_pnl": -3.8462,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02clecha"
     }
   },
   "reset_id": "computer_one_reset_jan2_2027",
   "reset_utc": "2027-01-02T06:00:01+00:00",
-  "run_gap_s": 295.0,
+  "run_gap_s": 294.9,
   "start_bankroll": 1000.0,
   "started_utc": "2027-01-02T06:00:01+00:00",
   "state_version": 3,
