@@ -1,6 +1,6 @@
 {
-  "cash": 1007.1764,
-  "checksum": "a5ba9fa2ee5fac41",
+  "cash": 990.863,
+  "checksum": "b4f21602f0cb41f7",
   "closed": [
     {
       "book_count": 6,
@@ -1543,20 +1543,22 @@
       "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-27jan01iowand"
     }
   ],
-  "cycle_duration_s": 11.32,
-  "cycles": 960,
+  "cycle_duration_s": 10.47,
+  "cycles": 961,
   "day": "2027-01-02",
   "day_start_equity": 1007.1764,
   "fill_model": "trade_through_v1",
   "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
   "fill_model_switched_utc": "2027-01-02T07:25:07+00:00",
-  "last_cycle_finished_et": "Jan 02 10:50:19 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T15:50:19+00:00",
-  "last_cycle_started_et": "Jan 02 10:50:07 AM ET",
-  "last_cycle_started_utc": "2027-01-02T15:50:07+00:00",
-  "last_cycle_utc": "2027-01-02T15:50:19+00:00",
-  "open_orders": {
-    "ORD-V5SH-0135": {
+  "last_cycle_finished_et": "Jan 02 10:55:19 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T15:55:19+00:00",
+  "last_cycle_started_et": "Jan 02 10:55:08 AM ET",
+  "last_cycle_started_utc": "2027-01-02T15:55:08+00:00",
+  "last_cycle_utc": "2027-01-02T15:55:19+00:00",
+  "open_orders": {},
+  "peak_equity": 1026.1723,
+  "positions": {
+    "KXNBASPREAD-27JAN02CLECHA-CHA3": {
       "book_count": 5,
       "book_depth": {
         "book_seen": true,
@@ -1600,55 +1602,44 @@
       "book_disagreement": 0.0138,
       "bucket": "us_pro",
       "contracts": 27,
-      "cost_est": 16.3134,
-      "current_edge": 0.0395,
+      "cost": 16.3134,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0531,
       "estimate": 0.6573,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 27.0,
-        "queue_at_placement": 0.0,
-        "trade_through_volume": 0.0
-      },
+      "event_ticker": "KXNBASPREAD-27JAN02CLECHA",
+      "fee": 0.1134,
+      "fill_model": "trade_through_v1",
+      "fill_trigger": "trade_through_queue",
       "game_start_utc": "2027-01-02T18:00:00+00:00",
       "group_key": "27JAN02CLECHA",
       "hrs_to_end": 6.0,
-      "last_volume": 611.27,
-      "limit_price": 0.6,
-      "order_id": "ORD-V5SH-0135",
-      "placed_utc": "2027-01-02T15:00:13+00:00",
-      "queue_ahead": 0,
+      "maker": true,
+      "mark_ask": 0.6,
+      "mark_bid": 0.59,
+      "mark_value": 15.93,
+      "min_bid": 0.59,
+      "needed_volume": 27.0,
+      "opened_utc": "2027-01-02T15:55:11+00:00",
+      "peak_bid": 0.6,
+      "price": 0.6,
+      "queue_at_placement": 0.0,
       "side": "no",
-      "sizing": {
-        "avg_clv_c": -0.583,
-        "clv_n_settled": 18,
-        "dd_halved": false,
-        "edge": 0.0531,
-        "fair_shrunk": 0.6307,
-        "frac": 0.01677,
-        "kelly_full_shrunk": 0.0671,
-        "kelly_mult": 0.25,
-        "ramp_stage": "fixed_quarter_kelly",
-        "raw_frac": 0.01677,
-        "rem_game_cap": 100.0,
-        "rem_open": 302.15,
-        "stake": 16.8902
-      },
+      "snapshot_file": "proof/trades/20270102T155511Z_V5SH-0136_KXNBASPREAD-27JAN02CLECHA-CHA3.json",
+      "snapshot_sha256": "5cd0d3378f6dfcdddb463e908e358107f0bf64d6b1929ed3cb099fc9188b1b60",
       "ticker": "KXNBASPREAD-27JAN02CLECHA-CHA3",
       "tier_pct": 0.01677,
       "title": "Charlotte wins by over 2.5 points",
+      "trade_id": "V5SH-0136",
+      "trade_through_volume": 70.26,
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-27jan02clecha"
     }
   },
-  "peak_equity": 1026.1723,
-  "positions": {},
-  "run_gap_s": 286.9,
+  "run_gap_s": 289.7,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
   "strategy": "v5_spreads_hold",
-  "trade_seq": 135,
+  "trade_seq": 136,
   "traded_games": [
     "26DEC30CHATWCU",
     "26DEC30ARMYHC",
@@ -1667,7 +1658,8 @@
     "26DEC31WKUKENN",
     "26DEC31NYKPHX",
     "26DEC31MIAOKC",
-    "27JAN01IOWAND"
+    "27JAN01IOWAND",
+    "27JAN02CLECHA"
   ],
-  "trades_today": 0
+  "trades_today": 1
 }
