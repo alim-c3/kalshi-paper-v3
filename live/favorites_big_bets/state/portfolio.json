@@ -1,6 +1,6 @@
 {
   "cash": 978.0216,
-  "checksum": "d7074ddbdc1e7741",
+  "checksum": "c36bc5902506550d",
   "closed": [
     {
       "book_count": 6,
@@ -1955,18 +1955,18 @@
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-27jan01bosuta"
     }
   ],
-  "cycle_duration_s": 10.35,
-  "cycles": 870,
+  "cycle_duration_s": 10.08,
+  "cycles": 871,
   "day": "2027-01-02",
   "day_start_equity": 1063.146,
   "fill_model": "trade_through_v1",
   "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
   "fill_model_switched_utc": "2027-01-02T07:25:07+00:00",
-  "last_cycle_finished_et": "Jan 02 03:20:20 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T08:20:20+00:00",
-  "last_cycle_started_et": "Jan 02 03:20:09 AM ET",
-  "last_cycle_started_utc": "2027-01-02T08:20:09+00:00",
-  "last_cycle_utc": "2027-01-02T08:20:20+00:00",
+  "last_cycle_finished_et": "Jan 02 03:25:27 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T08:25:27+00:00",
+  "last_cycle_started_et": "Jan 02 03:25:17 AM ET",
+  "last_cycle_started_utc": "2027-01-02T08:25:17+00:00",
+  "last_cycle_utc": "2027-01-02T08:25:27+00:00",
   "open_orders": {
     "ORD-FBB-0076": {
       "book_count": 6,
@@ -2022,7 +2022,7 @@
       },
       "game_start_utc": "2027-01-02T21:30:00.000Z",
       "group_key": "27JAN02WASJAC",
-      "last_volume": 224631.79,
+      "last_volume": 224671.64,
       "limit_price": 0.72,
       "order_id": "ORD-FBB-0076",
       "placed_utc": "2027-01-01T21:30:21+00:00",
@@ -2097,7 +2097,7 @@
       },
       "game_start_utc": "2027-01-03T01:00:00.000Z",
       "group_key": "27JAN02KCLAC",
-      "last_volume": 382061.12,
+      "last_volume": 382383.28,
       "limit_price": 0.77,
       "order_id": "ORD-FBB-0077",
       "placed_utc": "2027-01-02T01:00:15+00:00",
@@ -2322,7 +2322,7 @@
       },
       "game_start_utc": "2027-01-02T18:00:00.000Z",
       "group_key": "27JAN02UGAMISS",
-      "last_volume": 2166.88,
+      "last_volume": 2169.28,
       "limit_price": 0.8,
       "order_id": "ORD-FBB-0080",
       "placed_utc": "2027-01-02T06:00:19+00:00",
@@ -2547,7 +2547,7 @@
       },
       "game_start_utc": "2027-01-02T19:00:00.000Z",
       "group_key": "27JAN02USCIND",
-      "last_volume": 1032.75,
+      "last_volume": 1039.38,
       "limit_price": 0.72,
       "order_id": "ORD-FBB-0084",
       "placed_utc": "2027-01-02T07:00:22+00:00",
@@ -2618,11 +2618,11 @@
         "fill_model": "trade_through_v1",
         "needed_volume": 39.31,
         "queue_at_placement": 8.31,
-        "trade_through_volume": 0.0
+        "trade_through_volume": 8.31
       },
       "game_start_utc": "2027-01-02T19:00:00.000Z",
       "group_key": "27JAN02MIAPITT",
-      "last_volume": 467.43,
+      "last_volume": 475.74,
       "limit_price": 0.68,
       "order_id": "ORD-FBB-0085",
       "placed_utc": "2027-01-02T07:00:22+00:00",
@@ -2914,6 +2914,12 @@
       "cost_est": 0.654,
       "entry_edge": 0.0204,
       "estimate": 0.6744,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 3907.0,
+        "queue_at_placement": 3906.0,
+        "trade_through_volume": 0.0
+      },
       "game_start_utc": "2027-01-02T20:00:00.000Z",
       "group_key": "27JAN02SIUVALP",
       "last_volume": 193.74,
@@ -3060,8 +3066,8 @@
       "game_start_utc": "2027-01-02T19:00:00.000Z",
       "group_key": "27JAN02EVANUNI",
       "mark_ask": 0.67,
-      "mark_bid": 0.65,
-      "mark_value": 20.8,
+      "mark_bid": 0.66,
+      "mark_value": 21.12,
       "min_bid": 0.65,
       "opened_utc": "2027-01-02T07:05:20+00:00",
       "peak_bid": 0.66,
@@ -3073,7 +3079,7 @@
       "tier_pct": 0.02,
       "title": "Northern Iowa wins",
       "trade_id": "FBB-0090",
-      "unrealized_pnl": -0.4457,
+      "unrealized_pnl": -0.1257,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02evanuni"
     },
     "KXNCAAMBGAME-27JAN02WMUAKR-AKR": {
@@ -3145,7 +3151,7 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02wmuakr"
     }
   },
-  "run_gap_s": 290.7,
+  "run_gap_s": 297.7,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
