@@ -1,6 +1,6 @@
 {
-  "cash": 1063.146,
-  "checksum": "f46528beaf7118be",
+  "cash": 1091.146,
+  "checksum": "149c28dcc42d6daf",
   "closed": [
     {
       "book_count": 6,
@@ -1872,17 +1872,98 @@
       "trade_id": "FBB-0075",
       "unrealized_pnl": -22.1998,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-27jan01orldet"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.89,
+        "limit_c": 76.0,
+        "limit_queue_qty": 379.0,
+        "opp_top3_qty": 121097.36,
+        "opp_top_levels": [
+          [
+            22.0,
+            43311.29
+          ],
+          [
+            21.0,
+            39324.14
+          ],
+          [
+            20.0,
+            38461.93
+          ]
+        ],
+        "opp_within2c_qty": 121097.36,
+        "side": "yes",
+        "side_top3_qty": 7074.85,
+        "side_top_levels": [
+          [
+            76.0,
+            379.0
+          ],
+          [
+            75.0,
+            5837.82
+          ],
+          [
+            74.0,
+            858.03
+          ]
+        ],
+        "side_within2c_qty": 7074.85
+      },
+      "book_disagreement": 0.0175,
+      "clv_books_c": 0.84,
+      "clv_books_fair": 0.7684,
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.755,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.8,
+      "clv_ts_utc": "2027-01-02T02:15:11+00:00",
+      "contracts": 28,
+      "cost": 21.3694,
+      "early_exit": false,
+      "entry_edge": 0.0061,
+      "estimate": 0.7693,
+      "event_ticker": "KXNBAGAME-27JAN01BOSUTA",
+      "exit_reason": "settlement",
+      "fee": 0.0894,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2027-01-02T02:30:00.000Z",
+      "group_key": "27JAN01BOSUTA",
+      "mark_ask": 1.0,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.7,
+      "opened_utc": "2027-01-01T14:35:10+00:00",
+      "payout": 28.0,
+      "peak_bid": 0.99,
+      "pnl": 6.6306,
+      "price": 0.76,
+      "result": "yes",
+      "settled_utc": "2027-01-02T05:00:32+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20270101T143510Z_FBB-0071_KXNBAGAME-27JAN01BOSUTA-BOS.json",
+      "snapshot_sha256": "739e9f2adb7512d8efb76aff5f5f11d445cc5fd2778866abc02f306c7e287340",
+      "ticker": "KXNBAGAME-27JAN01BOSUTA-BOS",
+      "tier_pct": 0.02,
+      "title": "Boston wins",
+      "trade_id": "FBB-0071",
+      "unrealized_pnl": -21.3694,
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-27jan01bosuta"
     }
   ],
-  "cycle_duration_s": 5.31,
-  "cycles": 829,
-  "day": "2027-01-01",
-  "day_start_equity": 1068.5889,
-  "last_cycle_finished_et": "Jan 01 11:55:27 PM ET",
-  "last_cycle_finished_utc": "2027-01-02T04:55:27+00:00",
-  "last_cycle_started_et": "Jan 01 11:55:21 PM ET",
-  "last_cycle_started_utc": "2027-01-02T04:55:21+00:00",
-  "last_cycle_utc": "2027-01-02T04:55:27+00:00",
+  "cycle_duration_s": 5.59,
+  "cycles": 830,
+  "day": "2027-01-02",
+  "day_start_equity": 1063.146,
+  "last_cycle_finished_et": "Jan 02 12:00:37 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T05:00:37+00:00",
+  "last_cycle_started_et": "Jan 02 12:00:31 AM ET",
+  "last_cycle_started_utc": "2027-01-02T05:00:31+00:00",
+  "last_cycle_utc": "2027-01-02T05:00:37+00:00",
   "open_orders": {
     "ORD-FBB-0076": {
       "book_count": 6,
@@ -1932,7 +2013,7 @@
       "estimate": 0.7339,
       "game_start_utc": "2027-01-02T21:30:00.000Z",
       "group_key": "27JAN02WASJAC",
-      "last_volume": 191024.48,
+      "last_volume": 191732.91,
       "limit_price": 0.72,
       "order_id": "ORD-FBB-0076",
       "placed_utc": "2027-01-01T21:30:21+00:00",
@@ -2001,11 +2082,11 @@
       "estimate": 0.7785,
       "game_start_utc": "2027-01-03T01:00:00.000Z",
       "group_key": "27JAN02KCLAC",
-      "last_volume": 340561.66,
+      "last_volume": 341180.11,
       "limit_price": 0.77,
       "order_id": "ORD-FBB-0077",
       "placed_utc": "2027-01-02T01:00:15+00:00",
-      "queue_ahead": 49132.35,
+      "queue_ahead": 48823.12,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -2023,85 +2104,9 @@
       "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-27jan02kclac"
     }
   },
-  "peak_equity": 1090.866,
-  "positions": {
-    "KXNBAGAME-27JAN01BOSUTA-BOS": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.89,
-        "limit_c": 76.0,
-        "limit_queue_qty": 379.0,
-        "opp_top3_qty": 121097.36,
-        "opp_top_levels": [
-          [
-            22.0,
-            43311.29
-          ],
-          [
-            21.0,
-            39324.14
-          ],
-          [
-            20.0,
-            38461.93
-          ]
-        ],
-        "opp_within2c_qty": 121097.36,
-        "side": "yes",
-        "side_top3_qty": 7074.85,
-        "side_top_levels": [
-          [
-            76.0,
-            379.0
-          ],
-          [
-            75.0,
-            5837.82
-          ],
-          [
-            74.0,
-            858.03
-          ]
-        ],
-        "side_within2c_qty": 7074.85
-      },
-      "book_disagreement": 0.0175,
-      "clv_books_c": 0.84,
-      "clv_books_fair": 0.7684,
-      "clv_kalshi_c": -0.5,
-      "clv_kalshi_mid": 0.755,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.8,
-      "clv_ts_utc": "2027-01-02T02:15:11+00:00",
-      "contracts": 28,
-      "cost": 21.3694,
-      "entry_edge": 0.0061,
-      "estimate": 0.7693,
-      "event_ticker": "KXNBAGAME-27JAN01BOSUTA",
-      "fee": 0.0894,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2027-01-02T02:30:00.000Z",
-      "group_key": "27JAN01BOSUTA",
-      "mark_ask": 1.0,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.7,
-      "opened_utc": "2027-01-01T14:35:10+00:00",
-      "peak_bid": 0.99,
-      "price": 0.76,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20270101T143510Z_FBB-0071_KXNBAGAME-27JAN01BOSUTA-BOS.json",
-      "snapshot_sha256": "739e9f2adb7512d8efb76aff5f5f11d445cc5fd2778866abc02f306c7e287340",
-      "ticker": "KXNBAGAME-27JAN01BOSUTA-BOS",
-      "tier_pct": 0.02,
-      "title": "Boston wins",
-      "trade_id": "FBB-0071",
-      "unrealized_pnl": -21.3694,
-      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-27jan01bosuta"
-    }
-  },
-  "run_gap_s": 297.0,
+  "peak_equity": 1091.146,
+  "positions": {},
+  "run_gap_s": 305.0,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
@@ -2133,5 +2138,5 @@
     "27JAN01BOSUTA",
     "27JAN01ORLDET"
   ],
-  "trades_today": 3
+  "trades_today": 0
 }
