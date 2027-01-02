@@ -1,6 +1,6 @@
 {
   "cash": 1091.146,
-  "checksum": "f8d1e3ff8bbe6c08",
+  "checksum": "0e438d3319f11010",
   "closed": [
     {
       "book_count": 6,
@@ -1955,15 +1955,15 @@
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-27jan01bosuta"
     }
   ],
-  "cycle_duration_s": 4.2,
-  "cycles": 844,
+  "cycle_duration_s": 4.86,
+  "cycles": 845,
   "day": "2027-01-02",
   "day_start_equity": 1063.146,
-  "last_cycle_finished_et": "Jan 02 01:10:19 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T06:10:19+00:00",
-  "last_cycle_started_et": "Jan 02 01:10:15 AM ET",
-  "last_cycle_started_utc": "2027-01-02T06:10:15+00:00",
-  "last_cycle_utc": "2027-01-02T06:10:19+00:00",
+  "last_cycle_finished_et": "Jan 02 01:15:14 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T06:15:14+00:00",
+  "last_cycle_started_et": "Jan 02 01:15:09 AM ET",
+  "last_cycle_started_utc": "2027-01-02T06:15:09+00:00",
+  "last_cycle_utc": "2027-01-02T06:15:14+00:00",
   "open_orders": {
     "ORD-FBB-0076": {
       "book_count": 6,
@@ -2013,7 +2013,7 @@
       "estimate": 0.7339,
       "game_start_utc": "2027-01-02T21:30:00.000Z",
       "group_key": "27JAN02WASJAC",
-      "last_volume": 200287.79,
+      "last_volume": 202841.42,
       "limit_price": 0.72,
       "order_id": "ORD-FBB-0076",
       "placed_utc": "2027-01-01T21:30:21+00:00",
@@ -2082,11 +2082,11 @@
       "estimate": 0.7785,
       "game_start_utc": "2027-01-03T01:00:00.000Z",
       "group_key": "27JAN02KCLAC",
-      "last_volume": 351643.72,
+      "last_volume": 358209.3,
       "limit_price": 0.77,
       "order_id": "ORD-FBB-0077",
       "placed_utc": "2027-01-02T01:00:15+00:00",
-      "queue_ahead": 43591.31,
+      "queue_ahead": 40308.52,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -2289,11 +2289,11 @@
       "estimate": 0.8095,
       "game_start_utc": "2027-01-02T18:00:00.000Z",
       "group_key": "27JAN02UGAMISS",
-      "last_volume": 2138.63,
+      "last_volume": 2144.72,
       "limit_price": 0.8,
       "order_id": "ORD-FBB-0080",
       "placed_utc": "2027-01-02T06:00:19+00:00",
-      "queue_ahead": 1211.0,
+      "queue_ahead": 1207.96,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -2309,16 +2309,85 @@
       "tier_pct": 0.02,
       "title": "Ole Miss wins",
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02ugamiss"
+    },
+    "ORD-FBB-0081": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.542,
+        "limit_c": 62.0,
+        "limit_queue_qty": 67.0,
+        "opp_top3_qty": 16054.01,
+        "opp_top_levels": [
+          [
+            37.0,
+            1598.0
+          ],
+          [
+            36.0,
+            3424.01
+          ],
+          [
+            35.0,
+            11032.0
+          ]
+        ],
+        "opp_within2c_qty": 16054.01,
+        "side": "yes",
+        "side_top3_qty": 4765.01,
+        "side_top_levels": [
+          [
+            62.0,
+            67.0
+          ],
+          [
+            61.0,
+            2566.01
+          ],
+          [
+            60.0,
+            2132.0
+          ]
+        ],
+        "side_within2c_qty": 4765.01
+      },
+      "book_disagreement": 0.0146,
+      "contracts": 73,
+      "cost_est": 45.5615,
+      "entry_edge": 0.0288,
+      "estimate": 0.6529,
+      "game_start_utc": "2027-01-02T18:00:00.000Z",
+      "group_key": "27JAN02MHUNHC",
+      "last_volume": 4104.65,
+      "limit_price": 0.62,
+      "order_id": "ORD-FBB-0081",
+      "placed_utc": "2027-01-02T06:15:13+00:00",
+      "queue_ahead": 67.0,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 0.0,
+        "kelly_full": 0.0765,
+        "kelly_raw_frac": 0.0419,
+        "q_agree": 0.757,
+        "q_books": 1.05,
+        "q_fav": 0.918,
+        "rem_game_cap": 100.0,
+        "rem_open": 326.62
+      },
+      "ticker": "KXNCAAMBGAME-27JAN02MHUNHC-MHU",
+      "tier_pct": 0.0419,
+      "title": "Mercyhurst wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02mhunhc"
     }
   },
   "peak_equity": 1091.146,
   "positions": {},
-  "run_gap_s": 295.0,
+  "run_gap_s": 290.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 80,
+  "trade_seq": 81,
   "traded_games": [
     "26DEC30NOPDET",
     "26DEC30RICHGMU",
