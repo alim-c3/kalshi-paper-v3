@@ -1,0 +1,59 @@
+{
+  "fetched_utc": "2027-01-02T13:15:09+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-02T04:59:00Z",
+    "created_time": "2026-12-31T10:31:53.637037Z",
+    "custom_strike": {
+      "City": "Louisville",
+      "structured_city_id": "8fbdb1f5-32ef-4819-baa7-255dbc48169f"
+    },
+    "early_close_condition": "The Last Trading Time will be 11:59 PM local time on January 01, 2027 regardless of any data releases or events occurring. Expiration will occur on the sooner of the first 7:00 or 8:00\nAM ET following the release of the data for January 01, 2027, or one week after January 01, 2027.",
+    "event_ticker": "KXHIGHTSDF-27JAN01",
+    "exchange_index": 0,
+    "expected_expiration_time": "2027-01-02T20:00:00Z",
+    "expiration_value": "52.00",
+    "floor_strike": 55,
+    "last_price_dollars": "0.0100",
+    "latest_expiration_time": "2027-01-08T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "1.0000",
+    "no_bid_dollars": "0.0000",
+    "no_sub_title": "56\u00b0 or above",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-02T15:00:00Z",
+    "open_interest_fp": "698.61",
+    "open_time": "2026-12-31T15:00:00Z",
+    "previous_price_dollars": "0.1100",
+    "previous_yes_ask_dollars": "0.1200",
+    "previous_yes_bid_dollars": "0.1100",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "no",
+    "rules_primary": "If the maximum temperature recorded at Louisville (CLISDF) for Jan 1, 2027, is greater than 55\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 300,
+    "settlement_ts": "2027-01-02T13:10:28.793272Z",
+    "settlement_value_dollars": "0.0000",
+    "status": "finalized",
+    "strike_type": "greater",
+    "ticker": "KXHIGHTSDF-27JAN01-T55",
+    "title": "Will the maximum temperature be >55\u00b0 on Jan 1, 2027?",
+    "updated_time": "2027-01-02T13:10:28.815463Z",
+    "volume_24h_fp": "385.56",
+    "volume_fp": "962.53",
+    "yes_ask_dollars": "1.0000",
+    "yes_ask_size_fp": "0.00",
+    "yes_bid_dollars": "0.0000",
+    "yes_bid_size_fp": "0.00",
+    "yes_sub_title": "56\u00b0 or above"
+  },
+  "request": "https://api.elections.kalshi.com/trade-api/v2/markets/KXHIGHTSDF-27JAN01-T55"
+}
