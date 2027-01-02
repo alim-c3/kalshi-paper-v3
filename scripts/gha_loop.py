@@ -27,6 +27,7 @@ LEGACY_ACCOUNTS = ["v3_revised", "v3_favorites", "v3_underdog_weather", "compute
 ACCOUNTS = [a for a in LEGACY_ACCOUNTS if a not in ARCHIVE_CONFIG["archived"]] + [
     "favorites_big_bets", "v5_weather_no",
     "v5_spreads_hold",
+    "computer_three",
 ]
 PERSIST = ACCOUNTS + ["v5_cross"]
 TMP = Path(os.environ.get("RUNNER_TEMP", "/tmp"))

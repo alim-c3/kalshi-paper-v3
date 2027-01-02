@@ -206,7 +206,8 @@ class PauseTests(Base):
             [sys.executable, "-c", "import runpy,json; print(json.dumps(runpy.run_path('scripts/gha_loop.py')['ACCOUNTS']))"],
             cwd=ROOT, capture_output=True, text=True, check=True)
         gha_loop = types.SimpleNamespace(ACCOUNTS=json.loads(result.stdout.strip().splitlines()[-1]))
-        accounts = ["computer_one", "computer_two", "favorites_big_bets", "v5_weather_no", "v5_spreads_hold"]
+        accounts = ["computer_one", "computer_two", "favorites_big_bets", "v5_weather_no", "v5_spreads_hold",
+                    "computer_three"]  # Computer Three added Jan 2, 2027
         self.assertEqual(gha_loop.ACCOUNTS, accounts)
         deleted = set(mig.DELETED)
         self.assertFalse(deleted & {n for n, _ in v3_runner.PORTFOLIOS + v3_runner.V5_PORTFOLIOS})

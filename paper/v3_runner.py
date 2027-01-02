@@ -28,6 +28,7 @@ from paper.favorites_big_bets import FavoritesBigBetsDesk  # noqa: E402
 from paper.v5_spreads_hold import V5SpreadsHoldDesk  # noqa: E402
 from paper.v5_weather import V5WeatherNoDesk  # noqa: E402
 from paper.v5_common import DEFAULT_UNTIL_V5  # noqa: E402
+from paper.computer_three import ComputerThreeDesk, UNTIL_C3  # noqa: E402
 import publish_snapshot_v3  # noqa: E402
 from paper import portfolio_archive  # noqa: E402
 
@@ -49,6 +50,11 @@ V5_PORTFOLIOS = [
     ("favorites_big_bets", FavoritesBigBetsDesk),
     ("v5_weather_no", V5WeatherNoDesk),
     ("v5_spreads_hold", V5SpreadsHoldDesk),
+]
+
+# Computer Three (Jan 2, 2027): independent $1,000 paper account, own deadline.
+C3_PORTFOLIOS = [
+    ("computer_three", ComputerThreeDesk),
 ]
 
 
@@ -95,6 +101,9 @@ def main() -> int:
     v5_until = datetime.fromisoformat(DEFAULT_UNTIL_V5)
     with ThreadPoolExecutor(max_workers=3) as ex:
         results += [f.result() for f in [ex.submit(run_one, name, cls, v5_until) for name, cls in V5_PORTFOLIOS]]
+    c3_until = datetime.fromisoformat(UNTIL_C3)
+    for name, cls in C3_PORTFOLIOS:
+        results.append(run_one(name, cls, c3_until))
 
     total_s = round(time.time() - t0, 2)
     publish_snapshot_v3.sync_once(args.gist_id)

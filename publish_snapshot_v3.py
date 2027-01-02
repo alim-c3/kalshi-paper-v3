@@ -33,6 +33,7 @@ BOTS = [
     ("favorites_big_bets", "Favorites Big Bets — same signals as Favorites · confidence Kelly 2–10% · $100/game · 40% open"),
     ("v5_weather_no", "V5 Weather NO — NO on model <10% brackets priced ≥25% YES · evening next-day"),
     ("v5_spreads_hold", "V5 Spreads Hold — spreads 55–80c · flat 2% · hold to settlement"),
+    ("computer_three", "Computer Three — sportsbook-lag: NBA/NCAAB/NFL/NHL ML, spreads, totals 20–90c · 70/30 book/Kalshi blend · edge ≥2c net"),
 ]
 ARCHIVED: set = set(json.loads((ROOT / "paper" / "portfolio_archive.json").read_text())["archived"])
 # v3_weather removed entirely from snapshot Dec 30 (archive: reports/v3_weather_archive_dec30)
@@ -104,6 +105,18 @@ def _clv_fields(home: Path, key: str) -> dict:
         return clv_summary(home)
     except Exception:
         return {}
+
+
+def _c3_fields(home: Path, key: str) -> dict:
+    if key != "computer_three":
+        return {}
+    try:
+        from paper.computer_three import scorecard
+        sc = scorecard(home)
+        return {"scorecard": sc, "live_gate": sc["live_gate"], "run_until": "2027-01-31T23:59:00-05:00",
+                "clv_n": sc["settled_clv_n"], "avg_clv_kalshi_c": sc["avg_clv_kalshi_c_settled"]}
+    except Exception as exc:  # noqa: BLE001
+        return {"live_gate": False, "scorecard_error": str(exc)[:200]}
 
 
 def build_bot(key: str, name: str) -> dict:
@@ -207,6 +220,7 @@ def build_bot(key: str, name: str) -> dict:
         ] if journal else [],
         "equity_curve": [{"t": et_short(c.get("utc")), "v": r2(c["equity_mtm"])} for c in curve],
         **_clv_fields(home, key),
+        **_c3_fields(home, key),
         "openCost": r2(pos_cost + ord_cost), "openCount": len(pos_rows),
         "pendingCount": len(resting), "lastCycle": st.get("last_cycle_finished_et"),
     }
