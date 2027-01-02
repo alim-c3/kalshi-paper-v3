@@ -1,6 +1,6 @@
 {
   "cash": 990.863,
-  "checksum": "15fd498b89d004d1",
+  "checksum": "db15498b5daa0c55",
   "closed": [
     {
       "book_count": 6,
@@ -1543,19 +1543,97 @@
       "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-27jan01iowand"
     }
   ],
-  "cycle_duration_s": 11.92,
-  "cycles": 983,
+  "cycle_duration_s": 14.05,
+  "cycles": 984,
   "day": "2027-01-02",
   "day_start_equity": 1007.1764,
   "fill_model": "trade_through_v1",
   "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
   "fill_model_switched_utc": "2027-01-02T07:25:07+00:00",
-  "last_cycle_finished_et": "Jan 02 12:45:20 PM ET",
-  "last_cycle_finished_utc": "2027-01-02T17:45:20+00:00",
-  "last_cycle_started_et": "Jan 02 12:45:08 PM ET",
-  "last_cycle_started_utc": "2027-01-02T17:45:08+00:00",
-  "last_cycle_utc": "2027-01-02T17:45:20+00:00",
-  "open_orders": {},
+  "last_cycle_finished_et": "Jan 02 12:50:22 PM ET",
+  "last_cycle_finished_utc": "2027-01-02T17:50:22+00:00",
+  "last_cycle_started_et": "Jan 02 12:50:08 PM ET",
+  "last_cycle_started_utc": "2027-01-02T17:50:08+00:00",
+  "last_cycle_utc": "2027-01-02T17:50:22+00:00",
+  "open_orders": {
+    "ORD-V5SH-0139": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.033,
+        "limit_c": 60.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 19428.05,
+        "opp_top_levels": [
+          [
+            40.0,
+            4515.0
+          ],
+          [
+            39.0,
+            11648.82
+          ],
+          [
+            38.0,
+            3264.23
+          ]
+        ],
+        "opp_within2c_qty": 19428.05,
+        "side": "no",
+        "side_top3_qty": 18181.66,
+        "side_top_levels": [
+          [
+            58.0,
+            2030.66
+          ],
+          [
+            57.0,
+            10740.0
+          ],
+          [
+            56.0,
+            5411.0
+          ]
+        ],
+        "side_within2c_qty": 18181.66
+      },
+      "book_disagreement": 0.0087,
+      "bucket": "college",
+      "contracts": 19,
+      "cost_est": 11.4798,
+      "edge_source": "sportsbook_alt",
+      "entry_edge": 0.0377,
+      "estimate": 0.6419,
+      "game_start_utc": "2027-01-02T18:00:00+00:00",
+      "group_key": "27JAN02LMCLIU",
+      "hrs_to_end": 3.16,
+      "last_volume": 233.68,
+      "limit_price": 0.6,
+      "order_id": "ORD-V5SH-0139",
+      "placed_utc": "2027-01-02T17:50:08+00:00",
+      "queue_ahead": 0,
+      "side": "no",
+      "sizing": {
+        "avg_clv_c": -0.583,
+        "clv_n_settled": 18,
+        "dd_halved": false,
+        "edge": 0.0377,
+        "fair_shrunk": 0.623,
+        "frac": 0.01191,
+        "kelly_full_shrunk": 0.0476,
+        "kelly_mult": 0.25,
+        "ramp_stage": "fixed_quarter_kelly",
+        "raw_frac": 0.01191,
+        "rem_game_cap": 100.0,
+        "rem_open": 272.33,
+        "stake": 11.9839
+      },
+      "ticker": "KXNCAAMBSPREAD-27JAN02LMCLIU-LMC3",
+      "tier_pct": 0.01191,
+      "title": "Le Moyne wins by over 2.5 points",
+      "url": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-27jan02lmcliu"
+    }
+  },
   "peak_equity": 1026.1723,
   "positions": {
     "KXNBASPREAD-27JAN02CLECHA-CHA3": {
@@ -1642,12 +1720,12 @@
       "url": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-27jan02clecha"
     }
   },
-  "run_gap_s": 285.1,
+  "run_gap_s": 288.0,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
   "strategy": "v5_spreads_hold",
-  "trade_seq": 137,
+  "trade_seq": 139,
   "traded_games": [
     "26DEC30CHATWCU",
     "26DEC30ARMYHC",
