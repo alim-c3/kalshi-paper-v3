@@ -1,6 +1,6 @@
 {
-  "cash": 905.2486,
-  "checksum": "2647b72b5ecbdc7b",
+  "cash": 917.2486,
+  "checksum": "1a6baaf471e52b11",
   "closed": [
     {
       "book_depth": {
@@ -13263,21 +13263,8 @@
       "trade_id": "C1-0113",
       "unrealized_pnl": 2.2464,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01bosuta"
-    }
-  ],
-  "cycle_duration_s": 0.63,
-  "cycles": 920,
-  "day": "2027-01-02",
-  "day_start_equity": 917.9186,
-  "last_cycle_finished_et": "Jan 02 12:10:02 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T05:10:02+00:00",
-  "last_cycle_started_et": "Jan 02 12:10:01 AM ET",
-  "last_cycle_started_utc": "2027-01-02T05:10:01+00:00",
-  "last_cycle_utc": "2027-01-02T05:10:02+00:00",
-  "open_orders": {},
-  "peak_equity": 1255.722,
-  "positions": {
-    "KXNBAREB-27JAN01BOSUTA-BOSPPRITCHARD11-4": {
+    },
+    {
       "book_depth": {
         "book_seen": true,
         "imbalance_top3": 0.543,
@@ -13324,9 +13311,11 @@
       "clv_ts_utc": "2027-01-02T02:15:02+00:00",
       "contracts": 18,
       "cost": 9.6185,
+      "early_exit": false,
       "entry_edge": 0.1263,
       "estimate": 0.6607,
       "event_ticker": "KXNBAREB-27JAN01BOSUTA",
+      "exit_reason": "settlement",
       "fee": 0.0785,
       "fill_reason": "fifo_queue_cleared",
       "full_kelly": 0.271183,
@@ -13337,8 +13326,10 @@
       "mark_value": 0.0,
       "min_bid": 0.01,
       "opened_utc": "2027-01-02T02:05:03+00:00",
+      "payout": 0.0,
       "peak_bid": 0.8,
       "player_name": "Payton Pritchard",
+      "pnl": -9.6185,
       "price": 0.53,
       "projection": {
         "base_rate_pm": 0.0845,
@@ -13359,6 +13350,8 @@
         "var": 3.2902
       },
       "queue_init": 631.0,
+      "result": "yes",
+      "settled_utc": "2027-01-02T05:15:01+00:00",
       "side": "no",
       "sleeve": "nba_props",
       "snapshot_file": "proof/trades/20270102T020503Z_C1-0131_KXNBAREB-27JAN01BOSUTA-BOSPPRITCHARD11-4.json",
@@ -13373,7 +13366,7 @@
       "unrealized_pnl": -9.6185,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01bosuta"
     },
-    "KXNBAREB-27JAN01BOSUTA-BOSSHAUSER30-6": {
+    {
       "book_depth": {
         "book_seen": true,
         "imbalance_top3": 0.175,
@@ -13420,9 +13413,11 @@
       "clv_ts_utc": "2027-01-02T02:15:02+00:00",
       "contracts": 12,
       "cost": 9.7524,
+      "early_exit": false,
       "entry_edge": 0.1351,
       "estimate": 0.9478,
       "event_ticker": "KXNBAREB-27JAN01BOSUTA",
+      "exit_reason": "settlement",
       "fee": 0.0324,
       "fill_reason": "ask_crossed_limit",
       "full_kelly": 0.721519,
@@ -13433,8 +13428,10 @@
       "mark_value": 11.88,
       "min_bid": 0.74,
       "opened_utc": "2027-01-02T01:00:04+00:00",
+      "payout": 12.0,
       "peak_bid": 0.99,
       "player_name": "Sam Hauser",
+      "pnl": 2.2476,
       "price": 0.81,
       "projection": {
         "base_rate_pm": 0.1161,
@@ -13455,6 +13452,8 @@
         "var": 2.8084
       },
       "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2027-01-02T05:15:01+00:00",
       "side": "no",
       "sleeve": "nba_props",
       "snapshot_file": "proof/trades/20270102T010004Z_C1-0128_KXNBAREB-27JAN01BOSUTA-BOSSHAUSER30-6.json",
@@ -13469,8 +13468,20 @@
       "unrealized_pnl": 2.1276,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01bosuta"
     }
-  },
-  "run_gap_s": 300.0,
+  ],
+  "cycle_duration_s": 0.29,
+  "cycles": 921,
+  "day": "2027-01-02",
+  "day_start_equity": 917.9186,
+  "last_cycle_finished_et": "Jan 02 12:15:01 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T05:15:01+00:00",
+  "last_cycle_started_et": "Jan 02 12:15:01 AM ET",
+  "last_cycle_started_utc": "2027-01-02T05:15:01+00:00",
+  "last_cycle_utc": "2027-01-02T05:15:01+00:00",
+  "open_orders": {},
+  "peak_equity": 1255.722,
+  "positions": {},
+  "run_gap_s": 299.2,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,

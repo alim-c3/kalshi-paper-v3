@@ -1,6 +1,6 @@
 {
   "cash": 1091.146,
-  "checksum": "7669ac7218ac07a4",
+  "checksum": "daacef81454bd498",
   "closed": [
     {
       "book_count": 6,
@@ -1955,15 +1955,15 @@
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-27jan01bosuta"
     }
   ],
-  "cycle_duration_s": 5.81,
-  "cycles": 832,
+  "cycle_duration_s": 7.41,
+  "cycles": 833,
   "day": "2027-01-02",
   "day_start_equity": 1063.146,
-  "last_cycle_finished_et": "Jan 02 12:10:30 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T05:10:30+00:00",
-  "last_cycle_started_et": "Jan 02 12:10:24 AM ET",
-  "last_cycle_started_utc": "2027-01-02T05:10:24+00:00",
-  "last_cycle_utc": "2027-01-02T05:10:30+00:00",
+  "last_cycle_finished_et": "Jan 02 12:15:14 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T05:15:14+00:00",
+  "last_cycle_started_et": "Jan 02 12:15:07 AM ET",
+  "last_cycle_started_utc": "2027-01-02T05:15:07+00:00",
+  "last_cycle_utc": "2027-01-02T05:15:14+00:00",
   "open_orders": {
     "ORD-FBB-0076": {
       "book_count": 6,
@@ -2013,7 +2013,7 @@
       "estimate": 0.7339,
       "game_start_utc": "2027-01-02T21:30:00.000Z",
       "group_key": "27JAN02WASJAC",
-      "last_volume": 193797.77,
+      "last_volume": 194040.88,
       "limit_price": 0.72,
       "order_id": "ORD-FBB-0076",
       "placed_utc": "2027-01-01T21:30:21+00:00",
@@ -2082,11 +2082,11 @@
       "estimate": 0.7785,
       "game_start_utc": "2027-01-03T01:00:00.000Z",
       "group_key": "27JAN02KCLAC",
-      "last_volume": 342289.93,
+      "last_volume": 343058.9,
       "limit_price": 0.77,
       "order_id": "ORD-FBB-0077",
       "placed_utc": "2027-01-02T01:00:15+00:00",
-      "queue_ahead": 48268.21,
+      "queue_ahead": 47883.72,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -2102,16 +2102,85 @@
       "tier_pct": 0.02,
       "title": "Kansas City wins",
       "url": "https://kalshi.com/markets/kxnflgame/kxnflgame-27jan02kclac"
+    },
+    "ORD-FBB-0078": {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.595,
+        "limit_c": 73.0,
+        "limit_queue_qty": 5658.0,
+        "opp_top3_qty": 55382.8,
+        "opp_top_levels": [
+          [
+            25.0,
+            14740.23
+          ],
+          [
+            24.0,
+            16592.57
+          ],
+          [
+            23.0,
+            24050.0
+          ]
+        ],
+        "opp_within2c_qty": 55382.8,
+        "side": "yes",
+        "side_top3_qty": 14080.6,
+        "side_top_levels": [
+          [
+            74.0,
+            1.0
+          ],
+          [
+            73.0,
+            5657.0
+          ],
+          [
+            72.0,
+            8422.6
+          ]
+        ],
+        "side_within2c_qty": 14080.6
+      },
+      "book_disagreement": 0.0212,
+      "contracts": 30,
+      "cost_est": 22.0035,
+      "entry_edge": 0.0106,
+      "estimate": 0.744,
+      "game_start_utc": "2027-01-02T17:00:00.000Z",
+      "group_key": "27JAN02HALLXAV",
+      "last_volume": 244.03,
+      "limit_price": 0.73,
+      "order_id": "ORD-FBB-0078",
+      "placed_utc": "2027-01-02T05:15:08+00:00",
+      "queue_ahead": 5658.0,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 0.0,
+        "kelly_full": 0.0396,
+        "kelly_raw_frac": 0.0205,
+        "q_agree": 0.647,
+        "q_books": 1.05,
+        "q_fav": 1.018,
+        "rem_game_cap": 100.0,
+        "rem_open": 391.71
+      },
+      "ticker": "KXNCAAMBGAME-27JAN02HALLXAV-XAV",
+      "tier_pct": 0.0205,
+      "title": "Xavier wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02hallxav"
     }
   },
   "peak_equity": 1091.146,
   "positions": {},
-  "run_gap_s": 284.8,
+  "run_gap_s": 277.4,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
   "strategy": "favorites_big_bets",
-  "trade_seq": 77,
+  "trade_seq": 78,
   "traded_games": [
     "26DEC30NOPDET",
     "26DEC30RICHGMU",
