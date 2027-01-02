@@ -1,6 +1,6 @@
 {
   "cash": 792.2486,
-  "checksum": "4b77a7f82a0f0b20",
+  "checksum": "fc5d7865148b88a2",
   "closed": [
     {
       "book_depth": {
@@ -11631,17 +11631,119 @@
       "trade_id": "C1-0112",
       "unrealized_pnl": -9.809,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01lactor"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.662,
+        "limit_c": 17.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 287.0,
+        "opp_top_levels": [
+          [
+            82.0,
+            7.0
+          ],
+          [
+            81.0,
+            31.0
+          ],
+          [
+            80.0,
+            249.0
+          ]
+        ],
+        "opp_within2c_qty": 287.0,
+        "side": "yes",
+        "side_top3_qty": 1413.0,
+        "side_top_levels": [
+          [
+            16.0,
+            5.0
+          ],
+          [
+            15.0,
+            30.0
+          ],
+          [
+            14.0,
+            1378.0
+          ]
+        ],
+        "side_within2c_qty": 1413.0
+      },
+      "clv_kalshi_c": 0.0,
+      "clv_kalshi_mid": 0.17,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-02T00:15:02+00:00",
+      "contracts": 59,
+      "cost": 10.1757,
+      "early_exit": false,
+      "entry_edge": 0.1326,
+      "estimate": 0.3051,
+      "event_ticker": "KXNBAAST-27JAN01ORLDET",
+      "exit_reason": "settlement",
+      "fee": 0.1457,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.160255,
+      "group_key": "27JAN01ORLDET|ORLJSUGGS4",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.01,
+      "opened_utc": "2027-01-01T14:05:02+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.68,
+      "player_name": "Jalen Suggs",
+      "pnl": -10.1757,
+      "price": 0.17,
+      "projection": {
+        "base_rate_pm": 0.2109,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.965,
+        "mu": 6.1373,
+        "n_games": 15,
+        "pace_factor": 0.9879,
+        "playable": true,
+        "position": "G",
+        "proj_min": 30.17,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 3.5385,
+        "stat": "ast",
+        "usage_factor": 1.0378,
+        "var": 12.5212
+      },
+      "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2027-01-02T03:30:01+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270101T140502Z_C1-0106_KXNBAAST-27JAN01ORLDET-ORLJSUGGS4-8.json",
+      "snapshot_sha256": "398b031bf81540bc04398ad3e0f57fc8df4648020a91b3ff4ea57f1c36114e13",
+      "stat": "ast",
+      "threshold": 8,
+      "ticker": "KXNBAAST-27JAN01ORLDET-ORLJSUGGS4-8",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-02T00:30:00+00:00",
+      "title": "Jalen Suggs: 8+ assists",
+      "trade_id": "C1-0106",
+      "unrealized_pnl": -10.1757,
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01orldet"
     }
   ],
-  "cycle_duration_s": 2.94,
-  "cycles": 899,
+  "cycle_duration_s": 2.42,
+  "cycles": 900,
   "day": "2027-01-01",
   "day_start_equity": 1025.5277,
-  "last_cycle_finished_et": "Jan 01 10:25:04 PM ET",
-  "last_cycle_finished_utc": "2027-01-02T03:25:04+00:00",
-  "last_cycle_started_et": "Jan 01 10:25:01 PM ET",
-  "last_cycle_started_utc": "2027-01-02T03:25:01+00:00",
-  "last_cycle_utc": "2027-01-02T03:25:04+00:00",
+  "last_cycle_finished_et": "Jan 01 10:30:03 PM ET",
+  "last_cycle_finished_utc": "2027-01-02T03:30:03+00:00",
+  "last_cycle_started_et": "Jan 01 10:30:01 PM ET",
+  "last_cycle_started_utc": "2027-01-02T03:30:01+00:00",
+  "last_cycle_utc": "2027-01-02T03:30:03+00:00",
   "open_orders": {},
   "peak_equity": 1255.722,
   "positions": {
@@ -11700,10 +11802,10 @@
       "full_kelly": 0.365049,
       "group_key": "27JAN01BOSUTA|BOSPPRITCHARD11",
       "kelly_mult": 0.45,
-      "mark_ask": 0.62,
-      "mark_bid": 0.6,
-      "mark_value": 10.8,
-      "min_bid": 0.49,
+      "mark_ask": 0.44,
+      "mark_bid": 0.43,
+      "mark_value": 7.74,
+      "min_bid": 0.43,
       "opened_utc": "2027-01-01T17:10:03+00:00",
       "peak_bid": 0.61,
       "player_name": "Payton Pritchard",
@@ -11738,7 +11840,7 @@
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Payton Pritchard: 6+ assists",
       "trade_id": "C1-0115",
-      "unrealized_pnl": 1.0017,
+      "unrealized_pnl": -2.0583,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01bosuta"
     },
     "KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8": {
@@ -11796,9 +11898,9 @@
       "full_kelly": 0.34528,
       "group_key": "27JAN01BOSUTA|UTAKGEORGE3",
       "kelly_mult": 0.45,
-      "mark_ask": 0.7,
-      "mark_bid": 0.64,
-      "mark_value": 12.8,
+      "mark_ask": 0.54,
+      "mark_bid": 0.51,
+      "mark_value": 10.2,
       "min_bid": 0.45,
       "opened_utc": "2027-01-01T14:45:03+00:00",
       "peak_bid": 0.67,
@@ -11834,7 +11936,7 @@
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Keyonte George: 8+ assists",
       "trade_id": "C1-0111",
-      "unrealized_pnl": 2.7125,
+      "unrealized_pnl": 0.1125,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01bosuta"
     },
     "KXNBAAST-27JAN01DALHOU-DALSALDAMA34-4": {
@@ -11933,102 +12035,6 @@
       "unrealized_pnl": -9.6672,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01dalhou"
     },
-    "KXNBAAST-27JAN01ORLDET-ORLJSUGGS4-8": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.662,
-        "limit_c": 17.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 287.0,
-        "opp_top_levels": [
-          [
-            82.0,
-            7.0
-          ],
-          [
-            81.0,
-            31.0
-          ],
-          [
-            80.0,
-            249.0
-          ]
-        ],
-        "opp_within2c_qty": 287.0,
-        "side": "yes",
-        "side_top3_qty": 1413.0,
-        "side_top_levels": [
-          [
-            16.0,
-            5.0
-          ],
-          [
-            15.0,
-            30.0
-          ],
-          [
-            14.0,
-            1378.0
-          ]
-        ],
-        "side_within2c_qty": 1413.0
-      },
-      "clv_kalshi_c": 0.0,
-      "clv_kalshi_mid": 0.17,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-02T00:15:02+00:00",
-      "contracts": 59,
-      "cost": 10.1757,
-      "entry_edge": 0.1326,
-      "estimate": 0.3051,
-      "event_ticker": "KXNBAAST-27JAN01ORLDET",
-      "fee": 0.1457,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.160255,
-      "group_key": "27JAN01ORLDET|ORLJSUGGS4",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.01,
-      "opened_utc": "2027-01-01T14:05:02+00:00",
-      "peak_bid": 0.68,
-      "player_name": "Jalen Suggs",
-      "price": 0.17,
-      "projection": {
-        "base_rate_pm": 0.2109,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.965,
-        "mu": 6.1373,
-        "n_games": 15,
-        "pace_factor": 0.9879,
-        "playable": true,
-        "position": "G",
-        "proj_min": 30.17,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 3.5385,
-        "stat": "ast",
-        "usage_factor": 1.0378,
-        "var": 12.5212
-      },
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20270101T140502Z_C1-0106_KXNBAAST-27JAN01ORLDET-ORLJSUGGS4-8.json",
-      "snapshot_sha256": "398b031bf81540bc04398ad3e0f57fc8df4648020a91b3ff4ea57f1c36114e13",
-      "stat": "ast",
-      "threshold": 8,
-      "ticker": "KXNBAAST-27JAN01ORLDET-ORLJSUGGS4-8",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-02T00:30:00+00:00",
-      "title": "Jalen Suggs: 8+ assists",
-      "trade_id": "C1-0106",
-      "unrealized_pnl": -10.1757,
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01orldet"
-    },
     "KXNBAAST-27JAN01PHIMIL-PHITMAXEY0-6": {
       "book_depth": {
         "book_seen": true,
@@ -12084,7 +12090,7 @@
       "full_kelly": 0.294786,
       "group_key": "27JAN01PHIMIL|PHITMAXEY0",
       "kelly_mult": 0.45,
-      "mark_ask": 0.06,
+      "mark_ask": 0.05,
       "mark_bid": 0.0,
       "mark_value": 0.0,
       "min_bid": 0.02,
@@ -12180,9 +12186,9 @@
       "full_kelly": 0.407419,
       "group_key": "27JAN01BOSUTA|BOSNQUETA88",
       "kelly_mult": 0.45,
-      "mark_ask": 0.29,
-      "mark_bid": 0.28,
-      "mark_value": 3.64,
+      "mark_ask": 0.45,
+      "mark_bid": 0.43,
+      "mark_value": 5.59,
       "min_bid": 0.28,
       "opened_utc": "2027-01-02T02:00:04+00:00",
       "peak_bid": 0.7,
@@ -12218,7 +12224,7 @@
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Neemias Queta: 10+ points",
       "trade_id": "C1-0130",
-      "unrealized_pnl": -5.5078,
+      "unrealized_pnl": -3.5578,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01bosuta"
     },
     "KXNBAPTS-27JAN01BOSUTA-UTAJOKOGIE21-10": {
@@ -12276,9 +12282,9 @@
       "full_kelly": 0.830382,
       "group_key": "27JAN01BOSUTA|UTAJOKOGIE21",
       "kelly_mult": 0.45,
-      "mark_ask": 0.91,
-      "mark_bid": 0.78,
-      "mark_value": 9.36,
+      "mark_ask": 0.88,
+      "mark_bid": 0.86,
+      "mark_value": 10.32,
       "min_bid": 0.76,
       "opened_utc": "2027-01-01T16:05:03+00:00",
       "peak_bid": 0.86,
@@ -12314,7 +12320,7 @@
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Josh Okogie: 10+ points",
       "trade_id": "C1-0113",
-      "unrealized_pnl": -0.2736,
+      "unrealized_pnl": 0.6864,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01bosuta"
     },
     "KXNBAPTS-27JAN01DALHOU-DALMCHRISTIE0-15": {
@@ -12372,7 +12378,7 @@
       "full_kelly": 0.552123,
       "group_key": "27JAN01DALHOU|DALMCHRISTIE0",
       "kelly_mult": 0.45,
-      "mark_ask": 0.98,
+      "mark_ask": 1.0,
       "mark_bid": 0.97,
       "mark_value": 12.61,
       "min_bid": 0.71,
@@ -12468,12 +12474,12 @@
       "full_kelly": 0.248357,
       "group_key": "27JAN01DALHOU|DALMJOHNSON14",
       "kelly_mult": 0.45,
-      "mark_ask": 0.77,
-      "mark_bid": 0.76,
-      "mark_value": 23.56,
+      "mark_ask": 0.88,
+      "mark_bid": 0.86,
+      "mark_value": 26.66,
       "min_bid": 0.31,
       "opened_utc": "2027-01-01T18:40:03+00:00",
-      "peak_bid": 0.79,
+      "peak_bid": 0.86,
       "player_name": "Morez Johnson Jr.",
       "price": 0.31,
       "projection": {
@@ -12506,7 +12512,7 @@
       "tipoff_utc": "2027-01-02T01:30:00+00:00",
       "title": "Morez Johnson Jr.: 10+ points",
       "trade_id": "C1-0120",
-      "unrealized_pnl": 13.8339,
+      "unrealized_pnl": 16.9339,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01dalhou"
     },
     "KXNBAPTS-27JAN01DALHOU-HOUASENGUN28-25": {
@@ -12564,10 +12570,10 @@
       "full_kelly": 0.274228,
       "group_key": "27JAN01DALHOU|HOUASENGUN28",
       "kelly_mult": 0.45,
-      "mark_ask": 0.19,
-      "mark_bid": 0.18,
-      "mark_value": 4.68,
-      "min_bid": 0.17,
+      "mark_ask": 0.08,
+      "mark_bid": 0.06,
+      "mark_value": 1.56,
+      "min_bid": 0.06,
       "opened_utc": "2027-01-02T00:40:02+00:00",
       "peak_bid": 0.53,
       "player_name": "Alperen Sengun",
@@ -12602,7 +12608,7 @@
       "tipoff_utc": "2027-01-02T01:30:00+00:00",
       "title": "Alperen Sengun: 25+ points",
       "trade_id": "C1-0126",
-      "unrealized_pnl": -4.7849,
+      "unrealized_pnl": -7.9049,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01dalhou"
     },
     "KXNBAREB-27JAN01BOSUTA-BOSBSCHEIERMAN55-6": {
@@ -12660,10 +12666,10 @@
       "full_kelly": 0.254545,
       "group_key": "27JAN01BOSUTA|BOSBSCHEIERMAN55",
       "kelly_mult": 0.45,
-      "mark_ask": 0.26,
-      "mark_bid": 0.23,
-      "mark_value": 4.37,
-      "min_bid": 0.23,
+      "mark_ask": 0.22,
+      "mark_bid": 0.2,
+      "mark_value": 3.8,
+      "min_bid": 0.2,
       "opened_utc": "2027-01-02T02:05:03+00:00",
       "peak_bid": 0.65,
       "player_name": "Baylor Scheierman",
@@ -12698,7 +12704,7 @@
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Baylor Scheierman: 6+ rebounds",
       "trade_id": "C1-0132",
-      "unrealized_pnl": -5.2132,
+      "unrealized_pnl": -5.7832,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01bosuta"
     },
     "KXNBAREB-27JAN01BOSUTA-BOSPPRITCHARD11-4": {
@@ -12756,12 +12762,12 @@
       "full_kelly": 0.271183,
       "group_key": "27JAN01BOSUTA|BOSPPRITCHARD11",
       "kelly_mult": 0.45,
-      "mark_ask": 0.67,
-      "mark_bid": 0.65,
-      "mark_value": 11.7,
+      "mark_ask": 0.72,
+      "mark_bid": 0.7,
+      "mark_value": 12.6,
       "min_bid": 0.32,
       "opened_utc": "2027-01-02T02:05:03+00:00",
-      "peak_bid": 0.65,
+      "peak_bid": 0.7,
       "player_name": "Payton Pritchard",
       "price": 0.53,
       "projection": {
@@ -12794,7 +12800,7 @@
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Payton Pritchard: 4+ rebounds",
       "trade_id": "C1-0131",
-      "unrealized_pnl": 2.0815,
+      "unrealized_pnl": 2.9815,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01bosuta"
     },
     "KXNBAREB-27JAN01BOSUTA-BOSSHAUSER30-6": {
@@ -12852,9 +12858,9 @@
       "full_kelly": 0.721519,
       "group_key": "27JAN01BOSUTA|BOSSHAUSER30",
       "kelly_mult": 0.45,
-      "mark_ask": 0.98,
-      "mark_bid": 0.96,
-      "mark_value": 11.52,
+      "mark_ask": 0.95,
+      "mark_bid": 0.93,
+      "mark_value": 11.16,
       "min_bid": 0.76,
       "opened_utc": "2027-01-02T01:00:04+00:00",
       "peak_bid": 0.96,
@@ -12890,7 +12896,7 @@
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Sam Hauser: 6+ rebounds",
       "trade_id": "C1-0128",
-      "unrealized_pnl": 1.7676,
+      "unrealized_pnl": 1.4076,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01bosuta"
     },
     "KXNBAREB-27JAN01DALHOU-DALMCHRISTIE0-4": {
@@ -12948,9 +12954,9 @@
       "full_kelly": 0.437899,
       "group_key": "27JAN01DALHOU|DALMCHRISTIE0",
       "kelly_mult": 0.45,
-      "mark_ask": 0.85,
-      "mark_bid": 0.83,
-      "mark_value": 13.28,
+      "mark_ask": 0.93,
+      "mark_bid": 0.91,
+      "mark_value": 14.56,
       "min_bid": 0.56,
       "opened_utc": "2027-01-01T17:15:02+00:00",
       "peak_bid": 0.91,
@@ -12986,7 +12992,7 @@
       "tipoff_utc": "2027-01-02T01:30:00+00:00",
       "title": "Max Christie: 4+ rebounds",
       "trade_id": "C1-0116",
-      "unrealized_pnl": 3.6128,
+      "unrealized_pnl": 4.8928,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01dalhou"
     },
     "KXNBAREB-27JAN01PHIMIL-MILKWARE9-10": {
@@ -13140,9 +13146,9 @@
       "full_kelly": 0.218244,
       "group_key": "27JAN01PHIMIL|MILKWARE9",
       "kelly_mult": 0.45,
-      "mark_ask": 0.15,
-      "mark_bid": 0.01,
-      "mark_value": 0.3,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
       "min_bid": 0.01,
       "opened_utc": "2027-01-01T13:50:02+00:00",
       "peak_bid": 0.61,
@@ -13178,7 +13184,7 @@
       "tipoff_utc": "2027-01-02T01:00:00+00:00",
       "title": "Kel'el Ware: 12+ rebounds",
       "trade_id": "C1-0105",
-      "unrealized_pnl": -9.7161,
+      "unrealized_pnl": -10.0161,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01phimil"
     },
     "KXNBAREB-27JAN01PHIMIL-MILNAMENT15-4": {
@@ -13236,12 +13242,12 @@
       "full_kelly": 0.278741,
       "group_key": "27JAN01PHIMIL|MILNAMENT15",
       "kelly_mult": 0.45,
-      "mark_ask": 0.99,
-      "mark_bid": 0.18,
-      "mark_value": 3.96,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 21.78,
       "min_bid": 0.12,
       "opened_utc": "2027-01-02T00:40:02+00:00",
-      "peak_bid": 0.75,
+      "peak_bid": 0.99,
       "player_name": "Nate Ament",
       "price": 0.41,
       "projection": {
@@ -13274,7 +13280,7 @@
       "tipoff_utc": "2027-01-02T01:00:00+00:00",
       "title": "Nate Ament: 4+ rebounds",
       "trade_id": "C1-0127",
-      "unrealized_pnl": -5.1532,
+      "unrealized_pnl": 12.6668,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01phimil"
     },
     "KXNBAREB-27JAN01PHIMIL-PHIJEMBIID21-10": {
@@ -13332,7 +13338,7 @@
       "full_kelly": 0.263169,
       "group_key": "27JAN01PHIMIL|PHIJEMBIID21",
       "kelly_mult": 0.45,
-      "mark_ask": 0.14,
+      "mark_ask": 1.0,
       "mark_bid": 0.0,
       "mark_value": 0.0,
       "min_bid": 0.01,
@@ -13374,7 +13380,7 @@
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01phimil"
     }
   },
-  "run_gap_s": 298.5,
+  "run_gap_s": 297.5,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
