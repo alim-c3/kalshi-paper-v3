@@ -12,6 +12,7 @@ T-15m CLV logging; and V5 helpers (shrunk-edge quarter Kelly, salvage persistenc
 from __future__ import annotations
 
 import logging
+import math
 import sys
 import time
 from pathlib import Path
@@ -75,6 +76,9 @@ DAMP_FULL = 0.20
 MIN_FRAC = 0.005
 LIVE_GATE_CLV_C = 1.0
 LIVE_GATE_N = 50
+MAX_NEW_ORDERS_PER_CYCLE = 5
+MAX_NEW_COST_FRAC_PER_CYCLE = 0.10
+MAX_NEW_ENTRIES_PER_DAY = 15
 BANDS = [(0.20, 0.30), (0.30, 0.40), (0.40, 0.50), (0.50, 0.60), (0.60, 0.70), (0.70, 0.80), (0.80, 0.90), (0.90, 0.91)]
 
 DEFAULT_YAML = """base_url: https://api.elections.kalshi.com/trade-api/v2
@@ -267,6 +271,58 @@ def scorecard(home):
     }
 
 
+def apply_trade_prints(o, trades, now):
+    """Consume the FIFO queue only with new public trades printed after placement at or through our limit.
+    Returns True when those prints consumed the queue plus our full order size."""
+    placed = ts(o.get("placed_utc"))
+    if not placed:
+        return False
+    side = o["side"]
+    limit = float(o["limit_price"])
+    seen = o.setdefault("seen_trade_ids", [])
+    seen_set = set(seen)
+    queue = max(0.0, f(o.get("queue_ahead")))
+    filled = max(0.0, f(o.get("maker_filled_qty")))
+    last = None
+    for t in sorted(trades, key=lambda x: str(x.get("created_time") or "")):
+        tid = t.get("trade_id")
+        created = ts(t.get("created_time"))
+        if not tid or tid in seen_set or not created:
+            continue
+        if created <= placed or created > now:
+            continue
+        if t.get("ticker") and t.get("ticker") != o["ticker"]:
+            continue
+        seen.append(tid)
+        seen_set.add(tid)
+        raw = t.get(side + "_price_dollars")
+        if raw is None and t.get("yes_price_dollars") is not None:
+            y = float(t["yes_price_dollars"])
+            raw = y if side == "yes" else 1.0 - y
+        if raw is None:
+            continue
+        px = float(raw)
+        qty = f(t.get("count_fp") if t.get("count_fp") is not None else t.get("count"))
+        if qty <= 0 or px > limit + 1e-9:
+            continue
+        # A resting buy is filled by a taker on the opposite side.
+        taker_side = t.get("taker_side")
+        if taker_side and taker_side == side:
+            continue
+        used = min(queue, qty)
+        queue -= used
+        filled += qty - used
+        last = t
+    o["seen_trade_ids"] = seen
+    o["queue_ahead"] = round(max(0.0, queue), 6)
+    o["maker_filled_qty"] = round(filled, 6)
+    if last:
+        o["last_fill_trade"] = {k: last.get(k) for k in
+                                ("trade_id", "created_time", "yes_price_dollars", "no_price_dollars",
+                                 "count_fp", "taker_side")}
+    return o["queue_ahead"] <= 1e-9 and filled >= int(o["contracts"]) - 1e-9
+
+
 class ComputerThreeDesk(V3Desk):
     name = "computer_three"
     prefix = "C3"
@@ -305,15 +361,7 @@ class ComputerThreeDesk(V3Desk):
                 ev = self.sb.evaluate_market(m)
             except Exception:  # noqa: BLE001
                 ev = None
-            src = "exact"
-            # Alternate-line Normal interpolation is disabled: on Jan 2 it priced lines 4-13 pts
-            # from the books' main line and produced every apparent 5-7c edge. Exact lines only.
-            if False and ev is None and kind == "spread":
-                try:
-                    ev = self.sb.evaluate_spread_alt(m)
-                except Exception:  # noqa: BLE001
-                    ev = None
-                src = "alt_normal"
+            src = "exact"  # Exact sportsbook lines only; no alternate-line interpolation.
             if not ev:
                 return None
             per = {b: float(v["fair_yes"]) for b, v in (ev.get("books") or {}).items()}
@@ -368,19 +416,8 @@ class ComputerThreeDesk(V3Desk):
         # Exact book-line matches only (no Normal interpolation of alternate totals).
         if len(exact) < MIN_BOOKS:
             return None
-        if True:
-            vals = list(exact.values())
-            return exact, "OVER", g.get("start_time"), max(vals) - min(vals), "exact"
-        per = dict(exact)
-        for b, (line, p_over) in alt.items():
-            if abs(line - target) > 0.75 * sigma:
-                continue
-            mu = line + sigma * _norm_ppf(min(max(p_over, 1e-6), 1 - 1e-6))
-            per[b] = _norm_cdf((mu - target) / sigma)
-        if len(per) < MIN_BOOKS:
-            return None
-        vals = list(per.values())
-        return per, "OVER", g.get("start_time"), max(vals) - min(vals), "alt_normal"
+        vals = list(exact.values())
+        return exact, "OVER", g.get("start_time"), max(vals) - min(vals), "exact"
 
     def _match_total_game(self, league, m):
         """Totals titles carry no team names, and the shared matcher drops a game when no YES team
@@ -425,6 +462,17 @@ class ComputerThreeDesk(V3Desk):
             tot += f(o.get("cost")) if "cost" in o else f(o.get("cost_est"))
         return round(tot, 4)
 
+    def _entries_today(self, now=None):
+        """Every new maker order and taker entry submitted this ET day, including later canceled orders."""
+        day = (now or now_utc()).astimezone(ET).date()
+        count = 0
+        for e in _read_jsonl(self.dir_ledger / "orders.jsonl"):
+            if e.get("event") in ("PLACE", "TAKER_FILL"):
+                t = ts(e.get("utc") or e.get("placed_utc"))
+                if t and t.astimezone(ET).date() == day:
+                    count += 1
+        return count
+
     def _daily_stop(self):
         day = now_utc().astimezone(ET).date().isoformat()
         ds = self.state.setdefault("c3_daily_stop", {})
@@ -452,6 +500,25 @@ class ComputerThreeDesk(V3Desk):
         "group_key", "tier_pct", "estimate", "entry_edge", "edge_source", "book_count",
         "book_disagreement", "game_start_utc", "lag_signal", "lag_book_move_c", "lag_kalshi_move_c",
         "book_fair_side", "kalshi_mid_side", "kind", "yes_team", "sizing", "sharp_books_present")
+
+    def _fetch_trades(self, o, now):
+        placed = ts(o.get("placed_utc"))
+        if not placed:
+            raise RuntimeError("order has no placement time")
+        out, cursor = [], None
+        for _ in range(20):
+            params = {"ticker": o["ticker"], "limit": 1000,
+                      "min_ts": int(math.floor(placed.timestamp()))}
+            if cursor:
+                params["cursor"] = cursor
+            d = self.api.get("/markets/trades", params)[0]
+            if not isinstance(d, dict) or "trades" not in d:
+                raise RuntimeError("unexpected trades response")
+            out.extend(d.get("trades") or [])
+            cursor = d.get("cursor")
+            if not cursor:
+                return out
+        raise RuntimeError("too many trade pages")
 
     def process_orders(self):
         fills = cancels = 0
@@ -508,20 +575,31 @@ class ComputerThreeDesk(V3Desk):
                     if not ok and why != "sanity_edge_gt_20c":
                         _cancel(oid, o, "edge_gone_" + why)
                         continue
+            # Require current, exact sportsbook pricing before any fill.
+            if info is None:
+                continue
+            if info.get("edge_source") != "exact":
+                _cancel(oid, o, "alt_line_no_longer_priced")
+                continue
             vol_now = f(mk.get("volume_fp") or mk.get("volume"))
-            vol_delta = max(0.0, vol_now - f(o.get("last_volume"), vol_now))
-            o["last_volume"] = vol_now
             crossed = ask > 0 and ask <= L + 1e-9
-            if not crossed and vol_delta > 0 and bid <= L + 1e-9:
-                o["queue_ahead"] = round(max(0.0, f(o.get("queue_ahead")) - vol_delta * 0.5), 2)
-            if crossed or f(o.get("queue_ahead")) <= 0.0:
+            try:
+                trades = self._fetch_trades(o, now)
+                printed = apply_trade_prints(o, trades, now)
+            except Exception as exc:  # noqa: BLE001
+                log.warning("[computer_three] trades check failed %s: %s", tk, exc)
+                continue
+            o["last_volume"] = vol_now
+            queue_clear = o.get("queue_ahead") is not None and f(o.get("queue_ahead"), 1.0) <= 1e-9
+            observed_later = placed is not None and now > placed
+            if observed_later and queue_clear and (printed or crossed):
                 n = int(o["contracts"])
                 fee = round(kalshi_fee(L, n, MAKER_RATE, f(mk.get("fee_multiplier"), 1.0), "centicent"), 4)
                 del self.state["open_orders"][oid]
                 self._append("orders.jsonl", {"event": "FILL", "utc": iso(now), "order_id": oid, "ticker": tk,
                                               "side": side, "limit_price": L, "contracts": n})
                 meta = {k: o.get(k) for k in self.META_KEYS}
-                meta.update({"maker": True, "fill_trigger": "ask_crossed" if crossed else "queue_cleared"})
+                meta.update({"maker": True, "fill_trigger": "trade_at_or_through_limit" if printed else "ask_crossed"})
                 self.record_buy(m=mk, side=side, price=L, contracts=n, fee=fee, meta=meta, extra_proof={"order": o})
                 fills += 1
         return fills, cancels
@@ -683,11 +761,29 @@ class ComputerThreeDesk(V3Desk):
                               "mode": choice[0], "price": choice[1], "fair": fair, "bf": bf, "mid": mid,
                               "info": info, "bm": bm, "km": km, "start": start, "bid": bid, "ask": ask})
         c["candidates"] = len(cands)
-        cands.sort(key=lambda x: (0 if x["lag"] else 1, -x["edge"]))
+        # Best net edges go first; a lag signal only breaks ties.
+        cands.sort(key=lambda x: (-x["edge"], 0 if x["lag"] else 1))
+
+        cycle_budget = round(max(0.0, self.equity()) * MAX_NEW_COST_FRAC_PER_CYCLE, 4)
+        cycle_cost = 0.0
+        daily_entries = self._entries_today(now)
 
         for x in cands:
+            if x["info"].get("edge_source") != "exact":
+                skip("non_exact_line")
+                continue
             if self._daily_stop():
                 c["entries_blocked"] = "daily_stop"
+                break
+            if daily_entries >= MAX_NEW_ENTRIES_PER_DAY:
+                c["entries_blocked"] = "daily_entry_cap_15"
+                break
+            if c["placed"] + c["taker_fills"] >= MAX_NEW_ORDERS_PER_CYCLE:
+                c["entries_blocked"] = "cycle_order_cap_5"
+                break
+            rem_cycle = max(0.0, round(cycle_budget - cycle_cost, 4))
+            if rem_cycle <= 0:
+                c["entries_blocked"] = "cycle_cost_cap_10pct"
                 break
             gk = x["gk"]
             legs = self._game_legs(gk)
@@ -710,14 +806,18 @@ class ComputerThreeDesk(V3Desk):
             rem_game = max(0.0, GAME_CAP - self._game_cost(gk))
             rem_open = max(0.0, self.max_open_exposure_dollars() - self.open_exposure())
             rem_cash = max(0.0, float(self.state["cash"]))
-            dollars = round(min(eq * frac, rem_game, rem_open, rem_cash), 4)
-            det.update({"stake": dollars, "rem_game_cap": round(rem_game, 2), "rem_open": round(rem_open, 2)})
+            dollars = round(min(eq * frac, rem_game, rem_open, rem_cash, rem_cycle), 4)
+            det.update({"stake": dollars, "rem_cycle": round(rem_cycle, 2), "rem_game_cap": round(rem_game, 2), "rem_open": round(rem_open, 2)})
             n = int(dollars // (price + fee_per))
             rate = TAKER_RATE if taker else MAKER_RATE
             while n > 0 and price * n + kalshi_fee(price, n, rate, 1.0, "centicent") > dollars + 1e-6:
                 n -= 1
             if n < 1:
                 skip("size_below_one_contract_or_caps")
+                continue
+            # Do not use one of the limited entries for a tiny remainder left by a cap.
+            if n * price + (0.0) < eq * MIN_FRAC - price and dollars + 1e-6 < eq * frac:
+                skip("remaining_cap_below_minimum_stake")
                 continue
             fee = round(kalshi_fee(price, n, rate, 1.0, "centicent"), 4)
             info = x["info"]
@@ -730,6 +830,9 @@ class ComputerThreeDesk(V3Desk):
                 "kalshi_mid_side": round(x["mid"], 4), "kind": info["kind"], "yes_team": info["yes_team"],
                 "sizing": det, "sharp_books_present": info["sharp_books_present"],
             }
+            order_cost = round(price * n + fee, 4)
+            cycle_cost += order_cost
+            daily_entries += 1
             if taker:
                 self.record_buy(m=x["m"], side=x["side"], price=price, contracts=n, fee=fee,
                                 meta={**common, "maker": False, "fill_trigger": "taker_lag_signal"})
@@ -737,23 +840,31 @@ class ComputerThreeDesk(V3Desk):
                                               "side": x["side"], "price": price, "contracts": n, **common})
                 c["taker_fills"] += 1
                 continue
-            q_ahead = 0.0
             try:
-                ob = self.api.get("/markets/" + x["tk"] + "/orderbook", {"depth": 10})[0]
+                ob = self.api.get("/markets/" + x["tk"] + "/orderbook", {"depth": 100})[0]
+                if not isinstance(ob, dict) or not isinstance(ob.get("orderbook_fp", ob.get("orderbook")), dict):
+                    raise RuntimeError("unexpected orderbook response")
                 q_ahead = queue_ahead_from_orderbook(ob, x["side"], price)
             except Exception:  # noqa: BLE001
-                q_ahead = 0.0
+                cycle_cost -= order_cost
+                daily_entries -= 1
+                skip("orderbook_unavailable")
+                continue
             oid = "ORD-" + self._next_id()
             order = {"order_id": oid, "ticker": x["tk"], "event_ticker": x["m"].get("event_ticker"),
                      "title": x["m"].get("title", ""), "url": market_url(x["m"]), "side": x["side"],
                      "contracts": n, "limit_price": price, "cost_est": round(price * n + fee, 4),
                      "queue_ahead": q_ahead, "last_volume": f(x["m"].get("volume_fp") or x["m"].get("volume")),
-                     "placed_utc": iso(now), "placed_bid": x["bid"], "placed_ask": x["ask"], **common}
+                     "placed_utc": now_utc().isoformat(), "initial_queue_ahead": q_ahead,
+                     "seen_trade_ids": [], "maker_filled_qty": 0.0, "placed_bid": x["bid"], "placed_ask": x["ask"], **common}
             self.state["open_orders"][oid] = order
             self._append("orders.jsonl", {"event": "PLACE", "utc": iso(now), **order})
             c["placed"] += 1
             log.info("[computer_three] PLACE %s %s L=%.2f n=%d fair=%.3f edge=%+.3f lag=%s",
                      x["tk"], x["side"].upper(), price, n, x["fair"], x["edge"], x["lag"])
+        c["new_order_cost"] = round(cycle_cost, 4)
+        c["cycle_cost_budget"] = cycle_budget
+        c["entries_today"] = daily_entries
         return c
 
     def _cycle_impl(self):

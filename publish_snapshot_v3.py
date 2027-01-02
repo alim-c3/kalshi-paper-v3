@@ -113,7 +113,12 @@ def _c3_fields(home: Path, key: str) -> dict:
     try:
         from paper.computer_three import scorecard
         sc = scorecard(home)
-        return {"scorecard": sc, "live_gate": sc["live_gate"], "run_until": "2027-01-31T23:59:00-05:00",
+        st = json.loads((home / "state" / "portfolio.json").read_text(encoding="utf-8"))
+        reset = {}
+        if st.get("reset_id"):
+            reset = {"reset_id": st["reset_id"], "reset_utc": st["reset_utc"],
+                     "reset_et": et_short(st["reset_utc"])}
+        return {**reset, "scorecard": sc, "live_gate": sc["live_gate"], "run_until": "2027-01-31T23:59:00-05:00",
                 "clv_n": sc["settled_clv_n"], "avg_clv_kalshi_c": sc["avg_clv_kalshi_c_settled"]}
     except Exception as exc:  # noqa: BLE001
         return {"live_gate": False, "scorecard_error": str(exc)[:200]}

@@ -252,6 +252,13 @@ def persist(number, started, requests, verification, locked):
         shutil.copytree(src, STAGE / rel, symlinks=True)
     if jan2.is_dir():
         shutil.copytree(jan2, STAGE / "reports" / "archive_jan2", symlinks=True)
+    from paper.computer_three_reset import RESET_ARCHIVE as C3_ARCHIVE, RESET_ID as C3_RESET_ID
+    c3_archive = ROOT / C3_ARCHIVE
+    c3_state = ROOT / "live" / "computer_three" / "state" / "portfolio.json"
+    if c3_archive.is_dir():
+        shutil.copytree(c3_archive, STAGE / C3_ARCHIVE, symlinks=True)
+    elif c3_state.is_file() and json.loads(c3_state.read_text()).get("reset_id") == C3_RESET_ID:
+        raise RuntimeError("required computer_three reset archive missing")
     whitelist = ROOT / "research/v5_calibration/whitelist.json"
     if whitelist.is_file():
         (STAGE / "research/v5_calibration").mkdir(parents=True, exist_ok=True)
@@ -275,6 +282,8 @@ def persist(number, started, requests, verification, locked):
     wgit("config", "user.email", "bot@users.noreply.github.com")
     wgit("add", "-A")
     wgit("add", "-f", "--", *ARCHIVES)
+    if c3_archive.is_dir():
+        wgit("add", "-f", "--", C3_ARCHIVE)
     if jan2.is_dir():
         wgit("add", "-f", "--", "reports/archive_jan2")
     changed = wgit("diff", "--cached", "--quiet", check=False)[0] != 0
@@ -327,6 +336,7 @@ def cycle(number, requests, hard_end):
         # Check the lock before trading as well as before persisting.
         run([sys.executable, "scripts/check_computer_one_lock.py"], capture=False)
         run([sys.executable, "-m", "paper.jan2_migration"])
+        run([sys.executable, "-m", "paper.computer_three_reset"])
         run([sys.executable, "scripts/check_computer_one_lock.py"], capture=False)
         run([sys.executable, "-m", "paper.v3_runner", "--once",
              "--until", "2026-12-29T09:00:00-05:00",
