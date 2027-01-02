@@ -28,7 +28,8 @@ PORTFOLIOS = [
 def run_one(name: str, cls, until: datetime) -> dict:
     t0 = time.time()
     try:
-        desk = cls(home_dir=CODE / "live" / name)
+        from paper.entry_controls import controlled
+        desk = controlled(name, cls)(home_dir=CODE / "live" / name)
         rec = desk.run_cycle(until)
         return {"account": name, "ok": True, "secs": round(time.time() - t0, 2), "rec": rec}
     except Exception as exc:  # noqa: BLE001

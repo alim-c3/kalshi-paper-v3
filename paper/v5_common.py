@@ -29,7 +29,7 @@ LOCK = CROSS_DIR / "claims.lock"
 CONFLICT_LOG = CROSS_DIR / "conflicts.jsonl"
 
 DEFAULT_UNTIL_V5 = "2027-01-31T23:59:00-05:00"
-V5_BATCH = ["favorites_big_bets", "v5_weather_no", "v5_weather_locked", "v5_spreads_hold", "v5_favorites_hold"]
+V5_BATCH = ["favorites_big_bets", "v5_weather_no", "v5_spreads_hold"]
 REFERENCE_BOTS = ["computer_one", "computer_two", "v3_favorites", "v3_revised"]
 SANITY_EDGE_CAP = 0.20
 MONITOR_GAP_MAX_S = 1200.0  # EXP-16: no monitor, no entry (gap > 20 min)

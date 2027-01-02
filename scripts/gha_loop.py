@@ -25,8 +25,8 @@ DEFAULT_MINUTES = 340
 ARCHIVE_CONFIG = json.loads((ROOT / "paper" / "portfolio_archive.json").read_text())
 LEGACY_ACCOUNTS = ["v3_revised", "v3_favorites", "v3_underdog_weather", "computer_one", "computer_two"]
 ACCOUNTS = [a for a in LEGACY_ACCOUNTS if a not in ARCHIVE_CONFIG["archived"]] + [
-    "favorites_big_bets", "v5_weather_no", "v5_weather_locked",
-    "v5_spreads_hold", "v5_favorites_hold",
+    "favorites_big_bets", "v5_weather_no",
+    "v5_spreads_hold",
 ]
 PERSIST = ACCOUNTS + ["v5_cross"]
 TMP = Path(os.environ.get("RUNNER_TEMP", "/tmp"))
@@ -227,6 +227,15 @@ def persist(number, started, requests, verification, locked):
             shutil.rmtree(dst / "state" / "nba_cache", ignore_errors=True)
     if (ROOT / "live_snapshot_v3.json").is_file():
         shutil.copy2(ROOT / "live_snapshot_v3.json", STAGE / "live_snapshot_v3.json")
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+
+    from paper.jan2_migration import ARCHIVES
+    for rel in ARCHIVES:
+        src = ROOT / rel
+        if not src.is_dir():
+            raise RuntimeError(f"required archive missing: {rel}")
+        shutil.copytree(src, STAGE / rel, symlinks=True)
     whitelist = ROOT / "research/v5_calibration/whitelist.json"
     if whitelist.is_file():
         (STAGE / "research/v5_calibration").mkdir(parents=True, exist_ok=True)
@@ -249,6 +258,7 @@ def persist(number, started, requests, verification, locked):
     wgit("config", "user.name", "kalshi-v3-bot")
     wgit("config", "user.email", "bot@users.noreply.github.com")
     wgit("add", "-A")
+    wgit("add", "-f", "--", *ARCHIVES)
     changed = wgit("diff", "--cached", "--quiet", check=False)[0] != 0
     message = (
         f"v3 state {utc()}\n\n"
@@ -297,6 +307,8 @@ def cycle(number, requests, hard_end):
         retained = [a for a in active_accounts() if a in ARCHIVE_CONFIG["archived"]]
         RETAINED.extend(retained)
         # Check the lock before trading as well as before persisting.
+        run([sys.executable, "scripts/check_computer_one_lock.py"], capture=False)
+        run([sys.executable, "-m", "paper.jan2_migration"])
         run([sys.executable, "scripts/check_computer_one_lock.py"], capture=False)
         run([sys.executable, "-m", "paper.v3_runner", "--once",
              "--until", "2026-12-29T09:00:00-05:00",

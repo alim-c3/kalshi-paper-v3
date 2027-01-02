@@ -15,7 +15,7 @@ UNTIL_V4=2026-12-31T23:59:00-05:00
 UNTIL_V5=2027-01-31T23:59:00-05:00
 CODE=$(pwd)
 if [ "$1" = "status" ] && [ -z "$2" ]; then
-  ACCTS="computer_one computer_two v3_revised v3_weather v3_favorites v3_underdog_weather favorites_big_bets v5_weather_no v5_weather_locked v5_spreads_hold v5_favorites_hold consensus refined blend weather ingame fade fav65"
+  ACCTS="computer_one computer_two v3_revised v3_weather v3_favorites v3_underdog_weather favorites_big_bets v5_weather_no v5_spreads_hold consensus refined blend weather ingame fade fav65"
 elif [ -z "$2" ]; then
   ACCTS="computer_one computer_two"
 else
@@ -27,17 +27,15 @@ for A in $ACCTS; do
   MOD=paper.engine
   U=$UNTIL_TS
   case "$A" in
-    computer_one) MOD=paper.v4_computer_one; U=$UNTIL_V4 ;;
-    computer_two) MOD=paper.v4_computer_two; U=$UNTIL_V4 ;;
+    computer_one) MOD=paper.entry_controls_cli; U=$UNTIL_V4 ;;
+    computer_two) MOD=paper.entry_controls_cli; U=$UNTIL_V4 ;;
     v3_revised)   MOD=paper.v3_revised;   U=$UNTIL_V3 ;;
     v3_weather)   MOD=paper.v3_weather;   U=$UNTIL_V3 ;;
     v3_favorites) MOD=paper.v3_favorites; U=$UNTIL_V3 ;;
     v3_underdog_weather) MOD=paper.v3_underdog_weather; U=$UNTIL_V3 ;;
     favorites_big_bets) MOD=paper.favorites_big_bets; U=$UNTIL_V5 ;;
-    v5_favorites_hold) MOD=paper.v5_favorites_hold; U=$UNTIL_V5 ;;
     v5_spreads_hold) MOD=paper.v5_spreads_hold; U=$UNTIL_V5 ;;
-    v5_weather_no) MOD=paper.v5_weather; U=$UNTIL_V5 ;;
-    v5_weather_locked) MOD=paper.v5_weather; U=$UNTIL_V5 ;;
+    v5_weather_no) MOD=paper.entry_controls_cli; U=$UNTIL_V5 ;;
     weather)      MOD=paper.weather_engine ;;
     ingame)       MOD=paper.ingame_engine ;;
     fade)         MOD=paper.fade_engine ;;

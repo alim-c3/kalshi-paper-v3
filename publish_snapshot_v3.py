@@ -32,9 +32,7 @@ BOTS = [
     ("computer_two", "Computer Two — Weather Physics + Microstructure"),
     ("favorites_big_bets", "Favorites Big Bets — same signals as Favorites · confidence Kelly 2–10% · $100/game · 40% open"),
     ("v5_weather_no", "V5 Weather NO — NO on model <10% brackets priced ≥25% YES · evening next-day"),
-    ("v5_weather_locked", "V5 Weather Locked — post-peak METAR-decided brackets"),
     ("v5_spreads_hold", "V5 Spreads Hold — spreads 55–80c · flat 2% · hold to settlement"),
-    ("v5_favorites_hold", "V5 Favorites Hold — Favorites signals · flat 2% · hold to settlement"),
 ]
 ARCHIVED: set = set(json.loads((ROOT / "paper" / "portfolio_archive.json").read_text())["archived"])
 # v3_weather removed entirely from snapshot Dec 30 (archive: reports/v3_weather_archive_dec30)
@@ -228,6 +226,17 @@ def build_snapshot() -> dict:
             else:
                 item = build_bot(key, name)
                 item["archived"] = False
+                from paper.entry_controls import PAUSED_LABEL, CAP_LABEL, entry_counts
+                if key in portfolio_archive.config().get("entries_paused", []):
+                    item.update(entries_paused=True, can_take_new_bets=False, entry_control_label=PAUSED_LABEL)
+                elif key == "computer_one":
+                    home = ROOT / "live" / key
+                    st = json.loads((home / "state" / "portfolio.json").read_text(encoding="utf-8"))
+                    item["entry_control_label"] = CAP_LABEL
+                    item["entry_limits"] = entry_counts(home, st)
+                    if st.get("reset_id"):
+                        item.update(reset_id=st["reset_id"], reset_utc=st["reset_utc"],
+                                    reset_et=et_short(st["reset_utc"]))
                 reopened = portfolio_archive.config().get("reopened", {}).get(key)
                 if reopened:
                     item["run_until"] = reopened["until"]

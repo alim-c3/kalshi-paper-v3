@@ -25,9 +25,8 @@ from paper.v3_underdog_weather import V3UnderdogWeatherDesk  # noqa: E402
 from paper.v4_computer_one import ComputerOneDesk  # noqa: E402
 from paper.v4_computer_two import ComputerTwoDesk  # noqa: E402
 from paper.favorites_big_bets import FavoritesBigBetsDesk  # noqa: E402
-from paper.v5_favorites_hold import V5FavoritesHoldDesk  # noqa: E402
 from paper.v5_spreads_hold import V5SpreadsHoldDesk  # noqa: E402
-from paper.v5_weather import V5WeatherLockedDesk, V5WeatherNoDesk  # noqa: E402
+from paper.v5_weather import V5WeatherNoDesk  # noqa: E402
 from paper.v5_common import DEFAULT_UNTIL_V5  # noqa: E402
 import publish_snapshot_v3  # noqa: E402
 from paper import portfolio_archive  # noqa: E402
@@ -49,16 +48,15 @@ PORTFOLIOS = [(n, c) for n, c in ALL_PORTFOLIOS if n not in portfolio_archive.co
 V5_PORTFOLIOS = [
     ("favorites_big_bets", FavoritesBigBetsDesk),
     ("v5_weather_no", V5WeatherNoDesk),
-    ("v5_weather_locked", V5WeatherLockedDesk),
     ("v5_spreads_hold", V5SpreadsHoldDesk),
-    ("v5_favorites_hold", V5FavoritesHoldDesk),
 ]
 
 
 def run_one(name: str, cls, until: datetime) -> dict:
     t0 = time.time()
     try:
-        desk = cls(home_dir=CODE / "live" / name)
+        from paper.entry_controls import controlled
+        desk = controlled(name, cls)(home_dir=CODE / "live" / name)
         rec = desk.run_cycle(until)
         return {"account": name, "ok": True, "secs": round(time.time() - t0, 2), "rec": rec}
     except Exception as exc:  # noqa: BLE001
