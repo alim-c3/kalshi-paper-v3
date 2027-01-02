@@ -1,11 +1,11 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Jan 2, 2027 12:40:38 PM ET",
-  "updated_at_iso": "2027-01-02T12:40:38-05:00",
-  "updated_at_utc": "2027-01-02T17:40:38+00:00",
-  "updatedAt": "2027-01-02T12:40:38-05:00",
-  "updatedAtLabel": "Jan 2, 2027 12:40 PM ET",
+  "updated_at_et": "Jan 2, 2027 12:45:43 PM ET",
+  "updated_at_iso": "2027-01-02T12:45:43-05:00",
+  "updated_at_utc": "2027-01-02T17:45:43+00:00",
+  "updatedAt": "2027-01-02T12:45:43-05:00",
+  "updatedAtLabel": "Jan 2, 2027 12:45 PM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
@@ -14,7 +14,7 @@
     "mtm_pnl": 94.13,
     "mtm_roi_pct": 2.35,
     "cash": 3867.48,
-    "open_cost": 684.84,
+    "open_cost": 664.65,
     "realized": 98.33,
     "open_count": 9,
     "resting_count": 19,
@@ -27,7 +27,7 @@
     "startingCapital": 4000.0,
     "mtmPnl": 94.13,
     "mtmRoiPct": 2.35,
-    "openCost": 684.84,
+    "openCost": 664.65,
     "openCount": 9,
     "pendingCount": 19
   },
@@ -2492,7 +2492,7 @@
       "peak_equity": 1001.17,
       "drawdown_pct": 0.07,
       "cash": 970.0,
-      "open_cost": 229.28,
+      "open_cost": 209.09,
       "positions_cost": 30.0,
       "positions_mark_value": 30.48,
       "realized": 0.0,
@@ -2502,9 +2502,9 @@
       "settled": 0,
       "open_count": 2,
       "resting_count": 8,
-      "last_cycle_et": "Jan 02 12:40:08 PM ET",
-      "cycle_duration_s": 6.63,
-      "run_gap_s": 294.8,
+      "last_cycle_et": "Jan 02 12:45:08 PM ET",
+      "cycle_duration_s": 6.29,
+      "run_gap_s": 293.7,
       "last_cycle_status": "ok",
       "started_et": "Jan 2 1:00 AM ET",
       "open_positions": [
@@ -2522,7 +2522,7 @@
           "peak_bid": 0.77,
           "mark_value": 25.08,
           "unrealized": 0.55,
-          "clv_kalshi_c": null,
+          "clv_kalshi_c": 3.0,
           "entry_price_logged": 0.74,
           "partial_exit_price": null,
           "partial_exit_contracts": null,
@@ -2545,7 +2545,7 @@
           "peak_bid": 0.33,
           "mark_value": 5.4,
           "unrealized": -0.07,
-          "clv_kalshi_c": null,
+          "clv_kalshi_c": 0.5,
           "entry_price_logged": 0.3,
           "partial_exit_price": null,
           "partial_exit_contracts": null,
@@ -2558,62 +2558,6 @@
       "resting_orders": [
         {
           "kind": "entry",
-          "order_id": "C1O-1798908906963-XANDER2-35",
-          "ticker": "KXNBAPTS-27JAN02UTAOKC-OKCSGILGEOUSALEXANDER2-35",
-          "title": "Shai Gilgeous-Alexander: 35+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02utaokc",
-          "side": "YES",
-          "contracts": 60,
-          "limit_price": 0.41,
-          "tier_pct": 0.025,
-          "cost_est": 24.85,
-          "queue_ahead": 0,
-          "placed_et": "Jan 2 11:55 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798908906992-MURPHY25-2",
-          "ticker": "KXNBAAST-27JAN02BKNGSW-BKNTMURPHY25-2",
-          "title": "Trey Murphy III: 2+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02bkngsw",
-          "side": "NO",
-          "contracts": 77,
-          "limit_price": 0.32,
-          "tier_pct": 0.025,
-          "cost_est": 24.93,
-          "queue_ahead": 0,
-          "placed_et": "Jan 2 11:55 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798908907040-UNSON11-25",
-          "ticker": "KXNBAPTS-27JAN02NYKDEN-NYKJBRUNSON11-25",
-          "title": "Jalen Brunson: 25+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02nykden",
-          "side": "YES",
-          "contracts": 45,
-          "limit_price": 0.55,
-          "tier_pct": 0.025,
-          "cost_est": 24.95,
-          "queue_ahead": 25.0,
-          "placed_et": "Jan 2 11:55 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798908907066-FLAGG32-12",
-          "ticker": "KXNBAAST-27JAN02DALATL-DALCFLAGG32-12",
-          "title": "Cooper Flagg: 12+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02dalatl",
-          "side": "YES",
-          "contracts": 154,
-          "limit_price": 0.16,
-          "tier_pct": 0.025,
-          "cost_est": 25.0,
-          "queue_ahead": 0,
-          "placed_et": "Jan 2 11:55 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798911006214-GOBERT27-6",
           "ticker": "KXNBAAST-27JAN02MININD-MINRGOBERT27-6",
           "title": "Rudy Gobert: 6+ assists",
@@ -2667,67 +2611,67 @@
           "cost_est": 24.71,
           "queue_ahead": 0,
           "placed_et": "Jan 2 12:35 PM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798911906116-ALUACH10-6",
+          "ticker": "KXNBAREB-27JAN02SACPHX-PHXKMALUACH10-6",
+          "title": "Khaman Maluach: 6+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02sacphx",
+          "side": "YES",
+          "contracts": 38,
+          "limit_price": 0.65,
+          "tier_pct": 0.025,
+          "cost_est": 24.85,
+          "queue_ahead": 0,
+          "placed_et": "Jan 2 12:45 PM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798911906146-SACHER10-6",
+          "ticker": "KXNBAREB-27JAN02DALATL-DALZRISACHER10-6",
+          "title": "Zaccharie Risacher: 6+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02dalatl",
+          "side": "NO",
+          "contracts": 41,
+          "limit_price": 0.6,
+          "tier_pct": 0.025,
+          "cost_est": 24.77,
+          "queue_ahead": 0,
+          "placed_et": "Jan 2 12:45 PM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798911906175-MURPHY25-2",
+          "ticker": "KXNBAAST-27JAN02BKNGSW-BKNTMURPHY25-2",
+          "title": "Trey Murphy III: 2+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02bkngsw",
+          "side": "NO",
+          "contracts": 77,
+          "limit_price": 0.32,
+          "tier_pct": 0.025,
+          "cost_est": 24.93,
+          "queue_ahead": 0,
+          "placed_et": "Jan 2 12:45 PM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798911906205-SACHER10-4",
+          "ticker": "KXNBAREB-27JAN02DALATL-DALZRISACHER10-4",
+          "title": "Zaccharie Risacher: 4+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02dalatl",
+          "side": "NO",
+          "contracts": 17,
+          "limit_price": 0.29,
+          "tier_pct": 0.025,
+          "cost_est": 4.99,
+          "queue_ahead": 0,
+          "placed_et": "Jan 2 12:45 PM ET"
         }
       ],
       "pending_orders": [
         {
           "kind": "entry",
-          "order_id": "C1O-1798908906963-XANDER2-35",
-          "ticker": "KXNBAPTS-27JAN02UTAOKC-OKCSGILGEOUSALEXANDER2-35",
-          "title": "Shai Gilgeous-Alexander: 35+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02utaokc",
-          "side": "YES",
-          "contracts": 60,
-          "limit_price": 0.41,
-          "tier_pct": 0.025,
-          "cost_est": 24.85,
-          "queue_ahead": 0,
-          "placed_et": "Jan 2 11:55 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798908906992-MURPHY25-2",
-          "ticker": "KXNBAAST-27JAN02BKNGSW-BKNTMURPHY25-2",
-          "title": "Trey Murphy III: 2+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02bkngsw",
-          "side": "NO",
-          "contracts": 77,
-          "limit_price": 0.32,
-          "tier_pct": 0.025,
-          "cost_est": 24.93,
-          "queue_ahead": 0,
-          "placed_et": "Jan 2 11:55 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798908907040-UNSON11-25",
-          "ticker": "KXNBAPTS-27JAN02NYKDEN-NYKJBRUNSON11-25",
-          "title": "Jalen Brunson: 25+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02nykden",
-          "side": "YES",
-          "contracts": 45,
-          "limit_price": 0.55,
-          "tier_pct": 0.025,
-          "cost_est": 24.95,
-          "queue_ahead": 25.0,
-          "placed_et": "Jan 2 11:55 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798908907066-FLAGG32-12",
-          "ticker": "KXNBAAST-27JAN02DALATL-DALCFLAGG32-12",
-          "title": "Cooper Flagg: 12+ assists",
-          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02dalatl",
-          "side": "YES",
-          "contracts": 154,
-          "limit_price": 0.16,
-          "tier_pct": 0.025,
-          "cost_est": 25.0,
-          "queue_ahead": 0,
-          "placed_et": "Jan 2 11:55 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798911006214-GOBERT27-6",
           "ticker": "KXNBAAST-27JAN02MININD-MINRGOBERT27-6",
           "title": "Rudy Gobert: 6+ assists",
@@ -2781,6 +2725,62 @@
           "cost_est": 24.71,
           "queue_ahead": 0,
           "placed_et": "Jan 2 12:35 PM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798911906116-ALUACH10-6",
+          "ticker": "KXNBAREB-27JAN02SACPHX-PHXKMALUACH10-6",
+          "title": "Khaman Maluach: 6+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02sacphx",
+          "side": "YES",
+          "contracts": 38,
+          "limit_price": 0.65,
+          "tier_pct": 0.025,
+          "cost_est": 24.85,
+          "queue_ahead": 0,
+          "placed_et": "Jan 2 12:45 PM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798911906146-SACHER10-6",
+          "ticker": "KXNBAREB-27JAN02DALATL-DALZRISACHER10-6",
+          "title": "Zaccharie Risacher: 6+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02dalatl",
+          "side": "NO",
+          "contracts": 41,
+          "limit_price": 0.6,
+          "tier_pct": 0.025,
+          "cost_est": 24.77,
+          "queue_ahead": 0,
+          "placed_et": "Jan 2 12:45 PM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798911906175-MURPHY25-2",
+          "ticker": "KXNBAAST-27JAN02BKNGSW-BKNTMURPHY25-2",
+          "title": "Trey Murphy III: 2+ assists",
+          "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02bkngsw",
+          "side": "NO",
+          "contracts": 77,
+          "limit_price": 0.32,
+          "tier_pct": 0.025,
+          "cost_est": 24.93,
+          "queue_ahead": 0,
+          "placed_et": "Jan 2 12:45 PM ET"
+        },
+        {
+          "kind": "entry",
+          "order_id": "C1O-1798911906205-SACHER10-4",
+          "ticker": "KXNBAREB-27JAN02DALATL-DALZRISACHER10-4",
+          "title": "Zaccharie Risacher: 4+ rebounds",
+          "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02dalatl",
+          "side": "NO",
+          "contracts": 17,
+          "limit_price": 0.29,
+          "tier_pct": 0.025,
+          "cost_est": 4.99,
+          "queue_ahead": 0,
+          "placed_et": "Jan 2 12:45 PM ET"
         }
       ],
       "recent_settled": [],
@@ -3349,12 +3349,16 @@
         {
           "t": "Jan 2 12:40 PM ET",
           "v": 1000.48
+        },
+        {
+          "t": "Jan 2 12:45 PM ET",
+          "v": 1000.48
         }
       ],
-      "openCost": 229.28,
+      "openCost": 209.09,
       "openCount": 2,
       "pendingCount": 8,
-      "lastCycle": "Jan 02 12:40:08 PM ET",
+      "lastCycle": "Jan 02 12:45:08 PM ET",
       "archived": false,
       "entry_control_label": "Max 10 bets a day, 3 per game",
       "entry_limits": {
@@ -3364,14 +3368,12 @@
         "resting": 8,
         "games": {
           "27JAN02CLECHA": 2,
-          "27JAN02UTAOKC": 1,
-          "27JAN02BKNGSW": 1,
-          "27JAN02NYKDEN": 1,
-          "27JAN02DALATL": 1,
           "27JAN02MININD": 1,
           "27JAN02MIANOP": 1,
-          "27JAN02SACPHX": 1,
-          "27JAN02LALCHI": 1
+          "27JAN02SACPHX": 2,
+          "27JAN02LALCHI": 1,
+          "27JAN02DALATL": 2,
+          "27JAN02BKNGSW": 1
         },
         "max_per_day": 10,
         "max_per_game": 3
@@ -6197,9 +6199,9 @@
       "settled": 24,
       "open_count": 5,
       "resting_count": 11,
-      "last_cycle_et": "Jan 02 12:40:21 PM ET",
-      "cycle_duration_s": 12.5,
-      "run_gap_s": 290.6,
+      "last_cycle_et": "Jan 02 12:45:20 PM ET",
+      "cycle_duration_s": 11.97,
+      "run_gap_s": 287.1,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -7708,7 +7710,7 @@
           "v": 1087.27
         },
         {
-          "t": "Jan 2 12:40 PM ET",
+          "t": "Jan 2 12:45 PM ET",
           "v": 1087.27
         }
       ],
@@ -7718,7 +7720,7 @@
       "openCost": 434.61,
       "openCount": 5,
       "pendingCount": 11,
-      "lastCycle": "Jan 02 12:40:21 PM ET",
+      "lastCycle": "Jan 02 12:45:20 PM ET",
       "archived": false
     },
     {
@@ -7726,15 +7728,15 @@
       "name": "V5 Weather NO — NO on model <10% brackets priced ≥25% YES · evening next-day",
       "status": "archived",
       "start_bankroll": 1000.0,
-      "equity": 865.68,
-      "mtm_pnl": -134.32,
-      "mtm_roi_pct": -13.43,
+      "equity": 863.97,
+      "mtm_pnl": -136.03,
+      "mtm_roi_pct": -13.6,
       "peak_equity": 1000.14,
-      "drawdown_pct": 13.44,
+      "drawdown_pct": 13.62,
       "cash": 850.83,
       "open_cost": 30.4,
       "positions_cost": 30.4,
-      "positions_mark_value": 14.85,
+      "positions_mark_value": 13.14,
       "realized": -118.77,
       "wins": 25,
       "losses": 9,
@@ -7742,9 +7744,9 @@
       "settled": 34,
       "open_count": 5,
       "resting_count": 0,
-      "last_cycle_et": "Jan 02 12:40:27 PM ET",
-      "cycle_duration_s": 18.94,
-      "run_gap_s": 282.6,
+      "last_cycle_et": "Jan 02 12:45:31 PM ET",
+      "cycle_duration_s": 23.41,
+      "run_gap_s": 281.1,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -7758,10 +7760,10 @@
           "entry_price": 0.75,
           "tier_pct": 0.01545,
           "cost": 0.75,
-          "mark_bid": 0.25,
+          "mark_bid": 0.16,
           "peak_bid": 0.75,
-          "mark_value": 0.25,
-          "unrealized": -0.5,
+          "mark_value": 0.16,
+          "unrealized": -0.59,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.75,
           "partial_exit_price": null,
@@ -7804,10 +7806,10 @@
           "entry_price": 0.78,
           "tier_pct": 0.025,
           "cost": 21.14,
-          "mark_bid": 0.21,
+          "mark_bid": 0.15,
           "peak_bid": 0.85,
-          "mark_value": 5.67,
-          "unrealized": -15.47,
+          "mark_value": 4.05,
+          "unrealized": -17.09,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.78,
           "partial_exit_price": null,
@@ -9253,8 +9255,8 @@
           "v": 875.34
         },
         {
-          "t": "Jan 2 12:40 PM ET",
-          "v": 865.68
+          "t": "Jan 2 12:45 PM ET",
+          "v": 863.97
         }
       ],
       "clv_n": 35,
@@ -9263,7 +9265,7 @@
       "openCost": 30.4,
       "openCount": 5,
       "pendingCount": 0,
-      "lastCycle": "Jan 02 12:40:27 PM ET",
+      "lastCycle": "Jan 02 12:45:31 PM ET",
       "archived": true,
       "can_take_new_bets": false,
       "entries_paused": true,
@@ -9291,9 +9293,9 @@
       "settled": 18,
       "open_count": 1,
       "resting_count": 0,
-      "last_cycle_et": "Jan 02 12:40:23 PM ET",
-      "cycle_duration_s": 14.41,
-      "run_gap_s": 289.6,
+      "last_cycle_et": "Jan 02 12:45:20 PM ET",
+      "cycle_duration_s": 11.92,
+      "run_gap_s": 285.1,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -10214,7 +10216,7 @@
           "v": 1006.52
         },
         {
-          "t": "Jan 2 12:40 PM ET",
+          "t": "Jan 2 12:45 PM ET",
           "v": 1006.52
         }
       ],
@@ -10224,7 +10226,7 @@
       "openCost": 16.31,
       "openCount": 1,
       "pendingCount": 0,
-      "lastCycle": "Jan 02 12:40:23 PM ET",
+      "lastCycle": "Jan 02 12:45:20 PM ET",
       "archived": false
     },
     {
@@ -10248,9 +10250,9 @@
       "settled": 0,
       "open_count": 1,
       "resting_count": 0,
-      "last_cycle_et": "Jan 02 12:40:38 PM ET",
-      "cycle_duration_s": 10.48,
-      "run_gap_s": 288.6,
+      "last_cycle_et": "Jan 02 12:45:43 PM ET",
+      "cycle_duration_s": 12.33,
+      "run_gap_s": 293.6,
       "last_cycle_status": "ok",
       "started_et": "Jan 2 1:55 AM ET",
       "open_positions": [
@@ -10802,6 +10804,10 @@
         {
           "t": "Jan 2 12:40 PM ET",
           "v": 999.86
+        },
+        {
+          "t": "Jan 2 12:45 PM ET",
+          "v": 999.86
         }
       ],
       "reset_id": "computer_three_reset_jan2_2027",
@@ -10903,7 +10909,7 @@
       "openCost": 4.64,
       "openCount": 1,
       "pendingCount": 0,
-      "lastCycle": "Jan 02 12:40:38 PM ET",
+      "lastCycle": "Jan 02 12:45:43 PM ET",
       "archived": false
     }
   ]
