@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Jan 2, 2027 1:00:52 AM ET",
-  "updated_at_iso": "2027-01-02T01:00:52-05:00",
-  "updated_at_utc": "2027-01-02T06:00:52+00:00",
-  "updatedAt": "2027-01-02T01:00:52-05:00",
-  "updatedAtLabel": "Jan 2, 2027 1:00 AM ET",
+  "updated_at_et": "Jan 2, 2027 1:05:39 AM ET",
+  "updated_at_iso": "2027-01-02T01:05:39-05:00",
+  "updated_at_utc": "2027-01-02T06:05:39+00:00",
+  "updatedAt": "2027-01-02T01:05:39-05:00",
+  "updatedAtLabel": "Jan 2, 2027 1:05 AM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 5000.0,
-    "equity": 4471.01,
-    "mtm_pnl": -528.99,
+    "equity": 4470.84,
+    "mtm_pnl": -529.16,
     "mtm_roi_pct": -10.58,
-    "cash": 4307.77,
+    "cash": 4283.24,
     "open_cost": 641.74,
     "realized": -234.2,
-    "open_count": 46,
-    "resting_count": 8,
+    "open_count": 47,
+    "resting_count": 7,
     "settled": 113,
     "wins": 65,
     "losses": 48,
@@ -25,11 +25,11 @@
     "bots_running": 5,
     "bots_total": 5,
     "startingCapital": 5000.0,
-    "mtmPnl": -528.99,
+    "mtmPnl": -529.16,
     "mtmRoiPct": -10.58,
     "openCost": 641.74,
-    "openCount": 46,
-    "pendingCount": 8
+    "openCount": 47,
+    "pendingCount": 7
   },
   "accounts": [
     {
@@ -2486,28 +2486,52 @@
       "name": "Computer One — NBA Player Props",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1000.0,
-      "mtm_pnl": 0.0,
-      "mtm_roi_pct": 0.0,
+      "equity": 999.89,
+      "mtm_pnl": -0.11,
+      "mtm_roi_pct": -0.01,
       "peak_equity": 1000.0,
-      "drawdown_pct": 0.0,
-      "cash": 1000.0,
+      "drawdown_pct": 0.01,
+      "cash": 975.47,
       "open_cost": 73.87,
-      "positions_cost": 0.0,
-      "positions_mark_value": 0.0,
+      "positions_cost": 24.53,
+      "positions_mark_value": 24.42,
       "realized": 0.0,
       "wins": 0,
       "losses": 0,
       "win_rate_pct": null,
       "settled": 0,
-      "open_count": 0,
-      "resting_count": 3,
-      "last_cycle_et": "Jan 02 01:00:02 AM ET",
-      "cycle_duration_s": 1.14,
-      "run_gap_s": 0.0,
+      "open_count": 1,
+      "resting_count": 2,
+      "last_cycle_et": "Jan 02 01:05:02 AM ET",
+      "cycle_duration_s": 1.15,
+      "run_gap_s": 299.3,
       "last_cycle_status": "ok",
       "started_et": "Jan 2 1:00 AM ET",
-      "open_positions": [],
+      "open_positions": [
+        {
+          "trade_id": "C1-0001",
+          "ticker": "KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-20",
+          "title": "Donovan Mitchell: 20+ points",
+          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02clecha",
+          "side": "YES",
+          "contracts": 33,
+          "entry_price": 0.74,
+          "tier_pct": 0.025,
+          "cost": 24.53,
+          "mark_bid": 0.74,
+          "peak_bid": 0.74,
+          "mark_value": 24.42,
+          "unrealized": -0.11,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.74,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Jan 2 1:05 AM ET"
+        }
+      ],
       "resting_orders": [
         {
           "kind": "entry",
@@ -2521,20 +2545,6 @@
           "tier_pct": 0.025,
           "cost_est": 24.75,
           "queue_ahead": 12.0,
-          "placed_et": "Jan 2 1:00 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "C1O-1798869602464-CHELL45-20",
-          "ticker": "KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-20",
-          "title": "Donovan Mitchell: 20+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02clecha",
-          "side": "YES",
-          "contracts": 33,
-          "limit_price": 0.74,
-          "tier_pct": 0.025,
-          "cost_est": 24.53,
-          "queue_ahead": 0,
           "placed_et": "Jan 2 1:00 AM ET"
         },
         {
@@ -2569,20 +2579,6 @@
         },
         {
           "kind": "entry",
-          "order_id": "C1O-1798869602464-CHELL45-20",
-          "ticker": "KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-20",
-          "title": "Donovan Mitchell: 20+ points",
-          "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02clecha",
-          "side": "YES",
-          "contracts": 33,
-          "limit_price": 0.74,
-          "tier_pct": 0.025,
-          "cost_est": 24.53,
-          "queue_ahead": 0,
-          "placed_et": "Jan 2 1:00 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "C1O-1798869602486-IABATE14-5",
           "ticker": "KXNBAPTS-27JAN02CLECHA-CHAMDIABATE14-5",
           "title": "Moussa Diabaté: 5+ points",
@@ -2602,19 +2598,23 @@
         {
           "t": "Jan 2 1:00 AM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Jan 2 1:05 AM ET",
+          "v": 999.89
         }
       ],
       "openCost": 73.87,
-      "openCount": 0,
-      "pendingCount": 3,
-      "lastCycle": "Jan 02 01:00:02 AM ET",
+      "openCount": 1,
+      "pendingCount": 2,
+      "lastCycle": "Jan 02 01:05:02 AM ET",
       "archived": false,
       "entry_control_label": "Max 10 bets a day, 3 per game",
       "entry_limits": {
         "day_et": "2027-01-02",
         "total": 3,
-        "filled": 0,
-        "resting": 3,
+        "filled": 1,
+        "resting": 2,
         "games": {
           "27JAN02CLECHA": 3
         },
@@ -2647,9 +2647,9 @@
       "settled": 52,
       "open_count": 26,
       "resting_count": 0,
-      "last_cycle_et": "Jan 02 01:00:11 AM ET",
-      "cycle_duration_s": 9.76,
-      "run_gap_s": 288.4,
+      "last_cycle_et": "Jan 02 01:05:15 AM ET",
+      "cycle_duration_s": 14.18,
+      "run_gap_s": 290.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -5219,14 +5219,14 @@
           "v": 726.51
         },
         {
-          "t": "Jan 2 1:00 AM ET",
+          "t": "Jan 2 1:05 AM ET",
           "v": 687.9
         }
       ],
       "openCost": 194.22,
       "openCount": 26,
       "pendingCount": 0,
-      "lastCycle": "Jan 02 01:00:11 AM ET",
+      "lastCycle": "Jan 02 01:05:15 AM ET",
       "archived": false,
       "entries_paused": true,
       "can_take_new_bets": false,
@@ -5254,9 +5254,9 @@
       "settled": 24,
       "open_count": 0,
       "resting_count": 5,
-      "last_cycle_et": "Jan 02 01:00:19 AM ET",
-      "cycle_duration_s": 8.83,
-      "run_gap_s": 293.1,
+      "last_cycle_et": "Jan 02 01:05:20 AM ET",
+      "cycle_duration_s": 4.57,
+      "run_gap_s": 296.5,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -5286,7 +5286,7 @@
           "limit_price": 0.77,
           "tier_pct": 0.02,
           "cost_est": 20.87,
-          "queue_ahead": 44107.67,
+          "queue_ahead": 43909.52,
           "placed_et": "Jan 1 8:00 PM ET"
         },
         {
@@ -5358,7 +5358,7 @@
           "limit_price": 0.77,
           "tier_pct": 0.02,
           "cost_est": 20.87,
-          "queue_ahead": 44107.67,
+          "queue_ahead": 43909.52,
           "placed_et": "Jan 1 8:00 PM ET"
         },
         {
@@ -6493,7 +6493,7 @@
           "v": 1091.15
         },
         {
-          "t": "Jan 2 1:00 AM ET",
+          "t": "Jan 2 1:05 AM ET",
           "v": 1091.15
         }
       ],
@@ -6503,7 +6503,7 @@
       "openCost": 109.84,
       "openCount": 0,
       "pendingCount": 5,
-      "lastCycle": "Jan 02 01:00:19 AM ET",
+      "lastCycle": "Jan 02 01:05:20 AM ET",
       "archived": false
     },
     {
@@ -6511,15 +6511,15 @@
       "name": "V5 Weather NO — NO on model <10% brackets priced ≥25% YES · evening next-day",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 684.78,
-      "mtm_pnl": -315.22,
-      "mtm_roi_pct": -31.52,
+      "equity": 684.72,
+      "mtm_pnl": -315.28,
+      "mtm_roi_pct": -31.53,
       "peak_equity": 1000.14,
-      "drawdown_pct": 31.53,
+      "drawdown_pct": 31.54,
       "cash": 591.83,
       "open_cost": 263.81,
       "positions_cost": 263.81,
-      "positions_mark_value": 92.95,
+      "positions_mark_value": 92.89,
       "realized": -144.36,
       "wins": 13,
       "losses": 6,
@@ -6527,9 +6527,9 @@
       "settled": 19,
       "open_count": 20,
       "resting_count": 0,
-      "last_cycle_et": "Jan 02 01:00:52 AM ET",
-      "cycle_duration_s": 40.97,
-      "run_gap_s": 297.1,
+      "last_cycle_et": "Jan 02 01:05:39 AM ET",
+      "cycle_duration_s": 23.79,
+      "run_gap_s": 263.5,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -6566,10 +6566,10 @@
           "entry_price": 0.75,
           "tier_pct": 0.01545,
           "cost": 0.75,
-          "mark_bid": 0.59,
+          "mark_bid": 0.62,
           "peak_bid": 0.75,
-          "mark_value": 0.59,
-          "unrealized": -0.16,
+          "mark_value": 0.62,
+          "unrealized": -0.13,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.75,
           "partial_exit_price": null,
@@ -6773,10 +6773,10 @@
           "entry_price": 0.78,
           "tier_pct": 0.01846,
           "cost": 7.05,
-          "mark_bid": 0.85,
+          "mark_bid": 0.84,
           "peak_bid": 0.86,
-          "mark_value": 7.65,
-          "unrealized": 0.6,
+          "mark_value": 7.56,
+          "unrealized": 0.51,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.78,
           "partial_exit_price": null,
@@ -7930,8 +7930,8 @@
           "v": 802.59
         },
         {
-          "t": "Jan 2 1:00 AM ET",
-          "v": 684.78
+          "t": "Jan 2 1:05 AM ET",
+          "v": 684.72
         }
       ],
       "clv_n": 35,
@@ -7940,7 +7940,7 @@
       "openCost": 263.81,
       "openCount": 20,
       "pendingCount": 0,
-      "lastCycle": "Jan 02 01:00:52 AM ET",
+      "lastCycle": "Jan 02 01:05:39 AM ET",
       "archived": false,
       "entries_paused": true,
       "can_take_new_bets": false,
@@ -7967,9 +7967,9 @@
       "settled": 18,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Jan 02 01:00:15 AM ET",
-      "cycle_duration_s": 4.37,
-      "run_gap_s": 296.1,
+      "last_cycle_et": "Jan 02 01:05:19 AM ET",
+      "cycle_duration_s": 4.43,
+      "run_gap_s": 300.5,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -8878,7 +8878,7 @@
           "v": 1007.18
         },
         {
-          "t": "Jan 2 1:00 AM ET",
+          "t": "Jan 2 1:05 AM ET",
           "v": 1007.18
         }
       ],
@@ -8888,7 +8888,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Jan 02 01:00:15 AM ET",
+      "lastCycle": "Jan 02 01:05:19 AM ET",
       "archived": false
     }
   ]

@@ -1,16 +1,16 @@
 {
-  "cash": 1000.0,
-  "checksum": "4cfd17766e0d9bc3",
+  "cash": 975.4688,
+  "checksum": "0eb96dd6056f0b9c",
   "closed": [],
-  "cycle_duration_s": 1.14,
-  "cycles": 1,
+  "cycle_duration_s": 1.15,
+  "cycles": 2,
   "day": "2027-01-02",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Jan 02 01:00:02 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T06:00:02+00:00",
-  "last_cycle_started_et": "Jan 02 01:00:01 AM ET",
-  "last_cycle_started_utc": "2027-01-02T06:00:01+00:00",
-  "last_cycle_utc": "2027-01-02T06:00:02+00:00",
+  "last_cycle_finished_et": "Jan 02 01:05:02 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T06:05:02+00:00",
+  "last_cycle_started_et": "Jan 02 01:05:01 AM ET",
+  "last_cycle_started_utc": "2027-01-02T06:05:01+00:00",
+  "last_cycle_utc": "2027-01-02T06:05:02+00:00",
   "open_orders": {
     "C1O-1798869602375-MERRILL5-4": {
       "book_depth": {
@@ -97,91 +97,6 @@
       "title": "Sam Merrill: 4+ rebounds",
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02clecha"
     },
-    "C1O-1798869602464-CHELL45-20": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.689,
-        "limit_c": 74.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 580.0,
-        "opp_top_levels": [
-          [
-            22.0,
-            500.0
-          ],
-          [
-            21.0,
-            71.0
-          ],
-          [
-            20.0,
-            9.0
-          ]
-        ],
-        "opp_within2c_qty": 580.0,
-        "side": "yes",
-        "side_top3_qty": 3144.0,
-        "side_top_levels": [
-          [
-            73.0,
-            966.0
-          ],
-          [
-            72.0,
-            1214.0
-          ],
-          [
-            71.0,
-            964.0
-          ]
-        ],
-        "side_within2c_qty": 3144.0
-      },
-      "contracts": 33,
-      "cost_est": 24.5312,
-      "entry_edge": 0.161,
-      "estimate": 0.9044,
-      "event_ticker": "KXNBAPTS-27JAN02CLECHA",
-      "fee_est": 0.1112,
-      "full_kelly": 0.627383,
-      "group_key": "27JAN02CLECHA|CLEDMITCHELL45",
-      "kelly_mult": 0.45,
-      "last_bid": 0.73,
-      "last_volume": 0.0,
-      "limit_price": 0.74,
-      "order_id": "C1O-1798869602464-CHELL45-20",
-      "placed_utc": "2027-01-02T06:00:02+00:00",
-      "player_name": "Donovan Mitchell",
-      "projection": {
-        "base_rate_pm": 0.7744,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9685,
-        "mu": 29.5149,
-        "n_games": 15,
-        "pace_factor": 0.9997,
-        "playable": true,
-        "position": "G",
-        "proj_min": 37.46,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 8.0193,
-        "stat": "pts",
-        "usage_factor": 1.0507,
-        "var": 64.309
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 20,
-      "ticker": "KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-20",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-02T18:00:00+00:00",
-      "title": "Donovan Mitchell: 20+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02clecha"
-    },
     "C1O-1798869602486-IABATE14-5": {
       "book_depth": {
         "book_seen": true,
@@ -231,7 +146,7 @@
       "full_kelly": 0.750626,
       "group_key": "27JAN02CLECHA|CHAMDIABATE14",
       "kelly_mult": 0.45,
-      "last_bid": 0.78,
+      "last_bid": 0.77,
       "last_volume": 0.0,
       "limit_price": 0.79,
       "order_id": "C1O-1798869602486-IABATE14-5",
@@ -269,14 +184,105 @@
     }
   },
   "peak_equity": 1000.0,
-  "positions": {},
+  "positions": {
+    "KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-20": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.689,
+        "limit_c": 74.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 580.0,
+        "opp_top_levels": [
+          [
+            22.0,
+            500.0
+          ],
+          [
+            21.0,
+            71.0
+          ],
+          [
+            20.0,
+            9.0
+          ]
+        ],
+        "opp_within2c_qty": 580.0,
+        "side": "yes",
+        "side_top3_qty": 3144.0,
+        "side_top_levels": [
+          [
+            73.0,
+            966.0
+          ],
+          [
+            72.0,
+            1214.0
+          ],
+          [
+            71.0,
+            964.0
+          ]
+        ],
+        "side_within2c_qty": 3144.0
+      },
+      "contracts": 33,
+      "cost": 24.5312,
+      "entry_edge": 0.161,
+      "estimate": 0.9044,
+      "event_ticker": "KXNBAPTS-27JAN02CLECHA",
+      "fee": 0.1112,
+      "fill_reason": "fifo_queue_cleared",
+      "full_kelly": 0.627383,
+      "group_key": "27JAN02CLECHA|CLEDMITCHELL45",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.78,
+      "mark_bid": 0.74,
+      "mark_value": 24.42,
+      "min_bid": 0.74,
+      "opened_utc": "2027-01-02T06:05:02+00:00",
+      "peak_bid": 0.74,
+      "player_name": "Donovan Mitchell",
+      "price": 0.74,
+      "projection": {
+        "base_rate_pm": 0.7744,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9685,
+        "mu": 29.5149,
+        "n_games": 15,
+        "pace_factor": 0.9997,
+        "playable": true,
+        "position": "G",
+        "proj_min": 37.46,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 8.0193,
+        "stat": "pts",
+        "usage_factor": 1.0507,
+        "var": 64.309
+      },
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270102T060502Z_C1-0001_KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-20.json",
+      "snapshot_sha256": "506b5b34872b4ce642d38bcd07f1f29f54605aebb24691c43f926ebbd45e5f03",
+      "stat": "pts",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-20",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-02T18:00:00+00:00",
+      "title": "Donovan Mitchell: 20+ points",
+      "trade_id": "C1-0001",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02clecha"
+    }
+  },
   "reset_id": "computer_one_reset_jan2_2027",
   "reset_utc": "2027-01-02T06:00:01+00:00",
-  "run_gap_s": 0.0,
+  "run_gap_s": 299.3,
   "start_bankroll": 1000.0,
   "started_utc": "2027-01-02T06:00:01+00:00",
   "state_version": 3,
   "strategy": "computer_one",
-  "trade_seq": 0,
-  "trades_today": 0
+  "trade_seq": 1,
+  "trades_today": 1
 }
