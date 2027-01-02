@@ -1,111 +1,20 @@
 {
   "cash": 975.4688,
-  "checksum": "e18cd9f7e7225d43",
+  "checksum": "c4c0228ba799b9e8",
   "closed": [],
-  "cycle_duration_s": 4.0,
-  "cycles": 42,
+  "cycle_duration_s": 2.85,
+  "cycles": 43,
   "day": "2027-01-02",
   "day_start_equity": 1000.0,
   "fill_model": "trade_through_v1",
   "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
   "fill_model_switched_utc": "2027-01-02T07:25:01+00:00",
-  "last_cycle_finished_et": "Jan 02 04:25:05 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T09:25:05+00:00",
-  "last_cycle_started_et": "Jan 02 04:25:01 AM ET",
-  "last_cycle_started_utc": "2027-01-02T09:25:01+00:00",
-  "last_cycle_utc": "2027-01-02T09:25:05+00:00",
+  "last_cycle_finished_et": "Jan 02 04:30:04 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T09:30:04+00:00",
+  "last_cycle_started_et": "Jan 02 04:30:01 AM ET",
+  "last_cycle_started_utc": "2027-01-02T09:30:01+00:00",
+  "last_cycle_utc": "2027-01-02T09:30:04+00:00",
   "open_orders": {
-    "C1O-1798879206509-MERRILL5-4": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.102,
-        "limit_c": 19.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 97.0,
-        "opp_top_levels": [
-          [
-            79.0,
-            10.0
-          ],
-          [
-            78.0,
-            46.0
-          ],
-          [
-            77.0,
-            41.0
-          ]
-        ],
-        "opp_within2c_qty": 97.0,
-        "side": "yes",
-        "side_top3_qty": 119.0,
-        "side_top_levels": [
-          [
-            18.0,
-            5.0
-          ],
-          [
-            17.0,
-            38.0
-          ],
-          [
-            16.0,
-            76.0
-          ]
-        ],
-        "side_within2c_qty": 119.0
-      },
-      "contracts": 26,
-      "cost_est": 5.0101,
-      "entry_edge": 0.1716,
-      "estimate": 0.3643,
-      "event_ticker": "KXNBAAST-27JAN02CLECHA",
-      "fee_est": 0.0701,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 26.0,
-        "queue_at_placement": 0.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.212588,
-      "group_key": "27JAN02CLECHA|CLESMERRILL5",
-      "kelly_mult": 0.45,
-      "last_bid": 0.18,
-      "last_volume": 6.0,
-      "limit_price": 0.19,
-      "order_id": "C1O-1798879206509-MERRILL5-4",
-      "placed_utc": "2027-01-02T08:40:06+00:00",
-      "player_name": "Sam Merrill",
-      "projection": {
-        "base_rate_pm": 0.0981,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9704,
-        "mu": 3.0557,
-        "n_games": 15,
-        "pace_factor": 0.9997,
-        "playable": true,
-        "position": "G",
-        "proj_min": 30.35,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 1.85,
-        "stat": "ast",
-        "usage_factor": 1.0574,
-        "var": 3.4223
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "ast",
-      "threshold": 4,
-      "ticker": "KXNBAAST-27JAN02CLECHA-CLESMERRILL5-4",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-02T18:00:00+00:00",
-      "title": "Sam Merrill: 4+ assists",
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02clecha"
-    },
     "C1O-1798880704963-CHELL45-30": {
       "book_depth": {
         "book_seen": true,
@@ -195,6 +104,91 @@
       "tier_pct": 0.025,
       "tipoff_utc": "2027-01-02T18:00:00+00:00",
       "title": "Donovan Mitchell: 30+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02clecha"
+    },
+    "C1O-1798882204558-MOBLEY4-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.822,
+        "limit_c": 58.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1036.0,
+        "opp_top_levels": [
+          [
+            40.0,
+            25.0
+          ],
+          [
+            39.0,
+            781.0
+          ],
+          [
+            38.0,
+            230.0
+          ]
+        ],
+        "opp_within2c_qty": 1036.0,
+        "side": "yes",
+        "side_top3_qty": 10615.0,
+        "side_top_levels": [
+          [
+            57.0,
+            90.0
+          ],
+          [
+            56.0,
+            1319.0
+          ],
+          [
+            55.0,
+            9206.0
+          ]
+        ],
+        "side_within2c_qty": 10615.0
+      },
+      "contracts": 42,
+      "cost_est": 24.5391,
+      "entry_edge": 0.1243,
+      "estimate": 0.7086,
+      "event_ticker": "KXNBAPTS-27JAN02CLECHA",
+      "fee_est": 0.1791,
+      "full_kelly": 0.299081,
+      "group_key": "27JAN02CLECHA|CLEEMOBLEY4",
+      "kelly_mult": 0.45,
+      "last_bid": 0.57,
+      "last_volume": 2.0,
+      "limit_price": 0.58,
+      "order_id": "C1O-1798882204558-MOBLEY4-15",
+      "placed_utc": "2027-01-02T09:30:04+00:00",
+      "player_name": "Evan Mobley",
+      "projection": {
+        "base_rate_pm": 0.5044,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9759,
+        "mu": 18.0959,
+        "n_games": 15,
+        "pace_factor": 0.9997,
+        "playable": true,
+        "position": "C",
+        "proj_min": 34.77,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 5.9841,
+        "stat": "pts",
+        "usage_factor": 1.0576,
+        "var": 35.8096
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-27JAN02CLECHA-CLEEMOBLEY4-15",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-02T18:00:00+00:00",
+      "title": "Evan Mobley: 15+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02clecha"
     }
   },
@@ -294,7 +288,7 @@
   },
   "reset_id": "computer_one_reset_jan2_2027",
   "reset_utc": "2027-01-02T06:00:01+00:00",
-  "run_gap_s": 294.9,
+  "run_gap_s": 296.7,
   "start_bankroll": 1000.0,
   "started_utc": "2027-01-02T06:00:01+00:00",
   "state_version": 3,
