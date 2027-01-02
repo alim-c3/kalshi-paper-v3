@@ -306,7 +306,9 @@ class ComputerThreeDesk(V3Desk):
             except Exception:  # noqa: BLE001
                 ev = None
             src = "exact"
-            if ev is None and kind == "spread":
+            # Alternate-line Normal interpolation is disabled: on Jan 2 it priced lines 4-13 pts
+            # from the books' main line and produced every apparent 5-7c edge. Exact lines only.
+            if False and ev is None and kind == "spread":
                 try:
                     ev = self.sb.evaluate_spread_alt(m)
                 except Exception:  # noqa: BLE001
@@ -363,7 +365,10 @@ class ComputerThreeDesk(V3Desk):
                 exact[books[bid]] = dv[0]
             else:
                 alt[books[bid]] = (line, dv[0])
-        if len(exact) >= MIN_BOOKS:
+        # Exact book-line matches only (no Normal interpolation of alternate totals).
+        if len(exact) < MIN_BOOKS:
+            return None
+        if True:
             vals = list(exact.values())
             return exact, "OVER", g.get("start_time"), max(vals) - min(vals), "exact"
         per = dict(exact)
@@ -487,6 +492,9 @@ class ComputerThreeDesk(V3Desk):
             L = float(o["limit_price"])
             info = self._books_for(mk)
             bid, ask = self.side_bid_ask(mk, side)
+            if info is None and o.get("edge_source") == "alt_normal":
+                _cancel(oid, o, "alt_line_no_longer_priced")
+                continue
             if info:
                 mid = self.side_mid(mk, side)
                 if mid is not None:
