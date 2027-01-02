@@ -1,111 +1,20 @@
 {
   "cash": 975.4688,
-  "checksum": "2ae2f34ef298829b",
+  "checksum": "299806899e5181ca",
   "closed": [],
-  "cycle_duration_s": 3.16,
-  "cycles": 52,
+  "cycle_duration_s": 3.21,
+  "cycles": 53,
   "day": "2027-01-02",
   "day_start_equity": 1000.0,
   "fill_model": "trade_through_v1",
   "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
   "fill_model_switched_utc": "2027-01-02T07:25:01+00:00",
-  "last_cycle_finished_et": "Jan 02 05:15:04 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T10:15:04+00:00",
-  "last_cycle_started_et": "Jan 02 05:15:01 AM ET",
-  "last_cycle_started_utc": "2027-01-02T10:15:01+00:00",
-  "last_cycle_utc": "2027-01-02T10:15:04+00:00",
+  "last_cycle_finished_et": "Jan 02 05:20:05 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T10:20:05+00:00",
+  "last_cycle_started_et": "Jan 02 05:20:01 AM ET",
+  "last_cycle_started_utc": "2027-01-02T10:20:01+00:00",
+  "last_cycle_utc": "2027-01-02T10:20:05+00:00",
   "open_orders": {
-    "C1O-1798882204558-MOBLEY4-15": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.822,
-        "limit_c": 58.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 1036.0,
-        "opp_top_levels": [
-          [
-            40.0,
-            25.0
-          ],
-          [
-            39.0,
-            781.0
-          ],
-          [
-            38.0,
-            230.0
-          ]
-        ],
-        "opp_within2c_qty": 1036.0,
-        "side": "yes",
-        "side_top3_qty": 10615.0,
-        "side_top_levels": [
-          [
-            57.0,
-            90.0
-          ],
-          [
-            56.0,
-            1319.0
-          ],
-          [
-            55.0,
-            9206.0
-          ]
-        ],
-        "side_within2c_qty": 10615.0
-      },
-      "contracts": 42,
-      "cost_est": 24.5391,
-      "entry_edge": 0.1243,
-      "estimate": 0.7086,
-      "event_ticker": "KXNBAPTS-27JAN02CLECHA",
-      "fee_est": 0.1791,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 42.0,
-        "queue_at_placement": 0.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.299081,
-      "group_key": "27JAN02CLECHA|CLEEMOBLEY4",
-      "kelly_mult": 0.45,
-      "last_bid": 0.57,
-      "last_volume": 2.0,
-      "limit_price": 0.58,
-      "order_id": "C1O-1798882204558-MOBLEY4-15",
-      "placed_utc": "2027-01-02T09:30:04+00:00",
-      "player_name": "Evan Mobley",
-      "projection": {
-        "base_rate_pm": 0.5044,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9759,
-        "mu": 18.0959,
-        "n_games": 15,
-        "pace_factor": 0.9997,
-        "playable": true,
-        "position": "C",
-        "proj_min": 34.77,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 5.9841,
-        "stat": "pts",
-        "usage_factor": 1.0576,
-        "var": 35.8096
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 15,
-      "ticker": "KXNBAPTS-27JAN02CLECHA-CLEEMOBLEY4-15",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-02T18:00:00+00:00",
-      "title": "Evan Mobley: 15+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02clecha"
-    },
     "C1O-1798883706165-CHELL45-30": {
       "book_depth": {
         "book_seen": true,
@@ -469,6 +378,91 @@
       "tipoff_utc": "2027-01-02T22:00:00+00:00",
       "title": "Jalen Brunson: 20+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02nykden"
+    },
+    "C1O-1798885205117-IABATE14-5": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.504,
+        "limit_c": 79.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 3375.0,
+        "opp_top_levels": [
+          [
+            17.0,
+            801.0
+          ],
+          [
+            16.0,
+            1250.0
+          ],
+          [
+            15.0,
+            1324.0
+          ]
+        ],
+        "opp_within2c_qty": 3375.0,
+        "side": "yes",
+        "side_top3_qty": 10242.0,
+        "side_top_levels": [
+          [
+            78.0,
+            5.0
+          ],
+          [
+            77.0,
+            1225.0
+          ],
+          [
+            76.0,
+            9012.0
+          ]
+        ],
+        "side_within2c_qty": 10242.0
+      },
+      "contracts": 31,
+      "cost_est": 24.5801,
+      "entry_edge": 0.1542,
+      "estimate": 0.9472,
+      "event_ticker": "KXNBAPTS-27JAN02CLECHA",
+      "fee_est": 0.0901,
+      "full_kelly": 0.74508,
+      "group_key": "27JAN02CLECHA|CHAMDIABATE14",
+      "kelly_mult": 0.45,
+      "last_bid": 0.78,
+      "last_volume": 0.0,
+      "limit_price": 0.79,
+      "order_id": "C1O-1798885205117-IABATE14-5",
+      "placed_utc": "2027-01-02T10:20:05+00:00",
+      "player_name": "Moussa Diabat\u00e9",
+      "projection": {
+        "base_rate_pm": 0.3494,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.031,
+        "mu": 11.094,
+        "n_games": 15,
+        "pace_factor": 0.996,
+        "playable": true,
+        "position": "F",
+        "proj_min": 29.76,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.6046,
+        "stat": "pts",
+        "usage_factor": 1.0389,
+        "var": 21.2021
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 5,
+      "ticker": "KXNBAPTS-27JAN02CLECHA-CHAMDIABATE14-5",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-02T18:00:00+00:00",
+      "title": "Moussa Diabat\u00e9: 5+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02clecha"
     }
   },
   "peak_equity": 1000.8788,
@@ -567,7 +561,7 @@
   },
   "reset_id": "computer_one_reset_jan2_2027",
   "reset_utc": "2027-01-02T06:00:01+00:00",
-  "run_gap_s": 294.7,
+  "run_gap_s": 298.0,
   "start_bankroll": 1000.0,
   "started_utc": "2027-01-02T06:00:01+00:00",
   "state_version": 3,
