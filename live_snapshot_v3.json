@@ -1,23 +1,23 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Jan 2, 2027 2:00:48 AM ET",
-  "updated_at_iso": "2027-01-02T02:00:48-05:00",
-  "updated_at_utc": "2027-01-02T07:00:48+00:00",
-  "updatedAt": "2027-01-02T02:00:48-05:00",
-  "updatedAtLabel": "Jan 2, 2027 2:00 AM ET",
+  "updated_at_et": "Jan 2, 2027 2:05:51 AM ET",
+  "updated_at_iso": "2027-01-02T02:05:51-05:00",
+  "updated_at_utc": "2027-01-02T07:05:51+00:00",
+  "updatedAt": "2027-01-02T02:05:51-05:00",
+  "updatedAtLabel": "Jan 2, 2027 2:05 AM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 4000.0,
-    "equity": 4098.55,
-    "mtm_pnl": 98.55,
-    "mtm_roi_pct": 2.46,
-    "cash": 4073.8,
-    "open_cost": 554.81,
+    "equity": 4097.48,
+    "mtm_pnl": 97.48,
+    "mtm_roi_pct": 2.44,
+    "cash": 3960.67,
+    "open_cost": 554.8,
     "realized": 98.33,
-    "open_count": 1,
-    "resting_count": 23,
+    "open_count": 4,
+    "resting_count": 20,
     "settled": 42,
     "wins": 30,
     "losses": 12,
@@ -25,11 +25,11 @@
     "bots_running": 4,
     "bots_total": 4,
     "startingCapital": 4000.0,
-    "mtmPnl": 98.55,
-    "mtmRoiPct": 2.46,
-    "openCost": 554.81,
-    "openCount": 1,
-    "pendingCount": 23
+    "mtmPnl": 97.48,
+    "mtmRoiPct": 2.44,
+    "openCost": 554.8,
+    "openCount": 4,
+    "pendingCount": 20
   },
   "accounts": [
     {
@@ -2502,9 +2502,9 @@
       "settled": 0,
       "open_count": 1,
       "resting_count": 2,
-      "last_cycle_et": "Jan 02 02:00:02 AM ET",
-      "cycle_duration_s": 1.16,
-      "run_gap_s": 297.7,
+      "last_cycle_et": "Jan 02 02:05:05 AM ET",
+      "cycle_duration_s": 3.5,
+      "run_gap_s": 299.6,
       "last_cycle_status": "ok",
       "started_et": "Jan 2 1:00 AM ET",
       "open_positions": [
@@ -2558,7 +2558,7 @@
           "limit_price": 0.62,
           "tier_pct": 0.025,
           "cost_est": 24.96,
-          "queue_ahead": 0,
+          "queue_ahead": 0.0,
           "placed_et": "Jan 2 1:45 AM ET"
         }
       ],
@@ -2588,7 +2588,7 @@
           "limit_price": 0.62,
           "tier_pct": 0.025,
           "cost_est": 24.96,
-          "queue_ahead": 0,
+          "queue_ahead": 0.0,
           "placed_et": "Jan 2 1:45 AM ET"
         }
       ],
@@ -2646,12 +2646,16 @@
         {
           "t": "Jan 2 2:00 AM ET",
           "v": 1000.22
+        },
+        {
+          "t": "Jan 2 2:05 AM ET",
+          "v": 1000.22
         }
       ],
       "openCost": 54.97,
       "openCount": 1,
       "pendingCount": 2,
-      "lastCycle": "Jan 02 02:00:02 AM ET",
+      "lastCycle": "Jan 02 02:05:05 AM ET",
       "archived": false,
       "entry_control_label": "Max 10 bets a day, 3 per game",
       "entry_limits": {
@@ -2691,9 +2695,9 @@
       "settled": 52,
       "open_count": 26,
       "resting_count": 0,
-      "last_cycle_et": "Jan 02 02:00:17 AM ET",
-      "cycle_duration_s": 15.4,
-      "run_gap_s": 288.7,
+      "last_cycle_et": "Jan 02 02:05:15 AM ET",
+      "cycle_duration_s": 14.25,
+      "run_gap_s": 284.7,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -5267,14 +5271,14 @@
           "v": 687.9
         },
         {
-          "t": "Jan 2 2:00 AM ET",
+          "t": "Jan 2 2:05 AM ET",
           "v": 661.17
         }
       ],
       "openCost": 194.22,
       "openCount": 26,
       "pendingCount": 0,
-      "lastCycle": "Jan 02 02:00:17 AM ET",
+      "lastCycle": "Jan 02 02:05:15 AM ET",
       "archived": true,
       "can_take_new_bets": false,
       "entries_paused": true,
@@ -5286,28 +5290,98 @@
       "name": "Favorites Big Bets — same signals as Favorites · confidence Kelly 2–10% · $100/game · 40% open",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1091.15,
-      "mtm_pnl": 91.15,
-      "mtm_roi_pct": 9.11,
+      "equity": 1090.08,
+      "mtm_pnl": 90.08,
+      "mtm_roi_pct": 9.01,
       "peak_equity": 1091.15,
-      "drawdown_pct": 0.0,
-      "cash": 1091.15,
-      "open_cost": 394.79,
-      "positions_cost": 0.0,
-      "positions_mark_value": 0.0,
+      "drawdown_pct": 0.1,
+      "cash": 978.02,
+      "open_cost": 394.78,
+      "positions_cost": 113.12,
+      "positions_mark_value": 112.06,
       "realized": 91.15,
       "wins": 19,
       "losses": 5,
       "win_rate_pct": 79.17,
       "settled": 24,
-      "open_count": 0,
-      "resting_count": 14,
-      "last_cycle_et": "Jan 02 02:00:25 AM ET",
-      "cycle_duration_s": 8.22,
-      "run_gap_s": 298.1,
+      "open_count": 3,
+      "resting_count": 11,
+      "last_cycle_et": "Jan 02 02:05:22 AM ET",
+      "cycle_duration_s": 6.8,
+      "run_gap_s": 290.9,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
-      "open_positions": [],
+      "open_positions": [
+        {
+          "trade_id": "FBB-0092",
+          "ticker": "KXNCAAMBGAME-27JAN02ELONWM-WM",
+          "title": "William & Mary wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02elonwm",
+          "side": "YES",
+          "contracts": 90,
+          "entry_price": 0.78,
+          "tier_pct": 0.0648,
+          "cost": 70.47,
+          "mark_bid": 0.78,
+          "peak_bid": 0.78,
+          "mark_value": 70.2,
+          "unrealized": -0.27,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.78,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Jan 2 2:05 AM ET"
+        },
+        {
+          "trade_id": "FBB-0090",
+          "ticker": "KXNCAAMBGAME-27JAN02EVANUNI-UNI",
+          "title": "Northern Iowa wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02evanuni",
+          "side": "YES",
+          "contracts": 32,
+          "entry_price": 0.66,
+          "tier_pct": 0.02,
+          "cost": 21.25,
+          "mark_bid": 0.65,
+          "peak_bid": 0.66,
+          "mark_value": 20.8,
+          "unrealized": -0.45,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.66,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Jan 2 2:05 AM ET"
+        },
+        {
+          "trade_id": "FBB-0091",
+          "ticker": "KXNCAAMBGAME-27JAN02WMUAKR-AKR",
+          "title": "Akron wins",
+          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02wmuakr",
+          "side": "YES",
+          "contracts": 27,
+          "entry_price": 0.79,
+          "tier_pct": 0.02,
+          "cost": 21.41,
+          "mark_bid": 0.78,
+          "peak_bid": 0.79,
+          "mark_value": 21.06,
+          "unrealized": -0.35,
+          "clv_kalshi_c": null,
+          "entry_price_logged": 0.79,
+          "partial_exit_price": null,
+          "partial_exit_contracts": null,
+          "hold_to_settlement_pnl": null,
+          "orig_contracts": null,
+          "clv_books_c": null,
+          "opened_et": "Jan 2 2:05 AM ET"
+        }
+      ],
       "resting_orders": [
         {
           "kind": "entry",
@@ -5334,7 +5408,7 @@
           "limit_price": 0.77,
           "tier_pct": 0.02,
           "cost_est": 20.87,
-          "queue_ahead": 31910.45,
+          "queue_ahead": 31801.65,
           "placed_et": "Jan 1 8:00 PM ET"
         },
         {
@@ -5409,20 +5483,6 @@
         },
         {
           "kind": "entry",
-          "order_id": "ORD-FBB-0083",
-          "ticker": "KXNCAAMBGAME-27JAN02EVANUNI-UNI",
-          "title": "Northern Iowa wins",
-          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02evanuni",
-          "side": "YES",
-          "contracts": 32,
-          "limit_price": 0.66,
-          "tier_pct": 0.02,
-          "cost_est": 21.25,
-          "queue_ahead": 0,
-          "placed_et": "Jan 2 2:00 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "ORD-FBB-0084",
           "ticker": "KXNCAAMBGAME-27JAN02USCIND-IND",
           "title": "Indiana wins",
@@ -5432,7 +5492,7 @@
           "limit_price": 0.72,
           "tier_pct": 0.02,
           "cost_est": 21.71,
-          "queue_ahead": 1022.0,
+          "queue_ahead": 1021.66,
           "placed_et": "Jan 2 2:00 AM ET"
         },
         {
@@ -5465,20 +5525,6 @@
         },
         {
           "kind": "entry",
-          "order_id": "ORD-FBB-0087",
-          "ticker": "KXNCAAMBGAME-27JAN02WMUAKR-AKR",
-          "title": "Akron wins",
-          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02wmuakr",
-          "side": "YES",
-          "contracts": 27,
-          "limit_price": 0.79,
-          "tier_pct": 0.02,
-          "cost_est": 21.41,
-          "queue_ahead": 0,
-          "placed_et": "Jan 2 2:00 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "ORD-FBB-0088",
           "ticker": "KXNCAAMBGAME-27JAN02BUFFKENT-KENT",
           "title": "Kent St. wins",
@@ -5489,20 +5535,6 @@
           "tier_pct": 0.0264,
           "cost_est": 28.22,
           "queue_ahead": 3404.01,
-          "placed_et": "Jan 2 2:00 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "ORD-FBB-0089",
-          "ticker": "KXNCAAMBGAME-27JAN02ELONWM-WM",
-          "title": "William & Mary wins",
-          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02elonwm",
-          "side": "YES",
-          "contracts": 90,
-          "limit_price": 0.78,
-          "tier_pct": 0.0648,
-          "cost_est": 70.47,
-          "queue_ahead": 0.01,
           "placed_et": "Jan 2 2:00 AM ET"
         }
       ],
@@ -5532,7 +5564,7 @@
           "limit_price": 0.77,
           "tier_pct": 0.02,
           "cost_est": 20.87,
-          "queue_ahead": 31910.45,
+          "queue_ahead": 31801.65,
           "placed_et": "Jan 1 8:00 PM ET"
         },
         {
@@ -5607,20 +5639,6 @@
         },
         {
           "kind": "entry",
-          "order_id": "ORD-FBB-0083",
-          "ticker": "KXNCAAMBGAME-27JAN02EVANUNI-UNI",
-          "title": "Northern Iowa wins",
-          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02evanuni",
-          "side": "YES",
-          "contracts": 32,
-          "limit_price": 0.66,
-          "tier_pct": 0.02,
-          "cost_est": 21.25,
-          "queue_ahead": 0,
-          "placed_et": "Jan 2 2:00 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "ORD-FBB-0084",
           "ticker": "KXNCAAMBGAME-27JAN02USCIND-IND",
           "title": "Indiana wins",
@@ -5630,7 +5648,7 @@
           "limit_price": 0.72,
           "tier_pct": 0.02,
           "cost_est": 21.71,
-          "queue_ahead": 1022.0,
+          "queue_ahead": 1021.66,
           "placed_et": "Jan 2 2:00 AM ET"
         },
         {
@@ -5663,20 +5681,6 @@
         },
         {
           "kind": "entry",
-          "order_id": "ORD-FBB-0087",
-          "ticker": "KXNCAAMBGAME-27JAN02WMUAKR-AKR",
-          "title": "Akron wins",
-          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02wmuakr",
-          "side": "YES",
-          "contracts": 27,
-          "limit_price": 0.79,
-          "tier_pct": 0.02,
-          "cost_est": 21.41,
-          "queue_ahead": 0,
-          "placed_et": "Jan 2 2:00 AM ET"
-        },
-        {
-          "kind": "entry",
           "order_id": "ORD-FBB-0088",
           "ticker": "KXNCAAMBGAME-27JAN02BUFFKENT-KENT",
           "title": "Kent St. wins",
@@ -5687,20 +5691,6 @@
           "tier_pct": 0.0264,
           "cost_est": 28.22,
           "queue_ahead": 3404.01,
-          "placed_et": "Jan 2 2:00 AM ET"
-        },
-        {
-          "kind": "entry",
-          "order_id": "ORD-FBB-0089",
-          "ticker": "KXNCAAMBGAME-27JAN02ELONWM-WM",
-          "title": "William & Mary wins",
-          "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02elonwm",
-          "side": "YES",
-          "contracts": 90,
-          "limit_price": 0.78,
-          "tier_pct": 0.0648,
-          "cost_est": 70.47,
-          "queue_ahead": 0.01,
           "placed_et": "Jan 2 2:00 AM ET"
         }
       ],
@@ -6797,17 +6787,17 @@
           "v": 1091.15
         },
         {
-          "t": "Jan 2 2:00 AM ET",
-          "v": 1091.15
+          "t": "Jan 2 2:05 AM ET",
+          "v": 1090.08
         }
       ],
       "clv_n": 24,
       "avg_clv_kalshi_c": -0.19,
       "clv_positive_share": 0.458,
-      "openCost": 394.79,
-      "openCount": 0,
-      "pendingCount": 14,
-      "lastCycle": "Jan 02 02:00:25 AM ET",
+      "openCost": 394.78,
+      "openCount": 3,
+      "pendingCount": 11,
+      "lastCycle": "Jan 02 02:05:22 AM ET",
       "archived": false
     },
     {
@@ -6815,15 +6805,15 @@
       "name": "V5 Weather NO — NO on model <10% brackets priced ≥25% YES · evening next-day",
       "status": "archived",
       "start_bankroll": 1000.0,
-      "equity": 658.81,
-      "mtm_pnl": -341.19,
-      "mtm_roi_pct": -34.12,
+      "equity": 658.91,
+      "mtm_pnl": -341.09,
+      "mtm_roi_pct": -34.11,
       "peak_equity": 1000.14,
-      "drawdown_pct": 34.13,
+      "drawdown_pct": 34.12,
       "cash": 591.83,
       "open_cost": 263.81,
       "positions_cost": 263.81,
-      "positions_mark_value": 66.98,
+      "positions_mark_value": 67.08,
       "realized": -144.36,
       "wins": 13,
       "losses": 6,
@@ -6831,9 +6821,9 @@
       "settled": 19,
       "open_count": 20,
       "resting_count": 0,
-      "last_cycle_et": "Jan 02 02:00:33 AM ET",
-      "cycle_duration_s": 16.15,
-      "run_gap_s": 291.1,
+      "last_cycle_et": "Jan 02 02:05:39 AM ET",
+      "cycle_duration_s": 24.06,
+      "run_gap_s": 282.9,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -6870,10 +6860,10 @@
           "entry_price": 0.75,
           "tier_pct": 0.01545,
           "cost": 0.75,
-          "mark_bid": 0.69,
+          "mark_bid": 0.7,
           "peak_bid": 0.75,
-          "mark_value": 0.69,
-          "unrealized": -0.06,
+          "mark_value": 0.7,
+          "unrealized": -0.05,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.75,
           "partial_exit_price": null,
@@ -7008,10 +6998,10 @@
           "entry_price": 0.78,
           "tier_pct": 0.025,
           "cost": 21.14,
-          "mark_bid": 0.79,
+          "mark_bid": 0.8,
           "peak_bid": 0.85,
-          "mark_value": 21.33,
-          "unrealized": 0.19,
+          "mark_value": 21.6,
+          "unrealized": 0.46,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.78,
           "partial_exit_price": null,
@@ -7192,10 +7182,10 @@
           "entry_price": 0.68,
           "tier_pct": 0.025,
           "cost": 0.68,
-          "mark_bid": 0.68,
+          "mark_bid": 0.5,
           "peak_bid": 0.68,
-          "mark_value": 0.68,
-          "unrealized": -0.0,
+          "mark_value": 0.5,
+          "unrealized": -0.18,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.68,
           "partial_exit_price": null,
@@ -8238,8 +8228,8 @@
           "v": 684.88
         },
         {
-          "t": "Jan 2 2:00 AM ET",
-          "v": 658.81
+          "t": "Jan 2 2:05 AM ET",
+          "v": 658.91
         }
       ],
       "clv_n": 35,
@@ -8248,7 +8238,7 @@
       "openCost": 263.81,
       "openCount": 20,
       "pendingCount": 0,
-      "lastCycle": "Jan 02 02:00:33 AM ET",
+      "lastCycle": "Jan 02 02:05:39 AM ET",
       "archived": true,
       "can_take_new_bets": false,
       "entries_paused": true,
@@ -8276,9 +8266,9 @@
       "settled": 18,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Jan 02 02:00:22 AM ET",
-      "cycle_duration_s": 5.53,
-      "run_gap_s": 297.1,
+      "last_cycle_et": "Jan 02 02:05:20 AM ET",
+      "cycle_duration_s": 4.71,
+      "run_gap_s": 293.9,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -9191,7 +9181,7 @@
           "v": 1007.18
         },
         {
-          "t": "Jan 2 2:00 AM ET",
+          "t": "Jan 2 2:05 AM ET",
           "v": 1007.18
         }
       ],
@@ -9201,7 +9191,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Jan 02 02:00:22 AM ET",
+      "lastCycle": "Jan 02 02:05:20 AM ET",
       "archived": false
     },
     {
@@ -9225,9 +9215,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 7,
-      "last_cycle_et": "Jan 02 02:00:48 AM ET",
-      "cycle_duration_s": 15.28,
-      "run_gap_s": 293.3,
+      "last_cycle_et": "Jan 02 02:05:51 AM ET",
+      "cycle_duration_s": 11.82,
+      "run_gap_s": 292.0,
       "last_cycle_status": "ok",
       "started_et": "Jan 2 1:55 AM ET",
       "open_positions": [],
@@ -9285,7 +9275,7 @@
           "limit_price": 0.9,
           "tier_pct": 0.02941,
           "cost_est": 28.85,
-          "queue_ahead": 695192.78,
+          "queue_ahead": 695057.13,
           "placed_et": "Jan 2 1:55 AM ET"
         },
         {
@@ -9299,7 +9289,7 @@
           "limit_price": 0.9,
           "tier_pct": 0.02941,
           "cost_est": 28.85,
-          "queue_ahead": 73612.85,
+          "queue_ahead": 73088.45,
           "placed_et": "Jan 2 1:55 AM ET"
         },
         {
@@ -9327,7 +9317,7 @@
           "limit_price": 0.72,
           "tier_pct": 0.00959,
           "cost_est": 9.41,
-          "queue_ahead": 55710.78,
+          "queue_ahead": 55703.13,
           "placed_et": "Jan 2 2:00 AM ET"
         }
       ],
@@ -9385,7 +9375,7 @@
           "limit_price": 0.9,
           "tier_pct": 0.02941,
           "cost_est": 28.85,
-          "queue_ahead": 695192.78,
+          "queue_ahead": 695057.13,
           "placed_et": "Jan 2 1:55 AM ET"
         },
         {
@@ -9399,7 +9389,7 @@
           "limit_price": 0.9,
           "tier_pct": 0.02941,
           "cost_est": 28.85,
-          "queue_ahead": 73612.85,
+          "queue_ahead": 73088.45,
           "placed_et": "Jan 2 1:55 AM ET"
         },
         {
@@ -9427,7 +9417,7 @@
           "limit_price": 0.72,
           "tier_pct": 0.00959,
           "cost_est": 9.41,
-          "queue_ahead": 55710.78,
+          "queue_ahead": 55703.13,
           "placed_et": "Jan 2 2:00 AM ET"
         }
       ],
@@ -9440,6 +9430,10 @@
         },
         {
           "t": "Jan 2 2:00 AM ET",
+          "v": 1000.0
+        },
+        {
+          "t": "Jan 2 2:05 AM ET",
           "v": 1000.0
         }
       ],
@@ -9542,7 +9536,7 @@
       "openCost": 105.05,
       "openCount": 0,
       "pendingCount": 7,
-      "lastCycle": "Jan 02 02:00:48 AM ET",
+      "lastCycle": "Jan 02 02:05:51 AM ET",
       "archived": false
     }
   ]

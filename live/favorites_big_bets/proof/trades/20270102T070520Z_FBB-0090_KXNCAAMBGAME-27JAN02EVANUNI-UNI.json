@@ -1,0 +1,179 @@
+{
+  "contracts": 32,
+  "cost": 21.2457,
+  "extra": {
+    "order": {
+      "book_count": 6,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.013,
+        "limit_c": 66.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 17334.42,
+        "opp_top_levels": [
+          [
+            33.0,
+            10569.0
+          ],
+          [
+            32.0,
+            2039.0
+          ],
+          [
+            31.0,
+            4726.42
+          ]
+        ],
+        "opp_within2c_qty": 17334.42,
+        "side": "yes",
+        "side_top3_qty": 17806.99,
+        "side_top_levels": [
+          [
+            65.0,
+            6105.98
+          ],
+          [
+            64.0,
+            3169.01
+          ],
+          [
+            63.0,
+            8532.0
+          ]
+        ],
+        "side_within2c_qty": 17806.99
+      },
+      "book_disagreement": 0.0251,
+      "contracts": 32,
+      "cost_est": 21.2458,
+      "entry_edge": 0.005,
+      "estimate": 0.6689,
+      "game_start_utc": "2027-01-02T19:00:00.000Z",
+      "group_key": "27JAN02EVANUNI",
+      "last_volume": 3382.12,
+      "limit_price": 0.66,
+      "order_id": "ORD-FBB-0083",
+      "placed_utc": "2027-01-02T07:00:22+00:00",
+      "queue_ahead": 0,
+      "side": "yes",
+      "sizing": {
+        "drawdown_pct": 0.0,
+        "kelly_full": 0.0148,
+        "kelly_raw_frac": 0.0067,
+        "q_agree": 0.6,
+        "q_books": 1.05,
+        "q_fav": 0.955,
+        "rem_game_cap": 100.0,
+        "rem_open": 259.5
+      },
+      "ticker": "KXNCAAMBGAME-27JAN02EVANUNI-UNI",
+      "tier_pct": 0.02,
+      "title": "Northern Iowa wins",
+      "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02evanuni"
+    }
+  },
+  "fee": 0.1257,
+  "fetched_utc": "2027-01-02T07:05:20+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-04T19:00:00Z",
+    "created_time": "2026-12-29T19:16:40.522371Z",
+    "custom_strike": {
+      "basketball_team": "a61964ed-1b65-46f3-8478-994ecf281697"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNCAAMBGAME-27JAN02EVANUNI",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-02T22:00:00Z",
+    "expiration_value": "",
+    "last_price_dollars": "0.6600",
+    "latest_expiration_time": "2027-01-04T19:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.3500",
+    "no_bid_dollars": "0.3300",
+    "no_sub_title": "Northern Iowa",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-02T22:00:00Z",
+    "open_interest_fp": "3004.70",
+    "open_time": "2026-12-29T19:17:00Z",
+    "previous_price_dollars": "0.7000",
+    "previous_yes_ask_dollars": "0.7000",
+    "previous_yes_bid_dollars": "0.6800",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Northern Iowa wins the Evansville vs Northern Iowa men's college basketball game originally scheduled for Jan 2, 2027, then the market resolves to Yes.",
+    "rules_secondary": "If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, both markets will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 45,
+    "status": "active",
+    "strike_type": "structured",
+    "ticker": "KXNCAAMBGAME-27JAN02EVANUNI-UNI",
+    "title": "Northern Iowa wins",
+    "updated_time": "2026-12-29T19:17:26.70092Z",
+    "volume_24h_fp": "3381.80",
+    "volume_fp": "3382.12",
+    "yes_ask_dollars": "0.6700",
+    "yes_ask_size_fp": "10669.00",
+    "yes_bid_dollars": "0.6500",
+    "yes_bid_size_fp": "6105.98",
+    "yes_sub_title": "Northern Iowa"
+  },
+  "meta": {
+    "book_count": 6,
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": 0.013,
+      "limit_c": 66.0,
+      "limit_queue_qty": 0,
+      "opp_top3_qty": 17334.42,
+      "opp_top_levels": [
+        [
+          33.0,
+          10569.0
+        ],
+        [
+          32.0,
+          2039.0
+        ],
+        [
+          31.0,
+          4726.42
+        ]
+      ],
+      "opp_within2c_qty": 17334.42,
+      "side": "yes",
+      "side_top3_qty": 17806.99,
+      "side_top_levels": [
+        [
+          65.0,
+          6105.98
+        ],
+        [
+          64.0,
+          3169.01
+        ],
+        [
+          63.0,
+          8532.0
+        ]
+      ],
+      "side_within2c_qty": 17806.99
+    },
+    "book_disagreement": 0.0251,
+    "entry_edge": 0.005,
+    "estimate": 0.6689,
+    "fill_trigger": "queue_cleared",
+    "game_start_utc": "2027-01-02T19:00:00.000Z",
+    "group_key": "27JAN02EVANUNI",
+    "tier_pct": 0.02
+  },
+  "price": 0.66,
+  "side": "yes"
+}
