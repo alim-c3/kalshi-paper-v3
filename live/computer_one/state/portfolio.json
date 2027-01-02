@@ -1,6 +1,6 @@
 {
-  "cash": 702.2486,
-  "checksum": "d9dae706a82cc987",
+  "cash": 769.2486,
+  "checksum": "ef4eb3fab069ee68",
   "closed": [
     {
       "book_depth": {
@@ -10917,17 +10917,425 @@
       "trade_id": "C1-0102",
       "unrealized_pnl": -9.7731,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01orldet"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.311,
+        "limit_c": 63.0,
+        "limit_queue_qty": 36.62,
+        "opp_top3_qty": 178.0,
+        "opp_top_levels": [
+          [
+            36.0,
+            35.0
+          ],
+          [
+            35.0,
+            36.0
+          ],
+          [
+            34.0,
+            107.0
+          ]
+        ],
+        "opp_within2c_qty": 178.0,
+        "side": "yes",
+        "side_top3_qty": 338.62,
+        "side_top_levels": [
+          [
+            63.0,
+            36.62
+          ],
+          [
+            62.0,
+            245.0
+          ],
+          [
+            61.0,
+            57.0
+          ]
+        ],
+        "side_within2c_qty": 338.62
+      },
+      "clv_kalshi_c": 4.5,
+      "clv_kalshi_mid": 0.675,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-02T00:45:02+00:00",
+      "contracts": 16,
+      "cost": 10.1453,
+      "early_exit": false,
+      "entry_edge": 0.1637,
+      "estimate": 0.7978,
+      "event_ticker": "KXNBAAST-27JAN01PHIMIL",
+      "exit_reason": "settlement",
+      "fee": 0.0653,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.447467,
+      "group_key": "27JAN01PHIMIL|PHILJAMES23",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 15.84,
+      "min_bid": 0.25,
+      "opened_utc": "2027-01-01T14:30:02+00:00",
+      "payout": 16.0,
+      "peak_bid": 0.99,
+      "player_name": "LeBron James",
+      "pnl": 5.8547,
+      "price": 0.63,
+      "projection": {
+        "base_rate_pm": 0.2268,
+        "injury_status": "active",
+        "key_teammates_out": 1,
+        "matchup_factor": 1.0389,
+        "mu": 8.0526,
+        "n_games": 15,
+        "pace_factor": 1.003,
+        "playable": true,
+        "position": "F",
+        "proj_min": 32.89,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 3.0032,
+        "stat": "ast",
+        "usage_factor": 1.0361,
+        "var": 9.0189
+      },
+      "queue_init": 36.62,
+      "result": "yes",
+      "settled_utc": "2027-01-02T03:05:01+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270101T143002Z_C1-0109_KXNBAAST-27JAN01PHIMIL-PHILJAMES23-6.json",
+      "snapshot_sha256": "bac3e99493d2b1407e4ffdca6fb7c9adae7b52b040d606c5998b2dbbddd34659",
+      "stat": "ast",
+      "threshold": 6,
+      "ticker": "KXNBAAST-27JAN01PHIMIL-PHILJAMES23-6",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-02T01:00:00+00:00",
+      "title": "LeBron James: 6+ assists",
+      "trade_id": "C1-0109",
+      "unrealized_pnl": 5.6947,
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01phimil"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.0,
+        "limit_c": 56.0,
+        "limit_queue_qty": 515.0,
+        "opp_top3_qty": 1377.0,
+        "opp_top_levels": [
+          [
+            43.0,
+            46.0
+          ],
+          [
+            41.0,
+            26.0
+          ],
+          [
+            40.0,
+            1305.0
+          ]
+        ],
+        "opp_within2c_qty": 72.0,
+        "side": "no",
+        "side_top3_qty": 1377.0,
+        "side_top_levels": [
+          [
+            56.0,
+            515.0
+          ],
+          [
+            55.0,
+            611.0
+          ],
+          [
+            54.0,
+            251.0
+          ]
+        ],
+        "side_within2c_qty": 1377.0
+      },
+      "clv_kalshi_c": 1.0,
+      "clv_kalshi_mid": 0.57,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-02T00:15:02+00:00",
+      "contracts": 18,
+      "cost": 10.1577,
+      "early_exit": false,
+      "entry_edge": 0.1727,
+      "estimate": 0.7372,
+      "event_ticker": "KXNBAPTS-27JAN01LACTOR",
+      "exit_reason": "settlement",
+      "fee": 0.0777,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.39658,
+      "group_key": "27JAN01LACTOR|LACAGORDON32",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 17.82,
+      "min_bid": 0.31,
+      "opened_utc": "2027-01-01T18:50:02+00:00",
+      "payout": 18.0,
+      "peak_bid": 0.99,
+      "player_name": "Aaron Gordon",
+      "pnl": 7.8423,
+      "price": 0.56,
+      "projection": {
+        "base_rate_pm": 0.404,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9896,
+        "mu": 11.4654,
+        "n_games": 15,
+        "pace_factor": 1.004,
+        "playable": true,
+        "position": "F",
+        "proj_min": 26.59,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 5.6682,
+        "stat": "pts",
+        "usage_factor": 1.1019,
+        "var": 32.1279
+      },
+      "queue_init": 515.0,
+      "result": "no",
+      "settled_utc": "2027-01-02T03:05:01+00:00",
+      "side": "no",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270101T185002Z_C1-0121_KXNBAPTS-27JAN01LACTOR-LACAGORDON32-15.json",
+      "snapshot_sha256": "0301ae6f94a65ccd683e00dc02c02878ac83a6bbbb5c249607ef293ed808d517",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-27JAN01LACTOR-LACAGORDON32-15",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-02T00:30:00+00:00",
+      "title": "Aaron Gordon: 15+ points",
+      "trade_id": "C1-0121",
+      "unrealized_pnl": 7.6623,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01lactor"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.086,
+        "limit_c": 58.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 440.8,
+        "opp_top_levels": [
+          [
+            39.0,
+            74.0
+          ],
+          [
+            38.0,
+            105.0
+          ],
+          [
+            37.0,
+            261.8
+          ]
+        ],
+        "opp_within2c_qty": 440.8,
+        "side": "no",
+        "side_top3_qty": 524.0,
+        "side_top_levels": [
+          [
+            57.0,
+            81.0
+          ],
+          [
+            56.0,
+            112.0
+          ],
+          [
+            55.0,
+            331.0
+          ]
+        ],
+        "side_within2c_qty": 524.0
+      },
+      "clv_kalshi_c": 1.5,
+      "clv_kalshi_mid": 0.595,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-02T00:15:02+00:00",
+      "contracts": 17,
+      "cost": 9.9325,
+      "early_exit": false,
+      "entry_edge": 0.1727,
+      "estimate": 0.757,
+      "event_ticker": "KXNBAPTS-27JAN01LACTOR",
+      "exit_reason": "settlement",
+      "fee": 0.0725,
+      "fill_reason": "fifo_queue_cleared",
+      "full_kelly": 0.415465,
+      "group_key": "27JAN01LACTOR|LACBINGRAM7",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 16.83,
+      "min_bid": 0.56,
+      "opened_utc": "2027-01-01T18:05:03+00:00",
+      "payout": 17.0,
+      "peak_bid": 0.99,
+      "player_name": "Brandon Ingram",
+      "pnl": 7.0675,
+      "price": 0.58,
+      "projection": {
+        "base_rate_pm": 0.5101,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9896,
+        "mu": 15.4033,
+        "n_games": 15,
+        "pace_factor": 1.004,
+        "playable": true,
+        "position": "F",
+        "proj_min": 29.95,
+        "rest_days": 0,
+        "rest_factor": 0.975,
+        "sigma": 6.5953,
+        "stat": "pts",
+        "usage_factor": 1.0408,
+        "var": 43.4976
+      },
+      "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2027-01-02T03:05:01+00:00",
+      "side": "no",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270101T180503Z_C1-0119_KXNBAPTS-27JAN01LACTOR-LACBINGRAM7-20.json",
+      "snapshot_sha256": "91ff7789994d5a37eb453dc5de9e933bbcfc2d3d0dff927ff818415233e96fda",
+      "stat": "pts",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-27JAN01LACTOR-LACBINGRAM7-20",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-02T00:30:00+00:00",
+      "title": "Brandon Ingram: 20+ points",
+      "trade_id": "C1-0119",
+      "unrealized_pnl": 6.8975,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01lactor"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.098,
+        "limit_c": 61.0,
+        "limit_queue_qty": 5.0,
+        "opp_top3_qty": 1660.0,
+        "opp_top_levels": [
+          [
+            38.0,
+            415.0
+          ],
+          [
+            37.0,
+            88.0
+          ],
+          [
+            36.0,
+            1157.0
+          ]
+        ],
+        "opp_within2c_qty": 1660.0,
+        "side": "yes",
+        "side_top3_qty": 1365.0,
+        "side_top_levels": [
+          [
+            61.0,
+            5.0
+          ],
+          [
+            60.0,
+            50.0
+          ],
+          [
+            59.0,
+            1310.0
+          ]
+        ],
+        "side_within2c_qty": 1365.0
+      },
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.605,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-02T00:15:02+00:00",
+      "contracts": 16,
+      "cost": 9.8267,
+      "early_exit": false,
+      "entry_edge": 0.1491,
+      "estimate": 0.7633,
+      "event_ticker": "KXNBAPTS-27JAN01ORLDET",
+      "exit_reason": "settlement",
+      "fee": 0.0667,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.386581,
+      "group_key": "27JAN01ORLDET|DETATHOMPSON9",
+      "kelly_mult": 0.45,
+      "mark_ask": 1.0,
+      "mark_bid": 0.99,
+      "mark_value": 15.84,
+      "min_bid": 0.27,
+      "opened_utc": "2027-01-01T14:35:02+00:00",
+      "payout": 16.0,
+      "peak_bid": 0.99,
+      "player_name": "Ausar Thompson",
+      "pnl": 6.1733,
+      "price": 0.61,
+      "projection": {
+        "base_rate_pm": 0.3942,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9641,
+        "mu": 12.3948,
+        "n_games": 15,
+        "pace_factor": 0.9885,
+        "playable": true,
+        "position": "G",
+        "proj_min": 31.05,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 3.8931,
+        "stat": "pts",
+        "usage_factor": 1.0625,
+        "var": 15.156
+      },
+      "queue_init": 5.0,
+      "result": "yes",
+      "settled_utc": "2027-01-02T03:05:01+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270101T143502Z_C1-0110_KXNBAPTS-27JAN01ORLDET-DETATHOMPSON9-10.json",
+      "snapshot_sha256": "03ae4fe9fab9414d8314345e0895e11fa46931cccc0f7b78a298a0233546e5c7",
+      "stat": "pts",
+      "threshold": 10,
+      "ticker": "KXNBAPTS-27JAN01ORLDET-DETATHOMPSON9-10",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-02T00:30:00+00:00",
+      "title": "Ausar Thompson: 10+ points",
+      "trade_id": "C1-0110",
+      "unrealized_pnl": 6.0133,
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01orldet"
     }
   ],
-  "cycle_duration_s": 2.4,
-  "cycles": 894,
+  "cycle_duration_s": 2.25,
+  "cycles": 895,
   "day": "2027-01-01",
   "day_start_equity": 1025.5277,
-  "last_cycle_finished_et": "Jan 01 10:00:04 PM ET",
-  "last_cycle_finished_utc": "2027-01-02T03:00:04+00:00",
-  "last_cycle_started_et": "Jan 01 10:00:01 PM ET",
-  "last_cycle_started_utc": "2027-01-02T03:00:01+00:00",
-  "last_cycle_utc": "2027-01-02T03:00:04+00:00",
+  "last_cycle_finished_et": "Jan 01 10:05:03 PM ET",
+  "last_cycle_finished_utc": "2027-01-02T03:05:03+00:00",
+  "last_cycle_started_et": "Jan 01 10:05:01 PM ET",
+  "last_cycle_started_utc": "2027-01-02T03:05:01+00:00",
+  "last_cycle_utc": "2027-01-02T03:05:03+00:00",
   "open_orders": {},
   "peak_equity": 1255.722,
   "positions": {
@@ -10986,9 +11394,9 @@
       "full_kelly": 0.365049,
       "group_key": "27JAN01BOSUTA|BOSPPRITCHARD11",
       "kelly_mult": 0.45,
-      "mark_ask": 0.51,
-      "mark_bid": 0.5,
-      "mark_value": 9.0,
+      "mark_ask": 0.64,
+      "mark_bid": 0.55,
+      "mark_value": 9.9,
       "min_bid": 0.49,
       "opened_utc": "2027-01-01T17:10:03+00:00",
       "peak_bid": 0.55,
@@ -11024,7 +11432,7 @@
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Payton Pritchard: 6+ assists",
       "trade_id": "C1-0115",
-      "unrealized_pnl": -0.7983,
+      "unrealized_pnl": 0.1017,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01bosuta"
     },
     "KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8": {
@@ -11082,9 +11490,9 @@
       "full_kelly": 0.34528,
       "group_key": "27JAN01BOSUTA|UTAKGEORGE3",
       "kelly_mult": 0.45,
-      "mark_ask": 0.53,
-      "mark_bid": 0.52,
-      "mark_value": 10.4,
+      "mark_ask": 0.51,
+      "mark_bid": 0.5,
+      "mark_value": 10.0,
       "min_bid": 0.45,
       "opened_utc": "2027-01-01T14:45:03+00:00",
       "peak_bid": 0.61,
@@ -11120,7 +11528,7 @@
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Keyonte George: 8+ assists",
       "trade_id": "C1-0111",
-      "unrealized_pnl": 0.3125,
+      "unrealized_pnl": -0.0875,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01bosuta"
     },
     "KXNBAAST-27JAN01DALHOU-DALSALDAMA34-4": {
@@ -11178,7 +11586,7 @@
       "full_kelly": 0.428727,
       "group_key": "27JAN01DALHOU|DALSALDAMA34",
       "kelly_mult": 0.45,
-      "mark_ask": 0.01,
+      "mark_ask": 0.06,
       "mark_bid": 0.0,
       "mark_value": 0.0,
       "min_bid": 0.17,
@@ -11274,7 +11682,7 @@
       "full_kelly": 0.160255,
       "group_key": "27JAN01ORLDET|ORLJSUGGS4",
       "kelly_mult": 0.45,
-      "mark_ask": 0.02,
+      "mark_ask": 0.01,
       "mark_bid": 0.0,
       "mark_value": 0.0,
       "min_bid": 0.01,
@@ -11314,102 +11722,6 @@
       "trade_id": "C1-0106",
       "unrealized_pnl": -10.1757,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01orldet"
-    },
-    "KXNBAAST-27JAN01PHIMIL-PHILJAMES23-6": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.311,
-        "limit_c": 63.0,
-        "limit_queue_qty": 36.62,
-        "opp_top3_qty": 178.0,
-        "opp_top_levels": [
-          [
-            36.0,
-            35.0
-          ],
-          [
-            35.0,
-            36.0
-          ],
-          [
-            34.0,
-            107.0
-          ]
-        ],
-        "opp_within2c_qty": 178.0,
-        "side": "yes",
-        "side_top3_qty": 338.62,
-        "side_top_levels": [
-          [
-            63.0,
-            36.62
-          ],
-          [
-            62.0,
-            245.0
-          ],
-          [
-            61.0,
-            57.0
-          ]
-        ],
-        "side_within2c_qty": 338.62
-      },
-      "clv_kalshi_c": 4.5,
-      "clv_kalshi_mid": 0.675,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-02T00:45:02+00:00",
-      "contracts": 16,
-      "cost": 10.1453,
-      "entry_edge": 0.1637,
-      "estimate": 0.7978,
-      "event_ticker": "KXNBAAST-27JAN01PHIMIL",
-      "fee": 0.0653,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.447467,
-      "group_key": "27JAN01PHIMIL|PHILJAMES23",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 15.84,
-      "min_bid": 0.25,
-      "opened_utc": "2027-01-01T14:30:02+00:00",
-      "peak_bid": 0.99,
-      "player_name": "LeBron James",
-      "price": 0.63,
-      "projection": {
-        "base_rate_pm": 0.2268,
-        "injury_status": "active",
-        "key_teammates_out": 1,
-        "matchup_factor": 1.0389,
-        "mu": 8.0526,
-        "n_games": 15,
-        "pace_factor": 1.003,
-        "playable": true,
-        "position": "F",
-        "proj_min": 32.89,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 3.0032,
-        "stat": "ast",
-        "usage_factor": 1.0361,
-        "var": 9.0189
-      },
-      "queue_init": 36.62,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20270101T143002Z_C1-0109_KXNBAAST-27JAN01PHIMIL-PHILJAMES23-6.json",
-      "snapshot_sha256": "bac3e99493d2b1407e4ffdca6fb7c9adae7b52b040d606c5998b2dbbddd34659",
-      "stat": "ast",
-      "threshold": 6,
-      "ticker": "KXNBAAST-27JAN01PHIMIL-PHILJAMES23-6",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-02T01:00:00+00:00",
-      "title": "LeBron James: 6+ assists",
-      "trade_id": "C1-0109",
-      "unrealized_pnl": 5.6947,
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01phimil"
     },
     "KXNBAAST-27JAN01PHIMIL-PHITMAXEY0-6": {
       "book_depth": {
@@ -11466,10 +11778,10 @@
       "full_kelly": 0.294786,
       "group_key": "27JAN01PHIMIL|PHITMAXEY0",
       "kelly_mult": 0.45,
-      "mark_ask": 0.29,
-      "mark_bid": 0.18,
-      "mark_value": 3.78,
-      "min_bid": 0.18,
+      "mark_ask": 0.16,
+      "mark_bid": 0.02,
+      "mark_value": 0.42,
+      "min_bid": 0.02,
       "opened_utc": "2027-01-02T00:30:04+00:00",
       "peak_bid": 0.58,
       "player_name": "Tyrese Maxey",
@@ -11504,7 +11816,7 @@
       "tipoff_utc": "2027-01-02T01:00:00+00:00",
       "title": "Tyrese Maxey: 6+ assists",
       "trade_id": "C1-0125",
-      "unrealized_pnl": -5.5506,
+      "unrealized_pnl": -8.9106,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01phimil"
     },
     "KXNBAPTS-27JAN01BOSUTA-BOSNQUETA88-10": {
@@ -11755,11 +12067,11 @@
       "group_key": "27JAN01DALHOU|DALMCHRISTIE0",
       "kelly_mult": 0.45,
       "mark_ask": 0.98,
-      "mark_bid": 0.96,
-      "mark_value": 12.48,
+      "mark_bid": 0.97,
+      "mark_value": 12.61,
       "min_bid": 0.71,
       "opened_utc": "2027-01-02T01:05:03+00:00",
-      "peak_bid": 0.96,
+      "peak_bid": 0.97,
       "player_name": "Max Christie",
       "price": 0.7,
       "projection": {
@@ -11792,7 +12104,7 @@
       "tipoff_utc": "2027-01-02T01:30:00+00:00",
       "title": "Max Christie: 15+ points",
       "trade_id": "C1-0129",
-      "unrealized_pnl": 3.3322,
+      "unrealized_pnl": 3.4622,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01dalhou"
     },
     "KXNBAPTS-27JAN01DALHOU-DALMJOHNSON14-10": {
@@ -11850,12 +12162,12 @@
       "full_kelly": 0.248357,
       "group_key": "27JAN01DALHOU|DALMJOHNSON14",
       "kelly_mult": 0.45,
-      "mark_ask": 0.66,
-      "mark_bid": 0.65,
-      "mark_value": 20.15,
+      "mark_ask": 0.79,
+      "mark_bid": 0.77,
+      "mark_value": 23.87,
       "min_bid": 0.31,
       "opened_utc": "2027-01-01T18:40:03+00:00",
-      "peak_bid": 0.75,
+      "peak_bid": 0.77,
       "player_name": "Morez Johnson Jr.",
       "price": 0.31,
       "projection": {
@@ -11888,7 +12200,7 @@
       "tipoff_utc": "2027-01-02T01:30:00+00:00",
       "title": "Morez Johnson Jr.: 10+ points",
       "trade_id": "C1-0120",
-      "unrealized_pnl": 10.4239,
+      "unrealized_pnl": 14.1439,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01dalhou"
     },
     "KXNBAPTS-27JAN01DALHOU-HOUASENGUN28-25": {
@@ -11946,9 +12258,9 @@
       "full_kelly": 0.274228,
       "group_key": "27JAN01DALHOU|HOUASENGUN28",
       "kelly_mult": 0.45,
-      "mark_ask": 0.42,
-      "mark_bid": 0.41,
-      "mark_value": 10.66,
+      "mark_ask": 0.37,
+      "mark_bid": 0.35,
+      "mark_value": 9.1,
       "min_bid": 0.28,
       "opened_utc": "2027-01-02T00:40:02+00:00",
       "peak_bid": 0.53,
@@ -11984,296 +12296,8 @@
       "tipoff_utc": "2027-01-02T01:30:00+00:00",
       "title": "Alperen Sengun: 25+ points",
       "trade_id": "C1-0126",
-      "unrealized_pnl": 1.1951,
+      "unrealized_pnl": -0.3649,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01dalhou"
-    },
-    "KXNBAPTS-27JAN01LACTOR-LACAGORDON32-15": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.0,
-        "limit_c": 56.0,
-        "limit_queue_qty": 515.0,
-        "opp_top3_qty": 1377.0,
-        "opp_top_levels": [
-          [
-            43.0,
-            46.0
-          ],
-          [
-            41.0,
-            26.0
-          ],
-          [
-            40.0,
-            1305.0
-          ]
-        ],
-        "opp_within2c_qty": 72.0,
-        "side": "no",
-        "side_top3_qty": 1377.0,
-        "side_top_levels": [
-          [
-            56.0,
-            515.0
-          ],
-          [
-            55.0,
-            611.0
-          ],
-          [
-            54.0,
-            251.0
-          ]
-        ],
-        "side_within2c_qty": 1377.0
-      },
-      "clv_kalshi_c": 1.0,
-      "clv_kalshi_mid": 0.57,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-02T00:15:02+00:00",
-      "contracts": 18,
-      "cost": 10.1577,
-      "entry_edge": 0.1727,
-      "estimate": 0.7372,
-      "event_ticker": "KXNBAPTS-27JAN01LACTOR",
-      "fee": 0.0777,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.39658,
-      "group_key": "27JAN01LACTOR|LACAGORDON32",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 17.82,
-      "min_bid": 0.31,
-      "opened_utc": "2027-01-01T18:50:02+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Aaron Gordon",
-      "price": 0.56,
-      "projection": {
-        "base_rate_pm": 0.404,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9896,
-        "mu": 11.4654,
-        "n_games": 15,
-        "pace_factor": 1.004,
-        "playable": true,
-        "position": "F",
-        "proj_min": 26.59,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 5.6682,
-        "stat": "pts",
-        "usage_factor": 1.1019,
-        "var": 32.1279
-      },
-      "queue_init": 515.0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20270101T185002Z_C1-0121_KXNBAPTS-27JAN01LACTOR-LACAGORDON32-15.json",
-      "snapshot_sha256": "0301ae6f94a65ccd683e00dc02c02878ac83a6bbbb5c249607ef293ed808d517",
-      "stat": "pts",
-      "threshold": 15,
-      "ticker": "KXNBAPTS-27JAN01LACTOR-LACAGORDON32-15",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-02T00:30:00+00:00",
-      "title": "Aaron Gordon: 15+ points",
-      "trade_id": "C1-0121",
-      "unrealized_pnl": 7.6623,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01lactor"
-    },
-    "KXNBAPTS-27JAN01LACTOR-LACBINGRAM7-20": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.086,
-        "limit_c": 58.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 440.8,
-        "opp_top_levels": [
-          [
-            39.0,
-            74.0
-          ],
-          [
-            38.0,
-            105.0
-          ],
-          [
-            37.0,
-            261.8
-          ]
-        ],
-        "opp_within2c_qty": 440.8,
-        "side": "no",
-        "side_top3_qty": 524.0,
-        "side_top_levels": [
-          [
-            57.0,
-            81.0
-          ],
-          [
-            56.0,
-            112.0
-          ],
-          [
-            55.0,
-            331.0
-          ]
-        ],
-        "side_within2c_qty": 524.0
-      },
-      "clv_kalshi_c": 1.5,
-      "clv_kalshi_mid": 0.595,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-02T00:15:02+00:00",
-      "contracts": 17,
-      "cost": 9.9325,
-      "entry_edge": 0.1727,
-      "estimate": 0.757,
-      "event_ticker": "KXNBAPTS-27JAN01LACTOR",
-      "fee": 0.0725,
-      "fill_reason": "fifo_queue_cleared",
-      "full_kelly": 0.415465,
-      "group_key": "27JAN01LACTOR|LACBINGRAM7",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 16.83,
-      "min_bid": 0.56,
-      "opened_utc": "2027-01-01T18:05:03+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Brandon Ingram",
-      "price": 0.58,
-      "projection": {
-        "base_rate_pm": 0.5101,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9896,
-        "mu": 15.4033,
-        "n_games": 15,
-        "pace_factor": 1.004,
-        "playable": true,
-        "position": "F",
-        "proj_min": 29.95,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 6.5953,
-        "stat": "pts",
-        "usage_factor": 1.0408,
-        "var": 43.4976
-      },
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20270101T180503Z_C1-0119_KXNBAPTS-27JAN01LACTOR-LACBINGRAM7-20.json",
-      "snapshot_sha256": "91ff7789994d5a37eb453dc5de9e933bbcfc2d3d0dff927ff818415233e96fda",
-      "stat": "pts",
-      "threshold": 20,
-      "ticker": "KXNBAPTS-27JAN01LACTOR-LACBINGRAM7-20",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-02T00:30:00+00:00",
-      "title": "Brandon Ingram: 20+ points",
-      "trade_id": "C1-0119",
-      "unrealized_pnl": 6.8975,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01lactor"
-    },
-    "KXNBAPTS-27JAN01ORLDET-DETATHOMPSON9-10": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.098,
-        "limit_c": 61.0,
-        "limit_queue_qty": 5.0,
-        "opp_top3_qty": 1660.0,
-        "opp_top_levels": [
-          [
-            38.0,
-            415.0
-          ],
-          [
-            37.0,
-            88.0
-          ],
-          [
-            36.0,
-            1157.0
-          ]
-        ],
-        "opp_within2c_qty": 1660.0,
-        "side": "yes",
-        "side_top3_qty": 1365.0,
-        "side_top_levels": [
-          [
-            61.0,
-            5.0
-          ],
-          [
-            60.0,
-            50.0
-          ],
-          [
-            59.0,
-            1310.0
-          ]
-        ],
-        "side_within2c_qty": 1365.0
-      },
-      "clv_kalshi_c": -0.5,
-      "clv_kalshi_mid": 0.605,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-02T00:15:02+00:00",
-      "contracts": 16,
-      "cost": 9.8267,
-      "entry_edge": 0.1491,
-      "estimate": 0.7633,
-      "event_ticker": "KXNBAPTS-27JAN01ORLDET",
-      "fee": 0.0667,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.386581,
-      "group_key": "27JAN01ORLDET|DETATHOMPSON9",
-      "kelly_mult": 0.45,
-      "mark_ask": 1.0,
-      "mark_bid": 0.99,
-      "mark_value": 15.84,
-      "min_bid": 0.27,
-      "opened_utc": "2027-01-01T14:35:02+00:00",
-      "peak_bid": 0.99,
-      "player_name": "Ausar Thompson",
-      "price": 0.61,
-      "projection": {
-        "base_rate_pm": 0.3942,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9641,
-        "mu": 12.3948,
-        "n_games": 15,
-        "pace_factor": 0.9885,
-        "playable": true,
-        "position": "G",
-        "proj_min": 31.05,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 3.8931,
-        "stat": "pts",
-        "usage_factor": 1.0625,
-        "var": 15.156
-      },
-      "queue_init": 5.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20270101T143502Z_C1-0110_KXNBAPTS-27JAN01ORLDET-DETATHOMPSON9-10.json",
-      "snapshot_sha256": "03ae4fe9fab9414d8314345e0895e11fa46931cccc0f7b78a298a0233546e5c7",
-      "stat": "pts",
-      "threshold": 10,
-      "ticker": "KXNBAPTS-27JAN01ORLDET-DETATHOMPSON9-10",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-02T00:30:00+00:00",
-      "title": "Ausar Thompson: 10+ points",
-      "trade_id": "C1-0110",
-      "unrealized_pnl": 6.0133,
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01orldet"
     },
     "KXNBAREB-27JAN01BOSUTA-BOSBSCHEIERMAN55-6": {
       "book_depth": {
@@ -12330,7 +12354,7 @@
       "full_kelly": 0.254545,
       "group_key": "27JAN01BOSUTA|BOSBSCHEIERMAN55",
       "kelly_mult": 0.45,
-      "mark_ask": 0.48,
+      "mark_ask": 0.49,
       "mark_bid": 0.47,
       "mark_value": 8.93,
       "min_bid": 0.47,
@@ -12426,9 +12450,9 @@
       "full_kelly": 0.271183,
       "group_key": "27JAN01BOSUTA|BOSPPRITCHARD11",
       "kelly_mult": 0.45,
-      "mark_ask": 0.46,
-      "mark_bid": 0.44,
-      "mark_value": 7.92,
+      "mark_ask": 0.53,
+      "mark_bid": 0.34,
+      "mark_value": 6.12,
       "min_bid": 0.32,
       "opened_utc": "2027-01-02T02:05:03+00:00",
       "peak_bid": 0.57,
@@ -12464,7 +12488,7 @@
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Payton Pritchard: 4+ rebounds",
       "trade_id": "C1-0131",
-      "unrealized_pnl": -1.6985,
+      "unrealized_pnl": -3.4985,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01bosuta"
     },
     "KXNBAREB-27JAN01BOSUTA-BOSSHAUSER30-6": {
@@ -12522,10 +12546,10 @@
       "full_kelly": 0.721519,
       "group_key": "27JAN01BOSUTA|BOSSHAUSER30",
       "kelly_mult": 0.45,
-      "mark_ask": 0.94,
-      "mark_bid": 0.92,
-      "mark_value": 11.04,
-      "min_bid": 0.79,
+      "mark_ask": 0.99,
+      "mark_bid": 0.76,
+      "mark_value": 9.12,
+      "min_bid": 0.76,
       "opened_utc": "2027-01-02T01:00:04+00:00",
       "peak_bid": 0.92,
       "player_name": "Sam Hauser",
@@ -12560,7 +12584,7 @@
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Sam Hauser: 6+ rebounds",
       "trade_id": "C1-0128",
-      "unrealized_pnl": 1.2876,
+      "unrealized_pnl": -0.6324,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01bosuta"
     },
     "KXNBAREB-27JAN01DALHOU-DALMCHRISTIE0-4": {
@@ -12618,12 +12642,12 @@
       "full_kelly": 0.437899,
       "group_key": "27JAN01DALHOU|DALMCHRISTIE0",
       "kelly_mult": 0.45,
-      "mark_ask": 0.89,
-      "mark_bid": 0.87,
-      "mark_value": 13.92,
+      "mark_ask": 0.9,
+      "mark_bid": 0.89,
+      "mark_value": 14.24,
       "min_bid": 0.56,
       "opened_utc": "2027-01-01T17:15:02+00:00",
-      "peak_bid": 0.87,
+      "peak_bid": 0.89,
       "player_name": "Max Christie",
       "price": 0.6,
       "projection": {
@@ -12656,7 +12680,7 @@
       "tipoff_utc": "2027-01-02T01:30:00+00:00",
       "title": "Max Christie: 4+ rebounds",
       "trade_id": "C1-0116",
-      "unrealized_pnl": 4.2528,
+      "unrealized_pnl": 4.5728,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01dalhou"
     },
     "KXNBAREB-27JAN01LACTOR-LACKSANDERS4-4": {
@@ -12714,7 +12738,7 @@
       "full_kelly": 0.477055,
       "group_key": "27JAN01LACTOR|LACKSANDERS4",
       "kelly_mult": 0.45,
-      "mark_ask": 0.3,
+      "mark_ask": 0.19,
       "mark_bid": 0.01,
       "mark_value": 0.15,
       "min_bid": 0.01,
@@ -13002,10 +13026,10 @@
       "full_kelly": 0.345806,
       "group_key": "27JAN01PHIMIL|MILKWARE9",
       "kelly_mult": 0.45,
-      "mark_ask": 0.56,
-      "mark_bid": 0.54,
-      "mark_value": 10.26,
-      "min_bid": 0.47,
+      "mark_ask": 0.62,
+      "mark_bid": 0.38,
+      "mark_value": 7.22,
+      "min_bid": 0.38,
       "opened_utc": "2027-01-01T13:20:03+00:00",
       "peak_bid": 0.81,
       "player_name": "Kel'el Ware",
@@ -13040,7 +13064,7 @@
       "tipoff_utc": "2027-01-02T01:00:00+00:00",
       "title": "Kel'el Ware: 10+ rebounds",
       "trade_id": "C1-0103",
-      "unrealized_pnl": 0.1071,
+      "unrealized_pnl": -2.9329,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01phimil"
     },
     "KXNBAREB-27JAN01PHIMIL-MILKWARE9-12": {
@@ -13098,10 +13122,10 @@
       "full_kelly": 0.218244,
       "group_key": "27JAN01PHIMIL|MILKWARE9",
       "kelly_mult": 0.45,
-      "mark_ask": 0.21,
-      "mark_bid": 0.19,
-      "mark_value": 5.7,
-      "min_bid": 0.19,
+      "mark_ask": 0.15,
+      "mark_bid": 0.12,
+      "mark_value": 3.6,
+      "min_bid": 0.12,
       "opened_utc": "2027-01-01T13:50:02+00:00",
       "peak_bid": 0.61,
       "player_name": "Kel'el Ware",
@@ -13136,7 +13160,7 @@
       "tipoff_utc": "2027-01-02T01:00:00+00:00",
       "title": "Kel'el Ware: 12+ rebounds",
       "trade_id": "C1-0105",
-      "unrealized_pnl": -4.3161,
+      "unrealized_pnl": -6.4161,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01phimil"
     },
     "KXNBAREB-27JAN01PHIMIL-MILNAMENT15-4": {
@@ -13194,9 +13218,9 @@
       "full_kelly": 0.278741,
       "group_key": "27JAN01PHIMIL|MILNAMENT15",
       "kelly_mult": 0.45,
-      "mark_ask": 0.9,
-      "mark_bid": 0.31,
-      "mark_value": 6.82,
+      "mark_ask": 0.51,
+      "mark_bid": 0.45,
+      "mark_value": 9.9,
       "min_bid": 0.12,
       "opened_utc": "2027-01-02T00:40:02+00:00",
       "peak_bid": 0.75,
@@ -13232,7 +13256,7 @@
       "tipoff_utc": "2027-01-02T01:00:00+00:00",
       "title": "Nate Ament: 4+ rebounds",
       "trade_id": "C1-0127",
-      "unrealized_pnl": -2.2932,
+      "unrealized_pnl": 0.7868,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01phimil"
     },
     "KXNBAREB-27JAN01PHIMIL-PHIJEMBIID21-10": {
@@ -13290,9 +13314,9 @@
       "full_kelly": 0.263169,
       "group_key": "27JAN01PHIMIL|PHIJEMBIID21",
       "kelly_mult": 0.45,
-      "mark_ask": 0.06,
-      "mark_bid": 0.03,
-      "mark_value": 0.48,
+      "mark_ask": 0.04,
+      "mark_bid": 0.02,
+      "mark_value": 0.32,
       "min_bid": 0.02,
       "opened_utc": "2027-01-02T00:25:03+00:00",
       "peak_bid": 0.67,
@@ -13328,11 +13352,11 @@
       "tipoff_utc": "2027-01-02T01:00:00+00:00",
       "title": "Joel Embiid: 10+ rebounds",
       "trade_id": "C1-0124",
-      "unrealized_pnl": -5.3446,
+      "unrealized_pnl": -5.5046,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01phimil"
     }
   },
-  "run_gap_s": 297.9,
+  "run_gap_s": 297.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
