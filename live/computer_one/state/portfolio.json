@@ -1,19 +1,19 @@
 {
   "cash": 975.4688,
-  "checksum": "3c463db95c91df0e",
+  "checksum": "c58f3b477d8c67d0",
   "closed": [],
-  "cycle_duration_s": 4.73,
-  "cycles": 19,
+  "cycle_duration_s": 1.59,
+  "cycles": 20,
   "day": "2027-01-02",
   "day_start_equity": 1000.0,
   "fill_model": "trade_through_v1",
   "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
   "fill_model_switched_utc": "2027-01-02T07:25:01+00:00",
-  "last_cycle_finished_et": "Jan 02 02:30:06 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T07:30:06+00:00",
-  "last_cycle_started_et": "Jan 02 02:30:01 AM ET",
-  "last_cycle_started_utc": "2027-01-02T07:30:01+00:00",
-  "last_cycle_utc": "2027-01-02T07:30:06+00:00",
+  "last_cycle_finished_et": "Jan 02 02:35:03 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T07:35:03+00:00",
+  "last_cycle_started_et": "Jan 02 02:35:01 AM ET",
+  "last_cycle_started_utc": "2027-01-02T07:35:01+00:00",
+  "last_cycle_utc": "2027-01-02T07:35:03+00:00",
   "open_orders": {
     "C1O-1798875006297-TCHELL45-4": {
       "book_depth": {
@@ -61,6 +61,12 @@
       "estimate": 0.8551,
       "event_ticker": "KXNBAAST-27JAN02CLECHA",
       "fee_est": 0.0305,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 8.0,
+        "queue_at_placement": 0.0,
+        "trade_through_volume": 0.0
+      },
       "full_kelly": 0.541511,
       "group_key": "27JAN02CLECHA|CLEDMITCHELL45",
       "kelly_mult": 0.45,
@@ -146,6 +152,12 @@
       "estimate": 0.6936,
       "event_ticker": "KXNBAAST-27JAN02CLECHA",
       "fee_est": 0.195,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 89.0,
+        "queue_at_placement": 44.0,
+        "trade_through_volume": 0.0
+      },
       "full_kelly": 0.312334,
       "group_key": "27JAN02CLECHA|CHADSCHRODERPG",
       "kelly_mult": 0.45,
@@ -282,7 +294,7 @@
   },
   "reset_id": "computer_one_reset_jan2_2027",
   "reset_utc": "2027-01-02T06:00:01+00:00",
-  "run_gap_s": 298.7,
+  "run_gap_s": 295.7,
   "start_bankroll": 1000.0,
   "started_utc": "2027-01-02T06:00:01+00:00",
   "state_version": 3,
