@@ -1,6 +1,6 @@
 {
-  "cash": 1031.146,
-  "checksum": "e81c9d7576b44c63",
+  "cash": 1063.146,
+  "checksum": "f57984887bbaf3bc",
   "closed": [
     {
       "book_count": 6,
@@ -1791,17 +1791,98 @@
       "trade_id": "FBB-0069",
       "unrealized_pnl": -20.8737,
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan01ionasie"
+    },
+    {
+      "book_count": 5,
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.898,
+        "limit_c": 69.0,
+        "limit_queue_qty": 2468.33,
+        "opp_top3_qty": 113804.45,
+        "opp_top_levels": [
+          [
+            29.0,
+            48497.37
+          ],
+          [
+            28.0,
+            32044.92
+          ],
+          [
+            27.0,
+            33262.16
+          ]
+        ],
+        "opp_within2c_qty": 113804.45,
+        "side": "yes",
+        "side_top3_qty": 6118.81,
+        "side_top_levels": [
+          [
+            70.0,
+            0.48
+          ],
+          [
+            69.0,
+            2467.85
+          ],
+          [
+            68.0,
+            3650.48
+          ]
+        ],
+        "side_within2c_qty": 6118.81
+      },
+      "book_disagreement": 0.0123,
+      "clv_books_c": 1.43,
+      "clv_books_fair": 0.7043,
+      "clv_kalshi_c": 0.5,
+      "clv_kalshi_mid": 0.695,
+      "clv_locked": true,
+      "clv_mins_to_start": 14.6,
+      "clv_ts_utc": "2027-01-02T00:15:23+00:00",
+      "contracts": 32,
+      "cost": 22.1998,
+      "early_exit": false,
+      "entry_edge": 0.0106,
+      "estimate": 0.7043,
+      "event_ticker": "KXNBAGAME-27JAN01ORLDET",
+      "exit_reason": "settlement",
+      "fee": 0.1198,
+      "fill_trigger": "queue_cleared",
+      "game_start_utc": "2027-01-02T00:30:00.000Z",
+      "group_key": "27JAN01ORLDET",
+      "mark_ask": 1.0,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.68,
+      "opened_utc": "2027-01-01T17:25:27+00:00",
+      "payout": 32.0,
+      "peak_bid": 0.99,
+      "pnl": 9.8002,
+      "price": 0.69,
+      "result": "yes",
+      "settled_utc": "2027-01-02T03:10:06+00:00",
+      "side": "yes",
+      "snapshot_file": "proof/trades/20270101T172527Z_FBB-0075_KXNBAGAME-27JAN01ORLDET-DET.json",
+      "snapshot_sha256": "c43a2f4fda86628ddcc3f371963a81e3b6d2bf7f8085d556491174613cce48e0",
+      "ticker": "KXNBAGAME-27JAN01ORLDET-DET",
+      "tier_pct": 0.0212,
+      "title": "Detroit wins",
+      "trade_id": "FBB-0075",
+      "unrealized_pnl": -22.1998,
+      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-27jan01orldet"
     }
   ],
-  "cycle_duration_s": 5.29,
-  "cycles": 807,
+  "cycle_duration_s": 8.19,
+  "cycles": 808,
   "day": "2027-01-01",
   "day_start_equity": 1068.5889,
-  "last_cycle_finished_et": "Jan 01 10:05:29 PM ET",
-  "last_cycle_finished_utc": "2027-01-02T03:05:29+00:00",
-  "last_cycle_started_et": "Jan 01 10:05:24 PM ET",
-  "last_cycle_started_utc": "2027-01-02T03:05:24+00:00",
-  "last_cycle_utc": "2027-01-02T03:05:29+00:00",
+  "last_cycle_finished_et": "Jan 01 10:10:15 PM ET",
+  "last_cycle_finished_utc": "2027-01-02T03:10:15+00:00",
+  "last_cycle_started_et": "Jan 01 10:10:06 PM ET",
+  "last_cycle_started_utc": "2027-01-02T03:10:06+00:00",
+  "last_cycle_utc": "2027-01-02T03:10:15+00:00",
   "open_orders": {
     "ORD-FBB-0076": {
       "book_count": 6,
@@ -1851,11 +1932,11 @@
       "estimate": 0.7339,
       "game_start_utc": "2027-01-02T21:30:00.000Z",
       "group_key": "27JAN02WASJAC",
-      "last_volume": 179005.77,
+      "last_volume": 179278.04,
       "limit_price": 0.72,
       "order_id": "ORD-FBB-0076",
       "placed_utc": "2027-01-01T21:30:21+00:00",
-      "queue_ahead": 384662.38,
+      "queue_ahead": 384526.24,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.03,
@@ -1920,11 +2001,11 @@
       "estimate": 0.7785,
       "game_start_utc": "2027-01-03T01:00:00.000Z",
       "group_key": "27JAN02KCLAC",
-      "last_volume": 323120.82,
+      "last_volume": 323172.25,
       "limit_price": 0.77,
       "order_id": "ORD-FBB-0077",
       "placed_utc": "2027-01-02T01:00:15+00:00",
-      "queue_ahead": 57852.79,
+      "queue_ahead": 57827.08,
       "side": "yes",
       "sizing": {
         "drawdown_pct": 0.0,
@@ -2002,9 +2083,9 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2027-01-02T02:30:00.000Z",
       "group_key": "27JAN01BOSUTA",
-      "mark_ask": 0.81,
-      "mark_bid": 0.8,
-      "mark_value": 22.4,
+      "mark_ask": 0.83,
+      "mark_bid": 0.82,
+      "mark_value": 22.96,
       "min_bid": 0.71,
       "opened_utc": "2027-01-01T14:35:10+00:00",
       "peak_bid": 0.86,
@@ -2016,86 +2097,11 @@
       "tier_pct": 0.02,
       "title": "Boston wins",
       "trade_id": "FBB-0071",
-      "unrealized_pnl": 1.0306,
+      "unrealized_pnl": 1.5906,
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-27jan01bosuta"
-    },
-    "KXNBAGAME-27JAN01ORLDET-DET": {
-      "book_count": 5,
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.898,
-        "limit_c": 69.0,
-        "limit_queue_qty": 2468.33,
-        "opp_top3_qty": 113804.45,
-        "opp_top_levels": [
-          [
-            29.0,
-            48497.37
-          ],
-          [
-            28.0,
-            32044.92
-          ],
-          [
-            27.0,
-            33262.16
-          ]
-        ],
-        "opp_within2c_qty": 113804.45,
-        "side": "yes",
-        "side_top3_qty": 6118.81,
-        "side_top_levels": [
-          [
-            70.0,
-            0.48
-          ],
-          [
-            69.0,
-            2467.85
-          ],
-          [
-            68.0,
-            3650.48
-          ]
-        ],
-        "side_within2c_qty": 6118.81
-      },
-      "book_disagreement": 0.0123,
-      "clv_books_c": 1.43,
-      "clv_books_fair": 0.7043,
-      "clv_kalshi_c": 0.5,
-      "clv_kalshi_mid": 0.695,
-      "clv_locked": true,
-      "clv_mins_to_start": 14.6,
-      "clv_ts_utc": "2027-01-02T00:15:23+00:00",
-      "contracts": 32,
-      "cost": 22.1998,
-      "entry_edge": 0.0106,
-      "estimate": 0.7043,
-      "event_ticker": "KXNBAGAME-27JAN01ORLDET",
-      "fee": 0.1198,
-      "fill_trigger": "queue_cleared",
-      "game_start_utc": "2027-01-02T00:30:00.000Z",
-      "group_key": "27JAN01ORLDET",
-      "mark_ask": 1.0,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.68,
-      "opened_utc": "2027-01-01T17:25:27+00:00",
-      "peak_bid": 0.99,
-      "price": 0.69,
-      "side": "yes",
-      "snapshot_file": "proof/trades/20270101T172527Z_FBB-0075_KXNBAGAME-27JAN01ORLDET-DET.json",
-      "snapshot_sha256": "c43a2f4fda86628ddcc3f371963a81e3b6d2bf7f8085d556491174613cce48e0",
-      "ticker": "KXNBAGAME-27JAN01ORLDET-DET",
-      "tier_pct": 0.0212,
-      "title": "Detroit wins",
-      "trade_id": "FBB-0075",
-      "unrealized_pnl": -22.1998,
-      "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-27jan01orldet"
     }
   },
-  "run_gap_s": 297.2,
+  "run_gap_s": 277.9,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
