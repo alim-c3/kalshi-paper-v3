@@ -1,111 +1,20 @@
 {
   "cash": 970.0026,
-  "checksum": "51a39a945fe30c6c",
+  "checksum": "937de3134f015a42",
   "closed": [],
-  "cycle_duration_s": 3.02,
-  "cycles": 71,
+  "cycle_duration_s": 6.39,
+  "cycles": 72,
   "day": "2027-01-02",
   "day_start_equity": 1000.0,
   "fill_model": "trade_through_v1",
   "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
   "fill_model_switched_utc": "2027-01-02T07:25:01+00:00",
-  "last_cycle_finished_et": "Jan 02 06:50:04 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T11:50:04+00:00",
-  "last_cycle_started_et": "Jan 02 06:50:01 AM ET",
-  "last_cycle_started_utc": "2027-01-02T11:50:01+00:00",
-  "last_cycle_utc": "2027-01-02T11:50:04+00:00",
+  "last_cycle_finished_et": "Jan 02 06:55:08 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T11:55:08+00:00",
+  "last_cycle_started_et": "Jan 02 06:55:01 AM ET",
+  "last_cycle_started_utc": "2027-01-02T11:55:01+00:00",
+  "last_cycle_utc": "2027-01-02T11:55:08+00:00",
   "open_orders": {
-    "C1O-1798887906632-MILLER24-4": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.315,
-        "limit_c": 46.0,
-        "limit_queue_qty": 100.0,
-        "opp_top3_qty": 1314.0,
-        "opp_top_levels": [
-          [
-            53.0,
-            368.0
-          ],
-          [
-            52.0,
-            798.0
-          ],
-          [
-            51.0,
-            148.0
-          ]
-        ],
-        "opp_within2c_qty": 1314.0,
-        "side": "yes",
-        "side_top3_qty": 683.89,
-        "side_top_levels": [
-          [
-            46.0,
-            100.0
-          ],
-          [
-            45.0,
-            358.89
-          ],
-          [
-            44.0,
-            225.0
-          ]
-        ],
-        "side_within2c_qty": 683.89
-      },
-      "contracts": 53,
-      "cost_est": 24.6104,
-      "entry_edge": 0.1588,
-      "estimate": 0.6232,
-      "event_ticker": "KXNBAAST-27JAN02CLECHA",
-      "fee_est": 0.2304,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 153.0,
-        "queue_at_placement": 100.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.296529,
-      "group_key": "27JAN02CLECHA|CHABMILLER24",
-      "kelly_mult": 0.45,
-      "last_bid": 0.46,
-      "last_volume": 0.0,
-      "limit_price": 0.46,
-      "order_id": "C1O-1798887906632-MILLER24-4",
-      "placed_utc": "2027-01-02T11:05:06+00:00",
-      "player_name": "Brandon Miller",
-      "projection": {
-        "base_rate_pm": 0.1178,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.0248,
-        "mu": 4.379,
-        "n_games": 15,
-        "pace_factor": 0.996,
-        "playable": true,
-        "position": "F",
-        "proj_min": 34.89,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 2.2146,
-        "stat": "ast",
-        "usage_factor": 1.0434,
-        "var": 4.9044
-      },
-      "queue_ahead": 100.0,
-      "queue_init": 100.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "ast",
-      "threshold": 4,
-      "ticker": "KXNBAAST-27JAN02CLECHA-CHABMILLER24-4",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-02T18:00:00+00:00",
-      "title": "Brandon Miller: 4+ assists",
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02clecha"
-    },
     "C1O-1798890007538-TOWNS32-25": {
       "book_depth": {
         "book_seen": true,
@@ -378,6 +287,91 @@
       "tipoff_utc": "2027-01-02T22:00:00+00:00",
       "title": "Cameron Johnson: 10+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02nykden"
+    },
+    "C1O-1798890908154-MILLER24-4": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.302,
+        "limit_c": 46.0,
+        "limit_queue_qty": 187.5,
+        "opp_top3_qty": 1569.0,
+        "opp_top_levels": [
+          [
+            53.0,
+            368.0
+          ],
+          [
+            52.0,
+            548.0
+          ],
+          [
+            51.0,
+            653.0
+          ]
+        ],
+        "opp_within2c_qty": 1569.0,
+        "side": "yes",
+        "side_top3_qty": 840.5,
+        "side_top_levels": [
+          [
+            46.0,
+            187.5
+          ],
+          [
+            45.0,
+            355.0
+          ],
+          [
+            44.0,
+            298.0
+          ]
+        ],
+        "side_within2c_qty": 840.5
+      },
+      "contracts": 53,
+      "cost_est": 24.6104,
+      "entry_edge": 0.1588,
+      "estimate": 0.6232,
+      "event_ticker": "KXNBAAST-27JAN02CLECHA",
+      "fee_est": 0.2304,
+      "full_kelly": 0.296529,
+      "group_key": "27JAN02CLECHA|CHABMILLER24",
+      "kelly_mult": 0.45,
+      "last_bid": 0.46,
+      "last_volume": 0.0,
+      "limit_price": 0.46,
+      "order_id": "C1O-1798890908154-MILLER24-4",
+      "placed_utc": "2027-01-02T11:55:08+00:00",
+      "player_name": "Brandon Miller",
+      "projection": {
+        "base_rate_pm": 0.1178,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0248,
+        "mu": 4.379,
+        "n_games": 15,
+        "pace_factor": 0.996,
+        "playable": true,
+        "position": "F",
+        "proj_min": 34.89,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.2146,
+        "stat": "ast",
+        "usage_factor": 1.0434,
+        "var": 4.9044
+      },
+      "queue_ahead": 187.5,
+      "queue_init": 187.5,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 4,
+      "ticker": "KXNBAAST-27JAN02CLECHA-CHABMILLER24-4",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-02T18:00:00+00:00",
+      "title": "Brandon Miller: 4+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02clecha"
     }
   },
   "peak_equity": 1000.8788,
@@ -573,7 +567,7 @@
   },
   "reset_id": "computer_one_reset_jan2_2027",
   "reset_utc": "2027-01-02T06:00:01+00:00",
-  "run_gap_s": 295.9,
+  "run_gap_s": 297.8,
   "start_bankroll": 1000.0,
   "started_utc": "2027-01-02T06:00:01+00:00",
   "state_version": 3,
