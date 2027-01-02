@@ -1,6 +1,6 @@
 {
   "cash": 893.2486,
-  "checksum": "18c1f77338503a66",
+  "checksum": "9eea6c9fecfefccc",
   "closed": [
     {
       "book_depth": {
@@ -12855,17 +12855,221 @@
       "trade_id": "C1-0130",
       "unrealized_pnl": -9.1478,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01bosuta"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.555,
+        "limit_c": 50.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1247.4,
+        "opp_top_levels": [
+          [
+            49.0,
+            472.0
+          ],
+          [
+            48.0,
+            538.0
+          ],
+          [
+            47.0,
+            237.4
+          ]
+        ],
+        "opp_within2c_qty": 1247.4,
+        "side": "yes",
+        "side_top3_qty": 4354.97,
+        "side_top_levels": [
+          [
+            49.0,
+            1502.97
+          ],
+          [
+            48.0,
+            1398.0
+          ],
+          [
+            47.0,
+            1454.0
+          ]
+        ],
+        "side_within2c_qty": 4354.97
+      },
+      "clv_kalshi_c": -0.5,
+      "clv_kalshi_mid": 0.495,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-02T02:15:02+00:00",
+      "contracts": 20,
+      "cost": 10.0875,
+      "early_exit": false,
+      "entry_edge": 0.1711,
+      "estimate": 0.6755,
+      "event_ticker": "KXNBAAST-27JAN01BOSUTA",
+      "exit_reason": "settlement",
+      "fee": 0.0875,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.34528,
+      "group_key": "27JAN01BOSUTA|UTAKGEORGE3",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.01,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.02,
+      "opened_utc": "2027-01-01T14:45:03+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.67,
+      "player_name": "Keyonte George",
+      "pnl": -10.0875,
+      "price": 0.5,
+      "projection": {
+        "base_rate_pm": 0.2546,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9413,
+        "mu": 9.7085,
+        "n_games": 15,
+        "pace_factor": 1.0099,
+        "playable": true,
+        "position": "G",
+        "proj_min": 37.71,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 4.1707,
+        "stat": "ast",
+        "usage_factor": 1.0636,
+        "var": 17.3949
+      },
+      "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2027-01-02T05:05:01+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270101T144503Z_C1-0111_KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8.json",
+      "snapshot_sha256": "af50682fd55a222b6640b38dd8b8cca04c0f94cd84bfdd43210f4f37e4aa6494",
+      "stat": "ast",
+      "threshold": 8,
+      "ticker": "KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-02T02:30:00+00:00",
+      "title": "Keyonte George: 8+ assists",
+      "trade_id": "C1-0111",
+      "unrealized_pnl": -10.0875,
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01bosuta"
+    },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.008,
+        "limit_c": 50.0,
+        "limit_queue_qty": 1524.15,
+        "opp_top3_qty": 3096.21,
+        "opp_top_levels": [
+          [
+            49.0,
+            377.0
+          ],
+          [
+            48.0,
+            1310.0
+          ],
+          [
+            47.0,
+            1409.21
+          ]
+        ],
+        "opp_within2c_qty": 3096.21,
+        "side": "yes",
+        "side_top3_qty": 3044.22,
+        "side_top_levels": [
+          [
+            50.0,
+            1524.15
+          ],
+          [
+            49.0,
+            743.07
+          ],
+          [
+            48.0,
+            777.0
+          ]
+        ],
+        "side_within2c_qty": 3044.22
+      },
+      "clv_kalshi_c": 4.5,
+      "clv_kalshi_mid": 0.545,
+      "clv_locked": true,
+      "clv_ref": "T-15m",
+      "clv_ts_utc": "2027-01-02T02:15:02+00:00",
+      "contracts": 19,
+      "cost": 9.5832,
+      "early_exit": false,
+      "entry_edge": 0.1262,
+      "estimate": 0.6306,
+      "event_ticker": "KXNBAREB-27JAN01BOSUTA",
+      "exit_reason": "settlement",
+      "fee": 0.0832,
+      "fill_reason": "fifo_queue_cleared",
+      "full_kelly": 0.254545,
+      "group_key": "27JAN01BOSUTA|BOSBSCHEIERMAN55",
+      "kelly_mult": 0.45,
+      "mark_ask": 0.05,
+      "mark_bid": 0.01,
+      "mark_value": 0.19,
+      "min_bid": 0.01,
+      "opened_utc": "2027-01-02T02:05:03+00:00",
+      "payout": 0.0,
+      "peak_bid": 0.65,
+      "player_name": "Baylor Scheierman",
+      "pnl": -9.5832,
+      "price": 0.5,
+      "projection": {
+        "base_rate_pm": 0.2759,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.008,
+        "mu": 6.8419,
+        "n_games": 15,
+        "pace_factor": 1.0105,
+        "playable": true,
+        "position": "G",
+        "proj_min": 23.18,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 3.1914,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 10.185
+      },
+      "queue_init": 1524.15,
+      "result": "no",
+      "settled_utc": "2027-01-02T05:05:01+00:00",
+      "side": "yes",
+      "sleeve": "nba_props",
+      "snapshot_file": "proof/trades/20270102T020503Z_C1-0132_KXNBAREB-27JAN01BOSUTA-BOSBSCHEIERMAN55-6.json",
+      "snapshot_sha256": "c5981611d8c72993da3a3df739a220a483601734212323203c659fe29b3b4b97",
+      "stat": "reb",
+      "threshold": 6,
+      "ticker": "KXNBAREB-27JAN01BOSUTA-BOSBSCHEIERMAN55-6",
+      "tier_pct": 0.01,
+      "tipoff_utc": "2027-01-02T02:30:00+00:00",
+      "title": "Baylor Scheierman: 6+ rebounds",
+      "trade_id": "C1-0132",
+      "unrealized_pnl": -9.3932,
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01bosuta"
     }
   ],
-  "cycle_duration_s": 0.94,
-  "cycles": 918,
+  "cycle_duration_s": 0.73,
+  "cycles": 919,
   "day": "2027-01-02",
   "day_start_equity": 917.9186,
-  "last_cycle_finished_et": "Jan 02 12:00:02 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T05:00:02+00:00",
-  "last_cycle_started_et": "Jan 02 12:00:02 AM ET",
-  "last_cycle_started_utc": "2027-01-02T05:00:02+00:00",
-  "last_cycle_utc": "2027-01-02T05:00:02+00:00",
+  "last_cycle_finished_et": "Jan 02 12:05:02 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T05:05:02+00:00",
+  "last_cycle_started_et": "Jan 02 12:05:01 AM ET",
+  "last_cycle_started_utc": "2027-01-02T05:05:01+00:00",
+  "last_cycle_utc": "2027-01-02T05:05:02+00:00",
   "open_orders": {},
   "peak_equity": 1255.722,
   "positions": {
@@ -12965,102 +13169,6 @@
       "unrealized_pnl": -9.7983,
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01bosuta"
     },
-    "KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.555,
-        "limit_c": 50.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 1247.4,
-        "opp_top_levels": [
-          [
-            49.0,
-            472.0
-          ],
-          [
-            48.0,
-            538.0
-          ],
-          [
-            47.0,
-            237.4
-          ]
-        ],
-        "opp_within2c_qty": 1247.4,
-        "side": "yes",
-        "side_top3_qty": 4354.97,
-        "side_top_levels": [
-          [
-            49.0,
-            1502.97
-          ],
-          [
-            48.0,
-            1398.0
-          ],
-          [
-            47.0,
-            1454.0
-          ]
-        ],
-        "side_within2c_qty": 4354.97
-      },
-      "clv_kalshi_c": -0.5,
-      "clv_kalshi_mid": 0.495,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-02T02:15:02+00:00",
-      "contracts": 20,
-      "cost": 10.0875,
-      "entry_edge": 0.1711,
-      "estimate": 0.6755,
-      "event_ticker": "KXNBAAST-27JAN01BOSUTA",
-      "fee": 0.0875,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.34528,
-      "group_key": "27JAN01BOSUTA|UTAKGEORGE3",
-      "kelly_mult": 0.45,
-      "mark_ask": 0.01,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.02,
-      "opened_utc": "2027-01-01T14:45:03+00:00",
-      "peak_bid": 0.67,
-      "player_name": "Keyonte George",
-      "price": 0.5,
-      "projection": {
-        "base_rate_pm": 0.2546,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9413,
-        "mu": 9.7085,
-        "n_games": 15,
-        "pace_factor": 1.0099,
-        "playable": true,
-        "position": "G",
-        "proj_min": 37.71,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 4.1707,
-        "stat": "ast",
-        "usage_factor": 1.0636,
-        "var": 17.3949
-      },
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20270101T144503Z_C1-0111_KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8.json",
-      "snapshot_sha256": "af50682fd55a222b6640b38dd8b8cca04c0f94cd84bfdd43210f4f37e4aa6494",
-      "stat": "ast",
-      "threshold": 8,
-      "ticker": "KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-02T02:30:00+00:00",
-      "title": "Keyonte George: 8+ assists",
-      "trade_id": "C1-0111",
-      "unrealized_pnl": -10.0875,
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan01bosuta"
-    },
     "KXNBAPTS-27JAN01BOSUTA-UTAJOKOGIE21-10": {
       "book_depth": {
         "book_seen": true,
@@ -13157,102 +13265,6 @@
       "unrealized_pnl": 2.2464,
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan01bosuta"
     },
-    "KXNBAREB-27JAN01BOSUTA-BOSBSCHEIERMAN55-6": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.008,
-        "limit_c": 50.0,
-        "limit_queue_qty": 1524.15,
-        "opp_top3_qty": 3096.21,
-        "opp_top_levels": [
-          [
-            49.0,
-            377.0
-          ],
-          [
-            48.0,
-            1310.0
-          ],
-          [
-            47.0,
-            1409.21
-          ]
-        ],
-        "opp_within2c_qty": 3096.21,
-        "side": "yes",
-        "side_top3_qty": 3044.22,
-        "side_top_levels": [
-          [
-            50.0,
-            1524.15
-          ],
-          [
-            49.0,
-            743.07
-          ],
-          [
-            48.0,
-            777.0
-          ]
-        ],
-        "side_within2c_qty": 3044.22
-      },
-      "clv_kalshi_c": 4.5,
-      "clv_kalshi_mid": 0.545,
-      "clv_locked": true,
-      "clv_ref": "T-15m",
-      "clv_ts_utc": "2027-01-02T02:15:02+00:00",
-      "contracts": 19,
-      "cost": 9.5832,
-      "entry_edge": 0.1262,
-      "estimate": 0.6306,
-      "event_ticker": "KXNBAREB-27JAN01BOSUTA",
-      "fee": 0.0832,
-      "fill_reason": "fifo_queue_cleared",
-      "full_kelly": 0.254545,
-      "group_key": "27JAN01BOSUTA|BOSBSCHEIERMAN55",
-      "kelly_mult": 0.45,
-      "mark_ask": 0.05,
-      "mark_bid": 0.01,
-      "mark_value": 0.19,
-      "min_bid": 0.01,
-      "opened_utc": "2027-01-02T02:05:03+00:00",
-      "peak_bid": 0.65,
-      "player_name": "Baylor Scheierman",
-      "price": 0.5,
-      "projection": {
-        "base_rate_pm": 0.2759,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.008,
-        "mu": 6.8419,
-        "n_games": 15,
-        "pace_factor": 1.0105,
-        "playable": true,
-        "position": "G",
-        "proj_min": 23.18,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 3.1914,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 10.185
-      },
-      "queue_init": 1524.15,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "snapshot_file": "proof/trades/20270102T020503Z_C1-0132_KXNBAREB-27JAN01BOSUTA-BOSBSCHEIERMAN55-6.json",
-      "snapshot_sha256": "c5981611d8c72993da3a3df739a220a483601734212323203c659fe29b3b4b97",
-      "stat": "reb",
-      "threshold": 6,
-      "ticker": "KXNBAREB-27JAN01BOSUTA-BOSBSCHEIERMAN55-6",
-      "tier_pct": 0.01,
-      "tipoff_utc": "2027-01-02T02:30:00+00:00",
-      "title": "Baylor Scheierman: 6+ rebounds",
-      "trade_id": "C1-0132",
-      "unrealized_pnl": -9.3932,
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01bosuta"
-    },
     "KXNBAREB-27JAN01BOSUTA-BOSPPRITCHARD11-4": {
       "book_depth": {
         "book_seen": true,
@@ -13308,10 +13320,10 @@
       "full_kelly": 0.271183,
       "group_key": "27JAN01BOSUTA|BOSPPRITCHARD11",
       "kelly_mult": 0.45,
-      "mark_ask": 0.05,
-      "mark_bid": 0.03,
-      "mark_value": 0.54,
-      "min_bid": 0.03,
+      "mark_ask": 0.02,
+      "mark_bid": 0.01,
+      "mark_value": 0.18,
+      "min_bid": 0.01,
       "opened_utc": "2027-01-02T02:05:03+00:00",
       "peak_bid": 0.8,
       "player_name": "Payton Pritchard",
@@ -13346,7 +13358,7 @@
       "tipoff_utc": "2027-01-02T02:30:00+00:00",
       "title": "Payton Pritchard: 4+ rebounds",
       "trade_id": "C1-0131",
-      "unrealized_pnl": -9.0785,
+      "unrealized_pnl": -9.4385,
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01bosuta"
     },
     "KXNBAREB-27JAN01BOSUTA-BOSSHAUSER30-6": {
@@ -13446,7 +13458,7 @@
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan01bosuta"
     }
   },
-  "run_gap_s": 299.1,
+  "run_gap_s": 299.6,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:22:54+00:00",
   "state_version": 3,
