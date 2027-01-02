@@ -1,6 +1,6 @@
 {
   "cash": 789.8266,
-  "checksum": "d8855f0cafd37a65",
+  "checksum": "73a8c6095faa98b1",
   "closed": [
     {
       "book_depth": {
@@ -2814,24 +2814,8 @@
       "unrealized_pnl": -20.6155,
       "url": "https://kalshi.com/markets/kxhightsdf/kxhightsdf-27jan01",
       "yes_mid": 0.19
-    }
-  ],
-  "cycle_duration_s": 4.09,
-  "cycles": 929,
-  "day": "2027-01-02",
-  "day_start_equity": 881.2066,
-  "fill_model": "trade_through_v1",
-  "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
-  "fill_model_switched_utc": "2027-01-02T07:25:07+00:00",
-  "last_cycle_finished_et": "Jan 02 08:15:13 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T13:15:13+00:00",
-  "last_cycle_started_et": "Jan 02 08:15:09 AM ET",
-  "last_cycle_started_utc": "2027-01-02T13:15:09+00:00",
-  "last_cycle_utc": "2027-01-02T13:15:13+00:00",
-  "open_orders": {},
-  "peak_equity": 1000.1388,
-  "positions": {
-    "KXHIGHAUS-27JAN01-B80.5": {
+    },
+    {
       "book_depth": {
         "book_seen": true,
         "imbalance_top3": 0.373,
@@ -2878,9 +2862,11 @@
       "clv_ts_utc": "2027-01-01T20:00:22+00:00",
       "contracts": 3,
       "cost": 2.3491,
+      "early_exit": false,
       "entry_edge": 0.0237,
       "estimate": 0.8067,
       "event_ticker": "KXHIGHAUS-27JAN01",
+      "exit_reason": "settlement",
       "fee": 0.0091,
       "fill_reason": "ask_crossed_limit",
       "group_key": "KXHIGHAUS|2027-01-01",
@@ -2891,9 +2877,13 @@
       "min_edge": 0.02,
       "model_p_yes": 0.1933,
       "opened_utc": "2027-01-01T01:00:18+00:00",
+      "payout": 0.0,
       "peak_bid": 0.89,
+      "pnl": -2.3491,
       "price": 0.78,
       "queue_init": 0,
+      "result": "yes",
+      "settled_utc": "2027-01-02T13:20:09+00:00",
       "side": "no",
       "sizing": {
         "avg_clv_c": -17.25,
@@ -2921,7 +2911,23 @@
       "unrealized_pnl": -2.3491,
       "url": "https://kalshi.com/markets/kxhighaus/kxhighaus-27jan01",
       "yes_mid": 0.22
-    },
+    }
+  ],
+  "cycle_duration_s": 1.95,
+  "cycles": 930,
+  "day": "2027-01-02",
+  "day_start_equity": 881.2066,
+  "fill_model": "trade_through_v1",
+  "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
+  "fill_model_switched_utc": "2027-01-02T07:25:07+00:00",
+  "last_cycle_finished_et": "Jan 02 08:20:11 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T13:20:11+00:00",
+  "last_cycle_started_et": "Jan 02 08:20:09 AM ET",
+  "last_cycle_started_utc": "2027-01-02T13:20:09+00:00",
+  "last_cycle_utc": "2027-01-02T13:20:11+00:00",
+  "open_orders": {},
+  "peak_equity": 1000.1388,
+  "positions": {
     "KXHIGHCHI-27JAN02-B42.5": {
       "book_depth": {
         "book_seen": true,
@@ -3324,7 +3330,7 @@
       "fee": 0.0271,
       "fill_reason": "fifo_queue_cleared",
       "group_key": "KXHIGHTDC|2027-01-02",
-      "mark_ask": 0.89,
+      "mark_ask": 0.87,
       "mark_bid": 0.86,
       "mark_value": 7.74,
       "min_bid": 0.74,
@@ -3501,9 +3507,9 @@
       "fee": 0.0039,
       "fill_reason": "ask_crossed_limit",
       "group_key": "KXHIGHTPHX|2027-01-02",
-      "mark_ask": 0.13,
-      "mark_bid": 0.09,
-      "mark_value": 0.09,
+      "mark_ask": 0.12,
+      "mark_bid": 0.08,
+      "mark_value": 0.08,
       "min_bid": 0.04,
       "min_edge": 0.02,
       "model_p_yes": 0.1673,
@@ -3535,7 +3541,7 @@
       "tier_pct": 0.025,
       "title": "Will the maximum temperature be 66-67\u00b0 on Jan 2, 2027?",
       "trade_id": "V5WN-0039",
-      "unrealized_pnl": -0.5939,
+      "unrealized_pnl": -0.6039,
       "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-27jan02",
       "yes_mid": 0.315
     },
@@ -3722,7 +3728,7 @@
       "yes_mid": 0.105
     }
   },
-  "run_gap_s": 134.5,
+  "run_gap_s": 296.3,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
