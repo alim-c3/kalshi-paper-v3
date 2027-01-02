@@ -232,6 +232,23 @@ def build_snapshot() -> dict:
     accounts, errors = [], []
     for key, name in BOTS:
         try:
+            from paper import archive_jan2
+            if key in ARCHIVED and key in archive_jan2.ACCOUNTS:
+                if portfolio_archive.has_exposure(key):
+                    # Hidden immediately; the runner still settles and salvages existing positions.
+                    item = build_bot(key, name)
+                    trades = read_jsonl(ROOT / "live" / key / "ledger" / "trades.jsonl")
+                    item.update(archived=True, status="archived", can_take_new_bets=False,
+                                entries_paused=True, archive_pending=True,
+                                last_trade_utc=max((t["utc"] for t in trades if t.get("utc")), default=None))
+                else:
+                    item = archive_jan2.frozen(key, ROOT)
+                    if item is None:
+                        item = build_bot(key, name)
+                    item.update(archived=True, status="archived", can_take_new_bets=False,
+                                entries_paused=True, archive_pending=False)
+                accounts.append(item)
+                continue
             if key in ARCHIVED and portfolio_archive.is_archived(key):
                 frozen = json.loads((ROOT / "archives_static" / "dec30_accounts.json").read_text(encoding="utf-8"))
                 item = next(a for a in frozen if a["key"] == key)

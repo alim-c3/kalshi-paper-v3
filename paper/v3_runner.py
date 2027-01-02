@@ -95,16 +95,21 @@ def main() -> int:
     retained = [(n, c) for n, c in ARCHIVED_PORTFOLIOS if portfolio_archive.has_exposure(n)]
     selected = [(n, c, datetime.fromisoformat(cfg["reopened"][n]["until"])
                  if n in cfg.get("reopened", {}) else until) for n, c in PORTFOLIOS]
-    selected += [(n, c, until) for n, c in retained]
+    selected += [(n, c, datetime.fromisoformat("2027-01-31T23:59:00-05:00")
+                  if n == "computer_two" else until) for n, c in retained]
     with ThreadPoolExecutor(max_workers=6) as ex:
         results = [f.result() for f in [ex.submit(run_one, name, cls, deadline) for name, cls, deadline in selected]]
     v5_until = datetime.fromisoformat(DEFAULT_UNTIL_V5)
+    v5_selected = [(n, c) for n, c in V5_PORTFOLIOS
+                   if n not in cfg["archived"] or portfolio_archive.has_exposure(n)]
     with ThreadPoolExecutor(max_workers=3) as ex:
-        results += [f.result() for f in [ex.submit(run_one, name, cls, v5_until) for name, cls in V5_PORTFOLIOS]]
+        results += [f.result() for f in [ex.submit(run_one, name, cls, v5_until) for name, cls in v5_selected]]
     c3_until = datetime.fromisoformat(UNTIL_C3)
     for name, cls in C3_PORTFOLIOS:
         results.append(run_one(name, cls, c3_until))
 
+    from paper import archive_jan2
+    archive_jan2.finalize(CODE)
     total_s = round(time.time() - t0, 2)
     publish_snapshot_v3.sync_once(args.gist_id)
     summary = {

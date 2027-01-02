@@ -25,9 +25,9 @@ DEFAULT_MINUTES = 340
 ARCHIVE_CONFIG = json.loads((ROOT / "paper" / "portfolio_archive.json").read_text())
 LEGACY_ACCOUNTS = ["v3_revised", "v3_favorites", "v3_underdog_weather", "computer_one", "computer_two"]
 ACCOUNTS = [a for a in LEGACY_ACCOUNTS if a not in ARCHIVE_CONFIG["archived"]] + [
-    "favorites_big_bets", "v5_weather_no",
-    "v5_spreads_hold",
-    "computer_three",
+    a for a in ["favorites_big_bets", "v5_weather_no",
+                "v5_spreads_hold", "computer_three"]
+    if a not in ARCHIVE_CONFIG["archived"]
 ]
 PERSIST = ACCOUNTS + ["v5_cross"]
 TMP = Path(os.environ.get("RUNNER_TEMP", "/tmp"))
@@ -204,7 +204,7 @@ RETAINED = []
 
 def active_accounts():
     accounts = list(ACCOUNTS) + [a for a in RETAINED if a not in ACCOUNTS]
-    for name in LEGACY_ACCOUNTS:
+    for name in LEGACY_ACCOUNTS + ["v5_weather_no"]:
         if name not in ARCHIVE_CONFIG["archived"]:
             continue
         path = ROOT / "live" / name / "state" / "portfolio.json"
@@ -217,7 +217,20 @@ def active_accounts():
 
 def persist(number, started, requests, verification, locked):
     (STAGE / "live").mkdir(parents=True)
-    for d in active_accounts() + ["v5_cross"]:
+    jan2 = ROOT / "reports" / "archive_jan2"
+    persist_accounts = list(active_accounts())
+    for name in ("computer_two", "v5_weather_no"):
+        if name not in ARCHIVE_CONFIG["archived"]:
+            continue
+        live = ROOT / "live" / name / "state" / "portfolio.json"
+        final = jan2 / name / "state" / "portfolio.json"
+        persist_accounts = [a for a in persist_accounts if a != name]
+        if live.is_file():
+            if not final.is_file() or live.read_bytes() != final.read_bytes():
+                persist_accounts.append(name)
+        elif not final.is_file():
+            raise RuntimeError(f"{name}: cannot persist; state and final archive are missing")
+    for d in persist_accounts + ["v5_cross"]:
         src = ROOT / "live" / d
         if src.is_dir():
             dst = STAGE / "live" / d
@@ -237,6 +250,8 @@ def persist(number, started, requests, verification, locked):
         if not src.is_dir():
             raise RuntimeError(f"required archive missing: {rel}")
         shutil.copytree(src, STAGE / rel, symlinks=True)
+    if jan2.is_dir():
+        shutil.copytree(jan2, STAGE / "reports" / "archive_jan2", symlinks=True)
     whitelist = ROOT / "research/v5_calibration/whitelist.json"
     if whitelist.is_file():
         (STAGE / "research/v5_calibration").mkdir(parents=True, exist_ok=True)
@@ -260,6 +275,8 @@ def persist(number, started, requests, verification, locked):
     wgit("config", "user.email", "bot@users.noreply.github.com")
     wgit("add", "-A")
     wgit("add", "-f", "--", *ARCHIVES)
+    if jan2.is_dir():
+        wgit("add", "-f", "--", "reports/archive_jan2")
     changed = wgit("diff", "--cached", "--quiet", check=False)[0] != 0
     message = (
         f"v3 state {utc()}\n\n"

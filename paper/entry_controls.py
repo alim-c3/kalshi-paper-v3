@@ -162,7 +162,8 @@ PAUSED = {"computer_two": PausedComputerTwoDesk, "v5_weather_no": PausedV5Weathe
 
 
 def controlled(name, cls):
-    if name in portfolio_archive.config().get("entries_paused", []):
+    cfg = portfolio_archive.config()
+    if name in cfg.get("entries_paused", []) or (name in PAUSED and name in cfg["archived"]):
         if name not in PAUSED:
             raise RuntimeError("unsupported paused account: " + name)
         return PAUSED[name]
