@@ -1,111 +1,20 @@
 {
   "cash": 970.0026,
-  "checksum": "033b3b8d5f75d422",
+  "checksum": "b6fc7eb6b89c9bee",
   "closed": [],
-  "cycle_duration_s": 6.11,
-  "cycles": 139,
+  "cycle_duration_s": 5.67,
+  "cycles": 140,
   "day": "2027-01-02",
   "day_start_equity": 1000.0,
   "fill_model": "trade_through_v1",
   "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
   "fill_model_switched_utc": "2027-01-02T07:25:01+00:00",
-  "last_cycle_finished_et": "Jan 02 12:30:07 PM ET",
-  "last_cycle_finished_utc": "2027-01-02T17:30:07+00:00",
-  "last_cycle_started_et": "Jan 02 12:30:01 PM ET",
-  "last_cycle_started_utc": "2027-01-02T17:30:01+00:00",
-  "last_cycle_utc": "2027-01-02T17:30:07+00:00",
+  "last_cycle_finished_et": "Jan 02 12:35:07 PM ET",
+  "last_cycle_finished_utc": "2027-01-02T17:35:07+00:00",
+  "last_cycle_started_et": "Jan 02 12:35:01 PM ET",
+  "last_cycle_started_utc": "2027-01-02T17:35:01+00:00",
+  "last_cycle_utc": "2027-01-02T17:35:07+00:00",
   "open_orders": {
-    "C1O-1798908306731-SACHER10-6": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.096,
-        "limit_c": 60.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 1925.0,
-        "opp_top_levels": [
-          [
-            39.0,
-            112.0
-          ],
-          [
-            38.0,
-            1013.0
-          ],
-          [
-            37.0,
-            800.0
-          ]
-        ],
-        "opp_within2c_qty": 1925.0,
-        "side": "no",
-        "side_top3_qty": 1588.0,
-        "side_top_levels": [
-          [
-            59.0,
-            1267.0
-          ],
-          [
-            58.0,
-            119.0
-          ],
-          [
-            57.0,
-            202.0
-          ]
-        ],
-        "side_within2c_qty": 1588.0
-      },
-      "contracts": 41,
-      "cost_est": 24.7722,
-      "entry_edge": 0.1725,
-      "estimate": 0.7767,
-      "event_ticker": "KXNBAREB-27JAN02DALATL",
-      "fee_est": 0.1722,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 41.0,
-        "queue_at_placement": 0.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.435911,
-      "group_key": "27JAN02DALATL|DALZRISACHER10",
-      "kelly_mult": 0.45,
-      "last_bid": 0.59,
-      "last_volume": 5.57,
-      "limit_price": 0.6,
-      "order_id": "C1O-1798908306731-SACHER10-6",
-      "placed_utc": "2027-01-02T16:45:06+00:00",
-      "player_name": "Zaccharie Risacher",
-      "projection": {
-        "base_rate_pm": 0.1419,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.985,
-        "mu": 3.9451,
-        "n_games": 15,
-        "pace_factor": 1.0033,
-        "playable": true,
-        "position": "F",
-        "proj_min": 27.48,
-        "rest_days": 0,
-        "rest_factor": 0.975,
-        "sigma": 2.2272,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 4.9606
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 6,
-      "ticker": "KXNBAREB-27JAN02DALATL-DALZRISACHER10-6",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-03T00:30:00+00:00",
-      "title": "Zaccharie Risacher: 6+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02dalatl"
-    },
     "C1O-1798908906963-XANDER2-35": {
       "book_depth": {
         "book_seen": true,
@@ -434,7 +343,7 @@
       "full_kelly": 0.204565,
       "group_key": "27JAN02DALATL|DALCFLAGG32",
       "kelly_mult": 0.45,
-      "last_bid": 0.14,
+      "last_bid": 0.15,
       "last_volume": 0.0,
       "limit_price": 0.16,
       "order_id": "C1O-1798908907066-FLAGG32-12",
@@ -516,6 +425,12 @@
       "estimate": 0.2276,
       "event_ticker": "KXNBAAST-27JAN02MININD",
       "fee_est": 0.409,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 500.0,
+        "queue_at_placement": 8.0,
+        "trade_through_volume": 0.0
+      },
       "full_kelly": 0.186126,
       "group_key": "27JAN02MININD|MINRGOBERT27",
       "kelly_mult": 0.45,
@@ -601,6 +516,12 @@
       "estimate": 0.2475,
       "event_ticker": "KXNBAREB-27JAN02MIANOP",
       "fee_est": 0.3999,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 351.0,
+        "queue_at_placement": 0.0,
+        "trade_through_volume": 0.0
+      },
       "full_kelly": 0.189828,
       "group_key": "27JAN02MIANOP|MIAMGARDNER15",
       "kelly_mult": 0.45,
@@ -686,6 +607,12 @@
       "estimate": 0.5891,
       "event_ticker": "KXNBAREB-27JAN02SACPHX",
       "fee_est": 0.254,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 60.0,
+        "queue_at_placement": 0.0,
+        "trade_through_volume": 0.0
+      },
       "full_kelly": 0.298525,
       "group_key": "27JAN02SACPHX|SACDSABONIS11",
       "kelly_mult": 0.45,
@@ -724,6 +651,91 @@
       "tipoff_utc": "2027-01-03T02:00:00+00:00",
       "title": "Domantas Sabonis: 12+ rebounds",
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02sacphx"
+    },
+    "C1O-1798911306140-JONES30-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.025,
+        "limit_c": 50.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 100.0,
+        "opp_top_levels": [
+          [
+            44.0,
+            25.0
+          ],
+          [
+            40.0,
+            25.0
+          ],
+          [
+            39.0,
+            50.0
+          ]
+        ],
+        "opp_within2c_qty": 25.0,
+        "side": "yes",
+        "side_top3_qty": 105.1,
+        "side_top_levels": [
+          [
+            49.0,
+            35.1
+          ],
+          [
+            48.0,
+            60.0
+          ],
+          [
+            47.0,
+            10.0
+          ]
+        ],
+        "side_within2c_qty": 105.1
+      },
+      "contracts": 49,
+      "cost_est": 24.7144,
+      "entry_edge": 0.1749,
+      "estimate": 0.6793,
+      "event_ticker": "KXNBAPTS-27JAN02LALCHI",
+      "fee_est": 0.2144,
+      "full_kelly": 0.352995,
+      "group_key": "27JAN02LALCHI|CHITJONES30",
+      "kelly_mult": 0.45,
+      "last_bid": 0.49,
+      "last_volume": 288.04,
+      "limit_price": 0.5,
+      "order_id": "C1O-1798911306140-JONES30-15",
+      "placed_utc": "2027-01-02T17:35:06+00:00",
+      "player_name": "Tre Jones",
+      "projection": {
+        "base_rate_pm": 0.6574,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9989,
+        "mu": 16.7541,
+        "n_games": 15,
+        "pace_factor": 1.009,
+        "playable": true,
+        "position": "G",
+        "proj_min": 23.9,
+        "rest_days": 2,
+        "rest_factor": 1.012,
+        "sigma": 4.4656,
+        "stat": "pts",
+        "usage_factor": 1.0453,
+        "var": 19.9418
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-27JAN02LALCHI-CHITJONES30-15",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-03T01:00:00+00:00",
+      "title": "Tre Jones: 15+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02lalchi"
     }
   },
   "peak_equity": 1001.1726,
@@ -778,7 +790,7 @@
       "full_kelly": 0.627383,
       "group_key": "27JAN02CLECHA|CLEDMITCHELL45",
       "kelly_mult": 0.45,
-      "mark_ask": 0.79,
+      "mark_ask": 0.78,
       "mark_bid": 0.75,
       "mark_value": 24.75,
       "min_bid": 0.74,
