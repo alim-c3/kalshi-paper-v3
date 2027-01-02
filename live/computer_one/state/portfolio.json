@@ -1,78 +1,163 @@
 {
   "cash": 975.4688,
-  "checksum": "5f55795498fb159f",
+  "checksum": "5fcd92f613e32f86",
   "closed": [],
-  "cycle_duration_s": 4.44,
-  "cycles": 9,
+  "cycle_duration_s": 3.12,
+  "cycles": 10,
   "day": "2027-01-02",
   "day_start_equity": 1000.0,
-  "last_cycle_finished_et": "Jan 02 01:40:06 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T06:40:06+00:00",
-  "last_cycle_started_et": "Jan 02 01:40:01 AM ET",
-  "last_cycle_started_utc": "2027-01-02T06:40:01+00:00",
-  "last_cycle_utc": "2027-01-02T06:40:06+00:00",
+  "last_cycle_finished_et": "Jan 02 01:45:04 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T06:45:04+00:00",
+  "last_cycle_started_et": "Jan 02 01:45:01 AM ET",
+  "last_cycle_started_utc": "2027-01-02T06:45:01+00:00",
+  "last_cycle_utc": "2027-01-02T06:45:04+00:00",
   "open_orders": {
-    "C1O-1798869602375-MERRILL5-4": {
+    "C1O-1798872304866-TCHELL45-4": {
       "book_depth": {
         "book_seen": true,
-        "imbalance_top3": 0.282,
-        "limit_c": 36.0,
-        "limit_queue_qty": 12.0,
-        "opp_top3_qty": 144.0,
+        "imbalance_top3": 0.931,
+        "limit_c": 68.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 51.0,
         "opp_top_levels": [
           [
-            63.0,
-            1.0
+            31.0,
+            10.0
           ],
           [
-            62.0,
-            100.0
+            30.0,
+            10.0
           ],
           [
-            61.0,
-            43.0
+            29.0,
+            31.0
           ]
         ],
-        "opp_within2c_qty": 144.0,
+        "opp_within2c_qty": 51.0,
         "side": "yes",
-        "side_top3_qty": 257.0,
+        "side_top3_qty": 1438.0,
         "side_top_levels": [
           [
-            36.0,
-            12.0
+            67.0,
+            72.0
           ],
           [
+            66.0,
+            38.0
+          ],
+          [
+            65.0,
+            1328.0
+          ]
+        ],
+        "side_within2c_qty": 1438.0
+      },
+      "contracts": 8,
+      "cost_est": 5.4705,
+      "entry_edge": 0.1712,
+      "estimate": 0.8551,
+      "event_ticker": "KXNBAAST-27JAN02CLECHA",
+      "fee_est": 0.0305,
+      "full_kelly": 0.541511,
+      "group_key": "27JAN02CLECHA|CLEDMITCHELL45",
+      "kelly_mult": 0.45,
+      "last_bid": 0.67,
+      "last_volume": 0.0,
+      "limit_price": 0.68,
+      "order_id": "C1O-1798872304866-TCHELL45-4",
+      "placed_utc": "2027-01-02T06:45:04+00:00",
+      "player_name": "Donovan Mitchell",
+      "projection": {
+        "base_rate_pm": 0.1637,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9704,
+        "mu": 6.2521,
+        "n_games": 15,
+        "pace_factor": 0.9997,
+        "playable": true,
+        "position": "G",
+        "proj_min": 37.46,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.6462,
+        "stat": "ast",
+        "usage_factor": 1.0507,
+        "var": 7.0023
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 4,
+      "ticker": "KXNBAAST-27JAN02CLECHA-CLEDMITCHELL45-4",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-02T18:00:00+00:00",
+      "title": "Donovan Mitchell: 4+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02clecha"
+    },
+    "C1O-1798872304898-MERRILL5-2": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.207,
+        "limit_c": 62.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1042.2,
+        "opp_top_levels": [
+          [
             35.0,
-            225.0
+            51.2
           ],
           [
             34.0,
-            20.0
+            71.0
+          ],
+          [
+            33.0,
+            920.0
           ]
         ],
-        "side_within2c_qty": 257.0
+        "opp_within2c_qty": 1042.2,
+        "side": "yes",
+        "side_top3_qty": 1586.0,
+        "side_top_levels": [
+          [
+            61.0,
+            8.0
+          ],
+          [
+            60.0,
+            33.0
+          ],
+          [
+            59.0,
+            1545.0
+          ]
+        ],
+        "side_within2c_qty": 1586.0
       },
-      "contracts": 68,
-      "cost_est": 24.7542,
-      "entry_edge": 0.1733,
-      "estimate": 0.5374,
-      "event_ticker": "KXNBAREB-27JAN02CLECHA",
-      "fee_est": 0.2742,
-      "full_kelly": 0.272494,
+      "contracts": 40,
+      "cost_est": 24.965,
+      "entry_edge": 0.1677,
+      "estimate": 0.7919,
+      "event_ticker": "KXNBAAST-27JAN02CLECHA",
+      "fee_est": 0.165,
+      "full_kelly": 0.44633,
       "group_key": "27JAN02CLECHA|CLESMERRILL5",
       "kelly_mult": 0.45,
-      "last_bid": 0.36,
-      "last_volume": 27.73,
-      "limit_price": 0.36,
-      "order_id": "C1O-1798869602375-MERRILL5-4",
-      "placed_utc": "2027-01-02T06:00:02+00:00",
+      "last_bid": 0.61,
+      "last_volume": 0.0,
+      "limit_price": 0.62,
+      "order_id": "C1O-1798872304898-MERRILL5-2",
+      "placed_utc": "2027-01-02T06:45:04+00:00",
       "player_name": "Sam Merrill",
       "projection": {
-        "base_rate_pm": 0.1286,
+        "base_rate_pm": 0.0981,
         "injury_status": "active",
         "key_teammates_out": 2,
-        "matchup_factor": 0.9873,
-        "mu": 4.0448,
+        "matchup_factor": 0.9704,
+        "mu": 3.0557,
         "n_games": 15,
         "pace_factor": 0.9997,
         "playable": true,
@@ -80,107 +165,22 @@
         "proj_min": 30.35,
         "rest_days": 1,
         "rest_factor": 1.0,
-        "sigma": 2.4323,
-        "stat": "reb",
-        "usage_factor": 1.05,
-        "var": 5.9159
-      },
-      "queue_ahead": 12.0,
-      "queue_init": 12.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 4,
-      "ticker": "KXNBAREB-27JAN02CLECHA-CLESMERRILL5-4",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-02T18:00:00+00:00",
-      "title": "Sam Merrill: 4+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02clecha"
-    },
-    "C1O-1798869602486-IABATE14-5": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.765,
-        "limit_c": 79.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 1484.0,
-        "opp_top_levels": [
-          [
-            18.0,
-            6.0
-          ],
-          [
-            17.0,
-            514.0
-          ],
-          [
-            16.0,
-            964.0
-          ]
-        ],
-        "opp_within2c_qty": 1484.0,
-        "side": "yes",
-        "side_top3_qty": 11144.0,
-        "side_top_levels": [
-          [
-            77.0,
-            1202.0
-          ],
-          [
-            76.0,
-            8968.0
-          ],
-          [
-            75.0,
-            974.0
-          ]
-        ],
-        "side_within2c_qty": 11144.0
-      },
-      "contracts": 31,
-      "cost_est": 24.5801,
-      "entry_edge": 0.1554,
-      "estimate": 0.9484,
-      "event_ticker": "KXNBAPTS-27JAN02CLECHA",
-      "fee_est": 0.0901,
-      "full_kelly": 0.750626,
-      "group_key": "27JAN02CLECHA|CHAMDIABATE14",
-      "kelly_mult": 0.45,
-      "last_bid": 0.8,
-      "last_volume": 0.0,
-      "limit_price": 0.79,
-      "order_id": "C1O-1798869602486-IABATE14-5",
-      "placed_utc": "2027-01-02T06:00:02+00:00",
-      "player_name": "Moussa Diabat\u00e9",
-      "projection": {
-        "base_rate_pm": 0.3494,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.031,
-        "mu": 11.1358,
-        "n_games": 15,
-        "pace_factor": 0.9997,
-        "playable": true,
-        "position": "F",
-        "proj_min": 29.76,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 4.6084,
-        "stat": "pts",
-        "usage_factor": 1.0389,
-        "var": 21.2372
+        "sigma": 1.85,
+        "stat": "ast",
+        "usage_factor": 1.0574,
+        "var": 3.4223
       },
       "queue_ahead": 0,
       "queue_init": 0,
       "side": "yes",
       "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 5,
-      "ticker": "KXNBAPTS-27JAN02CLECHA-CHAMDIABATE14-5",
+      "stat": "ast",
+      "threshold": 2,
+      "ticker": "KXNBAAST-27JAN02CLECHA-CLESMERRILL5-2",
       "tier_pct": 0.025,
       "tipoff_utc": "2027-01-02T18:00:00+00:00",
-      "title": "Moussa Diabat\u00e9: 5+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02clecha"
+      "title": "Sam Merrill: 2+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02clecha"
     }
   },
   "peak_equity": 1000.2188,
@@ -279,7 +279,7 @@
   },
   "reset_id": "computer_one_reset_jan2_2027",
   "reset_utc": "2027-01-02T06:00:01+00:00",
-  "run_gap_s": 298.8,
+  "run_gap_s": 295.8,
   "start_bankroll": 1000.0,
   "started_utc": "2027-01-02T06:00:01+00:00",
   "state_version": 3,
