@@ -1,6 +1,6 @@
 {
   "cash": 978.0216,
-  "checksum": "cbc515305a4dbf9f",
+  "checksum": "7829b7bd2538d439",
   "closed": [
     {
       "book_count": 6,
@@ -1955,15 +1955,18 @@
       "url": "https://kalshi.com/markets/kxnbagame/kxnbagame-27jan01bosuta"
     }
   ],
-  "cycle_duration_s": 7.38,
-  "cycles": 858,
+  "cycle_duration_s": 7.82,
+  "cycles": 859,
   "day": "2027-01-02",
   "day_start_equity": 1063.146,
-  "last_cycle_finished_et": "Jan 02 02:20:22 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T07:20:22+00:00",
-  "last_cycle_started_et": "Jan 02 02:20:15 AM ET",
-  "last_cycle_started_utc": "2027-01-02T07:20:15+00:00",
-  "last_cycle_utc": "2027-01-02T07:20:22+00:00",
+  "fill_model": "trade_through_v1",
+  "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
+  "fill_model_switched_utc": "2027-01-02T07:25:07+00:00",
+  "last_cycle_finished_et": "Jan 02 02:25:15 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T07:25:15+00:00",
+  "last_cycle_started_et": "Jan 02 02:25:07 AM ET",
+  "last_cycle_started_utc": "2027-01-02T07:25:07+00:00",
+  "last_cycle_utc": "2027-01-02T07:25:15+00:00",
   "open_orders": {
     "ORD-FBB-0076": {
       "book_count": 6,
@@ -2011,9 +2014,15 @@
       "cost_est": 23.8765,
       "entry_edge": 0.0104,
       "estimate": 0.7339,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 406677.03,
+        "queue_at_placement": 406644.03,
+        "trade_through_volume": 6066.65
+      },
       "game_start_utc": "2027-01-02T21:30:00.000Z",
       "group_key": "27JAN02WASJAC",
-      "last_volume": 221235.36,
+      "last_volume": 221453.22,
       "limit_price": 0.72,
       "order_id": "ORD-FBB-0076",
       "placed_utc": "2027-01-01T21:30:21+00:00",
@@ -2080,9 +2089,15 @@
       "cost_est": 20.8737,
       "entry_edge": 0.0054,
       "estimate": 0.7785,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 65790.95,
+        "queue_at_placement": 65763.95,
+        "trade_through_volume": 1611.34
+      },
       "game_start_utc": "2027-01-03T01:00:00.000Z",
       "group_key": "27JAN02KCLAC",
-      "last_volume": 375733.45,
+      "last_volume": 375847.18,
       "limit_price": 0.77,
       "order_id": "ORD-FBB-0077",
       "placed_utc": "2027-01-02T01:00:15+00:00",
@@ -2149,6 +2164,12 @@
       "cost_est": 22.0035,
       "entry_edge": 0.0106,
       "estimate": 0.744,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 5688.0,
+        "queue_at_placement": 5658.0,
+        "trade_through_volume": 0.0
+      },
       "game_start_utc": "2027-01-02T17:00:00.000Z",
       "group_key": "27JAN02HALLXAV",
       "last_volume": 727.45,
@@ -2218,6 +2239,12 @@
       "cost_est": 21.4083,
       "entry_edge": 0.0086,
       "estimate": 0.7222,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 2341.99,
+        "queue_at_placement": 2311.99,
+        "trade_through_volume": 0.0
+      },
       "game_start_utc": "2027-01-02T18:00:00.000Z",
       "group_key": "27JAN02CHATCIT",
       "last_volume": 676.55,
@@ -2287,6 +2314,12 @@
       "cost_est": 21.6756,
       "entry_edge": 0.0067,
       "estimate": 0.8095,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 1238.0,
+        "queue_at_placement": 1211.0,
+        "trade_through_volume": 12.18
+      },
       "game_start_utc": "2027-01-02T18:00:00.000Z",
       "group_key": "27JAN02UGAMISS",
       "last_volume": 2164.27,
@@ -2356,9 +2389,15 @@
       "cost_est": 45.5615,
       "entry_edge": 0.0288,
       "estimate": 0.6529,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 140.0,
+        "queue_at_placement": 67.0,
+        "trade_through_volume": 0.0
+      },
       "game_start_utc": "2027-01-02T18:00:00.000Z",
       "group_key": "27JAN02MHUNHC",
-      "last_volume": 4104.65,
+      "last_volume": 4104.74,
       "limit_price": 0.62,
       "order_id": "ORD-FBB-0081",
       "placed_utc": "2027-01-02T06:15:13+00:00",
@@ -2425,6 +2464,12 @@
       "cost_est": 21.5587,
       "entry_edge": 0.0137,
       "estimate": 0.6478,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 676.0,
+        "queue_at_placement": 642.0,
+        "trade_through_volume": 15.01
+      },
       "game_start_utc": "2027-01-02T19:00:00.000Z",
       "group_key": "27JAN02BULEH",
       "last_volume": 197.66,
@@ -2494,6 +2539,12 @@
       "cost_est": 21.7059,
       "entry_edge": 0.006,
       "estimate": 0.7295,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 1052.0,
+        "queue_at_placement": 1022.0,
+        "trade_through_volume": 0.0
+      },
       "game_start_utc": "2027-01-02T19:00:00.000Z",
       "group_key": "27JAN02USCIND",
       "last_volume": 997.71,
@@ -2563,9 +2614,15 @@
       "cost_est": 21.1981,
       "entry_edge": 0.0111,
       "estimate": 0.6949,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 39.31,
+        "queue_at_placement": 8.31,
+        "trade_through_volume": 0.0
+      },
       "game_start_utc": "2027-01-02T19:00:00.000Z",
       "group_key": "27JAN02MIAPITT",
-      "last_volume": 465.82,
+      "last_volume": 465.94,
       "limit_price": 0.68,
       "order_id": "ORD-FBB-0085",
       "placed_utc": "2027-01-02T07:00:22+00:00",
@@ -2632,6 +2689,12 @@
       "cost_est": 33.5808,
       "entry_edge": 0.0148,
       "estimate": 0.778,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 842.0,
+        "queue_at_placement": 798.0,
+        "trade_through_volume": 12.62
+      },
       "game_start_utc": "2027-01-02T19:00:00.000Z",
       "group_key": "27JAN02UVMBING",
       "last_volume": 330.25,
@@ -2701,9 +2764,15 @@
       "cost_est": 28.2177,
       "entry_edge": 0.0106,
       "estimate": 0.7341,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 3443.01,
+        "queue_at_placement": 3404.01,
+        "trade_through_volume": 120.27
+      },
       "game_start_utc": "2027-01-02T19:00:00.000Z",
       "group_key": "27JAN02BUFFKENT",
-      "last_volume": 1009.19,
+      "last_volume": 1009.27,
       "limit_price": 0.72,
       "order_id": "ORD-FBB-0088",
       "placed_utc": "2027-01-02T07:00:22+00:00",
@@ -2914,7 +2983,7 @@
       "fill_trigger": "queue_cleared",
       "game_start_utc": "2027-01-02T19:00:00.000Z",
       "group_key": "27JAN02WMUAKR",
-      "mark_ask": 0.79,
+      "mark_ask": 0.8,
       "mark_bid": 0.78,
       "mark_value": 21.06,
       "min_bid": 0.78,
@@ -2932,7 +3001,7 @@
       "url": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-27jan02wmuakr"
     }
   },
-  "run_gap_s": 296.2,
+  "run_gap_s": 285.7,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:30+00:00",
   "state_version": 3,
