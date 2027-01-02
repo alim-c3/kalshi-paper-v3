@@ -1,18 +1,18 @@
 {
   "schema": "kalshi-paper-live-snapshot/2",
   "version": "v3",
-  "updated_at_et": "Jan 2, 2027 3:58:02 AM ET",
-  "updated_at_iso": "2027-01-02T03:58:02-05:00",
-  "updated_at_utc": "2027-01-02T08:58:02+00:00",
-  "updatedAt": "2027-01-02T03:58:02-05:00",
-  "updatedAtLabel": "Jan 2, 2027 3:58 AM ET",
+  "updated_at_et": "Jan 2, 2027 4:01:42 AM ET",
+  "updated_at_iso": "2027-01-02T04:01:42-05:00",
+  "updated_at_utc": "2027-01-02T09:01:42+00:00",
+  "updatedAt": "2027-01-02T04:01:42-05:00",
+  "updatedAtLabel": "Jan 2, 2027 4:01 AM ET",
   "runUntil": "Dec 29, 2026 at 9:00 AM ET",
   "paper_only": true,
   "totals": {
     "starting_capital": 4000.0,
-    "equity": 4097.83,
-    "mtm_pnl": 97.83,
-    "mtm_roi_pct": 2.45,
+    "equity": 4097.5,
+    "mtm_pnl": 97.5,
+    "mtm_roi_pct": 2.44,
     "cash": 3915.11,
     "open_cost": 636.03,
     "realized": 98.33,
@@ -25,8 +25,8 @@
     "bots_running": 4,
     "bots_total": 4,
     "startingCapital": 4000.0,
-    "mtmPnl": 97.83,
-    "mtmRoiPct": 2.45,
+    "mtmPnl": 97.5,
+    "mtmRoiPct": 2.44,
     "openCost": 636.03,
     "openCount": 5,
     "pendingCount": 26
@@ -2486,15 +2486,15 @@
       "name": "Computer One — NBA Player Props",
       "status": "cron_active",
       "start_bankroll": 1000.0,
-      "equity": 1000.55,
-      "mtm_pnl": 0.55,
-      "mtm_roi_pct": 0.05,
+      "equity": 1000.22,
+      "mtm_pnl": 0.22,
+      "mtm_roi_pct": 0.02,
       "peak_equity": 1000.88,
-      "drawdown_pct": 0.03,
+      "drawdown_pct": 0.07,
       "cash": 975.47,
       "open_cost": 54.51,
       "positions_cost": 24.53,
-      "positions_mark_value": 25.08,
+      "positions_mark_value": 24.75,
       "realized": 0.0,
       "wins": 0,
       "losses": 0,
@@ -2502,9 +2502,9 @@
       "settled": 0,
       "open_count": 1,
       "resting_count": 2,
-      "last_cycle_et": "Jan 02 03:55:05 AM ET",
-      "cycle_duration_s": 3.95,
-      "run_gap_s": 296.9,
+      "last_cycle_et": "Jan 02 04:00:03 AM ET",
+      "cycle_duration_s": 1.43,
+      "run_gap_s": 296.8,
       "last_cycle_status": "ok",
       "started_et": "Jan 2 1:00 AM ET",
       "open_positions": [
@@ -2518,10 +2518,10 @@
           "entry_price": 0.74,
           "tier_pct": 0.025,
           "cost": 24.53,
-          "mark_bid": 0.76,
+          "mark_bid": 0.75,
           "peak_bid": 0.77,
-          "mark_value": 25.08,
-          "unrealized": 0.55,
+          "mark_value": 24.75,
+          "unrealized": 0.22,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.74,
           "partial_exit_price": null,
@@ -2738,12 +2738,16 @@
         {
           "t": "Jan 2 3:55 AM ET",
           "v": 1000.55
+        },
+        {
+          "t": "Jan 2 4:00 AM ET",
+          "v": 1000.22
         }
       ],
       "openCost": 54.51,
       "openCount": 1,
       "pendingCount": 2,
-      "lastCycle": "Jan 02 03:55:05 AM ET",
+      "lastCycle": "Jan 02 04:00:03 AM ET",
       "archived": false,
       "entry_control_label": "Max 10 bets a day, 3 per game",
       "entry_limits": {
@@ -2783,9 +2787,9 @@
       "settled": 52,
       "open_count": 26,
       "resting_count": 0,
-      "last_cycle_et": "Jan 02 03:55:27 AM ET",
-      "cycle_duration_s": 25.82,
-      "run_gap_s": 292.9,
+      "last_cycle_et": "Jan 02 04:00:16 AM ET",
+      "cycle_duration_s": 14.46,
+      "run_gap_s": 274.8,
       "last_cycle_status": "ok",
       "started_et": "Dec 23 6:23 PM ET",
       "open_positions": [
@@ -5339,14 +5343,14 @@
           "v": 617.61
         },
         {
-          "t": "Jan 2 3:55 AM ET",
+          "t": "Jan 2 4:00 AM ET",
           "v": 617.61
         }
       ],
       "openCost": 194.22,
       "openCount": 26,
       "pendingCount": 0,
-      "lastCycle": "Jan 02 03:55:27 AM ET",
+      "lastCycle": "Jan 02 04:00:16 AM ET",
       "archived": true,
       "can_take_new_bets": false,
       "entries_paused": true,
@@ -5374,9 +5378,9 @@
       "settled": 24,
       "open_count": 4,
       "resting_count": 12,
-      "last_cycle_et": "Jan 02 03:55:37 AM ET",
-      "cycle_duration_s": 9.64,
-      "run_gap_s": 311.7,
+      "last_cycle_et": "Jan 02 04:00:25 AM ET",
+      "cycle_duration_s": 9.66,
+      "run_gap_s": 279.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -6914,7 +6918,7 @@
           "v": 1090.67
         },
         {
-          "t": "Jan 2 3:55 AM ET",
+          "t": "Jan 2 4:00 AM ET",
           "v": 1090.1
         }
       ],
@@ -6924,7 +6928,7 @@
       "openCost": 436.07,
       "openCount": 4,
       "pendingCount": 12,
-      "lastCycle": "Jan 02 03:55:37 AM ET",
+      "lastCycle": "Jan 02 04:00:25 AM ET",
       "archived": false
     },
     {
@@ -6932,15 +6936,15 @@
       "name": "V5 Weather NO — NO on model <10% brackets priced ≥25% YES · evening next-day",
       "status": "archived",
       "start_bankroll": 1000.0,
-      "equity": 622.18,
-      "mtm_pnl": -377.82,
-      "mtm_roi_pct": -37.78,
+      "equity": 622.44,
+      "mtm_pnl": -377.56,
+      "mtm_roi_pct": -37.76,
       "peak_equity": 1000.14,
-      "drawdown_pct": 37.79,
+      "drawdown_pct": 37.77,
       "cash": 591.83,
       "open_cost": 263.81,
       "positions_cost": 263.81,
-      "positions_mark_value": 30.35,
+      "positions_mark_value": 30.61,
       "realized": -144.36,
       "wins": 13,
       "losses": 6,
@@ -6948,9 +6952,9 @@
       "settled": 19,
       "open_count": 20,
       "resting_count": 0,
-      "last_cycle_et": "Jan 02 03:57:53 AM ET",
-      "cycle_duration_s": 145.66,
-      "run_gap_s": 315.7,
+      "last_cycle_et": "Jan 02 04:01:28 AM ET",
+      "cycle_duration_s": 72.24,
+      "run_gap_s": 143.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [
@@ -7194,10 +7198,10 @@
           "entry_price": 0.78,
           "tier_pct": 0.01846,
           "cost": 7.05,
-          "mark_bid": 0.82,
+          "mark_bid": 0.85,
           "peak_bid": 0.86,
-          "mark_value": 7.38,
-          "unrealized": 0.33,
+          "mark_value": 7.65,
+          "unrealized": 0.6,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.78,
           "partial_exit_price": null,
@@ -7309,10 +7313,10 @@
           "entry_price": 0.68,
           "tier_pct": 0.025,
           "cost": 0.68,
-          "mark_bid": 0.14,
+          "mark_bid": 0.13,
           "peak_bid": 0.68,
-          "mark_value": 0.14,
-          "unrealized": -0.54,
+          "mark_value": 0.13,
+          "unrealized": -0.55,
           "clv_kalshi_c": null,
           "entry_price_logged": 0.68,
           "partial_exit_price": null,
@@ -8363,8 +8367,8 @@
           "v": 622.11
         },
         {
-          "t": "Jan 2 3:57 AM ET",
-          "v": 622.18
+          "t": "Jan 2 4:01 AM ET",
+          "v": 622.44
         }
       ],
       "clv_n": 35,
@@ -8373,7 +8377,7 @@
       "openCost": 263.81,
       "openCount": 20,
       "pendingCount": 0,
-      "lastCycle": "Jan 02 03:57:53 AM ET",
+      "lastCycle": "Jan 02 04:01:28 AM ET",
       "archived": true,
       "can_take_new_bets": false,
       "entries_paused": true,
@@ -8401,9 +8405,9 @@
       "settled": 18,
       "open_count": 0,
       "resting_count": 0,
-      "last_cycle_et": "Jan 02 03:55:32 AM ET",
-      "cycle_duration_s": 4.44,
-      "run_gap_s": 316.7,
+      "last_cycle_et": "Jan 02 04:00:20 AM ET",
+      "cycle_duration_s": 4.38,
+      "run_gap_s": 284.3,
       "last_cycle_status": "ok",
       "started_et": "Dec 29 10:23 PM ET",
       "open_positions": [],
@@ -9324,7 +9328,7 @@
           "v": 1007.18
         },
         {
-          "t": "Jan 2 3:55 AM ET",
+          "t": "Jan 2 4:00 AM ET",
           "v": 1007.18
         }
       ],
@@ -9334,7 +9338,7 @@
       "openCost": 0.0,
       "openCount": 0,
       "pendingCount": 0,
-      "lastCycle": "Jan 02 03:55:32 AM ET",
+      "lastCycle": "Jan 02 04:00:20 AM ET",
       "archived": false
     },
     {
@@ -9358,9 +9362,9 @@
       "settled": 0,
       "open_count": 0,
       "resting_count": 12,
-      "last_cycle_et": "Jan 02 03:58:02 AM ET",
-      "cycle_duration_s": 9.27,
-      "run_gap_s": 446.4,
+      "last_cycle_et": "Jan 02 04:01:42 AM ET",
+      "cycle_duration_s": 13.75,
+      "run_gap_s": 206.6,
       "last_cycle_status": "ok",
       "started_et": "Jan 2 1:55 AM ET",
       "open_positions": [],
@@ -9806,6 +9810,10 @@
         {
           "t": "Jan 2 3:58 AM ET",
           "v": 1000.0
+        },
+        {
+          "t": "Jan 2 4:01 AM ET",
+          "v": 1000.0
         }
       ],
       "reset_id": "computer_three_reset_jan2_2027",
@@ -9907,7 +9915,7 @@
       "openCost": 145.45,
       "openCount": 0,
       "pendingCount": 12,
-      "lastCycle": "Jan 02 03:58:02 AM ET",
+      "lastCycle": "Jan 02 04:01:42 AM ET",
       "archived": false
     }
   ]
