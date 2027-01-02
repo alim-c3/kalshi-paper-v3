@@ -1,0 +1,139 @@
+{
+  "contracts": 13,
+  "cost": 9.1478,
+  "extra": {
+    "fill_reason": "fifo_queue_cleared",
+    "order_id": "C1O-1798852805144-QUETA88-10",
+    "queue_init": 45.85
+  },
+  "fee": 0.0478,
+  "fetched_utc": "2027-01-02T02:00:04+00:00",
+  "market": {
+    "can_close_early": true,
+    "close_time": "2027-01-04T02:30:00Z",
+    "created_time": "2027-01-01T05:40:57.531069Z",
+    "custom_strike": {
+      "basketball_player": "16deb828-cf61-4d83-838e-8658730a0ffe",
+      "basketball_team": "6dd427f5-fa02-40ef-aa90-cfa73e0c539e"
+    },
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXNBAPTS-27JAN01BOSUTA",
+    "exchange_index": 3,
+    "expected_expiration_time": "2027-01-02T05:30:00Z",
+    "expiration_value": "",
+    "floor_strike": 9.5,
+    "last_price_dollars": "0.7100",
+    "latest_expiration_time": "2027-01-04T02:30:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.3000",
+    "no_bid_dollars": "0.2900",
+    "no_sub_title": "Neemias Queta: 10+",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2027-01-02T05:30:00Z",
+    "open_interest_fp": "186.79",
+    "open_time": "2027-01-01T05:45:48.517809Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "primary_participant_key": "basketball_player",
+    "result": "",
+    "rules_primary": "If Neemias Queta records 10+ points in the Boston vs Utah Pro Basketball game originally scheduled for Jan 1, 2027, then the market resolves to Yes.",
+    "rules_secondary": "Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's points recorded.\n\nStatistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.\n\nIf the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled before tip-off or does not begin within that 48-hour window, all markets will resolve to a fair price.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNBAPTS-27JAN01BOSUTA-BOSNQUETA88-10",
+    "title": "Neemias Queta: 10+ points",
+    "updated_time": "2027-01-01T20:41:07.912969Z",
+    "volume_24h_fp": "177.58",
+    "volume_fp": "207.94",
+    "yes_ask_dollars": "0.7100",
+    "yes_ask_size_fp": "38.64",
+    "yes_bid_dollars": "0.7000",
+    "yes_bid_size_fp": "20.85",
+    "yes_sub_title": "Neemias Queta: 10+"
+  },
+  "meta": {
+    "book_depth": {
+      "book_seen": true,
+      "imbalance_top3": -0.169,
+      "limit_c": 70.0,
+      "limit_queue_qty": 45.85,
+      "opp_top3_qty": 3081.2,
+      "opp_top_levels": [
+        [
+          29.0,
+          299.2
+        ],
+        [
+          28.0,
+          1495.0
+        ],
+        [
+          27.0,
+          1287.0
+        ]
+      ],
+      "opp_within2c_qty": 3081.2,
+      "side": "yes",
+      "side_top3_qty": 2191.85,
+      "side_top_levels": [
+        [
+          70.0,
+          45.85
+        ],
+        [
+          69.0,
+          312.0
+        ],
+        [
+          68.0,
+          1834.0
+        ]
+      ],
+      "side_within2c_qty": 2191.85
+    },
+    "entry_edge": 0.1207,
+    "estimate": 0.8244,
+    "fill_reason": "fifo_queue_cleared",
+    "full_kelly": 0.407419,
+    "group_key": "27JAN01BOSUTA|BOSNQUETA88",
+    "kelly_mult": 0.45,
+    "player_name": "Neemias Queta",
+    "projection": {
+      "base_rate_pm": 0.5286,
+      "injury_status": "active",
+      "key_teammates_out": 2,
+      "matchup_factor": 1.0275,
+      "mu": 14.298,
+      "n_games": 15,
+      "pace_factor": 1.0105,
+      "playable": true,
+      "position": "C",
+      "proj_min": 24.91,
+      "rest_days": 1,
+      "rest_factor": 1.0,
+      "sigma": 5.1422,
+      "stat": "pts",
+      "usage_factor": 1.0457,
+      "var": 26.4427
+    },
+    "queue_init": 45.85,
+    "sleeve": "nba_props",
+    "stat": "pts",
+    "threshold": 10,
+    "tier_pct": 0.01,
+    "tipoff_utc": "2027-01-02T02:30:00+00:00"
+  },
+  "price": 0.7,
+  "side": "yes"
+}
