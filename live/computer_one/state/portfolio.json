@@ -1,19 +1,19 @@
 {
   "cash": 970.0026,
-  "checksum": "95ef156122de2066",
+  "checksum": "ac7d39e103f37c3a",
   "closed": [],
-  "cycle_duration_s": 8.6,
-  "cycles": 109,
+  "cycle_duration_s": 6.15,
+  "cycles": 110,
   "day": "2027-01-02",
   "day_start_equity": 1000.0,
   "fill_model": "trade_through_v1",
   "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
   "fill_model_switched_utc": "2027-01-02T07:25:01+00:00",
-  "last_cycle_finished_et": "Jan 02 10:00:10 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T15:00:10+00:00",
-  "last_cycle_started_et": "Jan 02 10:00:01 AM ET",
-  "last_cycle_started_utc": "2027-01-02T15:00:01+00:00",
-  "last_cycle_utc": "2027-01-02T15:00:10+00:00",
+  "last_cycle_finished_et": "Jan 02 10:05:07 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T15:05:07+00:00",
+  "last_cycle_started_et": "Jan 02 10:05:01 AM ET",
+  "last_cycle_started_utc": "2027-01-02T15:05:01+00:00",
+  "last_cycle_utc": "2027-01-02T15:05:07+00:00",
   "open_orders": {
     "C1O-1798899906639-GOBERT27-6": {
       "book_depth": {
@@ -288,97 +288,6 @@
       "title": "Stephen Curry: 35+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02bkngsw"
     },
-    "C1O-1798899906896-ARDNER15-8": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.532,
-        "limit_c": 75.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 51.0,
-        "opp_top_levels": [
-          [
-            24.0,
-            23.0
-          ],
-          [
-            23.0,
-            20.0
-          ],
-          [
-            22.0,
-            8.0
-          ]
-        ],
-        "opp_within2c_qty": 51.0,
-        "side": "no",
-        "side_top3_qty": 167.0,
-        "side_top_levels": [
-          [
-            73.0,
-            37.0
-          ],
-          [
-            72.0,
-            93.0
-          ],
-          [
-            71.0,
-            37.0
-          ]
-        ],
-        "side_within2c_qty": 167.0
-      },
-      "contracts": 33,
-      "cost_est": 24.8583,
-      "entry_edge": 0.1675,
-      "estimate": 0.9208,
-      "event_ticker": "KXNBAREB-27JAN02MIANOP",
-      "fee_est": 0.1083,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 33.0,
-        "queue_at_placement": 0.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.678888,
-      "group_key": "27JAN02MIANOP|MIAMGARDNER15",
-      "kelly_mult": 0.45,
-      "last_bid": 0.74,
-      "last_volume": 23.0,
-      "limit_price": 0.75,
-      "order_id": "C1O-1798899906896-ARDNER15-8",
-      "placed_utc": "2027-01-02T14:25:06+00:00",
-      "player_name": "Myron Gardner",
-      "projection": {
-        "base_rate_pm": 0.1884,
-        "injury_status": "active",
-        "key_teammates_out": 0,
-        "matchup_factor": 1.0182,
-        "mu": 3.4627,
-        "n_games": 15,
-        "pace_factor": 1.0199,
-        "playable": true,
-        "position": "F",
-        "proj_min": 17.7,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 2.6377,
-        "stat": "reb",
-        "usage_factor": 1.0,
-        "var": 6.9575
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "stat": "reb",
-      "threshold": 8,
-      "ticker": "KXNBAREB-27JAN02MIANOP-MIAMGARDNER15-8",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-03T00:00:00+00:00",
-      "title": "Myron Gardner: 8+ rebounds",
-      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02mianop"
-    },
     "C1O-1798899906991-LESPIE12-4": {
       "book_depth": {
         "book_seen": true,
@@ -516,6 +425,12 @@
       "estimate": 0.2782,
       "event_ticker": "KXNBAAST-27JAN02DALATL",
       "fee_est": 0.3875,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 246.0,
+        "queue_at_placement": 0.0,
+        "trade_through_volume": 0.0
+      },
       "full_kelly": 0.196524,
       "group_key": "27JAN02DALATL|ATLCMCCOLLUM3",
       "kelly_mult": 0.45,
@@ -601,6 +516,12 @@
       "estimate": 0.8296,
       "event_ticker": "KXNBAREB-27JAN02SACPHX",
       "fee_est": 0.1513,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 72.0,
+        "queue_at_placement": 34.0,
+        "trade_through_volume": 0.0
+      },
       "full_kelly": 0.507469,
       "group_key": "27JAN02SACPHX|PHXKMALUACH10",
       "kelly_mult": 0.45,
@@ -686,10 +607,16 @@
       "estimate": 0.4186,
       "event_ticker": "KXNBAAST-27JAN02UTAOKC",
       "fee_est": 0.3256,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 102.0,
+        "queue_at_placement": 0.0,
+        "trade_through_volume": 0.0
+      },
       "full_kelly": 0.231742,
       "group_key": "27JAN02UTAOKC|OKCSGILGEOUSALEXANDER2",
       "kelly_mult": 0.45,
-      "last_bid": 0.23,
+      "last_bid": 0.22,
       "last_volume": 0.0,
       "limit_price": 0.24,
       "order_id": "C1O-1798902009024-EXANDER2-8",
@@ -724,6 +651,91 @@
       "tipoff_utc": "2027-01-03T01:00:00+00:00",
       "title": "Shai Gilgeous-Alexander: 8+ assists",
       "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02utaokc"
+    },
+    "C1O-1798902306950-TOWNS32-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.467,
+        "limit_c": 78.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 1152.0,
+        "opp_top_levels": [
+          [
+            20.0,
+            58.0
+          ],
+          [
+            19.0,
+            506.0
+          ],
+          [
+            18.0,
+            588.0
+          ]
+        ],
+        "opp_within2c_qty": 1152.0,
+        "side": "yes",
+        "side_top3_qty": 3168.4,
+        "side_top_levels": [
+          [
+            77.0,
+            1200.0
+          ],
+          [
+            76.0,
+            998.4
+          ],
+          [
+            75.0,
+            970.0
+          ]
+        ],
+        "side_within2c_qty": 3168.4
+      },
+      "contracts": 31,
+      "cost_est": 24.2731,
+      "entry_edge": 0.171,
+      "estimate": 0.9541,
+      "event_ticker": "KXNBAPTS-27JAN02NYKDEN",
+      "fee_est": 0.0931,
+      "full_kelly": 0.788489,
+      "group_key": "27JAN02NYKDEN|NYKKTOWNS32",
+      "kelly_mult": 0.45,
+      "last_bid": 0.77,
+      "last_volume": 108.44,
+      "limit_price": 0.78,
+      "order_id": "C1O-1798902306950-TOWNS32-15",
+      "placed_utc": "2027-01-02T15:05:06+00:00",
+      "player_name": "Karl-Anthony Towns",
+      "projection": {
+        "base_rate_pm": 0.62,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0096,
+        "mu": 23.328,
+        "n_games": 15,
+        "pace_factor": 0.9888,
+        "playable": true,
+        "position": "C",
+        "proj_min": 36.4,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 5.5576,
+        "stat": "pts",
+        "usage_factor": 1.0356,
+        "var": 30.8864
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-27JAN02NYKDEN-NYKKTOWNS32-15",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-02T22:00:00+00:00",
+      "title": "Karl-Anthony Towns: 15+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02nykden"
     }
   },
   "peak_equity": 1000.8788,
@@ -778,7 +790,7 @@
       "full_kelly": 0.627383,
       "group_key": "27JAN02CLECHA|CLEDMITCHELL45",
       "kelly_mult": 0.45,
-      "mark_ask": 0.77,
+      "mark_ask": 0.76,
       "mark_bid": 0.75,
       "mark_value": 24.75,
       "min_bid": 0.74,
@@ -875,7 +887,7 @@
       "full_kelly": 0.242918,
       "group_key": "27JAN02CLECHA|CLEDMITCHELL45",
       "kelly_mult": 0.45,
-      "mark_ask": 0.32,
+      "mark_ask": 0.3,
       "mark_bid": 0.29,
       "mark_value": 5.22,
       "min_bid": 0.28,
@@ -919,7 +931,7 @@
   },
   "reset_id": "computer_one_reset_jan2_2027",
   "reset_utc": "2027-01-02T06:00:01+00:00",
-  "run_gap_s": 293.7,
+  "run_gap_s": 291.8,
   "start_bankroll": 1000.0,
   "started_utc": "2027-01-02T06:00:01+00:00",
   "state_version": 3,

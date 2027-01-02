@@ -1,6 +1,6 @@
 {
   "cash": 1007.1764,
-  "checksum": "7b8418b465830a30",
+  "checksum": "44a50e0720b38678",
   "closed": [
     {
       "book_count": 6,
@@ -1543,18 +1543,18 @@
       "url": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-27jan01iowand"
     }
   ],
-  "cycle_duration_s": 8.46,
-  "cycles": 950,
+  "cycle_duration_s": 9.25,
+  "cycles": 951,
   "day": "2027-01-02",
   "day_start_equity": 1007.1764,
   "fill_model": "trade_through_v1",
   "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
   "fill_model_switched_utc": "2027-01-02T07:25:07+00:00",
-  "last_cycle_finished_et": "Jan 02 10:00:21 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T15:00:21+00:00",
-  "last_cycle_started_et": "Jan 02 10:00:13 AM ET",
-  "last_cycle_started_utc": "2027-01-02T15:00:13+00:00",
-  "last_cycle_utc": "2027-01-02T15:00:21+00:00",
+  "last_cycle_finished_et": "Jan 02 10:05:32 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T15:05:32+00:00",
+  "last_cycle_started_et": "Jan 02 10:05:23 AM ET",
+  "last_cycle_started_utc": "2027-01-02T15:05:23+00:00",
+  "last_cycle_utc": "2027-01-02T15:05:32+00:00",
   "open_orders": {
     "ORD-V5SH-0135": {
       "book_count": 5,
@@ -1601,9 +1601,16 @@
       "bucket": "us_pro",
       "contracts": 27,
       "cost_est": 16.3134,
+      "current_edge": 0.0531,
       "edge_source": "sportsbook_alt",
       "entry_edge": 0.0531,
       "estimate": 0.6573,
+      "fill_check": {
+        "fill_model": "trade_through_v1",
+        "needed_volume": 27.0,
+        "queue_at_placement": 0.0,
+        "trade_through_volume": 0.0
+      },
       "game_start_utc": "2027-01-02T18:00:00+00:00",
       "group_key": "27JAN02CLECHA",
       "hrs_to_end": 6.0,
@@ -1636,7 +1643,7 @@
   },
   "peak_equity": 1026.1723,
   "positions": {},
-  "run_gap_s": 300.1,
+  "run_gap_s": 302.7,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-30T03:23:36+00:00",
   "state_version": 3,
