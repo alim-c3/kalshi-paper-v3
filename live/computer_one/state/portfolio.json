@@ -1,293 +1,20 @@
 {
   "cash": 970.0026,
-  "checksum": "dc35f26bcca56076",
+  "checksum": "b1c38d056cb5a467",
   "closed": [],
-  "cycle_duration_s": 4.25,
-  "cycles": 78,
+  "cycle_duration_s": 6.12,
+  "cycles": 79,
   "day": "2027-01-02",
   "day_start_equity": 1000.0,
   "fill_model": "trade_through_v1",
   "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
   "fill_model_switched_utc": "2027-01-02T07:25:01+00:00",
-  "last_cycle_finished_et": "Jan 02 07:25:06 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T12:25:06+00:00",
-  "last_cycle_started_et": "Jan 02 07:25:01 AM ET",
-  "last_cycle_started_utc": "2027-01-02T12:25:01+00:00",
-  "last_cycle_utc": "2027-01-02T12:25:06+00:00",
+  "last_cycle_finished_et": "Jan 02 07:30:07 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T12:30:07+00:00",
+  "last_cycle_started_et": "Jan 02 07:30:01 AM ET",
+  "last_cycle_started_utc": "2027-01-02T12:30:01+00:00",
+  "last_cycle_utc": "2027-01-02T12:30:07+00:00",
   "open_orders": {
-    "C1O-1798890007538-TOWNS32-25": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.952,
-        "limit_c": 26.0,
-        "limit_queue_qty": 25.0,
-        "opp_top3_qty": 55.0,
-        "opp_top_levels": [
-          [
-            73.0,
-            18.0
-          ],
-          [
-            72.0,
-            12.0
-          ],
-          [
-            70.0,
-            25.0
-          ]
-        ],
-        "opp_within2c_qty": 30.0,
-        "side": "yes",
-        "side_top3_qty": 2233.0,
-        "side_top_levels": [
-          [
-            26.0,
-            25.0
-          ],
-          [
-            25.0,
-            1104.0
-          ],
-          [
-            24.0,
-            1104.0
-          ]
-        ],
-        "side_within2c_qty": 2233.0
-      },
-      "contracts": 94,
-      "cost_est": 24.7565,
-      "entry_edge": 0.1593,
-      "estimate": 0.4227,
-      "event_ticker": "KXNBAPTS-27JAN02NYKDEN",
-      "fee_est": 0.3165,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 119.0,
-        "queue_at_placement": 25.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.216235,
-      "group_key": "27JAN02NYKDEN|NYKKTOWNS32",
-      "kelly_mult": 0.45,
-      "last_bid": 0.26,
-      "last_volume": 0.0,
-      "limit_price": 0.26,
-      "order_id": "C1O-1798890007538-TOWNS32-25",
-      "placed_utc": "2027-01-02T11:40:07+00:00",
-      "player_name": "Karl-Anthony Towns",
-      "projection": {
-        "base_rate_pm": 0.62,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.0096,
-        "mu": 23.6774,
-        "n_games": 15,
-        "pace_factor": 1.0036,
-        "playable": true,
-        "position": "C",
-        "proj_min": 36.4,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 5.5839,
-        "stat": "pts",
-        "usage_factor": 1.0356,
-        "var": 31.1798
-      },
-      "queue_ahead": 25.0,
-      "queue_init": 25.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 25,
-      "ticker": "KXNBAPTS-27JAN02NYKDEN-NYKKTOWNS32-25",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-02T22:00:00+00:00",
-      "title": "Karl-Anthony Towns: 25+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02nykden"
-    },
-    "C1O-1798890007572-URRAY27-35": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.965,
-        "limit_c": 13.0,
-        "limit_queue_qty": 35.0,
-        "opp_top3_qty": 56.02,
-        "opp_top_levels": [
-          [
-            86.0,
-            6.02
-          ],
-          [
-            85.0,
-            18.0
-          ],
-          [
-            84.0,
-            32.0
-          ]
-        ],
-        "opp_within2c_qty": 56.02,
-        "side": "yes",
-        "side_top3_qty": 3178.0,
-        "side_top_levels": [
-          [
-            13.0,
-            35.0
-          ],
-          [
-            12.0,
-            1661.0
-          ],
-          [
-            11.0,
-            1482.0
-          ]
-        ],
-        "side_within2c_qty": 3178.0
-      },
-      "contracts": 189,
-      "cost_est": 24.9441,
-      "entry_edge": 0.1565,
-      "estimate": 0.2885,
-      "event_ticker": "KXNBAPTS-27JAN02NYKDEN",
-      "fee_est": 0.3741,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 224.0,
-        "queue_at_placement": 35.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.180314,
-      "group_key": "27JAN02NYKDEN|DENJMURRAY27",
-      "kelly_mult": 0.45,
-      "last_bid": 0.13,
-      "last_volume": 0.0,
-      "limit_price": 0.13,
-      "order_id": "C1O-1798890007572-URRAY27-35",
-      "placed_utc": "2027-01-02T11:40:07+00:00",
-      "player_name": "Jamal Murray",
-      "projection": {
-        "base_rate_pm": 0.7935,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9609,
-        "mu": 30.263,
-        "n_games": 15,
-        "pace_factor": 1.0036,
-        "playable": true,
-        "position": "G",
-        "proj_min": 37.06,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 8.4306,
-        "stat": "pts",
-        "usage_factor": 1.0671,
-        "var": 71.0749
-      },
-      "queue_ahead": 35.0,
-      "queue_init": 35.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 35,
-      "ticker": "KXNBAPTS-27JAN02NYKDEN-DENJMURRAY27-35",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-02T22:00:00+00:00",
-      "title": "Jamal Murray: 35+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02nykden"
-    },
-    "C1O-1798890007789-HNSON23-10": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.901,
-        "limit_c": 29.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 46.0,
-        "opp_top_levels": [
-          [
-            70.0,
-            6.0
-          ],
-          [
-            69.0,
-            35.0
-          ],
-          [
-            68.0,
-            5.0
-          ]
-        ],
-        "opp_within2c_qty": 46.0,
-        "side": "no",
-        "side_top3_qty": 885.0,
-        "side_top_levels": [
-          [
-            28.0,
-            56.0
-          ],
-          [
-            27.0,
-            657.0
-          ],
-          [
-            26.0,
-            172.0
-          ]
-        ],
-        "side_within2c_qty": 885.0
-      },
-      "contracts": 85,
-      "cost_est": 24.9563,
-      "entry_edge": 0.1024,
-      "estimate": 0.3961,
-      "event_ticker": "KXNBAPTS-27JAN02NYKDEN",
-      "fee_est": 0.3063,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 85.0,
-        "queue_at_placement": 0.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.144967,
-      "group_key": "27JAN02NYKDEN|DENCJOHNSON23",
-      "kelly_mult": 0.45,
-      "last_bid": 0.28,
-      "last_volume": 16.63,
-      "limit_price": 0.29,
-      "order_id": "C1O-1798890007789-HNSON23-10",
-      "placed_utc": "2027-01-02T11:40:07+00:00",
-      "player_name": "Cameron Johnson",
-      "projection": {
-        "base_rate_pm": 0.4235,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 0.9655,
-        "mu": 12.2705,
-        "n_games": 15,
-        "pace_factor": 1.0036,
-        "playable": true,
-        "position": "F",
-        "proj_min": 28.58,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 6.9025,
-        "stat": "pts",
-        "usage_factor": 1.0464,
-        "var": 47.6447
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "no",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 10,
-      "ticker": "KXNBAPTS-27JAN02NYKDEN-DENCJOHNSON23-10",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-02T22:00:00+00:00",
-      "title": "Cameron Johnson: 10+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02nykden"
-    },
     "C1O-1798890908154-MILLER24-4": {
       "book_depth": {
         "book_seen": true,
@@ -742,6 +469,261 @@
       "tipoff_utc": "2027-01-03T00:00:00+00:00",
       "title": "Ayo Dosunmu: 8+ rebounds",
       "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02minind"
+    },
+    "C1O-1798893007762-CCOLLUM3-6": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.453,
+        "limit_c": 10.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 527.6,
+        "opp_top_levels": [
+          [
+            89.0,
+            28.0
+          ],
+          [
+            88.0,
+            453.6
+          ],
+          [
+            87.0,
+            46.0
+          ]
+        ],
+        "opp_within2c_qty": 527.6,
+        "side": "yes",
+        "side_top3_qty": 1402.34,
+        "side_top_levels": [
+          [
+            8.0,
+            13.0
+          ],
+          [
+            7.0,
+            49.34
+          ],
+          [
+            6.0,
+            1340.0
+          ]
+        ],
+        "side_within2c_qty": 1402.34
+      },
+      "contracts": 246,
+      "cost_est": 24.9875,
+      "entry_edge": 0.1768,
+      "estimate": 0.2784,
+      "event_ticker": "KXNBAAST-27JAN02DALATL",
+      "fee_est": 0.3875,
+      "full_kelly": 0.196797,
+      "group_key": "27JAN02DALATL|ATLCMCCOLLUM3",
+      "kelly_mult": 0.45,
+      "last_bid": 0.09,
+      "last_volume": 8.55,
+      "limit_price": 0.1,
+      "order_id": "C1O-1798893007762-CCOLLUM3-6",
+      "placed_utc": "2027-01-02T12:30:07+00:00",
+      "player_name": "CJ McCollum",
+      "projection": {
+        "base_rate_pm": 0.154,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9903,
+        "mu": 4.2564,
+        "n_games": 15,
+        "pace_factor": 1.0037,
+        "playable": true,
+        "position": "G",
+        "proj_min": 26.13,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.6072,
+        "stat": "ast",
+        "usage_factor": 1.0644,
+        "var": 6.7974
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 6,
+      "ticker": "KXNBAAST-27JAN02DALATL-ATLCMCCOLLUM3-6",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-03T00:30:00+00:00",
+      "title": "CJ McCollum: 6+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02dalatl"
+    },
+    "C1O-1798893007823-ONGWU17-20": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.156,
+        "limit_c": 26.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 975.0,
+        "opp_top_levels": [
+          [
+            71.0,
+            28.0
+          ],
+          [
+            70.0,
+            41.0
+          ],
+          [
+            69.0,
+            906.0
+          ]
+        ],
+        "opp_within2c_qty": 975.0,
+        "side": "yes",
+        "side_top3_qty": 1335.0,
+        "side_top_levels": [
+          [
+            24.0,
+            18.0
+          ],
+          [
+            23.0,
+            37.0
+          ],
+          [
+            22.0,
+            1280.0
+          ]
+        ],
+        "side_within2c_qty": 1335.0
+      },
+      "contracts": 94,
+      "cost_est": 24.7565,
+      "entry_edge": 0.1717,
+      "estimate": 0.4351,
+      "event_ticker": "KXNBAPTS-27JAN02DALATL",
+      "fee_est": 0.3165,
+      "full_kelly": 0.233136,
+      "group_key": "27JAN02DALATL|ATLOOKONGWU17",
+      "kelly_mult": 0.45,
+      "last_bid": 0.25,
+      "last_volume": 0.0,
+      "limit_price": 0.26,
+      "order_id": "C1O-1798893007823-ONGWU17-20",
+      "placed_utc": "2027-01-02T12:30:07+00:00",
+      "player_name": "Onyeka Okongwu",
+      "projection": {
+        "base_rate_pm": 0.5715,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 0.9909,
+        "mu": 19.0052,
+        "n_games": 15,
+        "pace_factor": 1.0037,
+        "playable": true,
+        "position": "F",
+        "proj_min": 31.45,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 6.4146,
+        "stat": "pts",
+        "usage_factor": 1.0633,
+        "var": 41.1469
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 20,
+      "ticker": "KXNBAPTS-27JAN02DALATL-ATLOOKONGWU17-20",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-03T00:30:00+00:00",
+      "title": "Onyeka Okongwu: 20+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02dalatl"
+    },
+    "C1O-1798893007855-TOWNS32-15": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.364,
+        "limit_c": 78.0,
+        "limit_queue_qty": 210.0,
+        "opp_top3_qty": 1403.0,
+        "opp_top_levels": [
+          [
+            21.0,
+            6.0
+          ],
+          [
+            20.0,
+            702.0
+          ],
+          [
+            19.0,
+            695.0
+          ]
+        ],
+        "opp_within2c_qty": 1403.0,
+        "side": "yes",
+        "side_top3_qty": 3005.73,
+        "side_top_levels": [
+          [
+            78.0,
+            210.0
+          ],
+          [
+            77.0,
+            1419.73
+          ],
+          [
+            76.0,
+            1376.0
+          ]
+        ],
+        "side_within2c_qty": 3005.73
+      },
+      "contracts": 31,
+      "cost_est": 24.2731,
+      "entry_edge": 0.1712,
+      "estimate": 0.9543,
+      "event_ticker": "KXNBAPTS-27JAN02NYKDEN",
+      "fee_est": 0.0931,
+      "full_kelly": 0.789349,
+      "group_key": "27JAN02NYKDEN|NYKKTOWNS32",
+      "kelly_mult": 0.45,
+      "last_bid": 0.78,
+      "last_volume": 101.24,
+      "limit_price": 0.78,
+      "order_id": "C1O-1798893007855-TOWNS32-15",
+      "placed_utc": "2027-01-02T12:30:07+00:00",
+      "player_name": "Karl-Anthony Towns",
+      "projection": {
+        "base_rate_pm": 0.62,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0096,
+        "mu": 23.3384,
+        "n_games": 15,
+        "pace_factor": 0.9892,
+        "playable": true,
+        "position": "C",
+        "proj_min": 36.4,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 5.5583,
+        "stat": "pts",
+        "usage_factor": 1.0356,
+        "var": 30.8951
+      },
+      "queue_ahead": 210.0,
+      "queue_init": 210.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 15,
+      "ticker": "KXNBAPTS-27JAN02NYKDEN-NYKKTOWNS32-15",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-02T22:00:00+00:00",
+      "title": "Karl-Anthony Towns: 15+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02nykden"
     }
   },
   "peak_equity": 1000.8788,
@@ -937,7 +919,7 @@
   },
   "reset_id": "computer_one_reset_jan2_2027",
   "reset_utc": "2027-01-02T06:00:01+00:00",
-  "run_gap_s": 293.8,
+  "run_gap_s": 295.9,
   "start_bankroll": 1000.0,
   "started_utc": "2027-01-02T06:00:01+00:00",
   "state_version": 3,
