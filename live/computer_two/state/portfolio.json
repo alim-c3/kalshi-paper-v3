@@ -1,6 +1,6 @@
 {
-  "cash": 723.6116,
-  "checksum": "1d6b67dc0ff17273",
+  "cash": 750.6116,
+  "checksum": "44175c8ae117d9f7",
   "closed": [
     {
       "book_depth": {
@@ -5888,24 +5888,8 @@
       "unit": "F",
       "unrealized_pnl": -7.6247,
       "url": "https://kalshi.com/markets/kxhighaus/kxhighaus-27jan01"
-    }
-  ],
-  "cycle_duration_s": 17.95,
-  "cycles": 1026,
-  "day": "2027-01-02",
-  "day_start_equity": 792.8416,
-  "fill_model": "trade_through_v1",
-  "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
-  "fill_model_switched_utc": "2027-01-02T07:25:01+00:00",
-  "last_cycle_finished_et": "Jan 02 09:05:19 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T14:05:19+00:00",
-  "last_cycle_started_et": "Jan 02 09:05:01 AM ET",
-  "last_cycle_started_utc": "2027-01-02T14:05:01+00:00",
-  "last_cycle_utc": "2027-01-02T14:05:19+00:00",
-  "open_orders": {},
-  "peak_equity": 1036.4784,
-  "positions": {
-    "KXHIGHDEN-27JAN01-B59.5": {
+    },
+    {
       "book_depth": {
         "book_seen": true,
         "imbalance_top3": 0.54,
@@ -5952,9 +5936,11 @@
       "clv_ts_utc": "2027-01-01T21:00:01+00:00",
       "contracts": 25,
       "cost": 7.8436,
+      "early_exit": false,
       "entry_edge": 0.075,
       "estimate": 0.3888,
       "event_ticker": "KXHIGHDEN-27JAN01",
+      "exit_reason": "settlement",
       "fee": 0.0936,
       "fill_reason": "fifo_queue_cleared",
       "full_kelly": 0.109316,
@@ -5965,9 +5951,13 @@
       "mark_value": 0.0,
       "min_bid": 0.01,
       "opened_utc": "2027-01-01T18:10:12+00:00",
+      "payout": 0.0,
       "peak_bid": 0.34,
+      "pnl": -7.8436,
       "price": 0.31,
       "queue_init": 1.0,
+      "result": "no",
+      "settled_utc": "2027-01-02T14:10:01+00:00",
       "side": "yes",
       "sigma": 1.94,
       "sigma_penalty": 1.0,
@@ -5983,7 +5973,7 @@
       "unrealized_pnl": -7.8436,
       "url": "https://kalshi.com/markets/kxhighden/kxhighden-27jan01"
     },
-    "KXHIGHDEN-27JAN01-B61.5": {
+    {
       "book_depth": {
         "book_seen": true,
         "imbalance_top3": 0.642,
@@ -6030,9 +6020,11 @@
       "clv_ts_utc": "2027-01-01T21:00:01+00:00",
       "contracts": 19,
       "cost": 6.3436,
+      "early_exit": false,
       "entry_edge": 0.1055,
       "estimate": 0.4394,
       "event_ticker": "KXHIGHDEN-27JAN01",
+      "exit_reason": "settlement",
       "fee": 0.0736,
       "fill_reason": "fifo_queue_cleared",
       "full_kelly": 0.158379,
@@ -6043,9 +6035,13 @@
       "mark_value": 0.0,
       "min_bid": 0.63,
       "opened_utc": "2027-01-01T20:25:05+00:00",
+      "payout": 19.0,
       "peak_bid": 0.99,
+      "pnl": 12.6564,
       "price": 0.33,
       "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2027-01-02T14:10:01+00:00",
       "side": "no",
       "sigma": 2.14,
       "sigma_penalty": 0.9346,
@@ -6061,7 +6057,7 @@
       "unrealized_pnl": -6.3436,
       "url": "https://kalshi.com/markets/kxhighden/kxhighden-27jan01"
     },
-    "KXHIGHDEN-27JAN01-T57": {
+    {
       "book_depth": {
         "book_seen": true,
         "imbalance_top3": 0.776,
@@ -6108,9 +6104,11 @@
       "clv_ts_utc": "2027-01-01T21:00:01+00:00",
       "contracts": 257,
       "cost": 7.8409,
+      "early_exit": false,
       "entry_edge": 0.062,
       "estimate": 0.0926,
       "event_ticker": "KXHIGHDEN-27JAN01",
+      "exit_reason": "settlement",
       "fee": 0.1309,
       "fill_reason": "ask_crossed_limit",
       "full_kelly": 0.063993,
@@ -6121,9 +6119,13 @@
       "mark_value": 0.0,
       "min_bid": 0.03,
       "opened_utc": "2027-01-01T18:30:10+00:00",
+      "payout": 0.0,
       "peak_bid": 0.03,
+      "pnl": -7.8409,
       "price": 0.03,
       "queue_init": 262.07,
+      "result": "no",
+      "settled_utc": "2027-01-02T14:10:01+00:00",
       "side": "yes",
       "sigma": 1.94,
       "sigma_penalty": 1.0,
@@ -6139,6 +6141,106 @@
       "unrealized_pnl": -7.8409,
       "url": "https://kalshi.com/markets/kxhighden/kxhighden-27jan01"
     },
+    {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.241,
+        "limit_c": 85.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 183.0,
+        "opp_top_levels": [
+          [
+            14.0,
+            63.0
+          ],
+          [
+            13.0,
+            100.0
+          ],
+          [
+            9.0,
+            20.0
+          ]
+        ],
+        "opp_within2c_qty": 163.0,
+        "side": "no",
+        "side_top3_qty": 112.0,
+        "side_top_levels": [
+          [
+            84.0,
+            45.0
+          ],
+          [
+            83.0,
+            42.0
+          ],
+          [
+            82.0,
+            25.0
+          ]
+        ],
+        "side_within2c_qty": 112.0
+      },
+      "clv_kalshi_c": -13.5,
+      "clv_kalshi_mid": 0.715,
+      "clv_locked": true,
+      "clv_ref": "local_1400",
+      "clv_ts_utc": "2027-01-01T21:00:01+00:00",
+      "contracts": 8,
+      "cost": 6.8179,
+      "early_exit": false,
+      "entry_edge": 0.08,
+      "estimate": 0.9323,
+      "event_ticker": "KXHIGHTPHX-27JAN01",
+      "exit_reason": "settlement",
+      "fee": 0.0179,
+      "fill_reason": "ask_crossed_limit",
+      "full_kelly": 0.541373,
+      "group_key": "KXHIGHTPHX|2027-01-01",
+      "implied_temp": 76.59,
+      "mark_ask": 1.0,
+      "mark_bid": 0.0,
+      "mark_value": 0.0,
+      "min_bid": 0.53,
+      "opened_utc": "2027-01-01T20:10:29+00:00",
+      "payout": 8.0,
+      "peak_bid": 0.99,
+      "pnl": 1.1821,
+      "price": 0.85,
+      "queue_init": 0,
+      "result": "no",
+      "settled_utc": "2027-01-02T14:10:01+00:00",
+      "side": "no",
+      "sigma": 1.73,
+      "sigma_penalty": 1.0,
+      "sleeve": "main",
+      "snapshot_file": "proof/trades/20270101T201029Z_C2-0077_KXHIGHTPHX-27JAN01-B78.5.json",
+      "snapshot_sha256": "036e344eaaee2d4e6528d8846cf3a001933cd8a2e06710ed652ae02586ad0787",
+      "t_peak_local": 15.0,
+      "ticker": "KXHIGHTPHX-27JAN01-B78.5",
+      "tier_pct": 0.01,
+      "title": "Will the maximum temperature be 78-79\u00b0 on Jan 1, 2027?",
+      "trade_id": "C2-0077",
+      "unit": "F",
+      "unrealized_pnl": -6.8179,
+      "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-27jan01"
+    }
+  ],
+  "cycle_duration_s": 22.96,
+  "cycles": 1027,
+  "day": "2027-01-02",
+  "day_start_equity": 792.8416,
+  "fill_model": "trade_through_v1",
+  "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
+  "fill_model_switched_utc": "2027-01-02T07:25:01+00:00",
+  "last_cycle_finished_et": "Jan 02 09:10:24 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T14:10:24+00:00",
+  "last_cycle_started_et": "Jan 02 09:10:01 AM ET",
+  "last_cycle_started_utc": "2027-01-02T14:10:01+00:00",
+  "last_cycle_utc": "2027-01-02T14:10:24+00:00",
+  "open_orders": {},
+  "peak_equity": 1036.4784,
+  "positions": {
     "KXHIGHTLV-27JAN01-B57.5": {
       "book_depth": {
         "book_seen": true,
@@ -6294,84 +6396,6 @@
       "unit": "F",
       "unrealized_pnl": -7.5955,
       "url": "https://kalshi.com/markets/kxhightlv/kxhightlv-27jan01"
-    },
-    "KXHIGHTPHX-27JAN01-B78.5": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.241,
-        "limit_c": 85.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 183.0,
-        "opp_top_levels": [
-          [
-            14.0,
-            63.0
-          ],
-          [
-            13.0,
-            100.0
-          ],
-          [
-            9.0,
-            20.0
-          ]
-        ],
-        "opp_within2c_qty": 163.0,
-        "side": "no",
-        "side_top3_qty": 112.0,
-        "side_top_levels": [
-          [
-            84.0,
-            45.0
-          ],
-          [
-            83.0,
-            42.0
-          ],
-          [
-            82.0,
-            25.0
-          ]
-        ],
-        "side_within2c_qty": 112.0
-      },
-      "clv_kalshi_c": -13.5,
-      "clv_kalshi_mid": 0.715,
-      "clv_locked": true,
-      "clv_ref": "local_1400",
-      "clv_ts_utc": "2027-01-01T21:00:01+00:00",
-      "contracts": 8,
-      "cost": 6.8179,
-      "entry_edge": 0.08,
-      "estimate": 0.9323,
-      "event_ticker": "KXHIGHTPHX-27JAN01",
-      "fee": 0.0179,
-      "fill_reason": "ask_crossed_limit",
-      "full_kelly": 0.541373,
-      "group_key": "KXHIGHTPHX|2027-01-01",
-      "implied_temp": 76.59,
-      "mark_ask": 1.0,
-      "mark_bid": 0.0,
-      "mark_value": 0.0,
-      "min_bid": 0.53,
-      "opened_utc": "2027-01-01T20:10:29+00:00",
-      "peak_bid": 0.99,
-      "price": 0.85,
-      "queue_init": 0,
-      "side": "no",
-      "sigma": 1.73,
-      "sigma_penalty": 1.0,
-      "sleeve": "main",
-      "snapshot_file": "proof/trades/20270101T201029Z_C2-0077_KXHIGHTPHX-27JAN01-B78.5.json",
-      "snapshot_sha256": "036e344eaaee2d4e6528d8846cf3a001933cd8a2e06710ed652ae02586ad0787",
-      "t_peak_local": 15.0,
-      "ticker": "KXHIGHTPHX-27JAN01-B78.5",
-      "tier_pct": 0.01,
-      "title": "Will the maximum temperature be 78-79\u00b0 on Jan 1, 2027?",
-      "trade_id": "C2-0077",
-      "unit": "F",
-      "unrealized_pnl": -6.8179,
-      "url": "https://kalshi.com/markets/kxhightphx/kxhightphx-27jan01"
     },
     "KXHIGHTSFO-27JAN01-B53.5": {
       "book_depth": {
@@ -6530,7 +6554,7 @@
       "url": "https://kalshi.com/markets/kxhightsfo/kxhightsfo-27jan01"
     }
   },
-  "run_gap_s": 269.7,
+  "run_gap_s": 282.8,
   "start_bankroll": 1000.0,
   "started_utc": "2026-12-23T23:23:49+00:00",
   "state_version": 3,

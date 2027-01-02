@@ -1,293 +1,20 @@
 {
   "cash": 970.0026,
-  "checksum": "01e03f5fbd3c6670",
+  "checksum": "a88b717a1ebeae01",
   "closed": [],
-  "cycle_duration_s": 5.59,
-  "cycles": 98,
+  "cycle_duration_s": 6.39,
+  "cycles": 99,
   "day": "2027-01-02",
   "day_start_equity": 1000.0,
   "fill_model": "trade_through_v1",
   "fill_model_note": "Realistic maker fills from this time: fill only on trade prints after placement at/through our limit exceeding queue ahead at placement + size, or side ask strictly below our limit. Approved by Logan Jan 2, 2027.",
   "fill_model_switched_utc": "2027-01-02T07:25:01+00:00",
-  "last_cycle_finished_et": "Jan 02 09:05:07 AM ET",
-  "last_cycle_finished_utc": "2027-01-02T14:05:07+00:00",
-  "last_cycle_started_et": "Jan 02 09:05:01 AM ET",
-  "last_cycle_started_utc": "2027-01-02T14:05:01+00:00",
-  "last_cycle_utc": "2027-01-02T14:05:07+00:00",
+  "last_cycle_finished_et": "Jan 02 09:10:08 AM ET",
+  "last_cycle_finished_utc": "2027-01-02T14:10:08+00:00",
+  "last_cycle_started_et": "Jan 02 09:10:01 AM ET",
+  "last_cycle_started_utc": "2027-01-02T14:10:01+00:00",
+  "last_cycle_utc": "2027-01-02T14:10:08+00:00",
   "open_orders": {
-    "C1O-1798896005260-TOWNS32-15": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.496,
-        "limit_c": 78.0,
-        "limit_queue_qty": 190.0,
-        "opp_top3_qty": 1076.0,
-        "opp_top_levels": [
-          [
-            21.0,
-            6.0
-          ],
-          [
-            20.0,
-            793.0
-          ],
-          [
-            19.0,
-            277.0
-          ]
-        ],
-        "opp_within2c_qty": 1076.0,
-        "side": "yes",
-        "side_top3_qty": 3194.73,
-        "side_top_levels": [
-          [
-            78.0,
-            190.0
-          ],
-          [
-            77.0,
-            1419.73
-          ],
-          [
-            76.0,
-            1585.0
-          ]
-        ],
-        "side_within2c_qty": 3194.73
-      },
-      "contracts": 31,
-      "cost_est": 24.2731,
-      "entry_edge": 0.1706,
-      "estimate": 0.9537,
-      "event_ticker": "KXNBAPTS-27JAN02NYKDEN",
-      "fee_est": 0.0931,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 221.0,
-        "queue_at_placement": 190.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.786438,
-      "group_key": "27JAN02NYKDEN|NYKKTOWNS32",
-      "kelly_mult": 0.45,
-      "last_bid": 0.79,
-      "last_volume": 108.44,
-      "limit_price": 0.78,
-      "order_id": "C1O-1798896005260-TOWNS32-15",
-      "placed_utc": "2027-01-02T13:20:05+00:00",
-      "player_name": "Karl-Anthony Towns",
-      "projection": {
-        "base_rate_pm": 0.62,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.0096,
-        "mu": 23.3033,
-        "n_games": 15,
-        "pace_factor": 0.9877,
-        "playable": true,
-        "position": "C",
-        "proj_min": 36.4,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 5.5557,
-        "stat": "pts",
-        "usage_factor": 1.0356,
-        "var": 30.8656
-      },
-      "queue_ahead": 190.0,
-      "queue_init": 190.0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 15,
-      "ticker": "KXNBAPTS-27JAN02NYKDEN-NYKKTOWNS32-15",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-02T22:00:00+00:00",
-      "title": "Karl-Anthony Towns: 15+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02nykden"
-    },
-    "C1O-1798896005387-CONWELL4-5": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": -0.204,
-        "limit_c": 71.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 340.0,
-        "opp_top_levels": [
-          [
-            28.0,
-            8.0
-          ],
-          [
-            27.0,
-            105.0
-          ],
-          [
-            26.0,
-            227.0
-          ]
-        ],
-        "opp_within2c_qty": 340.0,
-        "side": "yes",
-        "side_top3_qty": 225.0,
-        "side_top_levels": [
-          [
-            70.0,
-            33.0
-          ],
-          [
-            69.0,
-            68.0
-          ],
-          [
-            68.0,
-            124.0
-          ]
-        ],
-        "side_within2c_qty": 225.0
-      },
-      "contracts": 7,
-      "cost_est": 4.9953,
-      "entry_edge": 0.1662,
-      "estimate": 0.8799,
-      "event_ticker": "KXNBAPTS-27JAN02MIANOP",
-      "fee_est": 0.0253,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 7.0,
-        "queue_at_placement": 0.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.580562,
-      "group_key": "27JAN02MIANOP|MIARCONWELL4",
-      "kelly_mult": 0.45,
-      "last_bid": 0.7,
-      "last_volume": 5.0,
-      "limit_price": 0.71,
-      "order_id": "C1O-1798896005387-CONWELL4-5",
-      "placed_utc": "2027-01-02T13:20:05+00:00",
-      "player_name": "Ryan Conwell",
-      "projection": {
-        "base_rate_pm": 0.453,
-        "injury_status": "active",
-        "key_teammates_out": 0,
-        "matchup_factor": 1.0416,
-        "mu": 10.1467,
-        "n_games": 15,
-        "pace_factor": 1.0185,
-        "playable": true,
-        "position": "G",
-        "proj_min": 20.82,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 5.1769,
-        "stat": "pts",
-        "usage_factor": 1.014,
-        "var": 26.7999
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "pts",
-      "threshold": 5,
-      "ticker": "KXNBAPTS-27JAN02MIANOP-MIARCONWELL4-5",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-03T00:00:00+00:00",
-      "title": "Ryan Conwell: 5+ points",
-      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02mianop"
-    },
-    "C1O-1798896005437-EXANDER2-8": {
-      "book_depth": {
-        "book_seen": true,
-        "imbalance_top3": 0.037,
-        "limit_c": 25.0,
-        "limit_queue_qty": 0,
-        "opp_top3_qty": 1254.0,
-        "opp_top_levels": [
-          [
-            73.0,
-            64.0
-          ],
-          [
-            72.0,
-            37.0
-          ],
-          [
-            71.0,
-            1153.0
-          ]
-        ],
-        "opp_within2c_qty": 1254.0,
-        "side": "yes",
-        "side_top3_qty": 1350.0,
-        "side_top_levels": [
-          [
-            24.0,
-            25.0
-          ],
-          [
-            23.0,
-            172.0
-          ],
-          [
-            22.0,
-            1153.0
-          ]
-        ],
-        "side_within2c_qty": 1350.0
-      },
-      "contracts": 98,
-      "cost_est": 24.8216,
-      "entry_edge": 0.1642,
-      "estimate": 0.4175,
-      "event_ticker": "KXNBAAST-27JAN02UTAOKC",
-      "fee_est": 0.3216,
-      "fill_check": {
-        "fill_model": "trade_through_v1",
-        "needed_volume": 98.0,
-        "queue_at_placement": 0.0,
-        "trade_through_volume": 0.0
-      },
-      "full_kelly": 0.219937,
-      "group_key": "27JAN02UTAOKC|OKCSGILGEOUSALEXANDER2",
-      "kelly_mult": 0.45,
-      "last_bid": 0.23,
-      "last_volume": 0.0,
-      "limit_price": 0.25,
-      "order_id": "C1O-1798896005437-EXANDER2-8",
-      "placed_utc": "2027-01-02T13:20:05+00:00",
-      "player_name": "Shai Gilgeous-Alexander",
-      "projection": {
-        "base_rate_pm": 0.1718,
-        "injury_status": "active",
-        "key_teammates_out": 2,
-        "matchup_factor": 1.0347,
-        "mu": 7.1165,
-        "n_games": 15,
-        "pace_factor": 0.9995,
-        "playable": true,
-        "position": "G",
-        "proj_min": 37.93,
-        "rest_days": 1,
-        "rest_factor": 1.0,
-        "sigma": 2.8232,
-        "stat": "ast",
-        "usage_factor": 1.0563,
-        "var": 7.9704
-      },
-      "queue_ahead": 0,
-      "queue_init": 0,
-      "side": "yes",
-      "sleeve": "nba_props",
-      "stat": "ast",
-      "threshold": 8,
-      "ticker": "KXNBAAST-27JAN02UTAOKC-OKCSGILGEOUSALEXANDER2-8",
-      "tier_pct": 0.025,
-      "tipoff_utc": "2027-01-03T01:00:00+00:00",
-      "title": "Shai Gilgeous-Alexander: 8+ assists",
-      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02utaokc"
-    },
     "C1O-1798896906578-UNSON11-25": {
       "book_depth": {
         "book_seen": true,
@@ -707,7 +434,7 @@
       "full_kelly": 0.281514,
       "group_key": "27JAN02UTAOKC|OKCSGILGEOUSALEXANDER2",
       "kelly_mult": 0.45,
-      "last_bid": 0.41,
+      "last_bid": 0.42,
       "last_volume": 0.0,
       "limit_price": 0.42,
       "order_id": "C1O-1798896906830-XANDER2-35",
@@ -742,6 +469,261 @@
       "tipoff_utc": "2027-01-03T01:00:00+00:00",
       "title": "Shai Gilgeous-Alexander: 35+ points",
       "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02utaokc"
+    },
+    "C1O-1798899006935-EXANDER2-8": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.905,
+        "limit_c": 24.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 116.0,
+        "opp_top_levels": [
+          [
+            74.0,
+            8.0
+          ],
+          [
+            73.0,
+            64.0
+          ],
+          [
+            72.0,
+            44.0
+          ]
+        ],
+        "opp_within2c_qty": 116.0,
+        "side": "yes",
+        "side_top3_qty": 2316.0,
+        "side_top_levels": [
+          [
+            23.0,
+            25.0
+          ],
+          [
+            22.0,
+            1114.0
+          ],
+          [
+            21.0,
+            1177.0
+          ]
+        ],
+        "side_within2c_qty": 2316.0
+      },
+      "contracts": 102,
+      "cost_est": 24.8056,
+      "entry_edge": 0.1757,
+      "estimate": 0.4189,
+      "event_ticker": "KXNBAAST-27JAN02UTAOKC",
+      "fee_est": 0.3256,
+      "full_kelly": 0.232169,
+      "group_key": "27JAN02UTAOKC|OKCSGILGEOUSALEXANDER2",
+      "kelly_mult": 0.45,
+      "last_bid": 0.23,
+      "last_volume": 0.0,
+      "limit_price": 0.24,
+      "order_id": "C1O-1798899006935-EXANDER2-8",
+      "placed_utc": "2027-01-02T14:10:06+00:00",
+      "player_name": "Shai Gilgeous-Alexander",
+      "projection": {
+        "base_rate_pm": 0.1718,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0347,
+        "mu": 7.1263,
+        "n_games": 15,
+        "pace_factor": 1.0009,
+        "playable": true,
+        "position": "G",
+        "proj_min": 37.93,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 2.8251,
+        "stat": "ast",
+        "usage_factor": 1.0563,
+        "var": 7.9814
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "ast",
+      "threshold": 8,
+      "ticker": "KXNBAAST-27JAN02UTAOKC-OKCSGILGEOUSALEXANDER2-8",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-03T01:00:00+00:00",
+      "title": "Shai Gilgeous-Alexander: 8+ assists",
+      "url": "https://kalshi.com/markets/kxnbaast/kxnbaast-27jan02utaokc"
+    },
+    "C1O-1798899006978-ALUACH10-6": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": 0.941,
+        "limit_c": 65.0,
+        "limit_queue_qty": 34.0,
+        "opp_top3_qty": 34.0,
+        "opp_top_levels": [
+          [
+            34.0,
+            18.0
+          ],
+          [
+            33.0,
+            12.0
+          ],
+          [
+            32.0,
+            4.0
+          ]
+        ],
+        "opp_within2c_qty": 34.0,
+        "side": "yes",
+        "side_top3_qty": 1123.0,
+        "side_top_levels": [
+          [
+            65.0,
+            34.0
+          ],
+          [
+            64.0,
+            32.0
+          ],
+          [
+            63.0,
+            1057.0
+          ]
+        ],
+        "side_within2c_qty": 1123.0
+      },
+      "contracts": 38,
+      "cost_est": 24.8513,
+      "entry_edge": 0.174,
+      "estimate": 0.828,
+      "event_ticker": "KXNBAREB-27JAN02SACPHX",
+      "fee_est": 0.1513,
+      "full_kelly": 0.502977,
+      "group_key": "27JAN02SACPHX|PHXKMALUACH10",
+      "kelly_mult": 0.45,
+      "last_bid": 0.65,
+      "last_volume": 0.0,
+      "limit_price": 0.65,
+      "order_id": "C1O-1798899006978-ALUACH10-6",
+      "placed_utc": "2027-01-02T14:10:06+00:00",
+      "player_name": "Khaman Maluach",
+      "projection": {
+        "base_rate_pm": 0.345,
+        "injury_status": "active",
+        "key_teammates_out": 2,
+        "matchup_factor": 1.0322,
+        "mu": 8.4083,
+        "n_games": 15,
+        "pace_factor": 0.994,
+        "playable": true,
+        "position": "C",
+        "proj_min": 22.62,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 3.0688,
+        "stat": "reb",
+        "usage_factor": 1.05,
+        "var": 9.4173
+      },
+      "queue_ahead": 34.0,
+      "queue_init": 34.0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "reb",
+      "threshold": 6,
+      "ticker": "KXNBAREB-27JAN02SACPHX-PHXKMALUACH10-6",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-03T02:00:00+00:00",
+      "title": "Khaman Maluach: 6+ rebounds",
+      "url": "https://kalshi.com/markets/kxnbareb/kxnbareb-27jan02sacphx"
+    },
+    "C1O-1798899007177-CONWELL4-5": {
+      "book_depth": {
+        "book_seen": true,
+        "imbalance_top3": -0.288,
+        "limit_c": 71.0,
+        "limit_queue_qty": 0,
+        "opp_top3_qty": 347.0,
+        "opp_top_levels": [
+          [
+            28.0,
+            23.0
+          ],
+          [
+            27.0,
+            248.0
+          ],
+          [
+            26.0,
+            76.0
+          ]
+        ],
+        "opp_within2c_qty": 347.0,
+        "side": "yes",
+        "side_top3_qty": 192.0,
+        "side_top_levels": [
+          [
+            70.0,
+            33.0
+          ],
+          [
+            69.0,
+            68.0
+          ],
+          [
+            68.0,
+            91.0
+          ]
+        ],
+        "side_within2c_qty": 192.0
+      },
+      "contracts": 35,
+      "cost_est": 24.9762,
+      "entry_edge": 0.1669,
+      "estimate": 0.8806,
+      "event_ticker": "KXNBAPTS-27JAN02MIANOP",
+      "fee_est": 0.1262,
+      "full_kelly": 0.582991,
+      "group_key": "27JAN02MIANOP|MIARCONWELL4",
+      "kelly_mult": 0.45,
+      "last_bid": 0.7,
+      "last_volume": 5.0,
+      "limit_price": 0.71,
+      "order_id": "C1O-1798899007177-CONWELL4-5",
+      "placed_utc": "2027-01-02T14:10:07+00:00",
+      "player_name": "Ryan Conwell",
+      "projection": {
+        "base_rate_pm": 0.453,
+        "injury_status": "active",
+        "key_teammates_out": 0,
+        "matchup_factor": 1.0416,
+        "mu": 10.1607,
+        "n_games": 15,
+        "pace_factor": 1.0199,
+        "playable": true,
+        "position": "G",
+        "proj_min": 20.82,
+        "rest_days": 1,
+        "rest_factor": 1.0,
+        "sigma": 5.178,
+        "stat": "pts",
+        "usage_factor": 1.014,
+        "var": 26.8117
+      },
+      "queue_ahead": 0,
+      "queue_init": 0,
+      "side": "yes",
+      "sleeve": "nba_props",
+      "stat": "pts",
+      "threshold": 5,
+      "ticker": "KXNBAPTS-27JAN02MIANOP-MIARCONWELL4-5",
+      "tier_pct": 0.025,
+      "tipoff_utc": "2027-01-03T00:00:00+00:00",
+      "title": "Ryan Conwell: 5+ points",
+      "url": "https://kalshi.com/markets/kxnbapts/kxnbapts-27jan02mianop"
     }
   },
   "peak_equity": 1000.8788,
@@ -937,7 +919,7 @@
   },
   "reset_id": "computer_one_reset_jan2_2027",
   "reset_utc": "2027-01-02T06:00:01+00:00",
-  "run_gap_s": 294.7,
+  "run_gap_s": 294.8,
   "start_bankroll": 1000.0,
   "started_utc": "2027-01-02T06:00:01+00:00",
   "state_version": 3,
