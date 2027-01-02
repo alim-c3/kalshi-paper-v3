@@ -161,12 +161,56 @@ class PausedV5WeatherNoDesk(PausedEntriesMixin, V5WeatherNoDesk):
 PAUSED = {"computer_two": PausedComputerTwoDesk, "v5_weather_no": PausedV5WeatherNoDesk}
 
 
+# Realistic maker fills (trade_through_v1), approved by Logan on Jan 2, 2027.
+# Runner-level wrappers only: locked Computer One files stay byte-identical.
+from paper.favorites_big_bets import FavoritesBigBetsDesk  # noqa: E402
+from paper.v5_spreads_hold import V5SpreadsHoldDesk  # noqa: E402
+from paper.computer_three import ComputerThreeDesk  # noqa: E402
+from paper import realistic_fills as rf  # noqa: E402
+
+
+class RealisticFillsMixin:
+    def run_cycle(self, until_dt):
+        rf.stamp_state(self.state)
+        return super().run_cycle(until_dt)
+
+
+class RealisticV4Mixin(RealisticFillsMixin):
+    def poll_maker_orders_v4(self, **kwargs):
+        return rf.poll_maker_orders_v4_realistic(self, **kwargs)
+
+
+class RealisticFavoritesMixin(RealisticFillsMixin):
+    def process_orders(self):
+        return rf.process_orders_favorites_realistic(self)
+
+
+class RealisticRevisedMixin(RealisticFillsMixin):
+    def process_orders(self):
+        return rf.process_orders_revised_realistic(self)
+
+
+REALISTIC = {
+    "computer_one": RealisticV4Mixin,
+    "computer_two": RealisticV4Mixin,
+    "v5_weather_no": RealisticV4Mixin,
+    "favorites_big_bets": RealisticFavoritesMixin,
+    "v5_spreads_hold": RealisticRevisedMixin,
+    "computer_three": RealisticFillsMixin,  # ComputerThreeDesk.process_orders calls the shared rule itself
+}
+
+
 def controlled(name, cls):
     cfg = portfolio_archive.config()
     if name in cfg.get("entries_paused", []) or (name in PAUSED and name in cfg["archived"]):
         if name not in PAUSED:
             raise RuntimeError("unsupported paused account: " + name)
-        return PAUSED[name]
-    if name == "computer_one":
-        return CappedComputerOneDesk
-    return cls
+        base = PAUSED[name]
+    elif name == "computer_one":
+        base = CappedComputerOneDesk
+    else:
+        base = cls
+    mixin = REALISTIC.get(name)
+    if mixin is None:
+        return base
+    return type(f"Realistic{base.__name__}", (mixin, base), {})

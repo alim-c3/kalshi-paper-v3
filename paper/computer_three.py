@@ -28,6 +28,7 @@ from paper.sportsbooks import (  # noqa: E402
     MAJOR_BOOKS, SportsbookConsensus, american_to_prob, devig_probs,
 )
 from paper.v3_common import V3Desk, maker_limit, queue_ahead_from_orderbook, run_cli  # noqa: E402
+from paper.realistic_fills import realistic_fill  # noqa: E402
 from paper import v5_common as v5  # noqa: E402
 
 log = logging.getLogger("paper.computer_three")
@@ -582,24 +583,22 @@ class ComputerThreeDesk(V3Desk):
                 _cancel(oid, o, "alt_line_no_longer_priced")
                 continue
             vol_now = f(mk.get("volume_fp") or mk.get("volume"))
-            crossed = ask > 0 and ask <= L + 1e-9
-            try:
-                trades = self._fetch_trades(o, now)
-                printed = apply_trade_prints(o, trades, now)
-            except Exception as exc:  # noqa: BLE001
-                log.warning("[computer_three] trades check failed %s: %s", tk, exc)
-                continue
+            # Realistic fills (trade_through_v1, shared): trade prints after placement at/through our
+            # limit must total >= queue ahead at placement + size, or the side ask is strictly below
+            # our limit. ask == limit is not a cross. Trade-data failure means no fill.
             o["last_volume"] = vol_now
-            queue_clear = o.get("queue_ahead") is not None and f(o.get("queue_ahead"), 1.0) <= 1e-9
             observed_later = placed is not None and now > placed
-            if observed_later and queue_clear and (printed or crossed):
+            filled_now, why, ev = realistic_fill(self, o, ask, now)
+            o["fill_check"] = ev
+            if observed_later and filled_now:
                 n = int(o["contracts"])
                 fee = round(kalshi_fee(L, n, MAKER_RATE, f(mk.get("fee_multiplier"), 1.0), "centicent"), 4)
                 del self.state["open_orders"][oid]
                 self._append("orders.jsonl", {"event": "FILL", "utc": iso(now), "order_id": oid, "ticker": tk,
-                                              "side": side, "limit_price": L, "contracts": n})
+                                              "side": side, "limit_price": L, "contracts": n,
+                                              "fill_trigger": why, **ev})
                 meta = {k: o.get(k) for k in self.META_KEYS}
-                meta.update({"maker": True, "fill_trigger": "trade_at_or_through_limit" if printed else "ask_crossed"})
+                meta.update({"maker": True, "fill_trigger": why, **ev})
                 self.record_buy(m=mk, side=side, price=L, contracts=n, fee=fee, meta=meta, extra_proof={"order": o})
                 fills += 1
         return fills, cancels

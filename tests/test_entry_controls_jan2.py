@@ -219,7 +219,7 @@ class PauseTests(Base):
             c1.assert_called_once()
             c2.assert_called_once()
         sentinel = object
-        self.assertIs(ec.controlled("favorites_big_bets", sentinel), sentinel)
+        self.assertTrue(issubclass(ec.controlled("favorites_big_bets", sentinel), sentinel))  # realistic-fill wrapper, Jan 2
 
 
 class MigrationTests(Base):

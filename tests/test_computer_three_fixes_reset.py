@@ -110,15 +110,15 @@ def test_print_must_consume_queue_then_order(env):
     clock["now"] += timedelta(minutes=5)
     api.trades = [trade(o, clock, 15, yes=.50, tid="a")]
     assert d.process_orders() == (0, 0)
-    assert o["queue_ahead"] == 5
+    assert o["fill_check"]["trade_through_volume"] == 15  # queue at placement 20 + size 10 = 30 needed
     clock["now"] += timedelta(minutes=5)
     api.trades.append(trade(o, clock, 8, yes=.49, tid="b"))
     assert d.process_orders() == (0, 0)  # first trade is not counted twice
-    assert o["queue_ahead"] == 0 and o["maker_filled_qty"] == 3
+    assert o["fill_check"]["trade_through_volume"] == 23  # first trade is not counted twice
     clock["now"] += timedelta(minutes=5)
     api.trades.append(trade(o, clock, 7, yes=.50, tid="c"))
     assert d.process_orders() == (1, 0)
-    assert d.state["positions"][m["ticker"]]["fill_trigger"] == "trade_at_or_through_limit"
+    assert d.state["positions"][m["ticker"]]["fill_trigger"] == "trade_through_queue"
 
 
 def test_crossed_ask_fills_only_after_queue(env):
@@ -131,10 +131,15 @@ def test_crossed_ask_fills_only_after_queue(env):
     api.trades = [trade(o, clock, 5, yes=.50, tid="clear")]
     clock["now"] += timedelta(minutes=5)
     assert d.process_orders() == (0, 0)
+    # Jan 2 realistic fills: ask == limit is not a cross.
     m["yes_ask_dollars"] = ".50"
     clock["now"] += timedelta(minutes=5)
+    assert d.process_orders() == (0, 0)
+    # A strict cross (ask < limit) fills.
+    m["yes_ask_dollars"] = ".49"
+    clock["now"] += timedelta(minutes=5)
     assert d.process_orders() == (1, 0)
-    assert d.state["positions"][m["ticker"]]["fill_trigger"] == "ask_crossed"
+    assert d.state["positions"][m["ticker"]]["fill_trigger"] == "ask_strictly_crossed"
 
 
 def test_no_side_print_and_trade_api_failure(env):

@@ -81,10 +81,10 @@ class ArchiveJan2Tests(unittest.TestCase):
         seen = self.run_main()
         self.assertEqual(set(seen), {"computer_one", "computer_two", "favorites_big_bets",
                                      "v5_weather_no", "v5_spreads_hold", "computer_three"})
-        self.assertIs(seen["computer_two"][0], ec.PausedComputerTwoDesk)
-        self.assertIs(seen["v5_weather_no"][0], ec.PausedV5WeatherNoDesk)
+        self.assertTrue(issubclass(seen["computer_two"][0], ec.PausedComputerTwoDesk))  # realistic-fill wrapper, Jan 2
+        self.assertTrue(issubclass(seen["v5_weather_no"][0], ec.PausedV5WeatherNoDesk))  # realistic-fill wrapper, Jan 2
         self.assertEqual(seen["computer_two"][1], "2027-01-31T23:59:00-05:00")
-        self.assertIs(seen["computer_one"][0], ec.CappedComputerOneDesk)
+        self.assertTrue(issubclass(seen["computer_one"][0], ec.CappedComputerOneDesk))  # realistic-fill wrapper, Jan 2
         snap = pub.build_snapshot()
         ac = {a["key"]: a for a in snap["accounts"]}
         for n in arc.ACCOUNTS:
